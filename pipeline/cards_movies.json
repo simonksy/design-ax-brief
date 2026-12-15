@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "movies",
   "cards": [
     {
-      "id": "movies-carnahan-badboys5-claude",
+      "id": "hbomax-turkey-spongeworthy-ai-films",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
-      "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
-      "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
+      "headline": "AI-generated작,\nHBO Max 세 편 확보",
+      "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 사들였다.",
+      "mini_headline": "HBO Max Turkey, AI 영화 매입",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+      "source": "Variety",
+      "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -19,305 +19,315 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-            "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
+            "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+            "cap": "Spongeworthy Studio 제공"
           },
           {
             "t": "p",
-            "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan이 The Bulwark Goes to Hollywood 팟캐스트에 나와 Bad Boys 5를 쓰는 중이라며 각본 작업에 AI가 “매우 귀중했다”고 말했다. Claude는 그의 가상 “집필 조수”다."
+            "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편을 튀르키예에서 독점 스트리밍할 권리를 따냈다. 스튜디오의 최신 장편 “A Woman Asleep”도 계약에 들어 있다. 이 작품은 2027년 현지 극장에서 먼저 개봉한 뒤 스트리밍으로 공개된다."
           },
           {
             "t": "p",
-            "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
+            "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 처음 상영됐다. 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편이라는 소개가 붙었다. 내레이션은 감독 본인의 목소리를 학습한 AI 음성 복제가 맡았고 음악도 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 패키지에 들어갔다."
+          },
+          {
+            "t": "img",
+            "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+            "cap": "Başka Sinema 제공"
           },
           {
             "t": "p",
-            "x": "AI 탓에 촬영 현장 일 상당수가 “쓸모없어졌다”는 점도 그는 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
-          },
-          {
-            "t": "p",
-            "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
+            "x": "세 번째는 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”다. 영상·사운드·음악·목소리를 전부 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람에 따르면 Spongeworthy 영화는 100곳이 넘는 전통 영화제에서 상영됐고, 차기 프로젝트는 HBO와 협의 중이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Joe Carnahan Leans on AI\nto Draft Bad Boys 5",
-          "body": "Carnahan says Claude, used as a research assistant, helped him draft Bad Boys 5 in about three and a half weeks.",
-          "mini_headline": "Carnahan Drafts Bad Boys 5 With AI",
+          "headline": "HBO Max Turkey licenses three\nAI-generated films",
+          "body": "HBO Max took Turkish streaming rights to three AI-generated films from studio Spongeworthy.",
+          "mini_headline": "HBO Max Turkey buys AI films",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "Will Smith and Martin Lawrence in 'Bad Boys: Ride or Die' (2024)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "Courtesy Spongeworthy Studio"
               },
               {
                 "t": "p",
-                "x": "Joe Carnahan, who co-wrote the 2020 third installment Bad Boys for Life, revealed on The Bulwark Goes to Hollywood podcast that he’s penning Bad Boys 5 and that AI “has been invaluable” in writing the script, using Claude as a virtual “writing assistant.”"
+                "x": "HBO Max Turkey has picked up the exclusive local streaming rights to three English-language, AI-generated films from Istanbul-based AI studio Spongeworthy. The deal comprises the studio's latest feature, “A Woman Asleep,” set for a local theatrical release in 2027 ahead of its streaming debut."
               },
               {
                 "t": "p",
-                "x": "“I just wrote a version of Bad Boys 5. And I wrote that in three and a half weeks, in large part because I could turn to Claude and go, ‘Give me a gun that a billionaire obnoxious douchebag may own.’ … As a research assistant, dude, it’s extraordinary. My rules are, you don’t write anything, you don’t comment unless I ask you,” he said."
+                "x": "Directed by Vikki Bardot, the 80-minute film recently bowed in competition at Germany's FilmFestival Cottbus, touted as the first fully AI-generated feature to land a competition slot at an established fest. Its narration uses an AI voice clone trained on the director's own voice, and the music is AI-generated as well. Bardot's AI short “Dreamt by Another” is also part of the package."
               },
-              {
-                "t": "p",
-                "x": "He acknowledged AI has made many jobs “obsolete” on set: “I’m watching these guys do stuff on the VFX side that would have taken them three months, they’re doing it in three weeks… But at the same time, I think it’s certainly causing this compression and collapse inside the studio system… and that’s the danger.”"
-              },
-              {
-                "t": "p",
-                "x": "“That thing went in, it got greenlit,” Carnahan added. “It’s going to cost people their livelihoods in certain respects. But I also think it’s incumbent on all of us, how do we make it work for us… Because it’s not going to change, the genie is completely out of the bottle.”"
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
-          "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
-          "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "Courtesy Başka Sinema"
               },
               {
                 "t": "p",
-                "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan이 The Bulwark Goes to Hollywood 팟캐스트에 나와 Bad Boys 5를 쓰는 중이라며 각본 작업에 AI가 “매우 귀중했다”고 말했다. Claude는 그의 가상 “집필 조수”다."
-              },
-              {
-                "t": "p",
-                "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
-              },
-              {
-                "t": "p",
-                "x": "AI 탓에 촬영 현장 일 상당수가 “쓸모없어졌다”는 점도 그는 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
-              },
-              {
-                "t": "p",
-                "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Joe Carnahan、\nAIで Bad Boys 5",
-          "body": "CarnahanはClaudeを調査助手に、Bad Boys 5を約三週間半で書いた。",
-          "mini_headline": "Carnahan、AIでBad Boys 5を執筆",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "『Bad Boys: Ride or Die』(2024)のWill SmithとMartin Lawrence"
-              },
-              {
-                "t": "p",
-                "x": "2020年のシリーズ第三作Bad Boys for Lifeを共同執筆したJoe Carnahanは、ポッドキャストThe Bulwark Goes to HollywoodでBad Boys 5を執筆中だと明かし、脚本づくりにAIが「計り知れないほど役立っている」と語った。Claudeを仮想の「執筆アシスタント」として使っているという。"
-              },
-              {
-                "t": "p",
-                "x": "「Bad Boys 5のあるバージョンを書き上げたばかりだ。三週間半で書けたのは、Claudeに『嫌味な億万長者のクソ野郎が持っていそうな銃を挙げてくれ』と頼めたことが大きい。…リサーチアシスタントとしては、本当に驚異的だ。私のルールは、何も書くな、頼まない限り口を出すな、だ」と彼は語った。"
-              },
-              {
-                "t": "p",
-                "x": "彼は、AIによって撮影現場の多くの仕事が「時代遅れ」になったことを認めた。「VFXの連中が、三カ月かかっていたはずの作業を三週間でこなしているのを目にしている…だが同時に、スタジオシステムの内部で圧縮と崩壊を確実に引き起こしていると思う…そこが危ういところだ」"
-              },
-              {
-                "t": "p",
-                "x": "「あの脚本は提出されて、ゴーサインが出た」とCarnahanは付け加えた。「ある面では人々の生計を奪うことになる。だが、どうすれば自分たちの味方にできるかを考えるのは私たち全員の責任でもあると思う…状況は変わらない。魔神は完全に瓶の外に出てしまったのだから」"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Joe Carnahan\n借AI写Bad Boys 5",
-          "body": "Carnahan称，他把Claude当研究助理，约三周半就写出了Bad Boys 5初稿。",
-          "mini_headline": "Carnahan借AI写Bad Boys 5",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "《Bad Boys: Ride or Die》（2024）中的Will Smith与Martin Lawrence"
-              },
-              {
-                "t": "p",
-                "x": "曾联合编剧2020年系列第三部Bad Boys for Life的Joe Carnahan在播客The Bulwark Goes to Hollywood中透露，他正在创作Bad Boys 5，AI在剧本写作中“极其宝贵”，他把Claude当作虚拟的“写作助手”。"
-              },
-              {
-                "t": "p",
-                "x": "“我刚写完一版Bad Boys 5，只用了三周半，很大程度上是因为我可以转头问Claude：‘给我一把讨人厌的亿万富翁混蛋可能拥有的枪。’……作为研究助理，老兄，它太出色了。我的规矩是：你什么都别写，我不问你就别评论。”他说。"
-              },
-              {
-                "t": "p",
-                "x": "他承认AI已让片场的许多工作“过时”：“我看着VFX那边的人把原本要花三个月的活儿三周就做完……但与此同时，我认为它肯定在制片厂体系内部造成这种压缩和崩塌……这就是危险所在。”"
-              },
-              {
-                "t": "p",
-                "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
+                "x": "The third title is the 2025 doc “Post Truth,” directed by Alkan Avcıoğlu and made entirely using artificial intelligence, including all visuals, sound, music and voice. “We don't submit to new AI-only festivals. We want our films judged by the same standards as any other film,” Avcıoğlu said. The duo says Spongeworthy's films have played over 100 traditional festivals, and they are in talks with HBO for upcoming projects."
               }
             ]
           }
         },
         "es": {
-          "headline": "Joe Carnahan recurre a la AI\npara escribir Bad Boys 5",
-          "body": "Carnahan dice que, con Claude como asistente de investigación, escribió Bad Boys 5 en unas tres semanas y media.",
-          "mini_headline": "Carnahan escribe Bad Boys 5 con AI",
+          "headline": "HBO Max Turquía licencia tres\npelículas AI-generated",
+          "body": "HBO Max adquirió los derechos de streaming en Turquía de tres películas AI-generated del estudio Spongeworthy.",
+          "mini_headline": "HBO Max Turquía compra películas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "Will Smith y Martin Lawrence en 'Bad Boys: Ride or Die' (2024)"
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "Cortesía de Spongeworthy Studio"
               },
               {
                 "t": "p",
-                "x": "Joe Carnahan, coguionista de Bad Boys for Life, la tercera entrega de 2020, reveló en el pódcast The Bulwark Goes to Hollywood que está escribiendo Bad Boys 5 y que la AI “ha sido invaluable” para el guion, pues usa Claude como “asistente de escritura” virtual."
+                "x": "HBO Max Turkey adquirió los derechos exclusivos de streaming local de tres películas en inglés AI-generated del estudio de AI Spongeworthy, con sede en Estambul. El acuerdo incluye el último largometraje del estudio, “A Woman Asleep”, que se estrenará en cines locales en 2027 antes de llegar al streaming."
               },
               {
                 "t": "p",
-                "x": "“Acabo de escribir una versión de Bad Boys 5. Y la escribí en tres semanas y media, en gran parte porque podía recurrir a Claude y decirle: ‘Dame un arma que podría tener un multimillonario odioso e imbécil’. … Como asistente de investigación, amigo, es extraordinario. Mis reglas son: tú no escribes nada, no comentas a menos que te lo pida”, dijo."
+                "x": "Dirigida por Vikki Bardot, la película de 80 minutos se presentó hace poco en la competición del FilmFestival Cottbus, en Alemania, y se promocionó como el primer largometraje totalmente AI-generated en obtener un lugar en la competición de un festival consolidado. La narración usa un clon de voz de AI entrenado con la propia voz de Bardot, y la música también se generó con AI. El cortometraje de AI de Bardot “Dreamt by Another” también forma parte del paquete."
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "Cortesía de Başka Sinema"
               },
               {
                 "t": "p",
-                "x": "Reconoció que la AI ha vuelto “obsoletos” muchos trabajos en el set: “Veo a estos tipos hacer en el área de VFX cosas que les habrían llevado tres meses, y las hacen en tres semanas… Pero al mismo tiempo, creo que sin duda está causando esta compresión y este colapso dentro del sistema de estudios… y ese es el peligro”."
+                "x": "El tercer título es el documental de 2025 “Post Truth”, dirigido por Alkan Avcıoğlu y realizado por completo con inteligencia artificial, incluidos todos los elementos visuales, el sonido, la música y la voz. “No nos presentamos a los nuevos festivales AI-only. Queremos que nuestras películas se juzguen con los mismos criterios que cualquier otra película”, dijo Avcıoğlu. El dúo afirma que las películas de Spongeworthy se han proyectado en más de 100 festivales tradicionales y que está en conversaciones con HBO para próximos proyectos."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI-generated작,\nHBO Max 세 편 확보",
+          "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 사들였다.",
+          "mini_headline": "HBO Max Turkey, AI 영화 매입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "Spongeworthy Studio 제공"
               },
               {
                 "t": "p",
-                "x": "“Eso se entregó y recibió luz verde”, añadió Carnahan. “En ciertos aspectos va a costarle a la gente su sustento. Pero también creo que nos corresponde a todos ver cómo hacer que funcione a nuestro favor… Porque esto no va a cambiar: el genio ya salió por completo de la botella”."
+                "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편을 튀르키예에서 독점 스트리밍할 권리를 따냈다. 스튜디오의 최신 장편 “A Woman Asleep”도 계약에 들어 있다. 이 작품은 2027년 현지 극장에서 먼저 개봉한 뒤 스트리밍으로 공개된다."
+              },
+              {
+                "t": "p",
+                "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 처음 상영됐다. 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편이라는 소개가 붙었다. 내레이션은 감독 본인의 목소리를 학습한 AI 음성 복제가 맡았고 음악도 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 패키지에 들어갔다."
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "Başka Sinema 제공"
+              },
+              {
+                "t": "p",
+                "x": "세 번째는 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”다. 영상·사운드·음악·목소리를 전부 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람에 따르면 Spongeworthy 영화는 100곳이 넘는 전통 영화제에서 상영됐고, 차기 프로젝트는 HBO와 협의 중이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AI-generated作品\nHBO Max、三本を獲得",
+          "body": "HBO MaxがSpongeworthyのAI-generated三本のトルコ配信権を得た。",
+          "mini_headline": "HBO Max Turkey、AI映画を獲得",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "提供:Spongeworthy Studio"
+              },
+              {
+                "t": "p",
+                "x": "HBO Max Turkeyは、Istanbul-basedのAIスタジオSpongeworthyが手がけたEnglish-languageのAI-generated映画三本について、トルコ国内での独占配信権を獲得した。契約にはスタジオ最新の長編「A Woman Asleep」が含まれ、同作は配信に先立ち2027年にトルコで劇場公開される予定だ。"
+              },
+              {
+                "t": "p",
+                "x": "Vikki Bardotが監督した80-minuteの同作は、最近ドイツのFilmFestival Cottbusのコンペティション部門で上映され、既存の映画祭でコンペ枠を得た初の完全AI-generated長編とうたわれている。ナレーションには監督本人の声で学習させたAI音声クローンを使い、音楽もAI-generatedだ。BardotのAI短編「Dreamt by Another」もパッケージに含まれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "提供:Başka Sinema"
+              },
+              {
+                "t": "p",
+                "x": "三本目は、Alkan Avcıoğlu監督による2025年のドキュメンタリー「Post Truth」で、映像、音響、音楽、声のすべてを人工知能で制作した。Avcıoğluは「新しいAI-onlyの映画祭には出品しない。ほかのどの映画とも同じ基準で作品を評価してほしい」と語った。二人によれば、Spongeworthyの作品は100を超える従来型の映画祭で上映されており、今後の企画についてHBOと協議中だという。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI-generated影片\nHBO Max土耳其引进三部",
+          "body": "HBO Max取得Spongeworthy三部AI-generated影片土耳其流媒体权。",
+          "mini_headline": "HBO Max Turkey购入AI电影",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "图片：Spongeworthy Studio"
+              },
+              {
+                "t": "p",
+                "x": "HBO Max Turkey拿下Istanbul-based AI工作室Spongeworthy三部English-language、AI-generated影片在土耳其的独家流媒体版权。其中包括该工作室最新长片《A Woman Asleep》，该片计划于2027年先在当地院线上映，再上线流媒体。"
+              },
+              {
+                "t": "p",
+                "x": "这部80-minute影片由Vikki Bardot执导，近期在德国FilmFestival Cottbus竞赛单元首映，被称为首部入围老牌电影节竞赛单元的完全AI-generated长片。旁白使用以导演本人声音训练的AI声音克隆，配乐同样是AI-generated。Bardot的AI短片《Dreamt by Another》也包含在这批作品中。"
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "图片：Başka Sinema"
+              },
+              {
+                "t": "p",
+                "x": "第三部是Alkan Avcıoğlu执导的2025年纪录片《Post Truth》，画面、声音、音乐和配音全部由人工智能制作。Avcıoğlu表示：“我们不向新兴的AI-only电影节投片。我们希望自己的影片与其他任何影片接受同样标准的评判。”两人称，Spongeworthy的影片已在超过100个传统电影节上放映，并正与HBO洽谈后续项目。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Joe Carnahan,\nAI로 Bad Boys 5",
-          "body": "Carnahan은 Claude를 조수 삼아 Bad Boys 5를 세 주 반에 썼다.",
-          "mini_headline": "Carnahan, AI로 Bad Boys 5 집필",
+        "es": {
+          "headline": "HBO Max Turquía licencia tres\npelículas AI-generated",
+          "body": "HBO Max adquirió los derechos de streaming en Turquía de tres películas AI-generated del estudio Spongeworthy.",
+          "mini_headline": "HBO Max Turquía compra películas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "'Bad Boys: Ride or Die'(2024)의 Will Smith와 Martin Lawrence"
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "Cortesía de Spongeworthy Studio"
               },
               {
                 "t": "p",
-                "x": "2020년 시리즈 세 번째 작품 Bad Boys for Life를 공동 집필한 Joe Carnahan은 The Bulwark Goes to Hollywood 팟캐스트에서 Bad Boys 5를 쓰고 있으며 각본 작업에 AI가 “매우 귀중했다”고 밝혔다. 그는 Claude를 가상의 “집필 조수”로 쓴다."
+                "x": "HBO Max Turkey adquirió los derechos exclusivos de streaming local de tres películas en inglés AI-generated del estudio de AI Spongeworthy, con sede en Estambul. El acuerdo incluye el último largometraje del estudio, “A Woman Asleep”, que se estrenará en cines locales en 2027 antes de llegar al streaming."
               },
               {
                 "t": "p",
-                "x": "“얼마 전 Bad Boys 5의 한 버전을 썼습니다. 세 주 반 만에 썼는데, 상당 부분 Claude에게 ‘억만장자 밉상 얼간이가 가질 법한 총을 알려줘’라고 물어볼 수 있었던 덕분입니다. … 리서치 조수로서는, 정말 대단합니다. 제 규칙은 이렇습니다. 너는 아무것도 쓰지 않는다, 내가 묻지 않으면 의견도 달지 않는다.” 그의 말이다."
+                "x": "Dirigida por Vikki Bardot, la película de 80 minutos se presentó hace poco en la competición del FilmFestival Cottbus, en Alemania, y se promocionó como el primer largometraje totalmente AI-generated en obtener un lugar en la competición de un festival consolidado. La narración usa un clon de voz de AI entrenado con la propia voz de Bardot, y la música también se generó con AI. El cortometraje de AI de Bardot “Dreamt by Another” también forma parte del paquete."
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "Cortesía de Başka Sinema"
               },
               {
                 "t": "p",
-                "x": "그는 AI 때문에 촬영 현장의 많은 일이 “쓸모없어졌다”고 인정했다. “VFX 쪽 사람들이 석 달 걸렸을 작업을 세 주 만에 해내는 걸 보고 있습니다… 하지만 동시에 스튜디오 시스템 안에서 이런 압축과 붕괴를 분명히 일으키고 있다고 봅니다… 바로 그게 위험입니다.”"
+                "x": "El tercer título es el documental de 2025 “Post Truth”, dirigido por Alkan Avcıoğlu y realizado por completo con inteligencia artificial, incluidos todos los elementos visuales, el sonido, la música y la voz. “No nos presentamos a los nuevos festivales AI-only. Queremos que nuestras películas se juzguen con los mismos criterios que cualquier otra película”, dijo Avcıoğlu. El dúo afirma que las películas de Spongeworthy se han proyectado en más de 100 festivales tradicionales y que está en conversaciones con HBO para próximos proyectos."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI-generated작,\nHBO Max 세 편 확보",
+          "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 샀다.",
+          "mini_headline": "HBO Max Turkey, AI 영화 매입",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "Spongeworthy Studio 제공"
               },
               {
                 "t": "p",
-                "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
+                "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편에 대한 튀르키예 내 독점 스트리밍 권리를 확보했다. 계약에는 스튜디오의 최신 장편 “A Woman Asleep”이 포함되며, 이 작품은 스트리밍 공개에 앞서 2027년 현지 극장 개봉이 예정돼 있다."
+              },
+              {
+                "t": "p",
+                "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 첫선을 보였고, 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편으로 소개됐다. 내레이션에는 감독 본인의 목소리로 학습한 AI 음성 복제가 쓰였고, 음악 역시 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 이번 패키지에 포함됐다."
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "Başka Sinema 제공"
+              },
+              {
+                "t": "p",
+                "x": "세 번째 작품은 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”로, 영상·사운드·음악·목소리를 모두 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람은 Spongeworthy 영화가 100곳이 넘는 전통 영화제에서 상영됐으며, 차기 프로젝트를 두고 HBO와 협의 중이라고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Joe Carnahan、\nAIで Bad Boys 5",
-          "body": "CarnahanはClaudeを調査助手に、Bad Boys 5を約三週間半で書いた。",
-          "mini_headline": "Carnahan、AIでBad Boys 5を執筆",
+          "headline": "AI-generated作品\nHBO Max、三本を獲得",
+          "body": "HBO MaxがSpongeworthyのAI-generated三本のトルコ配信権を得た。",
+          "mini_headline": "HBO Max Turkey、AI映画を獲得",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "『Bad Boys: Ride or Die』(2024)のWill SmithとMartin Lawrence"
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "提供:Spongeworthy Studio"
               },
               {
                 "t": "p",
-                "x": "2020年のシリーズ第三作Bad Boys for Lifeを共同執筆したJoe Carnahanは、ポッドキャストThe Bulwark Goes to HollywoodでBad Boys 5を執筆中だと明かし、脚本づくりにAIが「計り知れないほど役立っている」と語った。Claudeを仮想の「執筆アシスタント」として使っているという。"
+                "x": "HBO Max Turkeyは、Istanbul-basedのAIスタジオSpongeworthyが手がけたEnglish-languageのAI-generated映画三本について、トルコ国内での独占配信権を獲得した。契約にはスタジオ最新の長編「A Woman Asleep」が含まれ、同作は配信に先立ち2027年にトルコで劇場公開される予定だ。"
               },
               {
                 "t": "p",
-                "x": "「Bad Boys 5のあるバージョンを書き上げたばかりだ。三週間半で書けたのは、Claudeに『嫌味な億万長者のクソ野郎が持っていそうな銃を挙げてくれ』と頼めたことが大きい。…リサーチアシスタントとしては、本当に驚異的だ。私のルールは、何も書くな、頼まない限り口を出すな、だ」と彼は語った。"
+                "x": "Vikki Bardotが監督した80-minuteの同作は、最近ドイツのFilmFestival Cottbusのコンペティション部門で上映され、既存の映画祭でコンペ枠を得た初の完全AI-generated長編とうたわれている。ナレーションには監督本人の声で学習させたAI音声クローンを使い、音楽もAI-generatedだ。BardotのAI短編「Dreamt by Another」もパッケージに含まれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "提供:Başka Sinema"
               },
               {
                 "t": "p",
-                "x": "彼は、AIによって撮影現場の多くの仕事が「時代遅れ」になったことを認めた。「VFXの連中が、三カ月かかっていたはずの作業を三週間でこなしているのを目にしている…だが同時に、スタジオシステムの内部で圧縮と崩壊を確実に引き起こしていると思う…そこが危ういところだ」"
-              },
-              {
-                "t": "p",
-                "x": "「あの脚本は提出されて、ゴーサインが出た」とCarnahanは付け加えた。「ある面では人々の生計を奪うことになる。だが、どうすれば自分たちの味方にできるかを考えるのは私たち全員の責任でもあると思う…状況は変わらない。魔神は完全に瓶の外に出てしまったのだから」"
+                "x": "三本目は、Alkan Avcıoğlu監督による2025年のドキュメンタリー「Post Truth」で、映像、音響、音楽、声のすべてを人工知能で制作した。Avcıoğluは「新しいAI-onlyの映画祭には出品しない。ほかのどの映画とも同じ基準で作品を評価してほしい」と語った。二人によれば、Spongeworthyの作品は100を超える従来型の映画祭で上映されており、今後の企画についてHBOと協議中だという。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Joe Carnahan\n借AI写Bad Boys 5",
-          "body": "Carnahan称，他把Claude当研究助理，约三周半就写出了Bad Boys 5初稿。",
-          "mini_headline": "Carnahan借AI写Bad Boys 5",
+          "headline": "AI-generated影片\nHBO Max土耳其引进三部",
+          "body": "HBO Max取得Spongeworthy三部AI-generated影片土耳其流媒体权。",
+          "mini_headline": "HBO Max Turkey购入AI电影",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "《Bad Boys: Ride or Die》（2024）中的Will Smith与Martin Lawrence"
+                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+                "cap": "图片：Spongeworthy Studio"
               },
               {
                 "t": "p",
-                "x": "曾联合编剧2020年系列第三部Bad Boys for Life的Joe Carnahan在播客The Bulwark Goes to Hollywood中透露，他正在创作Bad Boys 5，AI在剧本写作中“极其宝贵”，他把Claude当作虚拟的“写作助手”。"
+                "x": "HBO Max Turkey拿下Istanbul-based AI工作室Spongeworthy三部English-language、AI-generated影片在土耳其的独家流媒体版权。其中包括该工作室最新长片《A Woman Asleep》，该片计划于2027年先在当地院线上映，再上线流媒体。"
               },
               {
                 "t": "p",
-                "x": "“我刚写完一版Bad Boys 5，只用了三周半，很大程度上是因为我可以转头问Claude：‘给我一把讨人厌的亿万富翁混蛋可能拥有的枪。’……作为研究助理，老兄，它太出色了。我的规矩是：你什么都别写，我不问你就别评论。”他说。"
+                "x": "这部80-minute影片由Vikki Bardot执导，近期在德国FilmFestival Cottbus竞赛单元首映，被称为首部入围老牌电影节竞赛单元的完全AI-generated长片。旁白使用以导演本人声音训练的AI声音克隆，配乐同样是AI-generated。Bardot的AI短片《Dreamt by Another》也包含在这批作品中。"
               },
-              {
-                "t": "p",
-                "x": "他承认AI已让片场的许多工作“过时”：“我看着VFX那边的人把原本要花三个月的活儿三周就做完……但与此同时，我认为它肯定在制片厂体系内部造成这种压缩和崩塌……这就是危险所在。”"
-              },
-              {
-                "t": "p",
-                "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Joe Carnahan recurre a la AI\npara escribir Bad Boys 5",
-          "body": "Carnahan dice que, con Claude como asistente de investigación, escribió Bad Boys 5 en unas tres semanas y media.",
-          "mini_headline": "Carnahan escribe Bad Boys 5 con AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
-                "cap": "Will Smith y Martin Lawrence en 'Bad Boys: Ride or Die' (2024)"
+                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+                "cap": "图片：Başka Sinema"
               },
               {
                 "t": "p",
-                "x": "Joe Carnahan, coguionista de Bad Boys for Life, la tercera entrega de 2020, reveló en el pódcast The Bulwark Goes to Hollywood que está escribiendo Bad Boys 5 y que la AI “ha sido invaluable” para el guion, pues usa Claude como “asistente de escritura” virtual."
-              },
-              {
-                "t": "p",
-                "x": "“Acabo de escribir una versión de Bad Boys 5. Y la escribí en tres semanas y media, en gran parte porque podía recurrir a Claude y decirle: ‘Dame un arma que podría tener un multimillonario odioso e imbécil’. … Como asistente de investigación, amigo, es extraordinario. Mis reglas son: tú no escribes nada, no comentas a menos que te lo pida”, dijo."
-              },
-              {
-                "t": "p",
-                "x": "Reconoció que la AI ha vuelto “obsoletos” muchos trabajos en el set: “Veo a estos tipos hacer en el área de VFX cosas que les habrían llevado tres meses, y las hacen en tres semanas… Pero al mismo tiempo, creo que sin duda está causando esta compresión y este colapso dentro del sistema de estudios… y ese es el peligro”."
-              },
-              {
-                "t": "p",
-                "x": "“Eso se entregó y recibió luz verde”, añadió Carnahan. “En ciertos aspectos va a costarle a la gente su sustento. Pero también creo que nos corresponde a todos ver cómo hacer que funcione a nuestro favor… Porque esto no va a cambiar: el genio ya salió por completo de la botella”."
+                "x": "第三部是Alkan Avcıoğlu执导的2025年纪录片《Post Truth》，画面、声音、音乐和配音全部由人工智能制作。Avcıoğlu表示：“我们不向新兴的AI-only电影节投片。我们希望自己的影片与其他任何影片接受同样标准的评判。”两人称，Spongeworthy的影片已在超过100个传统电影节上放映，并正与HBO洽谈后续项目。"
               }
             ]
           }
@@ -325,15 +335,15 @@
       }
     },
     {
-      "id": "movies-screenburn-wide-launch",
-      "source_lang": "en",
+      "id": "movies-kocca-genai-adoption-survey",
+      "source_lang": "ko",
       "eyebrow": "AI NEWS",
-      "headline": "Screenburn, AI\n각본 툴 전면 개방",
-      "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
-      "mini_headline": "Screenburn, 모든 작가에 개방",
+      "headline": "콘텐츠산업 생성형 AI\n도입률 45.6%로 급증",
+      "body": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다.",
+      "mini_headline": "콘텐츠 AI 도입 45.6%",
       "tool": "Movies",
-      "source": "Deadline",
-      "url": "https://deadline.com/2026/12/screenburn-ai-screenwriting-tool-writers-launch-1237239402/",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214115700005",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -341,305 +351,265 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-            "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
+            "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+            "cap": "콘텐츠산업 2026 결산·2027 전망 자료집 [한국콘텐츠진흥원 제공]"
           },
           {
             "t": "p",
-            "x": "베타 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 정식으로 문을 열면 본격적인 스튜디오와 제작사도 들어올 것으로 본다."
+            "x": "문화체육관광부와 한국콘텐츠진흥원은 최근 공개한 '콘텐츠산업 2026 결산 2027 전망' 자료집에서 콘텐츠산업 사업체의 생성형 AI 도입률이 2024년 2분기 13.2%에서 올해 2분기 45.6%로 급증했다고 밝혔다. 두 기관은 AI 등장으로 새로운 문법과 기술을 활용해 콘텐츠를 제작하는 '네오 크리에이터'가 탄생했고 콘텐츠 생태계도 재편됐다고 진단했다."
           },
           {
             "t": "p",
-            "x": "Screenburn은 캐릭터와 이야기, 목표 포맷을 묻는 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 원하면 대본을 써 주는 AI 자동 초안 기능을 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며 시스템에 올린 작업물은 AI 모델 학습에 절대 쓰이지 않는다고 덧붙였다."
+            "x": "콘텐츠진흥원은 내년 전망 주제어로 '에이전트 김부장', '가능한 사랑' 등 6개를 제시했다. '에이전트 김부장'은 AI 제작 영상을 사용한 드라마 '김부장'처럼 인간과 AI가 결합해 만들어내는 콘텐츠가 늘어날 것이라는 예측이다. 콘텐츠진흥원은 \"AI 콘텐츠가 인간을 더 잘 재현할수록 표현과 관점 등의 선택과 수용에서 인간 역할이 더욱 중요해질 것\"이라고 예상했다."
           },
           {
             "t": "p",
-            "x": "자동 초안 기능은 마이크로드라마 제작사들이 반길 만하다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본 어느 대목에서 시청자를 붙잡고 놓칠지 점수를 매기는 리텐션 엔진도 있다."
-          },
-          {
-            "t": "p",
-            "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터 쪽에서 나온다고 했다."
+            "x": "'가능한 사랑'은 관계적 상호작용을 기반으로 하는 새로운 유형의 AI 콘텐츠가 부상할 것이라는 전망으로, 콘텐츠진흥원은 \"보는 캐릭터에서 관계 맺는 캐릭터로 바뀔 것\"이라고 내다봤다. 올해 콘텐츠산업 매출은 174조4천억원, 수출액은 155억5천만 달러(약 20조5천억원)로 추산됐다."
           }
         ]
       },
       "text": {
-        "en": {
-          "headline": "Screenburn Opens Its AI\nScreenwriting Tool to All",
-          "body": "After a beta with 600-plus writers and five microdrama studios, Screenburn is opening its AI script tool widely.",
-          "mini_headline": "Screenburn Opens to All Writers",
+        "ko": {
+          "headline": "콘텐츠산업 생성형 AI\n도입률 45.6%로 급증",
+          "body": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다.",
+          "mini_headline": "콘텐츠 AI 도입 45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburn co-founders Katharina Gellein Viken & Charles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "콘텐츠산업 2026 결산·2027 전망 자료집 [한국콘텐츠진흥원 제공]"
               },
               {
                 "t": "p",
-                "x": "Over 600 writers and five microdrama studios have started using the Screenburn screenwriting software during a beta test, and its founders expect full-fledged studios and prodcos to sign up as they open the gates and launch widely."
+                "x": "문화체육관광부와 한국콘텐츠진흥원은 최근 공개한 '콘텐츠산업 2026 결산 2027 전망' 자료집에서 콘텐츠산업 사업체의 생성형 AI 도입률이 2024년 2분기 13.2%에서 올해 2분기 45.6%로 급증했다고 밝혔다. 두 기관은 AI 등장으로 새로운 문법과 기술을 활용해 콘텐츠를 제작하는 '네오 크리에이터'가 탄생했고 콘텐츠 생태계도 재편됐다고 진단했다."
               },
               {
                 "t": "p",
-                "x": "Screenburn is a suite of writing tools that takes writers through questions about character, story and intended format, then lays out a story arc. Users can also activate an optional AI auto-drafting tool that will create a script. “At any stage in Screenburn, you have to say yes to the AI reading any part of your script,” said Viken, adding that work put into the system will never be used to train AI models."
+                "x": "콘텐츠진흥원은 내년 전망 주제어로 '에이전트 김부장', '가능한 사랑' 등 6개를 제시했다. '에이전트 김부장'은 AI 제작 영상을 사용한 드라마 '김부장'처럼 인간과 AI가 결합해 만들어내는 콘텐츠가 늘어날 것이라는 예측이다. 콘텐츠진흥원은 \"AI 콘텐츠가 인간을 더 잘 재현할수록 표현과 관점 등의 선택과 수용에서 인간 역할이 더욱 중요해질 것\"이라고 예상했다."
               },
               {
                 "t": "p",
-                "x": "Microdrama producers are expected to embrace auto-drafting. “Vertical producers are the ones who need a draft tomorrow, not in six weeks or six months,” Viken said. Screenburn also has a retention engine that scores where a script is likely to keep or lose eyeballs."
-              },
-              {
-                "t": "p",
-                "x": "Viken said big studios are interested but “concerned with PR blowback… They just can’t have the headline, that their studio uses AI.” Kriel said resistance comes mainly from individual writers and creatives."
+                "x": "'가능한 사랑'은 관계적 상호작용을 기반으로 하는 새로운 유형의 AI 콘텐츠가 부상할 것이라는 전망으로, 콘텐츠진흥원은 \"보는 캐릭터에서 관계 맺는 캐릭터로 바뀔 것\"이라고 내다봤다. 올해 콘텐츠산업 매출은 174조4천억원, 수출액은 155억5천만 달러(약 20조5천억원)로 추산됐다."
               }
             ]
           }
         },
-        "ko": {
-          "headline": "Screenburn, AI\n각본 툴 전면 개방",
-          "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
-          "mini_headline": "Screenburn, 모든 작가에 개방",
+        "en": {
+          "headline": "Generative AI use in content\nindustry jumps to 45.6%",
+          "body": "A Korea Creative Content Agency survey found generative AI adoption in the content industry jumped to 45.6%.",
+          "mini_headline": "Content AI adoption at 45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "Content Industry 2026 Review and 2027 Outlook report [Courtesy of the Korea Creative Content Agency]"
               },
               {
                 "t": "p",
-                "x": "베타 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 정식으로 문을 열면 본격적인 스튜디오와 제작사도 들어올 것으로 본다."
+                "x": "In its recently released report 'Content Industry 2026 Review, 2027 Outlook,' the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency said generative AI adoption among content industry businesses jumped from 13.2% in Q2 2024 to 45.6% in Q2 this year. The two bodies said the arrival of AI has given rise to 'neo-creators' who make content with new grammars and technologies, and that the content ecosystem has been reshaped."
               },
               {
                 "t": "p",
-                "x": "Screenburn은 캐릭터와 이야기, 목표 포맷을 묻는 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 원하면 대본을 써 주는 AI 자동 초안 기능을 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며 시스템에 올린 작업물은 AI 모델 학습에 절대 쓰이지 않는다고 덧붙였다."
+                "x": "The agency presented 6 keywords for next year's outlook, including 'Agent Kim Bujang' and 'Possible Love.' 'Agent Kim Bujang' predicts more content made by humans and AI together, like the drama 'Kim Bujang,' which used AI-produced footage. The agency expects that \"the better AI content reproduces humans, the more important the human role will become in choosing and accepting expression and perspective.\""
               },
               {
                 "t": "p",
-                "x": "자동 초안 기능은 마이크로드라마 제작사들이 반길 만하다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본 어느 대목에서 시청자를 붙잡고 놓칠지 점수를 매기는 리텐션 엔진도 있다."
-              },
-              {
-                "t": "p",
-                "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터 쪽에서 나온다고 했다."
+                "x": "'Possible Love' is the forecast that a new type of AI content based on relational interaction will emerge; the agency predicted a shift \"from characters you watch to characters you form relationships with.\" This year's content industry revenue is estimated at 174조4천억원 and exports at 155억5천만 달러 (about 20조5천억원)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Screenburn、\nAI脚本ツール全面開放",
-          "body": "作家600人超とスタジオ五社のベータを経て、ScreenburnがAIツールを公開する。",
-          "mini_headline": "Screenburn、全作家に開放",
+          "headline": "コンテンツ産業の生成AI\n導入率45.6%に急増",
+          "body": "韓国コンテンツ振興院の調査で、コンテンツ産業の生成AI導入率が45.6%に急増した。",
+          "mini_headline": "コンテンツAI導入45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburnの共同創業者Katharina Gellein VikenとCharles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "コンテンツ産業 2026 決算・2027 展望 資料集［韓国コンテンツ振興院提供］"
               },
               {
                 "t": "p",
-                "x": "ベータテスト期間中に600人を超える脚本家と五つのマイクロドラマスタジオがScreenburnの脚本ソフトを使い始めた。創業者らは、門戸を開いて本格展開すれば大手スタジオや制作会社も登録すると見込んでいる。"
+                "x": "文化体育観光部と韓国コンテンツ振興院は、最近公開した資料集『コンテンツ産業 2026 決算 2027 展望』で、コンテンツ産業事業者の生成AI導入率が2024年第2四半期の13.2%から今年第2四半期には45.6%へ急増したと明らかにした。両機関は、AIの登場によって新たな文法と技術を使ってコンテンツを制作する「ネオクリエイター」が誕生し、コンテンツ生態系も再編されたと分析した。"
               },
               {
                 "t": "p",
-                "x": "Screenburnは、キャラクター、ストーリー、想定フォーマットに関する質問に沿って書き手を導き、ストーリーアークを組み立てる執筆ツール群だ。脚本を生成するAI自動下書き機能を任意で有効にすることもできる。「Screenburnでは、どの段階でも、AIに脚本のどの部分を読ませるにも同意が必要だ」とVikenは述べ、システムに入力した作品がAIモデルの学習に使われることは決してないと付け加えた。"
+                "x": "振興院は来年の展望キーワードとして「エージェント・キム部長」「可能な愛」など6つを提示した。「エージェント・キム部長」は、AI制作の映像を使ったドラマ『キム部長』のように、人間とAIが組み合わさって生み出すコンテンツが増えるという予測だ。振興院は「AIコンテンツが人間をうまく再現するほど、表現や視点などの選択と受容において人間の役割がいっそう重要になるだろう」と予想した。"
               },
               {
                 "t": "p",
-                "x": "マイクロドラマの制作会社は自動下書き機能を歓迎するとみられる。「縦型の制作者こそ、六週間後や六カ月後ではなく明日には下書きが必要な人たちだ」とVikenは言う。Screenburnには、脚本のどこで視聴者を引きつけ、どこで離すかを採点するリテンションエンジンもある。"
-              },
-              {
-                "t": "p",
-                "x": "Vikenによれば、大手スタジオは関心を示しているものの「PRの反発を懸念している…自社スタジオがAIを使っているという見出しだけは出せないのだ」。Krielは、抵抗は主に個々の脚本家やクリエイターから来ていると述べた。"
+                "x": "「可能な愛」は、関係的な相互作用を基盤とする新しいタイプのAIコンテンツが台頭するという見通しで、振興院は「見るキャラクターから関係を結ぶキャラクターへと変わるだろう」と見込んだ。今年のコンテンツ産業の売上高は174조4천억원、輸出額は155억5천만 달러（約20조5천억원）と推計された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Screenburn向所有人\n开放AI编剧工具",
-          "body": "经过600多名编剧和五家微短剧公司的测试，Screenburn正全面开放其AI剧本工具。",
-          "mini_headline": "Screenburn向所有编剧开放",
+          "headline": "内容产业生成式AI\n引入率骤增至45.6%",
+          "body": "韩国内容振兴院调查显示，内容产业生成式AI引入率骤增至45.6%。",
+          "mini_headline": "内容产业AI引入率45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburn联合创始人Katharina Gellein Viken与Charles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "《内容产业 2026 总结·2027 展望》资料集［韩国内容振兴院提供］"
               },
               {
                 "t": "p",
-                "x": "测试期间，已有600多名编剧和五家微短剧公司开始使用Screenburn编剧软件。创始人预计，随着全面开放和正式上线，成熟的制片公司和制作公司也会加入。"
+                "x": "韩国文化体育观光部与韩国内容振兴院在近日发布的《内容产业 2026 总结 2027 展望》资料集中表示，内容产业企业的生成式AI引入率从2024年第2季度的13.2%骤增至今年第2季度的45.6%。两机构分析认为，随着AI的出现，运用新语法和新技术创作内容的“新创作者”应运而生，内容生态也随之重塑。"
               },
               {
                 "t": "p",
-                "x": "Screenburn是一套写作工具，先引导编剧回答有关角色、故事和预期形式的问题，再梳理出故事弧线。用户还可启用可选的AI自动草稿工具来生成剧本。Viken说：“在Screenburn的任何阶段，AI读取你剧本的任何部分都必须经你同意。”她还表示，输入系统的作品绝不会用于训练AI模型。"
+                "x": "韩国内容振兴院提出了“特工金部长”“可能的爱”等6个明年展望关键词。“特工金部长”预测，就像使用AI制作影像的电视剧《金部长》一样，由人类与AI结合创作的内容将会增加。振兴院预计：“AI内容越能逼真地再现人类，人类在表达与视角等方面的选择和接受中所扮演的角色就越重要。”"
               },
               {
                 "t": "p",
-                "x": "微短剧制作方预计会欢迎自动草稿功能。Viken说：“竖屏内容制作方需要的是明天就拿到草稿，而不是六周或六个月后。”Screenburn还有一个留存引擎，可为剧本中可能留住或流失观众的地方打分。"
-              },
-              {
-                "t": "p",
-                "x": "Viken说，大型制片厂虽感兴趣，却“担心PR反弹……他们就是不能让‘自家制片厂使用AI’登上头条”。Kriel表示，阻力主要来自个人编剧和创作者。"
+                "x": "“可能的爱”则预测基于关系互动的新型AI内容将会兴起，振兴院展望称：“角色将从供人观看转变为与人建立关系。”今年内容产业销售额估计为174조4천억원，出口额估计为155억5천만 달러（约20조5천억원）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Screenburn abre a todos su\nherramienta de guion con AI",
-          "body": "Tras una beta con más de 600 guionistas y cinco estudios de microdramas, Screenburn abre su herramienta de AI.",
-          "mini_headline": "Screenburn se abre a todos los guionistas",
+          "headline": "La adopción de AI generativa\nen contenidos sube al 45.6%",
+          "body": "Una encuesta de la Agencia de Contenidos Creativos de Corea muestra que la adopción de AI generativa subió al 45.6%.",
+          "mini_headline": "Adopción de AI en contenidos: 45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Katharina Gellein Viken y Charles Kriel, cofundadores de Screenburn"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "Dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» [Cortesía de la Agencia de Contenidos Creativos de Corea]"
               },
               {
                 "t": "p",
-                "x": "Más de 600 guionistas y cinco estudios de microdramas comenzaron a usar el software de guion Screenburn durante una prueba beta, y sus fundadores esperan que estudios y productoras consolidados se sumen ahora que abren las puertas y lo lanzan de forma amplia."
+                "x": "El Ministerio de Cultura, Deportes y Turismo y la Agencia de Contenidos Creativos de Corea señalaron, en el dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» publicado recientemente, que la tasa de adopción de AI generativa entre las empresas del sector pasó del 13.2% en el Q2 de 2024 al 45.6% en el Q2 de este año. Ambas instituciones concluyeron que la llegada de la AI ha dado lugar a los «neocreadores», que producen contenidos con nuevos lenguajes y tecnologías, y que el ecosistema de contenidos se ha reorganizado."
               },
               {
                 "t": "p",
-                "x": "Screenburn es un conjunto de herramientas de escritura que guía a los autores con preguntas sobre personajes, historia y formato previsto, y luego traza un arco narrativo. Los usuarios también pueden activar una herramienta opcional de borrador automático con AI que genera un guion. “En cualquier etapa de Screenburn, tienes que dar tu consentimiento para que la AI lea cualquier parte de tu guion”, dijo Viken, quien añadió que el trabajo introducido en el sistema nunca se usará para entrenar modelos de AI."
+                "x": "La agencia propuso 6 palabras clave para las perspectivas del próximo año, entre ellas «Agente Kim Bujang» y «Amor posible». «Agente Kim Bujang» anticipa un aumento de los contenidos creados por la combinación de humanos y AI, como la serie «Kim Bujang», que utilizó imágenes producidas con AI. La agencia prevé que «cuanto mejor reproduzca el contenido de AI a los humanos, más importante será el papel humano en la elección y la aceptación de la expresión y la perspectiva»."
               },
               {
                 "t": "p",
-                "x": "Se espera que los productores de microdramas adopten el borrador automático. “Los productores de formato vertical son los que necesitan un borrador para mañana, no en seis semanas ni en seis meses”, dijo Viken. Screenburn también cuenta con un motor de retención que puntúa en qué partes un guion probablemente retendrá o perderá la atención del público."
-              },
-              {
-                "t": "p",
-                "x": "Viken dijo que los grandes estudios están interesados, pero “preocupados por la reacción negativa de PR… Simplemente no pueden permitirse el titular de que su estudio usa AI”. Kriel señaló que la resistencia proviene sobre todo de guionistas y creativos individuales."
+                "x": "«Amor posible» apunta al surgimiento de un nuevo tipo de contenido de AI basado en la interacción relacional; la agencia anticipó que «se pasará de personajes que se miran a personajes con los que se establece una relación». Los ingresos de la industria de contenidos de este año se estiman en 174조4천억원 y las exportaciones en 155억5천만 달러 (unos 20조5천억원)."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "ko": {
-          "headline": "Screenburn, AI\n각본 툴 전면 개방",
-          "body": "작가 600여 명·스튜디오 다섯 곳 베타 후 Screenburn이 AI 툴을 연다.",
-          "mini_headline": "Screenburn, 모든 작가에 개방",
+        "en": {
+          "headline": "Generative AI use in content\nindustry jumps to 45.6%",
+          "body": "A Korea Creative Content Agency survey found generative AI adoption in the content industry jumped to 45.6%.",
+          "mini_headline": "Content AI adoption at 45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburn 공동 창업자 Katharina Gellein Viken과 Charles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "Content Industry 2026 Review and 2027 Outlook report [Courtesy of the Korea Creative Content Agency]"
               },
               {
                 "t": "p",
-                "x": "베타 테스트 기간에 작가 600명 이상과 마이크로드라마 스튜디오 다섯 곳이 Screenburn 각본 소프트웨어를 쓰기 시작했다. 창업자들은 문을 열고 정식 출시하면 본격적인 스튜디오와 제작사도 가입할 것으로 기대한다."
+                "x": "In its recently released report 'Content Industry 2026 Review, 2027 Outlook,' the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency said generative AI adoption among content industry businesses jumped from 13.2% in Q2 2024 to 45.6% in Q2 this year. The two bodies said the arrival of AI has given rise to 'neo-creators' who make content with new grammars and technologies, and that the content ecosystem has been reshaped."
               },
               {
                 "t": "p",
-                "x": "Screenburn은 캐릭터, 이야기, 목표 포맷에 관한 질문으로 작가를 이끈 뒤 이야기 흐름을 짜 주는 집필 도구 모음이다. 사용자는 대본을 만들어 주는 AI 자동 초안 기능을 선택해 켤 수도 있다. Viken은 “Screenburn에서는 어느 단계에서든 AI가 대본의 어떤 부분을 읽으려면 사용자가 허락해야 한다”며, 시스템에 넣은 작업물은 결코 AI 모델 학습에 쓰이지 않는다고 덧붙였다."
+                "x": "The agency presented 6 keywords for next year's outlook, including 'Agent Kim Bujang' and 'Possible Love.' 'Agent Kim Bujang' predicts more content made by humans and AI together, like the drama 'Kim Bujang,' which used AI-produced footage. The agency expects that \"the better AI content reproduces humans, the more important the human role will become in choosing and accepting expression and perspective.\""
               },
               {
                 "t": "p",
-                "x": "마이크로드라마 제작사들은 자동 초안 기능을 반길 것으로 보인다. Viken은 “세로형 콘텐츠 제작자들은 여섯 주나 여섯 달 뒤가 아니라 내일 초안이 필요한 사람들”이라고 말했다. Screenburn에는 대본의 어느 대목에서 시청자를 붙잡거나 놓칠지 점수를 매기는 리텐션 엔진도 있다."
-              },
-              {
-                "t": "p",
-                "x": "Viken은 대형 스튜디오들이 관심은 있지만 “PR 역풍을 걱정한다… 자기 스튜디오가 AI를 쓴다는 헤드라인만은 나와선 안 되는 것”이라고 말했다. Kriel은 저항이 주로 개별 작가와 크리에이터에게서 나온다고 했다."
+                "x": "'Possible Love' is the forecast that a new type of AI content based on relational interaction will emerge; the agency predicted a shift \"from characters you watch to characters you form relationships with.\" This year's content industry revenue is estimated at 174조4천억원 and exports at 155억5천만 달러 (about 20조5천억원)."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Screenburn、\nAI脚本ツール全面開放",
-          "body": "作家600人超とスタジオ五社のベータを経て、ScreenburnがAIツールを公開する。",
-          "mini_headline": "Screenburn、全作家に開放",
+          "headline": "コンテンツ産業の生成AI\n導入率45.6%に急増",
+          "body": "韓国コンテンツ振興院の調査で、コンテンツ産業の生成AI導入率が45.6%に急増した。",
+          "mini_headline": "コンテンツAI導入45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburnの共同創業者Katharina Gellein VikenとCharles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "コンテンツ産業 2026 決算・2027 展望 資料集［韓国コンテンツ振興院提供］"
               },
               {
                 "t": "p",
-                "x": "ベータテスト期間中に600人を超える脚本家と五つのマイクロドラマスタジオがScreenburnの脚本ソフトを使い始めた。創業者らは、門戸を開いて本格展開すれば大手スタジオや制作会社も登録すると見込んでいる。"
+                "x": "文化体育観光部と韓国コンテンツ振興院は、最近公開した資料集『コンテンツ産業 2026 決算 2027 展望』で、コンテンツ産業事業者の生成AI導入率が2024年第2四半期の13.2%から今年第2四半期には45.6%へ急増したと明らかにした。両機関は、AIの登場によって新たな文法と技術を使ってコンテンツを制作する「ネオクリエイター」が誕生し、コンテンツ生態系も再編されたと分析した。"
               },
               {
                 "t": "p",
-                "x": "Screenburnは、キャラクター、ストーリー、想定フォーマットに関する質問に沿って書き手を導き、ストーリーアークを組み立てる執筆ツール群だ。脚本を生成するAI自動下書き機能を任意で有効にすることもできる。「Screenburnでは、どの段階でも、AIに脚本のどの部分を読ませるにも同意が必要だ」とVikenは述べ、システムに入力した作品がAIモデルの学習に使われることは決してないと付け加えた。"
+                "x": "振興院は来年の展望キーワードとして「エージェント・キム部長」「可能な愛」など6つを提示した。「エージェント・キム部長」は、AI制作の映像を使ったドラマ『キム部長』のように、人間とAIが組み合わさって生み出すコンテンツが増えるという予測だ。振興院は「AIコンテンツが人間をうまく再現するほど、表現や視点などの選択と受容において人間の役割がいっそう重要になるだろう」と予想した。"
               },
               {
                 "t": "p",
-                "x": "マイクロドラマの制作会社は自動下書き機能を歓迎するとみられる。「縦型の制作者こそ、六週間後や六カ月後ではなく明日には下書きが必要な人たちだ」とVikenは言う。Screenburnには、脚本のどこで視聴者を引きつけ、どこで離すかを採点するリテンションエンジンもある。"
-              },
-              {
-                "t": "p",
-                "x": "Vikenによれば、大手スタジオは関心を示しているものの「PRの反発を懸念している…自社スタジオがAIを使っているという見出しだけは出せないのだ」。Krielは、抵抗は主に個々の脚本家やクリエイターから来ていると述べた。"
+                "x": "「可能な愛」は、関係的な相互作用を基盤とする新しいタイプのAIコンテンツが台頭するという見通しで、振興院は「見るキャラクターから関係を結ぶキャラクターへと変わるだろう」と見込んだ。今年のコンテンツ産業の売上高は174조4천억원、輸出額は155억5천만 달러（約20조5천억원）と推計された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Screenburn向所有人\n开放AI编剧工具",
-          "body": "经过600多名编剧和五家微短剧公司的测试，Screenburn正全面开放其AI剧本工具。",
-          "mini_headline": "Screenburn向所有编剧开放",
+          "headline": "内容产业生成式AI\n引入率骤增至45.6%",
+          "body": "韩国内容振兴院调查显示，内容产业生成式AI引入率骤增至45.6%。",
+          "mini_headline": "内容产业AI引入率45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Screenburn联合创始人Katharina Gellein Viken与Charles Kriel"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "《内容产业 2026 总结·2027 展望》资料集［韩国内容振兴院提供］"
               },
               {
                 "t": "p",
-                "x": "测试期间，已有600多名编剧和五家微短剧公司开始使用Screenburn编剧软件。创始人预计，随着全面开放和正式上线，成熟的制片公司和制作公司也会加入。"
+                "x": "韩国文化体育观光部与韩国内容振兴院在近日发布的《内容产业 2026 总结 2027 展望》资料集中表示，内容产业企业的生成式AI引入率从2024年第2季度的13.2%骤增至今年第2季度的45.6%。两机构分析认为，随着AI的出现，运用新语法和新技术创作内容的“新创作者”应运而生，内容生态也随之重塑。"
               },
               {
                 "t": "p",
-                "x": "Screenburn是一套写作工具，先引导编剧回答有关角色、故事和预期形式的问题，再梳理出故事弧线。用户还可启用可选的AI自动草稿工具来生成剧本。Viken说：“在Screenburn的任何阶段，AI读取你剧本的任何部分都必须经你同意。”她还表示，输入系统的作品绝不会用于训练AI模型。"
+                "x": "韩国内容振兴院提出了“特工金部长”“可能的爱”等6个明年展望关键词。“特工金部长”预测，就像使用AI制作影像的电视剧《金部长》一样，由人类与AI结合创作的内容将会增加。振兴院预计：“AI内容越能逼真地再现人类，人类在表达与视角等方面的选择和接受中所扮演的角色就越重要。”"
               },
               {
                 "t": "p",
-                "x": "微短剧制作方预计会欢迎自动草稿功能。Viken说：“竖屏内容制作方需要的是明天就拿到草稿，而不是六周或六个月后。”Screenburn还有一个留存引擎，可为剧本中可能留住或流失观众的地方打分。"
-              },
-              {
-                "t": "p",
-                "x": "Viken说，大型制片厂虽感兴趣，却“担心PR反弹……他们就是不能让‘自家制片厂使用AI’登上头条”。Kriel表示，阻力主要来自个人编剧和创作者。"
+                "x": "“可能的爱”则预测基于关系互动的新型AI内容将会兴起，振兴院展望称：“角色将从供人观看转变为与人建立关系。”今年内容产业销售额估计为174조4천억원，出口额估计为155억5천만 달러（约20조5천억원）。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Screenburn abre a todos su\nherramienta de guion con AI",
-          "body": "Tras una beta con más de 600 guionistas y cinco estudios de microdramas, Screenburn abre su herramienta de AI.",
-          "mini_headline": "Screenburn se abre a todos los guionistas",
+          "headline": "La adopción de AI generativa\nen contenidos sube al 45.6%",
+          "body": "Una encuesta de la Agencia de Contenidos Creativos de Corea muestra que la adopción de AI generativa subió al 45.6%.",
+          "mini_headline": "Adopción de AI en contenidos: 45.6%",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://deadline.com/wp-content/uploads/2026/12/screenburn.jpg?w=1024",
-                "cap": "Katharina Gellein Viken y Charles Kriel, cofundadores de Screenburn"
+                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+                "cap": "Dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» [Cortesía de la Agencia de Contenidos Creativos de Corea]"
               },
               {
                 "t": "p",
-                "x": "Más de 600 guionistas y cinco estudios de microdramas comenzaron a usar el software de guion Screenburn durante una prueba beta, y sus fundadores esperan que estudios y productoras consolidados se sumen ahora que abren las puertas y lo lanzan de forma amplia."
+                "x": "El Ministerio de Cultura, Deportes y Turismo y la Agencia de Contenidos Creativos de Corea señalaron, en el dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» publicado recientemente, que la tasa de adopción de AI generativa entre las empresas del sector pasó del 13.2% en el Q2 de 2024 al 45.6% en el Q2 de este año. Ambas instituciones concluyeron que la llegada de la AI ha dado lugar a los «neocreadores», que producen contenidos con nuevos lenguajes y tecnologías, y que el ecosistema de contenidos se ha reorganizado."
               },
               {
                 "t": "p",
-                "x": "Screenburn es un conjunto de herramientas de escritura que guía a los autores con preguntas sobre personajes, historia y formato previsto, y luego traza un arco narrativo. Los usuarios también pueden activar una herramienta opcional de borrador automático con AI que genera un guion. “En cualquier etapa de Screenburn, tienes que dar tu consentimiento para que la AI lea cualquier parte de tu guion”, dijo Viken, quien añadió que el trabajo introducido en el sistema nunca se usará para entrenar modelos de AI."
+                "x": "La agencia propuso 6 palabras clave para las perspectivas del próximo año, entre ellas «Agente Kim Bujang» y «Amor posible». «Agente Kim Bujang» anticipa un aumento de los contenidos creados por la combinación de humanos y AI, como la serie «Kim Bujang», que utilizó imágenes producidas con AI. La agencia prevé que «cuanto mejor reproduzca el contenido de AI a los humanos, más importante será el papel humano en la elección y la aceptación de la expresión y la perspectiva»."
               },
               {
                 "t": "p",
-                "x": "Se espera que los productores de microdramas adopten el borrador automático. “Los productores de formato vertical son los que necesitan un borrador para mañana, no en seis semanas ni en seis meses”, dijo Viken. Screenburn también cuenta con un motor de retención que puntúa en qué partes un guion probablemente retendrá o perderá la atención del público."
-              },
-              {
-                "t": "p",
-                "x": "Viken dijo que los grandes estudios están interesados, pero “preocupados por la reacción negativa de PR… Simplemente no pueden permitirse el titular de que su estudio usa AI”. Kriel señaló que la resistencia proviene sobre todo de guionistas y creativos individuales."
+                "x": "«Amor posible» apunta al surgimiento de un nuevo tipo de contenido de AI basado en la interacción relacional; la agencia anticipó que «se pasará de personajes que se miran a personajes con los que se establece una relación». Los ingresos de la industria de contenidos de este año se estiman en 174조4천억원 y las exportaciones en 155억5천만 달러 (unos 20조5천억원)."
               }
             ]
           }
@@ -647,195 +617,219 @@
       }
     },
     {
-      "id": "movies-nrg-genz-ai-scripts",
+      "id": "vizrt-agentic-graphics-pilot",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
-      "body": "NRG 조사에서 AI-written 각본은 거부감이 컸고 Gen Z가 특히 꺼렸다.",
-      "mini_headline": "Gen Z, AI 각본 경계",
+      "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
+      "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
+      "mini_headline": "Vizrt, 그래픽 에이전트 시험",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/",
+      "source": "Broadcast",
+      "url": "https://www.broadcastnow.co.uk/tech-innovation/vizrt-reveals-agentic-ai-graphics-pilot/5223355.article",
       "accent": "#f5a623",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-            "cap": "“Her”"
+            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+            "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
           },
           {
             "t": "p",
-            "x": "National Research Group의 AI Observatory가 새로 한 조사를 보면 미국인 대부분은 AI가 창작 과정 일부를 돕는 건 기꺼이 받아들이지만 AI가 글을 쓰는 데는 선을 긋는다."
+            "x": "Vizrt가 방송 그래픽에 AI 에이전트를 쓰는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여해 에이전틱 AI 도구 두 가지를 non-production 환경에서 써 본다. 기간은 10월부터 mid-January(1월 중순)까지다."
           },
           {
             "t": "p",
-            "x": "영화·TV 제작에 AI를 쓰는 14가지 용도 중 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았던 건 완전히 AI-generated 각본 하나뿐이었다. 11월 조사 대상은 18~64세 미국인 1,009명이다."
+            "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent에 자연어로 물으면 500개가 넘는 플러그인, 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 답을 찾아 근거 출처와 함께 보여 준다."
           },
           {
             "t": "p",
-            "x": "응답자 60%에서 67%는 특수효과·애니메이션·편집·음향효과·배경 인물·마케팅 자료에 AI를 써도 괜찮다고 봤다. 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 데도 55%에서 58%가 동의했다. 가장 불편해한 층은 18~24세로, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다는 응답이 44%에서 45%에 그쳤다."
+            "x": "Design Agent에서도 사용자는 만들고 싶은 것을 자연어로 설명하거나 승인된 시각 레퍼런스를 건넨다. 에이전트는 이를 받아 Viz Artist와 Viz Engine에서 디자인 워크플로 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하며 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 돕는다. 결과물은 모두 계속 편집할 수 있다."
           },
           {
             "t": "p",
-            "x": "응답자들이 가장 보고 싶어 한 이야기는 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향이었다. 62%는 “Her”를 몰랐고 77%는 “The AI Doc”을 들어 본 적이 없었다. “Terminator” 영화를 한 편 이상 본 사람은 62%였다."
+            "x": "이번 시범 사업을 포함해 Vizrt의 AI-powered 솔루션은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영 중 나온 사용자 데이터는 기반 LLMs 학습에 쓰지 않는다."
+          },
+          {
+            "t": "p",
+            "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Gen Z Is Least at Ease With\nAI-Written Hollywood Scripts",
-          "body": "An NRG study finds Americans accept AI in filmmaking but not AI-written scripts, and Gen Z is the least comfortable.",
-          "mini_headline": "Gen Z Wary of AI Scripts",
+          "headline": "Vizrt pilots AI agents\nfor broadcast graphics",
+          "body": "Vizrt is piloting a Knowledge Base Agent and a Design Agent for broadcast graphics with Sky Germany and AE Live.",
+          "mini_headline": "Vizrt tests graphics agents",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(Left to right) Vizrt principal product manager Niki Whittle, VP of product management Caroline Cardozo, and director of product operations Michelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "Most Americans are happy to let AI aid certain aspects of the creative process, according to a new survey from National Research Group’s AI Observatory — but they draw the line at letting AI do the writing."
+                "x": "Vizrt has launched a pilot programme testing the use of AI agents in broadcast graphics. Sky Germany and AE Live are among the companies taking part in the pilot, which sees two agentic AI tools being used in non-production environments. The pilot began in October and runs until mid-January."
               },
               {
                 "t": "p",
-                "x": "Of 14 uses of AI in film and TV production, fully AI-generated scripts were the only one more respondents found unacceptable (49%) than acceptable (38%). The November study surveyed 1,009 Americans aged 18 to 64."
+                "x": "The two agents are Knowledge Base Agent and Design Agent. Knowledge Base Agent allows users to search with natural language for information from approved Vizrt knowledge sources including more than 500 plugins and nearly 2,000 training lessons, and provides supporting sources alongside its responses."
               },
               {
                 "t": "p",
-                "x": "Between 60% and 67% deemed AI for special effects, animation, editing, sound effects, background characters and marketing materials acceptable, and 55% to 58% accepted writers using AI to brainstorm or develop a script. Those aged 18 to 24 expressed the least comfort, with only 44% to 45% calling AI-assisted brainstorming or script development acceptable."
+                "x": "With Design Agent, natural language is used again to describe what users want to create, or provide approved visual references. The agent can then accelerate parts of the design workflow across Viz Artist and Viz Engine. It can support scene creation, reference-based graphics, animations, controls, scripting and shader exploration, while working within approved Graphic Hub and local folders. All output remains editable."
               },
               {
                 "t": "p",
-                "x": "Respondents most wanted more whistleblowers’ accounts, documentaries about AI and stories about AI’s impact on jobs. “Her” was unfamiliar to 62%, 77% had not heard of “The AI Doc,” and 62% had seen at least one “Terminator” film."
+                "x": "The pilot and Vizrt’s wider AI-powered solutions are developed in line with the OECD AI Principles and relevant requirements of the EU AI Act. User data from the pilot is not used to train the underlying LLMs."
+              },
+              {
+                "t": "p",
+                "x": "Cardozo said: “AI in live production can’t be one-size-fits-all. Broadcasters and production teams need the flexibility to decide where AI adds value and how it fits into their existing workflows.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
-          "body": "NRG 조사에서 AI-written 각본은 거부감이 컸고 Gen Z가 특히 꺼렸다.",
-          "mini_headline": "Gen Z, AI 각본 경계",
+          "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
+          "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
+          "mini_headline": "Vizrt, 그래픽 에이전트 시험",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research Group의 AI Observatory가 새로 한 조사를 보면 미국인 대부분은 AI가 창작 과정 일부를 돕는 건 기꺼이 받아들이지만 AI가 글을 쓰는 데는 선을 긋는다."
+                "x": "Vizrt가 방송 그래픽에 AI 에이전트를 쓰는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여해 에이전틱 AI 도구 두 가지를 non-production 환경에서 써 본다. 기간은 10월부터 mid-January(1월 중순)까지다."
               },
               {
                 "t": "p",
-                "x": "영화·TV 제작에 AI를 쓰는 14가지 용도 중 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았던 건 완전히 AI-generated 각본 하나뿐이었다. 11월 조사 대상은 18~64세 미국인 1,009명이다."
+                "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent에 자연어로 물으면 500개가 넘는 플러그인, 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 답을 찾아 근거 출처와 함께 보여 준다."
               },
               {
                 "t": "p",
-                "x": "응답자 60%에서 67%는 특수효과·애니메이션·편집·음향효과·배경 인물·마케팅 자료에 AI를 써도 괜찮다고 봤다. 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 데도 55%에서 58%가 동의했다. 가장 불편해한 층은 18~24세로, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다는 응답이 44%에서 45%에 그쳤다."
+                "x": "Design Agent에서도 사용자는 만들고 싶은 것을 자연어로 설명하거나 승인된 시각 레퍼런스를 건넨다. 에이전트는 이를 받아 Viz Artist와 Viz Engine에서 디자인 워크플로 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하며 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 돕는다. 결과물은 모두 계속 편집할 수 있다."
               },
               {
                 "t": "p",
-                "x": "응답자들이 가장 보고 싶어 한 이야기는 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향이었다. 62%는 “Her”를 몰랐고 77%는 “The AI Doc”을 들어 본 적이 없었다. “Terminator” 영화를 한 편 이상 본 사람은 62%였다."
+                "x": "이번 시범 사업을 포함해 Vizrt의 AI-powered 솔루션은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영 중 나온 사용자 데이터는 기반 LLMs 학습에 쓰지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gen Zが最も警戒する\nAI-Written脚本",
-          "body": "NRG調査ではAI-written脚本への抵抗が強く、Gen Zが最も否定的だ。",
-          "mini_headline": "Gen Z、AI脚本を警戒",
+          "headline": "Vizrtがグラフィック\nAIエージェントを試験",
+          "body": "VizrtがSky GermanyやAE Liveとグラフィック用AIエージェントを試す。",
+          "mini_headline": "Vizrt、グラフィックAIを試験",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "「Her」"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(左から)Vizrtプリンシパル・プロダクトマネージャーのNiki Whittle、プロダクトマネジメント担当VPのCaroline Cardozo、プロダクトオペレーション・ディレクターのMichelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research GroupのAI Observatoryによる新たな調査によると、米国人の大半は創作プロセスの一部をAIが手伝うことには前向きだが、AIに執筆させることには一線を引いている。"
+                "x": "Vizrtは、放送グラフィックにAIエージェントを使う試験プログラムを開始した。Sky GermanyやAE Liveなどが参加し、二つのエージェント型AIツールをnon-production環境で使う。試験は10月に始まり、mid-January(1月中旬)まで続く。"
               },
               {
                 "t": "p",
-                "x": "映画・TV制作におけるAIの14の用途のうち、「受け入れられない」(49%)が「受け入れられる」(38%)を上回ったのは、完全にAI-generatedな脚本だけだった。11月の調査は18〜64歳の米国人1,009人を対象に行われた。"
+                "x": "二つのエージェントはKnowledge Base AgentとDesign Agentだ。Knowledge Base Agentでは、500を超えるプラグインと2,000近いトレーニング講座を含む承認済みのVizrtナレッジソースから、自然言語で情報を検索できる。回答には裏付けとなる出典も示される。"
               },
               {
                 "t": "p",
-                "x": "特殊効果、アニメーション、編集、効果音、背景キャラクター、マーケティング素材へのAI利用は60%〜67%が許容できるとし、脚本家がブレインストーミングや脚本開発にAIを使うことは55%〜58%が受け入れた。最も抵抗感を示したのは18〜24歳で、AI-assistedのブレインストーミングや脚本開発を許容できるとしたのは44%〜45%にとどまった。"
+                "x": "Design Agentでも、ユーザーは作りたいものを自然言語で説明するか、承認済みのビジュアル参考資料を渡す。エージェントはそれを受けて、Viz ArtistとViz Engineにまたがるデザインワークフローの一部を加速できる。承認済みのGraphic Hubとローカルフォルダーの範囲内で動き、シーン制作、reference-basedのグラフィック、アニメーション、コントロール、スクリプト、シェーダーの検討を支援する。出力はすべて編集可能なままだ。"
               },
               {
                 "t": "p",
-                "x": "回答者が最も求めたのは、内部告発者の証言、AIに関するドキュメンタリー、AIが雇用に与える影響を描く物語だった。62%が「Her」を知らず、77%が「The AI Doc」を聞いたことがなく、62%は「Terminator」の映画を少なくとも一本は観ていた。"
+                "x": "今回の試験とVizrtのAI-poweredソリューション全般は、OECD AI PrinciplesとEU AI Actの関連要件に沿って開発されている。試験で得たユーザーデータは、基盤となるLLMsの学習には使われない。"
+              },
+              {
+                "t": "p",
+                "x": "Cardozoは「ライブ制作におけるAIはone-size-fits-allではありえない。放送局や制作チームには、AIがどこで価値を生み、既存のワークフローにどう組み込むかを自ら決められる柔軟性が必要だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gen Z最不接受\nAI-Written剧本",
-          "body": "NRG调查显示美国人接受AI拍片，却不接受AI-written剧本，Gen Z最排斥。",
-          "mini_headline": "Gen Z警惕AI剧本",
+          "headline": "Vizrt试点广播图形\nAI智能体工具",
+          "body": "Vizrt与Sky Germany、AE Live合作试点广播图形AI智能体。",
+          "mini_headline": "Vizrt测试图形智能体",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "（左起）Vizrt首席产品经理Niki Whittle、产品管理VP Caroline Cardozo、产品运营总监Michelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research Group旗下AI Observatory的一项新调查显示，大多数美国人乐于让AI协助创作过程中的某些环节，但不愿让AI执笔写作。"
+                "x": "Vizrt启动了一项试点计划，测试在广播图形中使用AI智能体。Sky Germany和AE Live等公司参与试点，两款智能体AI工具在non-production环境中使用。试点于10月开始，持续到mid-January（1月中旬）。"
               },
               {
                 "t": "p",
-                "x": "在电影和TV制作的14种AI用途中，只有完全AI-generated的剧本，认为不可接受的受访者（49%）多于认为可接受的（38%）。这项11月的调查访问了1,009名18至64岁的美国人。"
+                "x": "这两个智能体是Knowledge Base Agent和Design Agent。Knowledge Base Agent让用户用自然语言从经批准的Vizrt知识来源中检索信息，这些来源包括500多个插件和近2,000节培训课程，并在回答时附上依据来源。"
               },
               {
                 "t": "p",
-                "x": "60%至67%的受访者认为将AI用于特效、动画、剪辑、音效、背景角色和营销物料可以接受，55%至58%接受编剧用AI进行头脑风暴或开发剧本。18至24岁人群最不自在，仅44%至45%认为AI-assisted的头脑风暴或剧本开发可以接受。"
+                "x": "使用Design Agent时，用户同样以自然语言描述想要创作的内容，或提供经批准的视觉参考。智能体随后可加速Viz Artist和Viz Engine中的部分设计流程。它在经批准的Graphic Hub和本地文件夹范围内工作，可支持场景创建、reference-based图形、动画、控件、脚本编写和着色器探索。所有输出均保持可编辑。"
               },
               {
                 "t": "p",
-                "x": "受访者最希望看到更多吹哨人的讲述、关于AI的纪录片以及AI对就业影响的故事。62%的人不熟悉“Her”，77%没听说过“The AI Doc”，62%看过至少一部“Terminator”电影。"
+                "x": "此次试点及Vizrt更广泛的AI-powered解决方案均依照OECD AI Principles和EU AI Act的相关要求开发。试点中的用户数据不会用于训练底层LLMs。"
+              },
+              {
+                "t": "p",
+                "x": "Cardozo表示：“直播制作中的AI不可能one-size-fits-all。广播机构和制作团队需要有灵活性，自行决定AI在哪些环节创造价值、如何融入现有工作流程。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La Gen Z recela más de los\nguiones AI-Written de Hollywood",
-          "body": "Según NRG, los estadounidenses aceptan la AI en el cine pero no los guiones AI-written, y la Gen Z es la más reacia.",
-          "mini_headline": "La Gen Z recela de los guiones con AI",
+          "headline": "Vizrt prueba agentes de IA\npara gráficos de emisión",
+          "body": "Vizrt prueba un Knowledge Base Agent y un Design Agent para gráficos de emisión con Sky Germany y AE Live.",
+          "mini_headline": "Vizrt prueba agentes gráficos",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(De izquierda a derecha) Niki Whittle, gerente principal de producto de Vizrt; Caroline Cardozo, VP de gestión de producto; y Michelle Fernandes, directora de operaciones de producto"
               },
               {
                 "t": "p",
-                "x": "La mayoría de los estadounidenses acepta de buen grado que la AI ayude en ciertos aspectos del proceso creativo, según una nueva encuesta del AI Observatory de National Research Group, pero pone el límite en dejar que la AI escriba."
+                "x": "Vizrt ha lanzado un programa piloto que prueba el uso de agentes de IA en gráficos de emisión. Sky Germany y AE Live figuran entre las empresas que participan en el piloto, en el que se utilizan dos herramientas de IA agéntica en entornos non-production. El piloto comenzó en octubre y se extiende hasta mid-January (mediados de enero)."
               },
               {
                 "t": "p",
-                "x": "De 14 usos de la AI en la producción de cine y TV, los guiones totalmente AI-generated fueron el único que más encuestados consideraron inaceptable (49%) que aceptable (38%). El estudio de noviembre encuestó a 1,009 estadounidenses de 18 a 64 años."
+                "x": "Los dos agentes son Knowledge Base Agent y Design Agent. Knowledge Base Agent permite buscar en lenguaje natural información de fuentes de conocimiento aprobadas de Vizrt, que incluyen más de 500 plugins y casi 2,000 lecciones de formación, y acompaña sus respuestas con las fuentes que las respaldan."
               },
               {
                 "t": "p",
-                "x": "Entre el 60% y el 67% consideró aceptable la AI para efectos especiales, animación, edición, efectos de sonido, personajes de fondo y materiales de marketing, y entre el 55% y el 58% aceptó que los guionistas usen AI para generar ideas o desarrollar un guion. Los de 18 a 24 años mostraron la menor comodidad: solo entre el 44% y el 45% consideró aceptable la lluvia de ideas o el desarrollo de guiones AI-assisted."
+                "x": "Con Design Agent, también se usa el lenguaje natural para describir lo que se quiere crear, o se aportan referencias visuales aprobadas. El agente puede entonces acelerar partes del flujo de diseño en Viz Artist y Viz Engine. Puede apoyar la creación de escenas, gráficos reference-based, animaciones, controles, scripting y la exploración de shaders, siempre dentro de Graphic Hub y carpetas locales aprobadas. Todo el resultado sigue siendo editable."
               },
               {
                 "t": "p",
-                "x": "Los encuestados querían sobre todo más testimonios de denunciantes, documentales sobre la AI e historias sobre el impacto de la AI en el empleo. “Her” era desconocida para el 62%, el 77% no había oído hablar de “The AI Doc” y el 62% había visto al menos una película de “Terminator”."
+                "x": "El piloto y las soluciones AI-powered de Vizrt en general se desarrollan de acuerdo con los OECD AI Principles y los requisitos pertinentes de la EU AI Act. Los datos de usuario del piloto no se emplean para entrenar los LLMs subyacentes."
+              },
+              {
+                "t": "p",
+                "x": "Cardozo afirmó: “La IA en la producción en directo no puede ser one-size-fits-all. Las cadenas y los equipos de producción necesitan flexibilidad para decidir dónde aporta valor la IA y cómo encaja en sus flujos de trabajo existentes”."
               }
             ]
           }
@@ -843,125 +837,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Gen Z가 가장 꺼리는\nAI-Written 각본",
-          "body": "NRG 조사서 AI-written 각본엔 거부감이 컸고 Gen Z가 가장 꺼렸다.",
-          "mini_headline": "Gen Z, AI 각본 경계",
+          "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
+          "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
+          "mini_headline": "Vizrt, 그래픽 에이전트 시험",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research Group의 AI Observatory가 새로 실시한 조사에 따르면 대부분의 미국인은 창작 과정의 일부에 AI가 도움을 주는 것은 기꺼이 받아들이지만, AI가 글을 쓰는 것에는 선을 긋는다."
+                "x": "Vizrt가 방송 그래픽에 AI 에이전트를 활용하는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여하며, 두 가지 에이전틱 AI 도구를 non-production 환경에서 사용한다. 시범 운영은 10월에 시작해 mid-January(1월 중순)까지 이어진다."
               },
               {
                 "t": "p",
-                "x": "영화·TV 제작에서 AI를 쓰는 14가지 용도 가운데, 완전히 AI-generated 각본만이 ‘받아들일 수 없다’는 응답(49%)이 ‘받아들일 수 있다’(38%)보다 많았다. 11월 조사는 18~64세 미국인 1,009명을 대상으로 했다."
+                "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent는 500개가 넘는 플러그인과 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 자연어로 정보를 찾게 해 주며, 답변과 함께 근거 출처를 제시한다."
               },
               {
                 "t": "p",
-                "x": "응답자의 60%에서 67%는 특수효과, 애니메이션, 편집, 음향효과, 배경 인물, 마케팅 자료에 AI를 쓰는 것을 받아들일 만하다고 봤고, 55%에서 58%는 작가가 브레인스토밍이나 각본 개발에 AI를 쓰는 것을 수용했다. 18~24세가 가장 불편해했으며, AI-assisted 브레인스토밍이나 각본 개발을 받아들일 만하다고 답한 비율은 44%에서 45%에 그쳤다."
+                "x": "Design Agent에서도 사용자는 자연어로 만들고 싶은 것을 설명하거나 승인된 시각 레퍼런스를 제공한다. 에이전트는 이를 바탕으로 Viz Artist와 Viz Engine 전반에서 디자인 워크플로의 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하면서 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 지원한다. 모든 결과물은 계속 편집할 수 있다."
               },
               {
                 "t": "p",
-                "x": "응답자들은 내부고발자의 증언, AI 다큐멘터리, AI가 일자리에 미치는 영향을 다룬 이야기를 가장 원했다. 62%는 “Her”를 몰랐고, 77%는 “The AI Doc”을 들어 본 적이 없었으며, 62%는 “Terminator” 영화를 한 편 이상 봤다."
+                "x": "이번 시범 사업과 Vizrt의 AI-powered 솔루션 전반은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영에서 나온 사용자 데이터는 기반 LLMs 학습에 쓰이지 않는다."
+              },
+              {
+                "t": "p",
+                "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Gen Zが最も警戒する\nAI-Written脚本",
-          "body": "NRG調査ではAI-written脚本への抵抗が強く、Gen Zが最も否定的だ。",
-          "mini_headline": "Gen Z、AI脚本を警戒",
+          "headline": "Vizrtがグラフィック\nAIエージェントを試験",
+          "body": "VizrtがSky GermanyやAE Liveとグラフィック用AIエージェントを試す。",
+          "mini_headline": "Vizrt、グラフィックAIを試験",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "「Her」"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(左から)Vizrtプリンシパル・プロダクトマネージャーのNiki Whittle、プロダクトマネジメント担当VPのCaroline Cardozo、プロダクトオペレーション・ディレクターのMichelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research GroupのAI Observatoryによる新たな調査によると、米国人の大半は創作プロセスの一部をAIが手伝うことには前向きだが、AIに執筆させることには一線を引いている。"
+                "x": "Vizrtは、放送グラフィックにAIエージェントを使う試験プログラムを開始した。Sky GermanyやAE Liveなどが参加し、二つのエージェント型AIツールをnon-production環境で使う。試験は10月に始まり、mid-January(1月中旬)まで続く。"
               },
               {
                 "t": "p",
-                "x": "映画・TV制作におけるAIの14の用途のうち、「受け入れられない」(49%)が「受け入れられる」(38%)を上回ったのは、完全にAI-generatedな脚本だけだった。11月の調査は18〜64歳の米国人1,009人を対象に行われた。"
+                "x": "二つのエージェントはKnowledge Base AgentとDesign Agentだ。Knowledge Base Agentでは、500を超えるプラグインと2,000近いトレーニング講座を含む承認済みのVizrtナレッジソースから、自然言語で情報を検索できる。回答には裏付けとなる出典も示される。"
               },
               {
                 "t": "p",
-                "x": "特殊効果、アニメーション、編集、効果音、背景キャラクター、マーケティング素材へのAI利用は60%〜67%が許容できるとし、脚本家がブレインストーミングや脚本開発にAIを使うことは55%〜58%が受け入れた。最も抵抗感を示したのは18〜24歳で、AI-assistedのブレインストーミングや脚本開発を許容できるとしたのは44%〜45%にとどまった。"
+                "x": "Design Agentでも、ユーザーは作りたいものを自然言語で説明するか、承認済みのビジュアル参考資料を渡す。エージェントはそれを受けて、Viz ArtistとViz Engineにまたがるデザインワークフローの一部を加速できる。承認済みのGraphic Hubとローカルフォルダーの範囲内で動き、シーン制作、reference-basedのグラフィック、アニメーション、コントロール、スクリプト、シェーダーの検討を支援する。出力はすべて編集可能なままだ。"
               },
               {
                 "t": "p",
-                "x": "回答者が最も求めたのは、内部告発者の証言、AIに関するドキュメンタリー、AIが雇用に与える影響を描く物語だった。62%が「Her」を知らず、77%が「The AI Doc」を聞いたことがなく、62%は「Terminator」の映画を少なくとも一本は観ていた。"
+                "x": "今回の試験とVizrtのAI-poweredソリューション全般は、OECD AI PrinciplesとEU AI Actの関連要件に沿って開発されている。試験で得たユーザーデータは、基盤となるLLMsの学習には使われない。"
+              },
+              {
+                "t": "p",
+                "x": "Cardozoは「ライブ制作におけるAIはone-size-fits-allではありえない。放送局や制作チームには、AIがどこで価値を生み、既存のワークフローにどう組み込むかを自ら決められる柔軟性が必要だ」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Gen Z最不接受\nAI-Written剧本",
-          "body": "NRG调查显示美国人接受AI拍片，却不接受AI-written剧本，Gen Z最排斥。",
-          "mini_headline": "Gen Z警惕AI剧本",
+          "headline": "Vizrt试点广播图形\nAI智能体工具",
+          "body": "Vizrt与Sky Germany、AE Live合作试点广播图形AI智能体。",
+          "mini_headline": "Vizrt测试图形智能体",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "（左起）Vizrt首席产品经理Niki Whittle、产品管理VP Caroline Cardozo、产品运营总监Michelle Fernandes"
               },
               {
                 "t": "p",
-                "x": "National Research Group旗下AI Observatory的一项新调查显示，大多数美国人乐于让AI协助创作过程中的某些环节，但不愿让AI执笔写作。"
+                "x": "Vizrt启动了一项试点计划，测试在广播图形中使用AI智能体。Sky Germany和AE Live等公司参与试点，两款智能体AI工具在non-production环境中使用。试点于10月开始，持续到mid-January（1月中旬）。"
               },
               {
                 "t": "p",
-                "x": "在电影和TV制作的14种AI用途中，只有完全AI-generated的剧本，认为不可接受的受访者（49%）多于认为可接受的（38%）。这项11月的调查访问了1,009名18至64岁的美国人。"
+                "x": "这两个智能体是Knowledge Base Agent和Design Agent。Knowledge Base Agent让用户用自然语言从经批准的Vizrt知识来源中检索信息，这些来源包括500多个插件和近2,000节培训课程，并在回答时附上依据来源。"
               },
               {
                 "t": "p",
-                "x": "60%至67%的受访者认为将AI用于特效、动画、剪辑、音效、背景角色和营销物料可以接受，55%至58%接受编剧用AI进行头脑风暴或开发剧本。18至24岁人群最不自在，仅44%至45%认为AI-assisted的头脑风暴或剧本开发可以接受。"
+                "x": "使用Design Agent时，用户同样以自然语言描述想要创作的内容，或提供经批准的视觉参考。智能体随后可加速Viz Artist和Viz Engine中的部分设计流程。它在经批准的Graphic Hub和本地文件夹范围内工作，可支持场景创建、reference-based图形、动画、控件、脚本编写和着色器探索。所有输出均保持可编辑。"
               },
               {
                 "t": "p",
-                "x": "受访者最希望看到更多吹哨人的讲述、关于AI的纪录片以及AI对就业影响的故事。62%的人不熟悉“Her”，77%没听说过“The AI Doc”，62%看过至少一部“Terminator”电影。"
+                "x": "此次试点及Vizrt更广泛的AI-powered解决方案均依照OECD AI Principles和EU AI Act的相关要求开发。试点中的用户数据不会用于训练底层LLMs。"
+              },
+              {
+                "t": "p",
+                "x": "Cardozo表示：“直播制作中的AI不可能one-size-fits-all。广播机构和制作团队需要有灵活性，自行决定AI在哪些环节创造价值、如何融入现有工作流程。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "La Gen Z recela más de los\nguiones AI-Written de Hollywood",
-          "body": "Según NRG, los estadounidenses aceptan la AI en el cine pero no los guiones AI-written, y la Gen Z es la más reacia.",
-          "mini_headline": "La Gen Z recela de los guiones con AI",
+          "headline": "Vizrt prueba agentes de IA\npara gráficos de emisión",
+          "body": "Vizrt prueba un Knowledge Base Agent y un Design Agent para gráficos de emisión con Sky Germany y AE Live.",
+          "mini_headline": "Vizrt prueba agentes gráficos",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2024/05/Her-Joaquin-Phoenx-Scarlett-Johansson.png?w=844&h=563&crop=1",
-                "cap": "“Her”"
+                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+                "cap": "(De izquierda a derecha) Niki Whittle, gerente principal de producto de Vizrt; Caroline Cardozo, VP de gestión de producto; y Michelle Fernandes, directora de operaciones de producto"
               },
               {
                 "t": "p",
-                "x": "La mayoría de los estadounidenses acepta de buen grado que la AI ayude en ciertos aspectos del proceso creativo, según una nueva encuesta del AI Observatory de National Research Group, pero pone el límite en dejar que la AI escriba."
+                "x": "Vizrt ha lanzado un programa piloto que prueba el uso de agentes de IA en gráficos de emisión. Sky Germany y AE Live figuran entre las empresas que participan en el piloto, en el que se utilizan dos herramientas de IA agéntica en entornos non-production. El piloto comenzó en octubre y se extiende hasta mid-January (mediados de enero)."
               },
               {
                 "t": "p",
-                "x": "De 14 usos de la AI en la producción de cine y TV, los guiones totalmente AI-generated fueron el único que más encuestados consideraron inaceptable (49%) que aceptable (38%). El estudio de noviembre encuestó a 1,009 estadounidenses de 18 a 64 años."
+                "x": "Los dos agentes son Knowledge Base Agent y Design Agent. Knowledge Base Agent permite buscar en lenguaje natural información de fuentes de conocimiento aprobadas de Vizrt, que incluyen más de 500 plugins y casi 2,000 lecciones de formación, y acompaña sus respuestas con las fuentes que las respaldan."
               },
               {
                 "t": "p",
-                "x": "Entre el 60% y el 67% consideró aceptable la AI para efectos especiales, animación, edición, efectos de sonido, personajes de fondo y materiales de marketing, y entre el 55% y el 58% aceptó que los guionistas usen AI para generar ideas o desarrollar un guion. Los de 18 a 24 años mostraron la menor comodidad: solo entre el 44% y el 45% consideró aceptable la lluvia de ideas o el desarrollo de guiones AI-assisted."
+                "x": "Con Design Agent, también se usa el lenguaje natural para describir lo que se quiere crear, o se aportan referencias visuales aprobadas. El agente puede entonces acelerar partes del flujo de diseño en Viz Artist y Viz Engine. Puede apoyar la creación de escenas, gráficos reference-based, animaciones, controles, scripting y la exploración de shaders, siempre dentro de Graphic Hub y carpetas locales aprobadas. Todo el resultado sigue siendo editable."
               },
               {
                 "t": "p",
-                "x": "Los encuestados querían sobre todo más testimonios de denunciantes, documentales sobre la AI e historias sobre el impacto de la AI en el empleo. “Her” era desconocida para el 62%, el 77% no había oído hablar de “The AI Doc” y el 62% había visto al menos una película de “Terminator”."
+                "x": "El piloto y las soluciones AI-powered de Vizrt en general se desarrollan de acuerdo con los OECD AI Principles y los requisitos pertinentes de la EU AI Act. Los datos de usuario del piloto no se emplean para entrenar los LLMs subyacentes."
+              },
+              {
+                "t": "p",
+                "x": "Cardozo afirmó: “La IA en la producción en directo no puede ser one-size-fits-all. Las cadenas y los equipos de producción necesitan flexibilidad para decidir dónde aporta valor la IA y cómo encaja en sus flujos de trabajo existentes”."
               }
             ]
           }
@@ -969,201 +979,165 @@
       }
     },
     {
-      "id": "movies-uk-commercials-tax-credit",
+      "id": "sensetime-realita-avatar-model",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 압박 속\nU.K. 광고 세액공제론",
-      "body": "BFI와 학계가 Focus 2026에서 AI 시대 U.K. 광고 세액공제를 논했다.",
-      "mini_headline": "U.K. 광고계, 세액공제 요구",
+      "headline": "SenseTime 아바타\n생성 중 동작 전환",
+      "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중에도 동작을 바꾼다.",
+      "mini_headline": "Realita, 아바타 실시간 조정",
       "tool": "Movies",
-      "source": "The Hollywood Reporter",
-      "url": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-            "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+            "t": "video",
+            "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
           },
           {
             "t": "p",
-            "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화·TV·애니메이션·게임에는 세액공제를 주면서 왜 광고만 빼놓는지 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 든다며 제작 유치를 둘러싼 세계 경쟁과 인공지능의 부상을 재정 지원이 필요한 핵심 이유로 꼽았다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-            "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+            "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장이면 동기화된 영상과 오디오를 만들고, 생성 도중에도 새 동작 지시를 받아들인다. MiniMax H3를 바탕으로 작은 세그먼트 단위의 연속 스트림을 생성하므로 영상을 처음부터 다시 돌리지 않고도 아바타의 행동을 바꿀 수 있다."
           },
           {
             "t": "p",
-            "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 했다. 아부다비와 세르비아는 광고 제작에 인센티브를 준다."
+            "x": "캐릭터와 장면은 전역 프롬프트가 붙잡고, 연속된 17프레임 세그먼트마다 별도 지시가 움직임을 이끈다. 초당 24프레임으로 치면 약 0.71초다. 오디오 기반 애니메이션뿐 아니라 텍스트와 레퍼런스 음성으로 말과 영상을 함께 생성하는 기능도 있다. SenseTime은 24시간 내리 생성한 샘플을 시연했다."
           },
           {
             "t": "p",
-            "x": "Caston은 정부의 2025년 산업 전략이 광고를 프런티어 분야로 지정했지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+            "x": "추론 코드는 12월 10일에 나왔다. 12월 11일에는 메모리 32GB RTX 5090 한 장으로 두 가지 작동 모드를 돌리는 프리셋이 뒤따랐다. 프로젝트가 밝힌 실시간 벤치마크에서는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장을 썼다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI Pressure Prompts Call for\nU.K. Commercials Tax Credit",
-          "body": "At Focus 2026, a BFI director and an academic weighed a U.K. commercials tax credit as AI hits brand advertising.",
-          "mini_headline": "U.K. Ads Seek a Tax Credit",
+          "headline": "SenseTime Realita lets you\nredirect avatars mid-clip",
+          "body": "SenseNova Realita animates a digital human with synced audio from one image and takes new motion cues mid-generation.",
+          "mini_headline": "Realita steers avatars live",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus positions itself as “the meeting place for the international production community.”"
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "At Focus 2026 in London, a session examined why the U.K. offers tax credits for film, TV, animation and games but none for commercials. Emily Caston of the University of West London and Anna Mansi of the British Film Institute (BFI) argued ad productions need the same skills as film and TV, citing global competition for productions and the rise of artificial intelligence as key arguments for financial support."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Emily Caston, Anna Mansi and Stevie Davies during a Focus panel."
+                "x": "SenseTime has released SenseNova Realita, a digital-human model that generates synchronized video and audio from a reference image while accepting new motion instructions during generation. Built on MiniMax H3, it produces a continuous stream in small segments, allowing an avatar’s actions to change without restarting the video."
               },
               {
                 "t": "p",
-                "x": "“I think it’s worth looking at or discussing what you would need to make the case for it,” Mansi said, noting the need to demonstrate market failure and competition; Abu Dhabi and Serbia offer commercial incentives."
+                "x": "A global prompt maintains the character and scene, while separate instructions guide movement in successive 17-frame segments—about 0.71 seconds at 24 frames per second. The project supports audio-driven animation as well as speech and video generation from text and a reference voice. SenseTime demonstrated samples from a continuous 24-hour generation run."
               },
               {
                 "t": "p",
-                "x": "Caston said advertising was named a frontier sector in the government’s 2025 industrial strategy, but warned of “serious market failures.” “You need big brand creative advertising… And that sector is shrinking. It’s being hit by AI,” she said. “A tax credit for the production of commercials of big brand creative advertising really would make a difference.”"
+                "x": "The inference code became public on December 10, followed by presets on December 11 that allow two operating modes to run on a single RTX 5090 with 32GB of memory. The project’s reported real-time benchmarks used four GPUs for lower-resolution video or eight for 768p output."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 압박 속\nU.K. 광고 세액공제론",
-          "body": "BFI와 학계가 Focus 2026에서 AI 시대 U.K. 광고 세액공제를 논했다.",
-          "mini_headline": "U.K. 광고계, 세액공제 요구",
+          "headline": "SenseTime 아바타\n생성 중 동작 전환",
+          "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중에도 동작을 바꾼다.",
+          "mini_headline": "Realita, 아바타 실시간 조정",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화·TV·애니메이션·게임에는 세액공제를 주면서 왜 광고만 빼놓는지 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 든다며 제작 유치를 둘러싼 세계 경쟁과 인공지능의 부상을 재정 지원이 필요한 핵심 이유로 꼽았다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+                "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장이면 동기화된 영상과 오디오를 만들고, 생성 도중에도 새 동작 지시를 받아들인다. MiniMax H3를 바탕으로 작은 세그먼트 단위의 연속 스트림을 생성하므로 영상을 처음부터 다시 돌리지 않고도 아바타의 행동을 바꿀 수 있다."
               },
               {
                 "t": "p",
-                "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 했다. 아부다비와 세르비아는 광고 제작에 인센티브를 준다."
+                "x": "캐릭터와 장면은 전역 프롬프트가 붙잡고, 연속된 17프레임 세그먼트마다 별도 지시가 움직임을 이끈다. 초당 24프레임으로 치면 약 0.71초다. 오디오 기반 애니메이션뿐 아니라 텍스트와 레퍼런스 음성으로 말과 영상을 함께 생성하는 기능도 있다. SenseTime은 24시간 내리 생성한 샘플을 시연했다."
               },
               {
                 "t": "p",
-                "x": "Caston은 정부의 2025년 산업 전략이 광고를 프런티어 분야로 지정했지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+                "x": "추론 코드는 12월 10일에 나왔다. 12월 11일에는 메모리 32GB RTX 5090 한 장으로 두 가지 작동 모드를 돌리는 프리셋이 뒤따랐다. 프로젝트가 밝힌 실시간 벤치마크에서는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장을 썼다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI圧力でU.K.に\n広告税額控除を求める声",
-          "body": "Focus 2026でBFI幹部と研究者がAIに揺れるU.K.広告の税額控除を論じた。",
-          "mini_headline": "U.K.広告界、税額控除を要求",
+          "headline": "SenseTimeの新モデル\n生成中にアバター操作",
+          "body": "SenseNova Realitaは生成途中でもアバターの動きを変えられる。",
+          "mini_headline": "Realita、アバターを生成中に操作",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focusは自らを「国際的な制作コミュニティの集いの場」と位置づけている。"
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "ロンドンで開かれたFocus 2026のセッションでは、U.K.が映画、TV、アニメーション、ゲームには税額控除を設けながら、広告には設けていない理由が検討された。University of West LondonのEmily CastonとBritish Film Institute(BFI)のAnna Mansiは、広告制作にも映画やTVと同じ技能が必要だと主張し、制作誘致をめぐる世界的な競争と人工知能の台頭を財政支援の主な論拠に挙げた。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Focusのパネルに登壇したEmily Caston、Anna Mansi、Stevie Davies。"
+                "x": "SenseTimeは、参照画像から同期した映像と音声を生成し、生成中にも新たな動作指示を受け付けるデジタルヒューマンモデル「SenseNova Realita」を公開した。MiniMax H3をベースに、小さなセグメント単位で連続ストリームを出力するため、動画を最初からやり直さずにアバターの動作を変えられる。"
               },
               {
                 "t": "p",
-                "x": "「その必要性を訴えるために何が求められるかを検討、あるいは議論する価値はあると思う」とMansiは述べ、市場の失敗と競争を示す必要があると指摘した。アブダビとセルビアは広告制作向けの優遇措置を設けている。"
+                "x": "グローバルプロンプトがキャラクターとシーンを保ち、個別の指示が連続する17フレームのセグメントごとに動きを導く。毎秒24フレームで約0.71秒に相当する。音声駆動のアニメーションに加え、テキストと参照音声からの音声・映像生成にも対応する。SenseTimeは24時間連続で生成したサンプルを披露した。"
               },
               {
                 "t": "p",
-                "x": "Castonは、政府の2025年産業戦略で広告がフロンティア分野に位置づけられた一方、「深刻な市場の失敗」があると警告した。「大手ブランドのクリエイティブ広告が必要だ…そしてその分野は縮小している。AIの打撃を受けているのだ」と彼女は語った。「大手ブランドのクリエイティブ広告の制作に対する税額控除は、本当に大きな違いを生むだろう」"
+                "x": "推論コードは12月10日に公開され、続いて12月11日には、32GB メモリーを搭載したRTX 5090一枚で二つの動作モードを動かせるプリセットが追加された。プロジェクトが示したリアルタイムのベンチマークでは、低解像度の映像に四基、768p 出力に八基のGPUsを使った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI压力下，U.K.\n广告业呼吁税收抵免",
-          "body": "Focus 2026上，BFI总监与学者探讨在AI冲击下为U.K.广告设税收抵免。",
-          "mini_headline": "U.K.广告业寻求税收抵免",
+          "headline": "SenseTime新模型\n生成中途可改动作",
+          "body": "SenseNova Realita可凭一张图生成带音频的数字人，生成中可接受新动作指令。",
+          "mini_headline": "Realita实时调控数字人",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus将自己定位为“国际制作界的聚会之地”。"
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "在伦敦举行的Focus 2026上，一场讨论会探讨了为何U.K.为电影、TV、动画和游戏提供税收抵免，却唯独不惠及广告片。University of West London的Emily Caston与British Film Institute（BFI）的Anna Mansi认为，广告制作需要与影视相同的技能，并将全球制作项目竞争和人工智能的兴起列为争取财政支持的关键理由。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Emily Caston、Anna Mansi与Stevie Davies在Focus的一场座谈中。"
+                "x": "SenseTime发布了数字人模型SenseNova Realita，可根据一张参考图像生成同步的视频和音频，并在生成过程中接受新的动作指令。该模型基于MiniMax H3构建，以小片段形式持续输出视频流，无需重新开始视频即可改变虚拟形象的动作。"
               },
               {
                 "t": "p",
-                "x": "“我认为值得研究或讨论一下，要论证这件事需要什么。”Mansi说，并指出需要证明存在市场失灵和竞争；阿布扎比和塞尔维亚都提供广告片激励。"
+                "x": "全局提示词负责保持角色和场景，单独的指令则在连续的17帧片段中引导动作，按每秒24帧计算约为0.71秒。该项目支持音频驱动的动画，也支持根据文本和参考声音生成语音与视频。SenseTime展示了连续24小时生成过程中的样例。"
               },
               {
                 "t": "p",
-                "x": "Caston表示，广告在政府2025年产业战略中被列为前沿行业，但她警告存在“严重的市场失灵”。“你需要大品牌创意广告……而这个行业正在萎缩。它正受到AI的冲击，”她说，“为大品牌创意广告的广告片制作提供税收抵免，真的会带来改变。”"
+                "x": "推理代码于12月10日公开，12月11日又发布了预设，可在单张32GB 显存的RTX 5090上运行两种工作模式。项目公布的实时基准测试中，较低分辨率视频使用四块GPUs，768p 输出则使用八块。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ante la AI, piden un crédito\nfiscal a la publicidad del U.K.",
-          "body": "Ante la AI, una directiva del BFI y una académica debatieron en Focus 2026 un crédito fiscal a la publicidad del U.K.",
-          "mini_headline": "La publicidad del U.K. pide un crédito fiscal",
+          "headline": "SenseTime Realita redirige\navatares en plena generación",
+          "body": "SenseNova Realita anima un humano digital con audio a partir de una imagen y admite cambios de movimiento en curso.",
+          "mini_headline": "Realita dirige avatares en vivo",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus se presenta como “el punto de encuentro de la comunidad internacional de producción”."
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "En Focus 2026, en Londres, una sesión analizó por qué el U.K. ofrece créditos fiscales para cine, TV, animación y videojuegos, pero ninguno para publicidad. Emily Caston, de la University of West London, y Anna Mansi, del British Film Institute (BFI), sostuvieron que las producciones publicitarias requieren las mismas habilidades que el cine y la TV, y citaron la competencia global por las producciones y el auge de la inteligencia artificial como argumentos clave para el apoyo financiero."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Emily Caston, Anna Mansi y Stevie Davies durante un panel de Focus."
+                "x": "SenseTime ha lanzado SenseNova Realita, un modelo de humanos digitales que genera video y audio sincronizados a partir de una imagen de referencia y acepta nuevas instrucciones de movimiento durante la generación. Basado en MiniMax H3, produce un flujo continuo en pequeños segmentos, lo que permite cambiar las acciones de un avatar sin reiniciar el video."
               },
               {
                 "t": "p",
-                "x": "“Creo que vale la pena examinar o debatir qué se necesitaría para defenderlo”, dijo Mansi, quien señaló la necesidad de demostrar una falla de mercado y la competencia; Abu Dhabi y Serbia ofrecen incentivos para publicidad."
+                "x": "Un prompt global mantiene el personaje y la escena, mientras que instrucciones independientes guían el movimiento en segmentos sucesivos de 17 fotogramas, unos 0.71 segundos a 24 fotogramas por segundo. El proyecto admite animación impulsada por audio, así como generación de voz y video a partir de texto y una voz de referencia. SenseTime mostró muestras de una sesión de generación continua de 24 horas."
               },
               {
                 "t": "p",
-                "x": "Caston dijo que la publicidad fue nombrada sector de frontera en la estrategia industrial de 2025 del gobierno, pero advirtió de “graves fallas de mercado”. “Se necesita publicidad creativa de grandes marcas… Y ese sector se está reduciendo. Está siendo golpeado por la AI”, dijo. “Un crédito fiscal para la producción de comerciales de publicidad creativa de grandes marcas realmente marcaría la diferencia”."
+                "x": "El código de inferencia se publicó el 10 de diciembre, y el 11 de diciembre llegaron unos presets que permiten ejecutar dos modos de funcionamiento en una sola RTX 5090 con 32GB de memoria. Las pruebas de rendimiento en tiempo real que reporta el proyecto usaron cuatro GPUs para video de menor resolución u ocho para salida en 768p."
               }
             ]
           }
@@ -1171,129 +1145,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 압박 속\nU.K. 광고 세액공제론",
-          "body": "AI 탓에 BFI와 학계가 Focus 2026서 U.K.의 광고 세액공제를 논했다.",
-          "mini_headline": "U.K. 광고계, 세액공제 요구",
+          "headline": "SenseTime 아바타\n생성 중 동작 전환",
+          "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중 동작을 바꾼다.",
+          "mini_headline": "Realita, 아바타 실시간 조정",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus는 스스로를 “국제 제작 커뮤니티의 만남의 장”으로 내세운다."
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "런던에서 열린 Focus 2026의 한 세션은 U.K.가 영화, TV, 애니메이션, 게임에는 세액공제를 주면서 광고에는 왜 주지 않는지를 짚었다. University of West London의 Emily Caston과 British Film Institute(BFI)의 Anna Mansi는 광고 제작에도 영화·TV와 같은 기술이 필요하다며, 제작 유치를 둘러싼 세계적 경쟁과 인공지능의 부상을 재정 지원의 핵심 근거로 들었다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Focus 패널에 참석한 Emily Caston, Anna Mansi, Stevie Davies."
+                "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장으로 동기화된 영상과 오디오를 생성하고, 생성 도중에도 새 동작 지시를 받는다. MiniMax H3를 기반으로 작은 세그먼트 단위의 연속 스트림을 만들기 때문에, 영상을 다시 시작하지 않고도 아바타의 행동을 바꿀 수 있다."
               },
               {
                 "t": "p",
-                "x": "Mansi는 “이를 주장하려면 무엇이 필요한지 살펴보거나 논의해 볼 가치가 있다고 생각한다”며 시장 실패와 경쟁을 입증해야 한다고 짚었다. 아부다비와 세르비아는 광고 제작 인센티브를 제공한다."
+                "x": "전역 프롬프트가 캐릭터와 장면을 유지하고, 별도 지시가 연속된 17프레임 세그먼트마다 움직임을 이끈다. 초당 24프레임 기준 약 0.71초 분량이다. 프로젝트는 오디오 기반 애니메이션은 물론 텍스트와 레퍼런스 음성으로 말과 영상을 생성하는 기능도 지원한다. SenseTime은 24시간 연속 생성으로 만든 샘플을 시연했다."
               },
               {
                 "t": "p",
-                "x": "Caston은 정부의 2025년 산업 전략에서 광고가 프런티어 분야로 지정됐지만 “심각한 시장 실패”가 있다고 경고했다. 그는 “대형 브랜드 크리에이티브 광고가 필요하다… 그런데 그 분야가 줄어들고 있다. AI에 타격을 받고 있다”며 “대형 브랜드 크리에이티브 광고의 광고 제작에 세액공제를 주면 정말로 달라질 것”이라고 말했다."
+                "x": "추론 코드는 12월 10일 공개됐고, 이어 12월 11일에는 메모리 32GB RTX 5090 한 장에서 두 가지 작동 모드를 돌릴 수 있는 프리셋이 나왔다. 프로젝트가 밝힌 실시간 벤치마크에는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장이 쓰였다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI圧力でU.K.に\n広告税額控除を求める声",
-          "body": "Focus 2026でBFI幹部と研究者がAIに揺れるU.K.広告の税額控除を論じた。",
-          "mini_headline": "U.K.広告界、税額控除を要求",
+          "headline": "SenseTimeの新モデル\n生成中にアバター操作",
+          "body": "SenseNova Realitaは生成途中でもアバターの動きを変えられる。",
+          "mini_headline": "Realita、アバターを生成中に操作",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focusは自らを「国際的な制作コミュニティの集いの場」と位置づけている。"
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "ロンドンで開かれたFocus 2026のセッションでは、U.K.が映画、TV、アニメーション、ゲームには税額控除を設けながら、広告には設けていない理由が検討された。University of West LondonのEmily CastonとBritish Film Institute(BFI)のAnna Mansiは、広告制作にも映画やTVと同じ技能が必要だと主張し、制作誘致をめぐる世界的な競争と人工知能の台頭を財政支援の主な論拠に挙げた。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Focusのパネルに登壇したEmily Caston、Anna Mansi、Stevie Davies。"
+                "x": "SenseTimeは、参照画像から同期した映像と音声を生成し、生成中にも新たな動作指示を受け付けるデジタルヒューマンモデル「SenseNova Realita」を公開した。MiniMax H3をベースに、小さなセグメント単位で連続ストリームを出力するため、動画を最初からやり直さずにアバターの動作を変えられる。"
               },
               {
                 "t": "p",
-                "x": "「その必要性を訴えるために何が求められるかを検討、あるいは議論する価値はあると思う」とMansiは述べ、市場の失敗と競争を示す必要があると指摘した。アブダビとセルビアは広告制作向けの優遇措置を設けている。"
+                "x": "グローバルプロンプトがキャラクターとシーンを保ち、個別の指示が連続する17フレームのセグメントごとに動きを導く。毎秒24フレームで約0.71秒に相当する。音声駆動のアニメーションに加え、テキストと参照音声からの音声・映像生成にも対応する。SenseTimeは24時間連続で生成したサンプルを披露した。"
               },
               {
                 "t": "p",
-                "x": "Castonは、政府の2025年産業戦略で広告がフロンティア分野に位置づけられた一方、「深刻な市場の失敗」があると警告した。「大手ブランドのクリエイティブ広告が必要だ…そしてその分野は縮小している。AIの打撃を受けているのだ」と彼女は語った。「大手ブランドのクリエイティブ広告の制作に対する税額控除は、本当に大きな違いを生むだろう」"
+                "x": "推論コードは12月10日に公開され、続いて12月11日には、32GB メモリーを搭載したRTX 5090一枚で二つの動作モードを動かせるプリセットが追加された。プロジェクトが示したリアルタイムのベンチマークでは、低解像度の映像に四基、768p 出力に八基のGPUsを使った。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI压力下，U.K.\n广告业呼吁税收抵免",
-          "body": "Focus 2026上，BFI总监与学者探讨在AI冲击下为U.K.广告设税收抵免。",
-          "mini_headline": "U.K.广告业寻求税收抵免",
+          "headline": "SenseTime新模型\n生成中途可改动作",
+          "body": "SenseNova Realita可凭一张图生成带音频的数字人，生成中可接受新动作指令。",
+          "mini_headline": "Realita实时调控数字人",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus将自己定位为“国际制作界的聚会之地”。"
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "在伦敦举行的Focus 2026上，一场讨论会探讨了为何U.K.为电影、TV、动画和游戏提供税收抵免，却唯独不惠及广告片。University of West London的Emily Caston与British Film Institute（BFI）的Anna Mansi认为，广告制作需要与影视相同的技能，并将全球制作项目竞争和人工智能的兴起列为争取财政支持的关键理由。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Emily Caston、Anna Mansi与Stevie Davies在Focus的一场座谈中。"
+                "x": "SenseTime发布了数字人模型SenseNova Realita，可根据一张参考图像生成同步的视频和音频，并在生成过程中接受新的动作指令。该模型基于MiniMax H3构建，以小片段形式持续输出视频流，无需重新开始视频即可改变虚拟形象的动作。"
               },
               {
                 "t": "p",
-                "x": "“我认为值得研究或讨论一下，要论证这件事需要什么。”Mansi说，并指出需要证明存在市场失灵和竞争；阿布扎比和塞尔维亚都提供广告片激励。"
+                "x": "全局提示词负责保持角色和场景，单独的指令则在连续的17帧片段中引导动作，按每秒24帧计算约为0.71秒。该项目支持音频驱动的动画，也支持根据文本和参考声音生成语音与视频。SenseTime展示了连续24小时生成过程中的样例。"
               },
               {
                 "t": "p",
-                "x": "Caston表示，广告在政府2025年产业战略中被列为前沿行业，但她警告存在“严重的市场失灵”。“你需要大品牌创意广告……而这个行业正在萎缩。它正受到AI的冲击，”她说，“为大品牌创意广告的广告片制作提供税收抵免，真的会带来改变。”"
+                "x": "推理代码于12月10日公开，12月11日又发布了预设，可在单张32GB 显存的RTX 5090上运行两种工作模式。项目公布的实时基准测试中，较低分辨率视频使用四块GPUs，768p 输出则使用八块。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Ante la AI, piden un crédito\nfiscal a la publicidad del U.K.",
-          "body": "Ante la AI, una directiva del BFI y una académica debatieron en Focus 2026 un crédito fiscal a la publicidad del U.K.",
-          "mini_headline": "La publicidad del U.K. pide un crédito fiscal",
+          "headline": "SenseTime Realita redirige\navatares en plena generación",
+          "body": "SenseNova Realita anima un humano digital con audio a partir de una imagen y admite cambios de movimiento en curso.",
+          "mini_headline": "Realita dirige avatares en vivo",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3128.jpeg?w=1440&h=810&crop=1",
-                "cap": "Focus se presenta como “el punto de encuentro de la comunidad internacional de producción”."
+                "t": "video",
+                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
               },
               {
                 "t": "p",
-                "x": "En Focus 2026, en Londres, una sesión analizó por qué el U.K. ofrece créditos fiscales para cine, TV, animación y videojuegos, pero ninguno para publicidad. Emily Caston, de la University of West London, y Anna Mansi, del British Film Institute (BFI), sostuvieron que las producciones publicitarias requieren las mismas habilidades que el cine y la TV, y citaron la competencia global por las producciones y el auge de la inteligencia artificial como argumentos clave para el apoyo financiero."
-              },
-              {
-                "t": "img",
-                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/IMG_3006-edited.jpeg?w=3000",
-                "cap": "Emily Caston, Anna Mansi y Stevie Davies durante un panel de Focus."
+                "x": "SenseTime ha lanzado SenseNova Realita, un modelo de humanos digitales que genera video y audio sincronizados a partir de una imagen de referencia y acepta nuevas instrucciones de movimiento durante la generación. Basado en MiniMax H3, produce un flujo continuo en pequeños segmentos, lo que permite cambiar las acciones de un avatar sin reiniciar el video."
               },
               {
                 "t": "p",
-                "x": "“Creo que vale la pena examinar o debatir qué se necesitaría para defenderlo”, dijo Mansi, quien señaló la necesidad de demostrar una falla de mercado y la competencia; Abu Dhabi y Serbia ofrecen incentivos para publicidad."
+                "x": "Un prompt global mantiene el personaje y la escena, mientras que instrucciones independientes guían el movimiento en segmentos sucesivos de 17 fotogramas, unos 0.71 segundos a 24 fotogramas por segundo. El proyecto admite animación impulsada por audio, así como generación de voz y video a partir de texto y una voz de referencia. SenseTime mostró muestras de una sesión de generación continua de 24 horas."
               },
               {
                 "t": "p",
-                "x": "Caston dijo que la publicidad fue nombrada sector de frontera en la estrategia industrial de 2025 del gobierno, pero advirtió de “graves fallas de mercado”. “Se necesita publicidad creativa de grandes marcas… Y ese sector se está reduciendo. Está siendo golpeado por la AI”, dijo. “Un crédito fiscal para la producción de comerciales de publicidad creativa de grandes marcas realmente marcaría la diferencia”."
+                "x": "El código de inferencia se publicó el 10 de diciembre, y el 11 de diciembre llegaron unos presets que permiten ejecutar dos modos de funcionamiento en una sola RTX 5090 con 32GB de memoria. Las pruebas de rendimiento en tiempo real que reporta el proyecto usaron cuatro GPUs para video de menor resolución u ocho para salida en 768p."
               }
             ]
           }
@@ -1301,15 +1251,15 @@
       }
     },
     {
-      "id": "movies-ellison-feige-sarandos-ai",
+      "id": "pentera-big-game-ai-ad-challenge",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
-      "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
-      "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
+      "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
+      "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
+      "mini_headline": "Pentera의 AI Big Game 광고",
       "tool": "Movies",
-      "source": "IndieWire",
-      "url": "https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/",
+      "source": "Motionographer",
+      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1317,239 +1267,197 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-            "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+            "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
           },
           {
             "t": "p",
-            "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체 인터뷰에서 AI 얘기를 꺼냈다. 저마다 속셈이 달라 목소리도 달랐다."
+            "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge에서 Pentera Apps용 30초 AI-generated 광고를 공모하고, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
           },
           {
             "t": "p",
-            "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+            "x": "브리프의 주인공은 뜻밖의 인물이다. 개발자들이 어느 때보다 빠르게 코드를 내놓는 사이 웹 앱을 묵묵히 지키는 사람, AppSec 엔지니어다. Pentera가 원하는 건 재치 있고 따뜻하고 인간적인 작품이다. 후드 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 빼야 한다."
           },
           {
             "t": "img",
-            "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-            "cap": "‘Avengers: Doomsday’"
+            "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
           },
           {
             "t": "p",
-            "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며 배우 주변을 모두 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 월가에 비용을 줄이겠다는 신호를 보낸 것으로 읽는다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-            "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+            "x": "출품작은 Pentera Apps 엔드 카드를 넣은 30초 길이로, 16:9 비율에 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올려 Pentera를 태그하고 #PenteraBigGameAd와 #PenteraApps를 단다. 심사는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 맡는다."
           },
           {
             "t": "p",
-            "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 적 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 일어나지 않는다며 “Cliff Booth”에 배우와 스태프 700명이 참여했다고 짚었다."
+            "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자에게는 16인치 MacBook Pro가, 세 번째 입상자에게는 최대 $3,000 상당의 한 해 치 AI 영상 구독권이 돌아간다. 접수 마감은 12월 31일이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Three Hollywood Chiefs Sing\nDifferent Tunes on AI",
-          "body": "IndieWire compares what Ellison, Feige and Sarandos said about AI in one week and the agendas behind each view.",
-          "mini_headline": "Studio Chiefs Split on AI",
+          "headline": "Pentera invites AI filmmakers\nto make its Big Game ad",
+          "body": "Pentera will air a winning 30-second AI-generated spot on Big Game Sunday, with entries closing December 31.",
+          "mini_headline": "Pentera's AI Big Game ad",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "This week Skydance CEO David Ellison and Netflix co-CEO Ted Sarandos, both at the UBS Conference, and Marvel Studios chief Kevin Feige, speaking to a Korean outlet, all addressed AI — and sang different tunes, each with their own agenda."
+                "x": "Cybersecurity company Pentera is handing its Big Game commercial to an AI filmmaker. The Pentera Big Game Ad Challenge asks for a 30-second AI-generated spot for Pentera Apps, and the winning ad is planned to air on Big Game Sunday, February 14, 2027."
               },
               {
                 "t": "p",
-                "x": "Feige told YTN that “we have not used AI yet in Marvel films… We have no interest in AI-generated script or story or performance.”"
+                "x": "The brief puts an unlikely hero at the center: the AppSec engineer, one of the quiet people who keep web apps safe while developers ship code faster than ever. Pentera wants the work witty, warm and human. No hooded hackers, no code rain, no doom."
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "‘Avengers: Doomsday’"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison called AI “one of the greatest unlocks for creativity in modern history,” describing “gray box theater” where everything around the actors “could be painted in by the model” — a way, IndieWire argues, to signal cost discipline to Wall Street."
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+                "x": "Entries run 30 seconds, including the Pentera Apps end card, in 16:9 at 1920×1080 or higher, with English voiceover or dialogue. Filmmakers post their spot on LinkedIn, tag Pentera, and add #PenteraBigGameAd and #PenteraApps. Judges include Pentera’s CMO and Creative Director, a Video Partnership Manager at Google and the Director of Creative AI at Artlist."
               },
               {
                 "t": "p",
-                "x": "Sarandos, who has admitted several hundred Netflix titles used AI, said “someone’s going to type in some prompts and spit out a movie” is not happening, noting “Cliff Booth” had a cast and crew of 700 people."
+                "x": "First place earns airtime before the Big Game, a $3,000 prize and creator credit. Second place wins a 16-inch MacBook Pro, and third a year of AI video subscriptions worth up to $3,000. Entries close December 31."
               }
             ]
           }
         },
         "ko": {
-          "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
-          "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
-          "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
+          "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
+          "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
+          "mini_headline": "Pentera의 AI Big Game 광고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체 인터뷰에서 AI 얘기를 꺼냈다. 저마다 속셈이 달라 목소리도 달랐다."
+                "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge에서 Pentera Apps용 30초 AI-generated 광고를 공모하고, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
               },
               {
                 "t": "p",
-                "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+                "x": "브리프의 주인공은 뜻밖의 인물이다. 개발자들이 어느 때보다 빠르게 코드를 내놓는 사이 웹 앱을 묵묵히 지키는 사람, AppSec 엔지니어다. Pentera가 원하는 건 재치 있고 따뜻하고 인간적인 작품이다. 후드 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 빼야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "‘Avengers: Doomsday’"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며 배우 주변을 모두 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 월가에 비용을 줄이겠다는 신호를 보낸 것으로 읽는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+                "x": "출품작은 Pentera Apps 엔드 카드를 넣은 30초 길이로, 16:9 비율에 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올려 Pentera를 태그하고 #PenteraBigGameAd와 #PenteraApps를 단다. 심사는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 맡는다."
               },
               {
                 "t": "p",
-                "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 적 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 일어나지 않는다며 “Cliff Booth”에 배우와 스태프 700명이 참여했다고 짚었다."
+                "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자에게는 16인치 MacBook Pro가, 세 번째 입상자에게는 최대 $3,000 상당의 한 해 치 AI 영상 구독권이 돌아간다. 접수 마감은 12월 31일이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ハリウッド首脳三人、\nAIで食い違う発言",
-          "body": "IndieWireはEllison、Feige、SarandosのAI発言と思惑を比べた。",
-          "mini_headline": "スタジオ首脳、AIで割れる",
+          "headline": "Big Game広告を\nAI作家に託すPentera",
+          "body": "Penteraは30秒のAI広告の優勝作をBig Game Sundayに放映する。",
+          "mini_headline": "PenteraのAI Big Game広告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "今週、Skydance CEOのDavid EllisonとNetflix co-CEOのTed SarandosはともにUBS Conferenceで、Marvel Studiosを率いるKevin Feigeは韓国メディアの取材で、それぞれAIに言及した。だが論調はばらばらで、各自の思惑がにじむ発言だった。"
+                "x": "サイバーセキュリティ企業のPenteraは、Big Gameのテレビ広告をAI映像作家に任せる。「Pentera Big Game Ad Challenge」はPentera Apps向けの30秒のAI-generated広告を募集しており、優勝作は2027年2月14日のBig Game Sundayに放映される予定だ。"
               },
               {
                 "t": "p",
-                "x": "FeigeはYTNに「Marvel作品ではまだAIを使っていない…AI-generatedの脚本やストーリー、演技には関心がない」と語った。"
+                "x": "ブリーフが主役に据えるのは意外な人物、AppSecエンジニアだ。開発者がかつてない速さでコードを出荷するなか、ウェブアプリの安全を静かに守る人々の一人である。Penteraが求めるのは、機知に富み、温かく、人間味のある作品だ。フードをかぶったハッカーも、流れ落ちるコードも、破滅の気配もいらない。"
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "『Avengers: Doomsday』"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "EllisonはAIを「近代史上、創造性を最も大きく解き放つものの一つ」と呼び、俳優の周囲のすべてを「モデルが描き込める」という「グレーボックス・シアター」を説明した。IndieWireは、これはウォール街にコスト規律を示すためのものだと論じている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "『The Further Mis-Adventures of Cliff Booth』"
+                "x": "応募作はPentera Appsのエンドカードを含めて30秒、16:9 で1920×1080 以上、英語のナレーションまたはせりふ付きとする。制作者はLinkedInに作品を投稿し、Penteraをタグ付けして#PenteraBigGameAdと#PenteraAppsを付ける。審査員には、PenteraのCMOとCreative Director、GoogleのVideo Partnership Manager、ArtlistのDirector of Creative AIが名を連ねる。"
               },
               {
                 "t": "p",
-                "x": "Netflix作品の数百本でAIが使われたと認めているSarandosは、「誰かがプロンプトを打ち込めば映画が吐き出される」ような事態は起きていないと述べ、「Cliff Booth」にはキャストとスタッフ700人が関わったと指摘した。"
+                "x": "優勝者にはBig Game前の放映枠、$3,000 の賞金、クリエイタークレジットが与えられる。準優勝者には16インチのMacBook Pro、三位には最大$3,000 相当の一年分のAI動画サブスクリプションが贈られる。応募は12月31日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "好莱坞三巨头\n对AI各唱各的调",
-          "body": "IndieWire比较Ellison、Feige和Sarandos一周内的AI言论与盘算。",
-          "mini_headline": "制片厂掌门对AI意见分歧",
+          "headline": "Pentera征集AI\n制作Big Game广告",
+          "body": "Pentera将在Big Game Sunday播出30秒AI获胜广告，12月31日截止。",
+          "mini_headline": "Pentera的AI Big Game广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "本周，Skydance CEO David Ellison和Netflix co-CEO Ted Sarandos在UBS Conference上，Marvel Studios掌门Kevin Feige在接受一家韩国媒体采访时，都谈到了AI——却各唱各的调，各有各的盘算。"
+                "x": "网络安全公司Pentera把自家的Big Game广告交给AI电影人来做。Pentera Big Game Ad Challenge为Pentera Apps征集30秒的AI-generated广告，获胜作品计划于2027年2月14日Big Game Sunday播出。"
               },
               {
                 "t": "p",
-                "x": "Feige对YTN表示：“我们还没有在Marvel电影中使用AI……我们对AI-generated的剧本、故事或表演毫无兴趣。”"
+                "x": "此次创意简报把一位意想不到的主角放在中心：AppSec工程师。在开发者以前所未有的速度交付代码时，正是这些默默无闻的人守护着网络应用的安全。Pentera希望作品诙谐、温暖、有人情味，不要戴兜帽的黑客，不要代码雨，也不要末日氛围。"
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "《Avengers: Doomsday》"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison称AI是“现代史上对创造力最伟大的解放之一”，并描述了一种“灰盒剧场”，演员周围的一切都“可以由模型绘制填充”——IndieWire认为，这是在向华尔街释放控制成本的信号。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "《The Further Mis-Adventures of Cliff Booth》"
+                "x": "参赛作品时长30秒，须包含Pentera Apps片尾卡，画幅16:9，分辨率1920×1080 或更高，配英语旁白或对白。创作者需将作品发布到LinkedIn，标记Pentera，并加上#PenteraBigGameAd和#PenteraApps。评委包括Pentera的CMO和Creative Director、Google的Video Partnership Manager，以及Artlist的Director of Creative AI。"
               },
               {
                 "t": "p",
-                "x": "曾承认Netflix数百部作品使用过AI的Sarandos表示，“有人输入几条提示词就吐出一部电影”的情况并未发生，并指出“Cliff Booth”的演职人员多达700人。"
+                "x": "第一名将获得Big Game前的播出时段、$3,000 奖金和创作者署名。第二名可获16英寸MacBook Pro，第三名可获价值最高$3,000 的一年AI视频订阅。投稿截止日期为12月31日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tres jefes de Hollywood\nchocan en su visión de la AI",
-          "body": "IndieWire compara lo que Ellison, Feige y Sarandos dijeron sobre la AI en una semana y los intereses de cada uno.",
-          "mini_headline": "Los jefes de estudio, divididos ante la AI",
+          "headline": "Pentera busca cineastas de AI\npara su anuncio del Big Game",
+          "body": "Pentera emitirá en el Big Game Sunday un anuncio AI-generated de 30 segundos, con plazo hasta el 31 de diciembre.",
+          "mini_headline": "El anuncio de AI de Pentera para el Big Game",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Esta semana, el CEO de Skydance, David Ellison, y el co-CEO de Netflix, Ted Sarandos, ambos en la UBS Conference, y el jefe de Marvel Studios, Kevin Feige, en declaraciones a un medio coreano, hablaron de la AI, cada uno con un discurso distinto y su propia agenda."
+                "x": "La empresa de ciberseguridad Pentera confía su anuncio del Big Game a un cineasta que trabaje con AI. El Pentera Big Game Ad Challenge pide un spot AI-generated de 30 segundos para Pentera Apps, y está previsto que el anuncio ganador se emita en el Big Game Sunday, el 14 de febrero de 2027."
               },
               {
                 "t": "p",
-                "x": "Feige dijo a YTN que “todavía no hemos usado AI en las películas de Marvel… No nos interesa un guion, una historia o una actuación AI-generated”."
+                "x": "El brief sitúa en el centro a un héroe inesperado: el ingeniero de AppSec, una de esas personas discretas que mantienen seguras las aplicaciones web mientras los desarrolladores publican código más rápido que nunca. Pentera quiere una pieza ingeniosa, cálida y humana. Nada de hackers con capucha, ni lluvia de código, ni catastrofismo."
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "‘Avengers: Doomsday’"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison calificó la AI como “uno de los mayores impulsos a la creatividad de la historia moderna” y describió un “teatro de caja gris” en el que todo lo que rodea a los actores “podría ser pintado por el modelo”, una forma, según IndieWire, de transmitir disciplina de costos a Wall Street."
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+                "x": "Las piezas deben durar 30 segundos, incluido el cierre de Pentera Apps, en formato 16:9 a 1920×1080 o superior, con locución o diálogos en inglés. Los cineastas publican su spot en LinkedIn, etiquetan a Pentera y añaden #PenteraBigGameAd y #PenteraApps. El jurado incluye al CMO y al Creative Director de Pentera, a un Video Partnership Manager de Google y al Director of Creative AI de Artlist."
               },
               {
                 "t": "p",
-                "x": "Sarandos, que ha admitido que varios cientos de títulos de Netflix usaron AI, dijo que no está ocurriendo eso de que “alguien va a teclear unos prompts y escupir una película”, y señaló que “Cliff Booth” tuvo un elenco y un equipo de 700 personas."
+                "x": "El primer puesto obtiene tiempo de emisión antes del Big Game, un premio de $3,000 y crédito como creador. El segundo puesto gana un MacBook Pro de 16 pulgadas, y el tercero, un año de suscripciones de video con AI por valor de hasta $3,000. El plazo de inscripción cierra el 31 de diciembre."
               }
             ]
           }
@@ -1557,165 +1465,137 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "할리우드 수장 셋,\nAI 놓고 엇갈린 말",
-          "body": "IndieWire가 Ellison·Feige·Sarandos의 AI 발언을 견줬다.",
-          "mini_headline": "스튜디오 수장들, AI 놓고 갈려",
+          "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
+          "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
+          "mini_headline": "Pentera의 AI Big Game 광고",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "이번 주 Skydance CEO David Ellison과 Netflix co-CEO Ted Sarandos는 나란히 UBS Conference에서, Marvel Studios 수장 Kevin Feige는 한국 매체와의 인터뷰에서 AI를 언급했다. 셋은 저마다의 속셈에 따라 서로 다른 목소리를 냈다."
+                "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge는 Pentera Apps를 위한 30초 분량의 AI-generated 광고를 공모하며, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
               },
               {
                 "t": "p",
-                "x": "Feige는 YTN에 “Marvel 영화에는 아직 AI를 쓰지 않았다… AI-generated 각본이나 이야기, 연기에는 관심이 없다”고 말했다."
+                "x": "브리프는 뜻밖의 주인공을 중심에 둔다. 개발자들이 그 어느 때보다 빠르게 코드를 내놓는 동안 웹 앱을 조용히 지키는 사람, 바로 AppSec 엔지니어다. Pentera는 재치 있고 따뜻하며 인간적인 작품을 원한다. 후드를 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 없어야 한다."
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "‘Avengers: Doomsday’"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison은 AI를 “현대사에서 창의성을 가장 크게 풀어줄 열쇠 중 하나”라고 부르며, 배우 주변의 모든 것을 “모델이 그려 넣을 수 있는” “그레이 박스 극장”을 설명했다. IndieWire는 이를 월가에 비용 절감 의지를 알리는 방식으로 본다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+                "x": "출품작은 Pentera Apps 엔드 카드를 포함해 30초 길이에, 16:9 비율과 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올리고 Pentera를 태그한 뒤 #PenteraBigGameAd와 #PenteraApps를 붙인다. 심사위원으로는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 참여한다."
               },
               {
                 "t": "p",
-                "x": "Netflix 작품 수백 편에 AI를 썼다고 인정한 바 있는 Sarandos는 “누군가 프롬프트 몇 개를 입력하면 영화가 툭 튀어나오는” 일은 벌어지지 않는다며, “Cliff Booth”에는 배우와 스태프 700명이 참여했다고 짚었다."
+                "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자는 16인치 MacBook Pro를, 세 번째 입상자는 최대 $3,000 상당의 한 해 치 AI 영상 구독권을 받는다. 접수는 12월 31일 마감한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ハリウッド首脳三人、\nAIで食い違う発言",
-          "body": "IndieWireはEllison、Feige、SarandosのAI発言と思惑を比べた。",
-          "mini_headline": "スタジオ首脳、AIで割れる",
+          "headline": "Big Game広告を\nAI作家に託すPentera",
+          "body": "Penteraは30秒のAI広告の優勝作をBig Game Sundayに放映する。",
+          "mini_headline": "PenteraのAI Big Game広告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "今週、Skydance CEOのDavid EllisonとNetflix co-CEOのTed SarandosはともにUBS Conferenceで、Marvel Studiosを率いるKevin Feigeは韓国メディアの取材で、それぞれAIに言及した。だが論調はばらばらで、各自の思惑がにじむ発言だった。"
+                "x": "サイバーセキュリティ企業のPenteraは、Big Gameのテレビ広告をAI映像作家に任せる。「Pentera Big Game Ad Challenge」はPentera Apps向けの30秒のAI-generated広告を募集しており、優勝作は2027年2月14日のBig Game Sundayに放映される予定だ。"
               },
               {
                 "t": "p",
-                "x": "FeigeはYTNに「Marvel作品ではまだAIを使っていない…AI-generatedの脚本やストーリー、演技には関心がない」と語った。"
+                "x": "ブリーフが主役に据えるのは意外な人物、AppSecエンジニアだ。開発者がかつてない速さでコードを出荷するなか、ウェブアプリの安全を静かに守る人々の一人である。Penteraが求めるのは、機知に富み、温かく、人間味のある作品だ。フードをかぶったハッカーも、流れ落ちるコードも、破滅の気配もいらない。"
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "『Avengers: Doomsday』"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "EllisonはAIを「近代史上、創造性を最も大きく解き放つものの一つ」と呼び、俳優の周囲のすべてを「モデルが描き込める」という「グレーボックス・シアター」を説明した。IndieWireは、これはウォール街にコスト規律を示すためのものだと論じている。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "『The Further Mis-Adventures of Cliff Booth』"
+                "x": "応募作はPentera Appsのエンドカードを含めて30秒、16:9 で1920×1080 以上、英語のナレーションまたはせりふ付きとする。制作者はLinkedInに作品を投稿し、Penteraをタグ付けして#PenteraBigGameAdと#PenteraAppsを付ける。審査員には、PenteraのCMOとCreative Director、GoogleのVideo Partnership Manager、ArtlistのDirector of Creative AIが名を連ねる。"
               },
               {
                 "t": "p",
-                "x": "Netflix作品の数百本でAIが使われたと認めているSarandosは、「誰かがプロンプトを打ち込めば映画が吐き出される」ような事態は起きていないと述べ、「Cliff Booth」にはキャストとスタッフ700人が関わったと指摘した。"
+                "x": "優勝者にはBig Game前の放映枠、$3,000 の賞金、クリエイタークレジットが与えられる。準優勝者には16インチのMacBook Pro、三位には最大$3,000 相当の一年分のAI動画サブスクリプションが贈られる。応募は12月31日に締め切られる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "好莱坞三巨头\n对AI各唱各的调",
-          "body": "IndieWire比较Ellison、Feige和Sarandos一周内的AI言论与盘算。",
-          "mini_headline": "制片厂掌门对AI意见分歧",
+          "headline": "Pentera征集AI\n制作Big Game广告",
+          "body": "Pentera将在Big Game Sunday播出30秒AI获胜广告，12月31日截止。",
+          "mini_headline": "Pentera的AI Big Game广告",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison、Kevin Feige、Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "本周，Skydance CEO David Ellison和Netflix co-CEO Ted Sarandos在UBS Conference上，Marvel Studios掌门Kevin Feige在接受一家韩国媒体采访时，都谈到了AI——却各唱各的调，各有各的盘算。"
+                "x": "网络安全公司Pentera把自家的Big Game广告交给AI电影人来做。Pentera Big Game Ad Challenge为Pentera Apps征集30秒的AI-generated广告，获胜作品计划于2027年2月14日Big Game Sunday播出。"
               },
               {
                 "t": "p",
-                "x": "Feige对YTN表示：“我们还没有在Marvel电影中使用AI……我们对AI-generated的剧本、故事或表演毫无兴趣。”"
+                "x": "此次创意简报把一位意想不到的主角放在中心：AppSec工程师。在开发者以前所未有的速度交付代码时，正是这些默默无闻的人守护着网络应用的安全。Pentera希望作品诙谐、温暖、有人情味，不要戴兜帽的黑客，不要代码雨，也不要末日氛围。"
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "《Avengers: Doomsday》"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison称AI是“现代史上对创造力最伟大的解放之一”，并描述了一种“灰盒剧场”，演员周围的一切都“可以由模型绘制填充”——IndieWire认为，这是在向华尔街释放控制成本的信号。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "《The Further Mis-Adventures of Cliff Booth》"
+                "x": "参赛作品时长30秒，须包含Pentera Apps片尾卡，画幅16:9，分辨率1920×1080 或更高，配英语旁白或对白。创作者需将作品发布到LinkedIn，标记Pentera，并加上#PenteraBigGameAd和#PenteraApps。评委包括Pentera的CMO和Creative Director、Google的Video Partnership Manager，以及Artlist的Director of Creative AI。"
               },
               {
                 "t": "p",
-                "x": "曾承认Netflix数百部作品使用过AI的Sarandos表示，“有人输入几条提示词就吐出一部电影”的情况并未发生，并指出“Cliff Booth”的演职人员多达700人。"
+                "x": "第一名将获得Big Game前的播出时段、$3,000 奖金和创作者署名。第二名可获16英寸MacBook Pro，第三名可获价值最高$3,000 的一年AI视频订阅。投稿截止日期为12月31日。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tres jefes de Hollywood\nchocan en su visión de la AI",
-          "body": "IndieWire compara lo que Ellison, Feige y Sarandos dijeron sobre la AI en una semana y los intereses de cada uno.",
-          "mini_headline": "Los jefes de estudio, divididos ante la AI",
+          "headline": "Pentera busca cineastas de AI\npara su anuncio del Big Game",
+          "body": "Pentera emitirá en el Big Game Sunday un anuncio AI-generated de 30 segundos, con plazo hasta el 31 de diciembre.",
+          "mini_headline": "El anuncio de AI de Pentera para el Big Game",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/12/David-Ellison-Kevin-Feige-Ted-Sarandos.jpg?w=1600&h=900&crop=1",
-                "cap": "David Ellison, Kevin Feige, Ted Sarandos"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Esta semana, el CEO de Skydance, David Ellison, y el co-CEO de Netflix, Ted Sarandos, ambos en la UBS Conference, y el jefe de Marvel Studios, Kevin Feige, en declaraciones a un medio coreano, hablaron de la AI, cada uno con un discurso distinto y su propia agenda."
+                "x": "La empresa de ciberseguridad Pentera confía su anuncio del Big Game a un cineasta que trabaje con AI. El Pentera Big Game Ad Challenge pide un spot AI-generated de 30 segundos para Pentera Apps, y está previsto que el anuncio ganador se emita en el Big Game Sunday, el 14 de febrero de 2027."
               },
               {
                 "t": "p",
-                "x": "Feige dijo a YTN que “todavía no hemos usado AI en las películas de Marvel… No nos interesa un guion, una historia o una actuación AI-generated”."
+                "x": "El brief sitúa en el centro a un héroe inesperado: el ingeniero de AppSec, una de esas personas discretas que mantienen seguras las aplicaciones web mientras los desarrolladores publican código más rápido que nunca. Pentera quiere una pieza ingeniosa, cálida y humana. Nada de hackers con capucha, ni lluvia de código, ni catastrofismo."
               },
               {
                 "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/08/MCDAVDO_WD003.jpg?w=650",
-                "cap": "‘Avengers: Doomsday’"
+                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
               },
               {
                 "t": "p",
-                "x": "Ellison calificó la AI como “uno de los mayores impulsos a la creatividad de la historia moderna” y describió un “teatro de caja gris” en el que todo lo que rodea a los actores “podría ser pintado por el modelo”, una forma, según IndieWire, de transmitir disciplina de costos a Wall Street."
-              },
-              {
-                "t": "img",
-                "src": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDFUMI_ZX014.jpg?w=650",
-                "cap": "‘The Further Mis-Adventures of Cliff Booth’"
+                "x": "Las piezas deben durar 30 segundos, incluido el cierre de Pentera Apps, en formato 16:9 a 1920×1080 o superior, con locución o diálogos en inglés. Los cineastas publican su spot en LinkedIn, etiquetan a Pentera y añaden #PenteraBigGameAd y #PenteraApps. El jurado incluye al CMO y al Creative Director de Pentera, a un Video Partnership Manager de Google y al Director of Creative AI de Artlist."
               },
               {
                 "t": "p",
-                "x": "Sarandos, que ha admitido que varios cientos de títulos de Netflix usaron AI, dijo que no está ocurriendo eso de que “alguien va a teclear unos prompts y escupir una película”, y señaló que “Cliff Booth” tuvo un elenco y un equipo de 700 personas."
+                "x": "El primer puesto obtiene tiempo de emisión antes del Big Game, un premio de $3,000 y crédito como creador. El segundo puesto gana un MacBook Pro de 16 pulgadas, y el tercero, un año de suscripciones de video con AI por valor de hasta $3,000. El plazo de inscripción cierra el 31 de diciembre."
               }
             ]
           }

@@ -1,115 +1,133 @@
 {
   "section": "design",
-  "now_iso": "2026-12-13T22:00:38Z",
+  "now_iso": "2026-12-14T22:54:53Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Chaos buys Finch, enters AEC agentic AI design tool market",
-      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
-      "source": "Architosh",
-      "category": "cad",
-      "published_iso": "2026-12-13T20:27:03+00:00",
-      "excerpt": "Chaos acquired ArchFinch, maker of Finch, generative AI building-design software that turns a client brief and a firm's standards into design options scored live against room data, unit mix and pro forma targets; Chaos plans to fold it into Enscape so architects can generate, evaluate and experience options in one platform.",
-      "og_image": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+      "title": "Workflow Lab: From existing code to editable designs with MCP",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "source": "Figma Blog",
+      "category": "figma",
+      "published_iso": "2026-12-14T20:21:00.000Z",
+      "excerpt": "An engineer uses Figma's MCP server to pull an existing app's live UI into Figma as editable designs, then guides Codex through an onboarding redesign that round-trips back to code.",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "VoxelMatters review: Meshy part 2, getting down to business with AI 3D modeling (Meshy 7.5, Meshy Agent)",
-      "url": "https://www.voxelmatters.com/voxelmatters-review-meshy-part-2-its-time-to-get-down-to-business-with-ai-3d-modeling/",
-      "source": "VoxelMatters",
-      "category": "cad",
-      "published_iso": "2026-12-11T09:31:00+00:00",
-      "excerpt": "Hands-on test of Meshy 7.5, the latest flagship model, generating printable full-colour models from photos and ideas, plus the Meshy Agent desktop beta that writes code, designs parts to exact dimensions and sends jobs straight to a slicer.",
-      "og_image": "https://www.voxelmatters.com/wp-content/uploads/2026/12/Ornate-Three-Kings-Figurines-1-780x470.jpg"
+      "title": "Discover connectors in the Community",
+      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
+      "source": "Figma Release Notes",
+      "category": "figma",
+      "published_iso": "2026-12-14T00:00:00Z",
+      "excerpt": "Figma Community now lists featured connectors that feed customer research, product data, tickets and PRs into the Figma agent across Design, FigJam, Slides, Specs and Make, and push updates back out. (Release note is date-only; time from Atom feed.)",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "Cintoo launches AI Studio and MCP connector to link engineering drawings with 3D scans",
-      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
-      "source": "Robotics & Automation News",
-      "category": "cad",
-      "published_iso": "2026-12-11T19:52:39+00:00",
-      "excerpt": "Cintoo introduced AI Studio and a Model Context Protocol connector so industrial teams can connect P&ID engineering drawings with 3D reality-capture scans of their facilities and query them through AI assistants. (Off-list outlet: cad on-list feeds had no fresh item on this.)",
-      "og_image": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/blog/make-widgets",
+      "source": "Claude",
+      "category": "figma",
+      "published_iso": "2026-12-14T00:00:00Z",
+      "excerpt": "Claude can now build custom Home Screen widgets for iPhone, iPad and Android from a text prompt, in beta on Pro, Max and Ultra plans: prompt-to-UI generation landing on the phone home screen. (Page is date-only; Engadget/9to5Mac covered it 12-14 ~18:00-21:00 UTC.)",
+      "og_image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og"
     },
     {
-      "title": "Mixfont's 'Slop Sans' turns the warped lettering of AI-generated images into a typeface",
-      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
-      "source": "Design Compass",
+      "title": "Your agent can code the page. UI UX Pro Max teaches it to design the page first",
+      "url": "https://dev.to/ryan2027/your-agent-can-code-the-page-ui-ux-pro-max-teaches-it-to-design-the-page-first-1dp",
+      "source": "DEV Community",
+      "category": "figma",
+      "published_iso": "2026-12-14T16:41:47Z",
+      "excerpt": "A walkthrough of UI UX Pro Max, an agent skill that makes coding agents choose a style, palette, type pairing and layout pattern before writing a landing page. Same author as the Hallmark skill already carded, so treat it as a follow-up.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu7mzl156cud67z5ekper.png"
+    },
+    {
+      "title": "How to Give an AI-Built App a Design System",
+      "url": "https://dev.to/alichherawalla/how-to-give-an-ai-built-app-a-design-system-3m1h",
+      "source": "DEV Community",
+      "category": "tokens",
+      "published_iso": "2026-12-13T09:57:18Z",
+      "excerpt": "Write one set of colours, type, spacing and components where the AI builder reads it, build every screen from it, and one change updates the whole app.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyjpd9mc4r7b9cfgdh3o.png"
+    },
+    {
+      "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+      "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-14T21:16:06Z",
+      "excerpt": "A conference report from Design Matters Tokyo 2026 on how designers are working with AI. (Body is behind Cloudflare; date taken from the RSS pubDate. Needs an enrichment fetch.)",
+      "og_image": "https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg"
+    },
+    {
+      "title": "Figma to Code: Figma MCP vs. Code Connect vs. Supernova",
+      "url": "https://www.supernova.io/blog/figma-to-code-design-system-mcp",
+      "source": "Supernova",
+      "category": "tokens",
+      "published_iso": "2026-12-14T00:00:00.000Z",
+      "excerpt": "Supernova audited Figma-to-code setups using raw Figma MCP, Code Connect and Supernova MCP, counting off-token literals, missing components and contract drift in the generated code. Vendor benchmark of its own product.",
+      "og_image": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+    },
+    {
+      "title": "AI-Ready Design System: 4 Levels and 5 Key Decisions",
+      "url": "https://www.eleken.co/blog-posts/ai-ready-design-system",
+      "source": "Eleken",
+      "category": "tokens",
+      "published_iso": "2026-12-14T09:14:00Z",
+      "excerpt": "Eleken sets out four maturity levels for making a design system readable by AI builders, plus five decisions on tokens, component docs and rules. Agency guide. (Page shows date only; time from RSS.)",
+      "og_image": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb015c57da96d1e5a63f3_cover.webp"
+    },
+    {
+      "title": "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
+      "url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
+      "source": "Higgsfield",
       "category": "render",
-      "published_iso": "2026-12-11T01:00:00+00:00",
-      "excerpt": "Mixfont hand-drew 'Slop Sans', a typeface built from the off-kilter letterforms typical of AI-made posters, pitched as 'AI's favourite font, now for humans'; each glyph was designed and reviewed by hand to keep the skewed proportions.",
-      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+      "published_iso": "2026-12-14T14:05:00.000Z",
+      "excerpt": "Kuaishou's Kling 4.5 Preview generates multi-shot videos up to 45 seconds long with native audio in one pass, plus a cheap 480p Draft mode for iteration. Kling's own release went out on MediaOutreach the same day (financialcontent.com, 12-14 15:20 UTC).",
+      "og_image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/eace7d397a5daec26680e720e0f97196120b6744-2327x1309.png"
     },
     {
-      "title": "Sans AI: RMIT and Public Letters' typeface that hides text from AI scrapers",
-      "url": "https://design.co.kr/article/184776/",
-      "source": "Design+ (디자인플러스)",
+      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+      "source": "The Decoder",
+      "category": "render",
+      "published_iso": "2026-12-14T18:11:14+00:00",
+      "excerpt": "Seed3D 3.0 turns up to six images into 3D objects with 4K geometry and 8K textures, offers five precision levels from design sketch to 3D print, and splits objects into separable parts.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png"
+    },
+    {
+      "title": "Touch: How to Make a 3D Film with GPT 6.3 Astra",
+      "url": "https://www.krea.ai/blog/touch",
+      "source": "Krea",
+      "category": "render",
+      "published_iso": "2026-12-13T16:00:00.000Z",
+      "excerpt": "Krea shows how GPT-6.3 Astra inside Krea Agent produced a cloth simulation, a 12-second 3D film and an interactive browser hand, with prompts and source code included.",
+      "og_image": "https://s.krea.ai/blog-posts/touch/Stills/Cover.jpg"
+    },
+    {
+      "title": "ChatGPT can now fake the entire process of creating a piece of art, but artists can spot it",
+      "url": "https://www.techradar.com/ai-platforms-assistants/a-real-artist-would-have-erased-and-redrawn-that-hand-at-least-six-times-chatgpt-can-now-fake-the-entire-process-of-drawing-a-picture-but-artists-arent-fooled",
+      "source": "TechRadar",
+      "category": "render",
+      "published_iso": "2026-12-14T16:34:29Z",
+      "excerpt": "ChatGPT can now generate fake drawing timelapses that mimic an artist's process, and artists are already pointing out the telltale signs. (Off-list outlet: a creative-AI capability with no on-list coverage found.)",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/Tq2jEJjN7ZFAN72CiF9z9m-1920-80.jpg"
+    },
+    {
+      "title": "Tech Reviews: Autodesk's 3ds Max '27, PhotoCraft, ONYX AI Matte",
+      "url": "https://www.animationmagazine.net/2026/12/tech-reviews-autodesks-3ds-max-27-photocraft-onyx-ai-matte/",
+      "source": "Animation Magazine",
+      "category": "render",
+      "published_iso": "2026-12-13T22:53:12+00:00",
+      "excerpt": "Monthly reviews of 3ds Max 2027, the open-source Photoshop alternative PhotoCraft, and ONYX AI Matte, an AI matting/roto tool. (Off-list; a review roundup, and AI is only one of three items.)",
+      "og_image": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Autodesk-3ds-max.jpg"
+    },
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder",
       "category": "workflow",
-      "published_iso": "2026-12-11T12:00:00+09:00",
-      "excerpt": "RMIT University and Helsinki type studio Public Letters (with the Australian Writers' Guild and TBWA Melbourne) released Sans AI, which remaps glyphs to randomized Unicode per document via a Chrome extension/converter so humans read clean text while scrapers get gibberish. (Off-list outlet; story widely covered 12-11.)",
-      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11102006/20261211012005-typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-1800.jpg"
-    },
-    {
-      "title": "Gentle Monster, Samsung and Google sketch the future of eyewear (Intelligent Eyewear design analysis)",
-      "url": "https://design.co.kr/article/184826/",
-      "source": "Design+ (디자인플러스)",
-      "category": "vr",
-      "published_iso": "2026-12-13T07:00:00+09:00",
-      "excerpt": "Design analysis of the Google x Samsung x Gentle Monster 'Intelligent Eyewear Collection': how Gemini AI glasses try to challenge Meta's 94% share of display-less AI glasses by leading with fashion-eyewear design. Note: gadgets carded the product launch 12-10/12-11 - cross-section dup risk; only the design angle is new.",
-      "og_image": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11134204/20261211044202-08.jpg"
-    },
-    {
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "category": "vr",
-      "published_iso": "2026-12-13T21:51:05+00:00",
-      "excerpt": "Roundup of Apple's expected 2027 hardware for the iPhone's 20th anniversary, including first smart glasses. Speculative/rumour piece; weak design hook - low priority.",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-    },
-    {
-      "title": "Sitepeel turns any website into a DESIGN.md your AI agent can follow",
-      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
-      "source": "DEV Community",
-      "category": "tokens",
-      "published_iso": "2026-12-13T17:36:25Z",
-      "excerpt": "Sitepeel (Product Hunt, Dec 13) is a free DESIGN.md generator that measures tokens from a live page, ships 409 ready-made brand files, a 15-tool Chrome extension and a free MCP server so coding agents reproduce a site's design system.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
-    },
-    {
-      "title": "Why prose-only DESIGN.md files drift after 3 prompts in Claude Code (and the 4-file pattern that stops it)",
-      "url": "https://dev.to/revvylab/why-prose-only-designmd-files-drift-after-3-prompts-in-claude-code-and-the-4-file-pattern-that-2i6i",
-      "source": "DEV Community",
-      "category": "tokens",
-      "published_iso": "2026-12-12T15:38:55Z",
-      "excerpt": "Practitioner write-up on why design rules written as prose drift when Claude Code, Cursor or Lovable build frontend screens, and a four-file token/component pattern that keeps AI-generated UI on-system. Tutorial-grade; not a product release.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv66r6bcmqrodksk5xedc.jpg"
-    },
-    {
-      "title": "Agent UX: designing for delegation, notes from Deva and 10Planet",
-      "url": "https://dev.to/andyur/agent-ux-designing-for-delegation-notes-from-deva-and-10planet-4f3p",
-      "source": "DEV Community",
-      "category": "workflow",
-      "published_iso": "2026-12-13T14:00:00Z",
-      "excerpt": "A former 10Planet principal designer distils lessons on designing agent products for delegation - approval points, progress visibility and handing control back to users. Essay; republished from ayurchenko.xyz.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz9h7vktzpe18fo4x5enu.jpg"
-    },
-    {
-      "title": "How learning about code changed the way I design with AI",
-      "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-12-13T00:33:37Z",
-      "excerpt": "UX Collective essay on how a designer's grasp of code changed the way they prompt and collaborate with AI build tools. Member-preview; date from the publication RSS (page Cloudflare-blocked).",
-      "og_image": null
-    },
-    {
-      "title": "AI won't tell you what you need to hear. Your idea sucks.",
-      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
-      "source": "UX Collective",
-      "category": "workflow",
-      "published_iso": "2026-12-13T00:26:12Z",
-      "excerpt": "Critique of synthetic-user research tools (e.g. Listen Labs' 'user research without the user'): AI can run interviews but misses the moment a real participant starts revealing what matters. Opinion; date from publication RSS.",
-      "og_image": "https://cdn-images-1.medium.com/max/1024/1*2wTdax0ET20HKT4nFta0vw.jpeg"
+      "published_iso": "2026-12-14T20:08:32+00:00",
+      "excerpt": "Skydive gives the ChatGPT macOS app much faster computer use: it watches a live screen feed instead of single screenshots and can operate desktop software by voice. A general agent, but it relates to the 'computer-use agent in creative apps' keyword. Check develop/gadgets for duplicates.",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png"
     },
     {
       "title": "I fear for the future of Adobe and Canva, and here's why",
@@ -117,53 +135,44 @@
       "source": "Creative Bloq",
       "category": "workflow",
       "published_iso": "2026-12-12T11:10:36Z",
-      "excerpt": "Adobe and Canva keep plugging their tools into ChatGPT, Claude, Copilot and Meta Muse; the column asks whether designers will eventually stop opening the apps at all. Opinion, follows the Adobe-for-Muse/Copilot/Claude connector story carded 12-11.",
+      "excerpt": "As Adobe and Canva plug their tools into ChatGPT, Claude and Copilot, Creative Bloq asks whether designers will eventually stop opening the apps at all. Opinion piece.",
       "og_image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg"
     },
     {
-      "title": "GPT-6.3 Astra: native video/audio understanding and storyboard-based video editing",
-      "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
-      "source": "CineD",
-      "category": "render",
-      "published_iso": "2026-12-13T10:51:15+00:00",
-      "excerpt": "What GPT-6.3 Astra's direct video and audio input means for editors: logging footage and storyboard-based edits. Note: Astra launch carded in develop 12-12 and games 12-13; only the video-editing angle is new. Off-list outlet.",
-      "og_image": "https://www.cined.com/content/uploads/2026/12/openai-gpt-6-3-astra-video-audio-understanding-featured.jpg"
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "source": "Google",
+      "category": "workflow",
+      "published_iso": "2026-12-14T17:00:00Z",
+      "excerpt": "Google adds agentic capabilities to Gemini Live globally at no cost and launches a Gemini agent in select countries, including Korea. General assistant with a weak design hook; Gemini 4 Live was already carded elsewhere. (Page is date-only; time from RSS.)",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png"
     },
     {
-      "title": "Higgsfield: Draft Mode lands in Seedance 2.5 as a 480p quality option",
-      "url": "https://higgsfield.ai/creator-hub/changelog",
-      "source": "Higgsfield",
-      "category": "render",
-      "published_iso": "2026-12-11T00:00:00Z",
-      "excerpt": "Higgsfield's Dec 11 changelog adds Draft Mode to Seedance 2.5 as a 480p setting for testing ideas before a full-quality render (Higgsfield promoted a year of unlimited 480p drafts at zero credits). Minor feature; changelog shows date only.",
-      "og_image": "https://static.higgsfield.ai/public/thumbnail/default.jpg"
+      "title": "카카오, 구글 AI 안경서 카카오톡 쓴다...음성 답장·페이스톡 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218400",
+      "source": "AI타임스",
+      "category": "vr",
+      "published_iso": "2026-12-14T11:40:13+09:00",
+      "excerpt": "Kakao is bringing parts of KakaoTalk to Google's Android XR 'Intelligent Eyewear': voice replies, message read-outs and FaceTalk view sharing on AI glasses, a glanceable voice-first UI. Check gadgets for duplicates.",
+      "og_image": "https://cdn.aitimes.com/news/photo/202612/218400_222992_4311.jpg"
     },
     {
-      "title": "Turn a Rough Sketch into Editable Vector Art Fast in Illustrator (Concept to Vector)",
-      "url": "https://www.youtube.com/watch?v=RxcsxlYCbIE",
-      "source": "Adobe Creative Cloud (YouTube)",
+      "title": "Mapbox Powers Hands-Free Cycling Navigation on Meta Ray-Ban Display Glasses",
+      "url": "https://geoawesome.com/mapbox-powers-hands-free-cycling-navigation-on-meta-ray-ban-display-glasses/",
+      "source": "Geoawesome",
+      "category": "vr",
+      "published_iso": "2026-12-13T12:02:46+00:00",
+      "excerpt": "Mapbox and Meta project turn-by-turn cycling routes onto the Ray-Ban Display lens using AI: a heads-up navigation UI for smart glasses. (Off-list; no on-list XR design item found.)",
+      "og_image": "https://geoawesome.com/wp-content/uploads/2026/12/F_images2.png"
+    },
+    {
+      "title": "SaaS is officially dead...1 prompt to make your own app stack",
+      "url": "https://www.youtube.com/watch?v=gLwz6-wDPt0",
+      "source": "AI Jason",
       "category": "social",
-      "published_iso": "2026-12-11T11:00:49-08:00",
-      "excerpt": "Adobe demo: Illustrator's Concept to Vector reads a rough pencil drawing and generates clean, editable vector art instead of tracing line by line.",
-      "og_image": "https://i.ytimg.com/vi/RxcsxlYCbIE/maxresdefault.jpg"
-    },
-    {
-      "title": "AI News: 5 Things That Blew My Mind This Week",
-      "url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
-      "source": "Matt Wolfe (YouTube)",
-      "category": "social",
-      "published_iso": "2026-12-11T12:15:34-08:00",
-      "excerpt": "Matt Wolfe's weekly AI roundup (Nano Banana 3, GPT-6.3 Astra and other launches). General AI news; design hook is the image-model segments.",
-      "og_image": "https://i.ytimg.com/vi/4jnAd8OTUCg/maxresdefault.jpg"
-    },
-    {
-      "title": "Latest Insane Updates That Changed How I Use Claude",
-      "url": "https://www.youtube.com/watch?v=QRmXjzWfMAo",
-      "source": "The AI Advantage (YouTube)",
-      "category": "social",
-      "published_iso": "2026-12-11T12:00:35-08:00",
-      "excerpt": "The AI Advantage walks through recent Claude updates and how they changed his workflow. Generic AI-tools video; weak design hook.",
-      "og_image": "https://i.ytimg.com/vi/QRmXjzWfMAo/maxresdefault.jpg"
+      "published_iso": "2026-12-14T03:14:17-08:00",
+      "excerpt": "AI Jason demos EveryApp, an open-source repo for spinning up a personal app stack from a single prompt (vibe-coded prompt-to-app). YouTube uploadDate is from the watch page.",
+      "og_image": "https://i.ytimg.com/vi/gLwz6-wDPt0/maxresdefault.jpg"
     }
   ]
 }

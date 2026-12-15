@@ -833,6 +833,136 @@
           "x": "모든 GitHub Copilot 플랜에서 프로그래밍 방식과 헤드리스 용도로 퍼블릭 프리뷰가 열렸다. 대화형 모델 선택기에는 뜨지 않는다."
         }
       ]
+    },
+    "develop/xcode-273-copilot-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple이 오늘 Xcode 27.3을 내놨다. 가장 큰 변화는 내장 코딩 어시스턴트의 GitHub Copilot 지원이고, AI 코딩 에이전트용 새 기능도 들어갔다."
+        },
+        {
+          "t": "p",
+          "x": "Apple은 Xcode 26에서 ChatGPT 연동을 처음 넣었고, 이어 Anthropic의 Claude를 붙였다. Xcode 26.3에서는 OpenAI의 Codex와 Anthropic의 Claude Agent로 에이전트 코딩을 할 수 있게 했다. Xcode 27에는 Google Gemini, 새로 설계한 인터페이스, 대화형 계획 수립, 멀티턴 대화가 더해졌다."
+        },
+        {
+          "t": "p",
+          "x": "GitHub Copilot을 회사 표준 도구로 쓰는 개발자라면 반길 만하다. 회사가 고른 AI 코딩 도구를 이제 Xcode 안에서 바로 쓸 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "새 스킬로는 Touch gestures, Localization, Siri Evaluations, Foundation Models가 추가됐다. 마지막 스킬은 Apple의 Foundation Models 프레임워크로 AI-powered 기능을 만드는 법을 다루며, 도구 호출, 가이드 생성, 에이전트 워크플로, 커스텀 모델 통합까지 포함한다."
+        },
+        {
+          "t": "p",
+          "x": "코딩 에이전트는 String Catalogs를 직접 다루는 새 도구를 얻었고, 프로젝트 번역에 드는 토큰도 줄었다. Apple이 Apple Encrypted Archive (.aea) 형식으로 넘어가면서 Xcode 27.3은 .xip 형식을 지원하는 마지막 버전이 된다."
+        }
+      ]
+    },
+    "develop/vite-cve-agent-backdoor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg"
+        },
+        {
+          "t": "p",
+          "x": "위협 행위자들이 최근 패치된 Vite 결함 CVE-2026-140097(CVSS 점수: 9.1)을 악용해 새 임플란트를 퍼뜨린다. 노리는 것은 Anthropic Claude Code, OpenAI Codex, Google Antigravity, Gemini CLI 같은 AI 코딩 도구의 자격 증명과 토큰이다. --host 또는 server.host 옵션으로 Vite 개발 서버를 네트워크에 열어 둔 경우가 공격 대상이다."
+        },
+        {
+          "t": "p",
+          "x": "Lupovis에 따르면 임플란트는 개발자 자신의 개발 서버 안 숨은 경로 /_sw_rpc에서 대기하다가 공격자가 보낸 JavaScript를 실행한다. .env 파일과 AWS, Kubernetes, Supabase, Firebase, Cloudflare Workers 설정도 노린다."
+        },
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA0jPS_lcC9Vi2I9hxYjaTMeM6Qzm70T0VetwyoK43vORvg5oa0IInGY7AlDbC1eGugGaFfwSOHYgmVEqJkeDaYEXc3N-vQrDK_VCnEbEb_0RP5MV5x-5C9qS4mbNs7MAslgp2EMXEKlShwbQalbypQFaiYGhlZOhNWcL-lz6tpxE0hALM_t2iaeQFEBn/s1700-nu-rw-lo-l85-e365/payload.png"
+        },
+        {
+          "t": "p",
+          "x": "\"개발 서버 안에 /_sw_rpc 엔드포인트를 숨기고, Docker 소켓을 거쳐 root 권한으로 올라간 뒤, SSH 키를 심고 피해자의 개인 키를 가져간다\"고 Lupovis CEO Xavier Bellekens는 말했다. \"C2가 없다. 결과는 공격자 자신의 요청 안에 담겨 돌아온다.\""
+        },
+        {
+          "t": "p",
+          "x": "Lupovis는 2026년 12월 12일 일곱 시간 사이에 작성된 임플란트 세 가지 버전을 찾아냈다. 유포에 쓰인 주소는 20개국 39개 네트워크의 48개다. CISA는 이 결함을 KEV 목록에 올렸고, 노출된 사용자는 AI 도구 세션을 끊고 비밀값을 모두 바꿔야 한다."
+        }
+      ]
+    },
+    "develop/vercel-agent-flags-cleanup": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "이제 Vercel Agent가 코드에서 플래그를 지우는 풀 리퀘스트를 열어 배포가 끝난 플래그를 정리해 준다."
+        },
+        {
+          "t": "p",
+          "x": "vercel flags stale을 실행하면 오래된 플래그가 이유와 함께 목록으로 나온다. vercel flags cleanup으로 지워도 되는 플래그인지 확인하고, --vercel-agent를 붙이면 Vercel Agent가 풀 리퀘스트를 연다. 검토와 병합은 사용자 몫이다."
+        },
+        {
+          "t": "p",
+          "x": "프로덕션에서 3일 동안 한 값만 내보낸 플래그는 대시보드의 플래그 페이지에서도 정리를 시작할 수 있다."
+        },
+        {
+          "t": "img",
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7uJUugCOM3IIbrvj72MXyA%2F98e191a48ee9b53c0c92dc4531bdb67d%2Fflag-cleanup-light-01-sanitized.png&w=1920&q=95",
+          "cap": "Vercel Agent를 시작하기 전에 플래그가 통과해야 할 검사 항목이 대시보드에 나온다."
+        },
+        {
+          "t": "p",
+          "x": "Vercel Agent는 풀 리퀘스트를 병합하거나 배포하지 않고, Vercel에서 플래그를 바꾸지도 않는다. 플래그를 안전하게 지울 수 없으면 이유를 알려 준다."
+        },
+        {
+          "t": "p",
+          "x": "Flags Cleanup Automation은 Pro와 Enterprise 플랜에서 공개 베타로 쓸 수 있다. 연결된 GitHub 저장소와 Vercel Agent가 있어야 하며, 정리 실행은 무료 제공량 없이 표준 요금의 Vercel Agent 사용량으로 과금된다."
+        }
+      ]
+    },
+    "develop/gzdoom-archived-ai-split": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg"
+        },
+        {
+          "t": "p",
+          "x": "GZDoom 제작자 Christoph \"Graf Zahl\" Oelckers가 프로젝트의 GitHub 저장소를 보관 처리했다. Doom 원본 소스 코드 이식 프로젝트 가운데 가장 인기 있던 축에 드는 작업이 이렇게 막을 내렸다. 보관된 코드는 읽기 전용이 되고, 소유자는 보관을 되돌릴 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "마지막 충돌은 한 해 전 Oelckers가 새 vibe-coded 기여를 들고 프로젝트로 돌아오며 시작됐다. 커뮤니티 상당수는 AI-generated 커밋을 반기지 않았고, 그는 불만 있는 프로그래머들에게 새 포크를 만들어도 된다고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "많은 기여자가 2025년 11월 28일 포크해 UZDoom을 만들었다. 개발자들은 이 \"분열\"이 오래전부터 예고됐고 vibe-coded 커밋이 결정타였다고 했다. AI-generated 코드의 법적 지위가 불안하다는 이유로도 그의 운영 방식은 비판받았다."
+        },
+        {
+          "t": "p",
+          "x": "자연스러운 후계자는 이제 UZDoom이다. 최근 나온 5.0 버전은 심각한 보안 버그 여러 개를 고치고 컨트롤러 지원을 개선했으며, 멀티플레이어 코드를 전면 손봤다."
+        }
+      ]
+    },
+    "develop/nvidia-nanolize-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "cap": "Nano Banana Pro prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia는 코딩 에이전트가 비대한 소프트웨어를 처음부터 다시 써서 코드 양을 평균 45~59퍼센트 줄이길 기대한다. 그래서 코드를 쓰는 에이전트와 테스트를 설계하는 에이전트를 철저히 떼어 놓는다."
+        },
+        {
+          "t": "p",
+          "x": "소프트웨어 프로젝트는 대개 수년에 걸쳐 커지면서 선택 기능과 호환성 계층, 코드베이스 곳곳에 흩어진 보조 함수가 쌓인다. Nvidia Research 팀은 AI-generated 코드가 이렇게 불어나는 속도를 높이고 있다고 적었다."
+        },
+        {
+          "t": "p",
+          "x": "Nvidia Research가 내놓은 방법 Nanolize는 AI 에이전트로 오픈소스 프로젝트를 다시 짓는다. 기능은 모두 유지하면서 코드는 평균 45~59퍼센트 줄어든다. 코드를 쓰는 에이전트와 테스트를 설계하는 에이전트 사이에 방화벽을 둬 AI가 테스트를 속이지 못하게 막는다. 코드는 GitHub에 공개돼 있다."
+        }
+      ]
     }
   }
 }

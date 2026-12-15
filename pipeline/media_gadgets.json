@@ -1,6 +1,31 @@
-{"date":"2026-12-14","section":"gadgets","media":[
-{"id":"germany-pld-ai-liability","type":"image","src":"pipeline/media/germany-pld-ai-liability.jpg"},
-{"id":"lg-2027-agentic-tvs","type":"image","src":"pipeline/media/lg-2027-agentic-tvs.jpg"},
-{"id":"nova-lake-npu-hp-elitebook","type":"image","src":"pipeline/media/nova-lake-npu-hp-elitebook.jpg"},
-{"id":"gemini-lab-bestbuy-stores","type":"image","src":"pipeline/media/gemini-lab-bestbuy-stores.jpg"}
-]}
+{
+  "date": "2026-12-15",
+  "section": "gadgets",
+  "media": [
+    {
+      "id": "homepod-mini2-siri-ai",
+      "type": "image",
+      "src": "pipeline/media/homepod-mini2-siri-ai.jpg"
+    },
+    {
+      "id": "anker-sleep4-snore",
+      "type": "image",
+      "src": "pipeline/media/anker-sleep4-snore.jpg"
+    },
+    {
+      "id": "kakao-androidxr-glasses",
+      "type": "image",
+      "src": "pipeline/media/kakao-androidxr-glasses.jpg"
+    },
+    {
+      "id": "samsung-ai-sports-mode",
+      "type": "image",
+      "src": "pipeline/media/samsung-ai-sports-mode.jpg"
+    },
+    {
+      "id": "woofen-dog-eeg-cap",
+      "type": "image",
+      "src": "pipeline/media/woofen-dog-eeg-cap.jpg"
+    }
+  ]
+}

@@ -1,221 +1,257 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "design",
   "cards": [
     {
-      "id": "chaos-finch-enscape",
+      "id": "figma-mcp-code-roundtrip",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
-      "body": "Chaos가 AI 설계 도구 Finch를 사들여 Enscape에 붙인다.",
-      "mini_headline": "Chaos, Enscape 위해 Finch 인수",
-      "tool": "Text-to-CAD",
-      "source": "Architosh",
-      "url": "https://architosh.com/2026/12/chaos-buys-finch-enters-aec-agentic-ai-design-tool-market/",
-      "accent": "#7928ca",
-      "motif": "cube",
+      "headline": "Figma MCP로\n앱 코드를 디자인으로 편집",
+      "body": "MCP로 앱 UI를 Figma에 불러와 Codex와 재설계한 뒤 코드로 되돌린다.",
+      "mini_headline": "Figma MCP, 코드와 디자인을 오간다",
+      "tool": "Figma",
+      "source": "Figma Blog",
+      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "accent": "#0070f3",
+      "motif": "frame",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "p",
-            "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 밝히지 않았다. Chaos는 올가을에도 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals를 인수한 바 있다."
+            "x": "코드로 바로 만들다 보면 Figma 디자인이 뒤처지기 쉽다. Figma의 Model Context Protocol(MCP) 서버를 쓰면 앱의 지금 화면을 캔버스로 금방 가져와 사용 흐름을 살피고, 화면을 손으로 다시 그리지 않고도 코딩 에이전트에게 디자인 수정을 맡길 수 있다. 예시는 은행 거래 내역을 Google Sheets, Airtable 같은 도구로 자동 전송하는 가상의 웹 앱 Tally다. 이 앱의 온보딩 일부를 다시 디자인한다."
           },
           {
             "t": "p",
-            "x": "지금의 Finch는 고객 브리프와 설계사무소가 쌓아 온 도면·표준을 받아 건축 설계안을 만든다. 이렇게 나온 안은 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 대조된다."
+            "x": "Codex를 Figma의 MCP 서버에 연결하고 이렇게 입력한다. “온보딩 플로 페이지를 Figma로 캡처해 순서대로 배열해 줘.” Codex는 generate_figma_design 도구로 앱 페이지를 캡처해 캔버스에 디자인 프레임으로 올린다."
           },
           {
             "t": "img",
-            "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+            "cap": "가입부터 Google Sheets 연결까지 기존 온보딩 화면을 Figma 캔버스에 순서대로 늘어놓은 모습"
           },
           {
             "t": "p",
-            "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Chaos는 Enscape를 중심으로 검토·시각화·납품 도구를 갖춰 왔고, Finch는 그 앞에 첫 단계인 건물의 형태 잡기를 더한다."
+            "x": "프레임에 코멘트를 남기고 Codex에 다시 프롬프트를 넣는다. “기존 디자인에 남긴 코멘트를 바탕으로 Airtable 연결 페이지를 디자인해 줘.” Codex는 Figma의 MCP 서버로 파일 속 코멘트와 디자인 프레임을 읽는다. 몇 번 다듬은 뒤에는 같은 레이아웃을 Google Sheets와 Notion 페이지에도 적용해 달라고 Codex에 요청한다."
           },
           {
             "t": "img",
-            "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-            "cap": "타워 프로젝트의 세대 구성을 3D 모델로 보여주는 Finch 화면."
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+            "cap": "Airtable 재디자인 레이아웃을 그대로 적용한 새 Google Sheets 페이지"
           },
           {
             "t": "p",
-            "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
+            "x": "이어 Codex가 화면들을 클릭 가능한 프로토타입으로 엮으면, Figma 에이전트가 이 플로를 코드 레이어로 바꾼다. 코드 레이어란 캔버스 위에서 실제 코드로 돌아가는 인터랙티브 프로토타입이다. 이제 Figma 파일 링크만 Codex에 넘기면 Codex가 그 디자인과 결정 사항대로 코드베이스를 고치기 시작한다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+            "cap": "“이 온보딩 플로를 코드 레이어로 변환해 줘.”라고 적힌 Figma 에이전트 프롬프트"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Chaos buys Finch to bring\nAI building design to Enscape",
-          "body": "Chaos acquired Finch, whose AI turns client briefs into building design options, and plans to pair it with Enscape.",
-          "mini_headline": "Chaos buys Finch\nfor Enscape",
+          "headline": "Figma MCP turns live app code\ninto editable designs",
+          "body": "A developer pulls a live app's UI into Figma via MCP, then guides Codex through a redesign that returns to code.",
+          "mini_headline": "Figma MCP: code to design and back",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos has acquired ArchFinch AB, maker of Finch, an AI-powered building design software, for undisclosed terms. Earlier this fall Chaos also acquired Vyssuals, a real-time BIM data-visualization and QA platform."
+                "x": "When I build directly in code, my Figma designs don’t always keep up. Figma’s Model Context Protocol (MCP) server lets me quickly bring the app’s current screens onto the canvas, where I can review the experience and ask a coding agent to make design changes without recreating the screens by hand. In this workflow, I’m redesigning part of the onboarding experience for Tally, a fictional web app that automatically sends bank transactions to tools like Google Sheets and Airtable."
               },
               {
                 "t": "p",
-                "x": "The current version of Finch turns a client’s brief and a firm’s own plans and standards into building design options, compared in real time against the brief’s room data sheets, unit mix and pro forma targets."
+                "x": "After connecting Codex to Figma’s MCP server, I prompt: “Capture the onboarding flow pages into Figma, and arrange them in sequence.” Codex uses the generate_figma_design tool to capture the app’s pages and bring them onto the canvas as design frames."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "The existing onboarding screens—from signup to connecting Google Sheets—laid out in sequence on the Figma canvas"
               },
               {
                 "t": "p",
-                "x": "“With Finch, we extend these possibilities to the earliest stages of architectural design,” said Chaos CEO Iveta Cabajova. Finch adds the first step—shaping the building—to the testing, visualization and delivery tools Chaos has built around Enscape."
+                "x": "I leave comments on the frames, then prompt Codex: “Design the Airtable connection page, based on the comments I’ve added on the existing design.” Figma’s MCP server gives Codex access to the comments and design frames in my file. After a few rounds, I ask Codex to apply the same layout to the Google Sheets and Notion pages."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "A view of Finch showing a unit-mix 3D model for a tower project."
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "The updated Google Sheets page applies the Airtable redesign’s layout."
               },
               {
                 "t": "p",
-                "x": "Users work alongside Archie, Finch’s AI agent, which handles precision work such as door placements and compliance checks. Finch works with Rhino, Grasshopper, Revit, Autodesk Forma and Archicad. Chaos and Finch will hold live webinars on 17 December 2026 and 14 January 2027."
+                "x": "Codex then wires the screens into a clickable prototype, and the Figma agent converts the flow into a code layer—an interactive prototype backed by running code on the canvas. With that, I can give Codex a link to the Figma file so it can use the designs and decisions to start making changes in the codebase."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "Figma agent prompt reading “Convert this onboarding flow to a code layer.”"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
-          "body": "Chaos가 AI 설계 도구 Finch를 사들여 Enscape에 붙인다.",
-          "mini_headline": "Chaos, Enscape 위해 Finch 인수",
+          "headline": "Figma MCP로\n앱 코드를 디자인으로 편집",
+          "body": "MCP로 앱 UI를 Figma에 불러와 Codex와 재설계한 뒤 코드로 되돌린다.",
+          "mini_headline": "Figma MCP, 코드와 디자인을 오간다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 밝히지 않았다. Chaos는 올가을에도 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals를 인수한 바 있다."
+                "x": "코드로 바로 만들다 보면 Figma 디자인이 뒤처지기 쉽다. Figma의 Model Context Protocol(MCP) 서버를 쓰면 앱의 지금 화면을 캔버스로 금방 가져와 사용 흐름을 살피고, 화면을 손으로 다시 그리지 않고도 코딩 에이전트에게 디자인 수정을 맡길 수 있다. 예시는 은행 거래 내역을 Google Sheets, Airtable 같은 도구로 자동 전송하는 가상의 웹 앱 Tally다. 이 앱의 온보딩 일부를 다시 디자인한다."
               },
               {
                 "t": "p",
-                "x": "지금의 Finch는 고객 브리프와 설계사무소가 쌓아 온 도면·표준을 받아 건축 설계안을 만든다. 이렇게 나온 안은 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 대조된다."
+                "x": "Codex를 Figma의 MCP 서버에 연결하고 이렇게 입력한다. “온보딩 플로 페이지를 Figma로 캡처해 순서대로 배열해 줘.” Codex는 generate_figma_design 도구로 앱 페이지를 캡처해 캔버스에 디자인 프레임으로 올린다."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "가입부터 Google Sheets 연결까지 기존 온보딩 화면을 Figma 캔버스에 순서대로 늘어놓은 모습"
               },
               {
                 "t": "p",
-                "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Chaos는 Enscape를 중심으로 검토·시각화·납품 도구를 갖춰 왔고, Finch는 그 앞에 첫 단계인 건물의 형태 잡기를 더한다."
+                "x": "프레임에 코멘트를 남기고 Codex에 다시 프롬프트를 넣는다. “기존 디자인에 남긴 코멘트를 바탕으로 Airtable 연결 페이지를 디자인해 줘.” Codex는 Figma의 MCP 서버로 파일 속 코멘트와 디자인 프레임을 읽는다. 몇 번 다듬은 뒤에는 같은 레이아웃을 Google Sheets와 Notion 페이지에도 적용해 달라고 Codex에 요청한다."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "타워 프로젝트의 세대 구성을 3D 모델로 보여주는 Finch 화면."
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "Airtable 재디자인 레이아웃을 그대로 적용한 새 Google Sheets 페이지"
               },
               {
                 "t": "p",
-                "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
+                "x": "이어 Codex가 화면들을 클릭 가능한 프로토타입으로 엮으면, Figma 에이전트가 이 플로를 코드 레이어로 바꾼다. 코드 레이어란 캔버스 위에서 실제 코드로 돌아가는 인터랙티브 프로토타입이다. 이제 Figma 파일 링크만 Codex에 넘기면 Codex가 그 디자인과 결정 사항대로 코드베이스를 고치기 시작한다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "“이 온보딩 플로를 코드 레이어로 변환해 줘.”라고 적힌 Figma 에이전트 프롬프트"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChaosがFinch買収\nEnscapeにAI設計",
-          "body": "Chaosは要件を設計案に変えるAIのFinchを買収し、Enscapeと組み合わせる。",
-          "mini_headline": "Chaos、Enscape向けにFinch買収",
+          "headline": "Figma MCPで\nアプリのコードをデザインに",
+          "body": "MCPで稼働中アプリのUIをFigmaに取り込み、Codexで再設計してコードに戻す。",
+          "mini_headline": "Figma MCP：コードからデザイン、再びコードへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaosは、AI-powered（AI搭載）の建築設計ソフトウェアFinchを手がけるArchFinch ABを買収した。条件は公表していない。Chaosはこの秋、リアルタイムのBIMデータ可視化・QAプラットフォームVyssualsも買収している。"
+                "x": "コードで直接作っていると、Figmaのデザインが追いつかないことがある。FigmaのModel Context Protocol(MCP)サーバーを使えば、アプリの現在の画面をすばやくキャンバスに取り込み、体験を確認しながら、画面を手で作り直すことなくコーディングエージェントにデザイン変更を頼める。このワークフローでは、銀行の取引データをGoogle SheetsやAirtableなどのツールへ自動送信する架空のWebアプリ、Tallyのオンボーディング体験の一部を再設計する。"
               },
               {
                 "t": "p",
-                "x": "現行版のFinchは、施主のブリーフと設計事務所独自の図面や基準を建築設計案に変換し、ブリーフの室データシート、住戸構成、事業収支（pro forma）の目標とリアルタイムで照合する。"
+                "x": "CodexをFigmaのMCPサーバーに接続したあと、こう指示する。「オンボーディングフローのページをFigmaにキャプチャして、順番に並べて」。Codexはgenerate_figma_designツールでアプリのページをキャプチャし、デザインフレームとしてキャンバスに配置する。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "サインアップからGoogle Sheets連携までの既存オンボーディング画面を、Figmaキャンバス上に順番に並べたもの"
               },
               {
                 "t": "p",
-                "x": "「Finchによって、こうした可能性を建築設計の最も初期の段階にまで広げる」とChaosのCEO、Iveta Cabajovaは述べた。Finchは、ChaosがEnscapeを軸に築いてきた検証・可視化・納品のツール群に、建物の形を決めるという最初の段階を加える。"
+                "x": "フレームにコメントを残してから、Codexに指示する。「既存デザインに付けたコメントをもとに、Airtable連携ページをデザインして」。FigmaのMCPサーバーにより、Codexはファイル内のコメントとデザインフレームにアクセスできる。何度かやり取りしたあと、同じレイアウトをGoogle SheetsとNotionのページにも適用するようCodexに頼む。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "タワープロジェクトの住戸構成3Dモデルを表示したFinchの画面。"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "Airtableの再設計のレイアウトを適用した、更新後のGoogle Sheetsページ"
               },
               {
                 "t": "p",
-                "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
+                "x": "続いてCodexが画面をつないでクリック可能なプロトタイプにし、Figmaエージェントがそのフローをコードレイヤーに変換する。コードレイヤーとは、キャンバス上で実際のコードが動くインタラクティブなプロトタイプだ。これでFigmaファイルのリンクをCodexに渡せば、Codexはそのデザインと決定事項をもとにコードベースの変更に取りかかれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "「このオンボーディングフローをコードレイヤーに変換して」と入力したFigmaエージェントのプロンプト"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chaos收购Finch\n为Enscape引入AI设计",
-          "body": "Chaos收购了能将客户需求转为设计方案的AI工具Finch，并计划与Enscape结合。",
-          "mini_headline": "Chaos为Enscape收购Finch",
+          "headline": "Figma MCP把运行中\n应用代码变成可编辑设计",
+          "body": "开发者借助MCP把在线应用的UI导入Figma，再引导Codex完成重新设计并回到代码。",
+          "mini_headline": "Figma MCP：从代码到设计，再回到代码",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos已收购AI-powered（AI驱动）建筑设计软件Finch的开发商ArchFinch AB，交易条款未披露。今年秋天早些时候，Chaos还收购了实时BIM数据可视化与QA平台Vyssuals。"
+                "x": "直接用代码开发时，Figma里的设计往往跟不上。借助Figma的Model Context Protocol（MCP）服务器，我可以把应用当前的界面快速搬到画布上，在那里审视体验，并让编码智能体修改设计，而无需手动重建界面。在这个工作流中，我要重新设计Tally的部分引导流程。Tally是一款虚构的网页应用，可把银行交易自动发送到Google Sheets、Airtable等工具。"
               },
               {
                 "t": "p",
-                "x": "当前版本的Finch可将客户的设计任务书以及事务所自身的图纸和标准转化为建筑设计方案，并实时对照任务书中的房间数据表、户型配比和财务测算（pro forma）目标进行比较。"
+                "x": "把Codex连接到Figma的MCP服务器后，我输入提示：“把引导流程的页面捕获到Figma中，并按顺序排列。”Codex使用generate_figma_design工具捕获应用页面，并将其作为设计框架放到画布上。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "从注册到连接Google Sheets的现有引导界面，在Figma画布上按顺序排列"
               },
               {
                 "t": "p",
-                "x": "“借助Finch，我们将这些可能性延伸到建筑设计的最早阶段。”Chaos首席执行官（CEO）Iveta Cabajova表示。Chaos围绕Enscape打造了测试、可视化和交付工具，Finch为其补上了第一步——塑造建筑形体。"
+                "x": "我在框架上留下评论，然后提示Codex：“根据我在现有设计上添加的评论，设计Airtable连接页面。”Figma的MCP服务器让Codex能够访问我文件中的评论和设计框架。经过几轮迭代后，我让Codex把同样的布局应用到Google Sheets和Notion页面。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "Finch界面，展示某塔楼项目的户型配比3D模型。"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "更新后的Google Sheets页面沿用了Airtable重新设计的布局。"
               },
               {
                 "t": "p",
-                "x": "用户与Finch的AI智能体Archie协同工作，Archie负责门的布置和合规检查等精细工作。Finch可与Rhino、Grasshopper、Revit、Autodesk Forma和Archicad配合使用。Chaos与Finch将于2026年12月17日和2027年1月14日举办线上直播研讨会。"
+                "x": "随后，Codex把这些界面串成可点击的原型，Figma智能体再把该流程转换为代码图层，即画布上由运行中代码支撑的交互式原型。这样一来，我就可以把Figma文件链接交给Codex，让它依据其中的设计和决策开始修改代码库。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "Figma智能体提示：“将此引导流程转换为代码图层。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chaos compra Finch para llevar\ndiseño con IA a Enscape",
-          "body": "Chaos adquirió Finch, cuya IA convierte encargos en opciones de diseño de edificios, y planea unirla a Enscape.",
-          "mini_headline": "Chaos compra Finch para Enscape",
+          "headline": "Figma MCP pasa código en vivo\na diseños editables",
+          "body": "Un desarrollador lleva la UI de una app activa a Figma con MCP y guía a Codex en un rediseño que vuelve al código.",
+          "mini_headline": "Figma MCP: del código al diseño y de vuelta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos ha adquirido ArchFinch AB, creadora de Finch, un software de diseño arquitectónico AI-powered (impulsado por IA), en condiciones no reveladas. A principios de este otoño, Chaos también adquirió Vyssuals, una plataforma de visualización de datos BIM y QA en tiempo real."
+                "x": "Cuando construyo directamente en código, mis diseños de Figma no siempre se mantienen al día. El servidor Model Context Protocol (MCP) de Figma me permite llevar rápidamente las pantallas actuales de la app al lienzo, donde puedo revisar la experiencia y pedir a un agente de programación que haga cambios de diseño sin recrear las pantallas a mano. En este flujo de trabajo, rediseño parte de la experiencia de incorporación de Tally, una app web ficticia que envía automáticamente transacciones bancarias a herramientas como Google Sheets y Airtable."
               },
               {
                 "t": "p",
-                "x": "La versión actual de Finch convierte el programa del cliente y los planos y estándares propios del estudio en opciones de diseño de edificios, que se comparan en tiempo real con las fichas de datos de espacios, la combinación de unidades y los objetivos pro forma del programa."
+                "x": "Tras conectar Codex al servidor MCP de Figma, escribo la instrucción: “Captura las páginas del flujo de incorporación en Figma y ordénalas en secuencia.” Codex usa la herramienta generate_figma_design para capturar las páginas de la app y llevarlas al lienzo como marcos de diseño."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "Las pantallas de incorporación existentes, desde el registro hasta la conexión con Google Sheets, dispuestas en secuencia en el lienzo de Figma"
               },
               {
                 "t": "p",
-                "x": "“Con Finch, extendemos estas posibilidades a las primeras etapas del diseño arquitectónico”, dijo la CEO de Chaos, Iveta Cabajova. Finch añade el primer paso —dar forma al edificio— a las herramientas de prueba, visualización y entrega que Chaos ha construido en torno a Enscape."
+                "x": "Dejo comentarios en los marcos y luego pido a Codex: “Diseña la página de conexión con Airtable a partir de los comentarios que he añadido al diseño existente.” El servidor MCP de Figma da a Codex acceso a los comentarios y a los marcos de diseño de mi archivo. Tras unas cuantas rondas, pido a Codex que aplique la misma maquetación a las páginas de Google Sheets y Notion."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "Una vista de Finch con un modelo 3D de combinación de unidades para un proyecto de torre."
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "La página de Google Sheets actualizada aplica la maquetación del rediseño de Airtable."
               },
               {
                 "t": "p",
-                "x": "Los usuarios trabajan junto a Archie, el agente de IA de Finch, que se encarga de tareas de precisión como la colocación de puertas y las comprobaciones de cumplimiento normativo. Finch funciona con Rhino, Grasshopper, Revit, Autodesk Forma y Archicad. Chaos y Finch celebrarán seminarios web en directo el 17 de diciembre de 2026 y el 14 de enero de 2027."
+                "x": "Después, Codex enlaza las pantallas en un prototipo navegable y el agente de Figma convierte el flujo en una capa de código: un prototipo interactivo respaldado por código en ejecución sobre el lienzo. Con eso, puedo dar a Codex un enlace al archivo de Figma para que use los diseños y las decisiones y empiece a hacer cambios en la base de código."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "Instrucción al agente de Figma: “Convierte este flujo de incorporación en una capa de código.”"
               }
             ]
           }
@@ -223,141 +259,165 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Finch 품은 Chaos\nEnscape에 AI 설계",
-          "body": "Chaos가 AI 설계 도구 Finch를 인수해 Enscape와 결합한다.",
-          "mini_headline": "Chaos, Enscape 위해 Finch 인수",
+          "headline": "Figma MCP로\n앱 코드를 디자인으로 편집",
+          "body": "MCP로 앱 UI를 Figma에 불러와 Codex와 재설계하고 코드로 되돌린다.",
+          "mini_headline": "Figma MCP: 코드에서 디자인, 다시 코드로",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos가 AI-powered 건축 설계 소프트웨어 Finch를 만드는 ArchFinch AB를 인수했다. 인수 조건은 공개하지 않았다. Chaos는 올가을 앞서 실시간 BIM 데이터 시각화·QA 플랫폼 Vyssuals도 인수했다."
+                "x": "코드로 직접 만들다 보면 Figma 디자인이 늘 따라오지는 못한다. Figma의 Model Context Protocol(MCP) 서버를 쓰면 앱의 현재 화면을 캔버스로 빠르게 가져와 경험을 검토하고, 화면을 손으로 다시 만들지 않고도 코딩 에이전트에게 디자인 수정을 맡길 수 있다. 이 워크플로에서는 은행 거래 내역을 Google Sheets, Airtable 같은 도구로 자동 전송하는 가상의 웹 앱 Tally의 온보딩 경험 일부를 다시 디자인한다."
               },
               {
                 "t": "p",
-                "x": "현재 버전의 Finch는 고객의 브리프와 설계사무소 자체의 도면·표준을 건축 설계안으로 바꾸고, 이를 브리프의 실 데이터 시트, 세대 구성, 사업성(pro forma) 목표와 실시간으로 비교한다."
+                "x": "Codex를 Figma의 MCP 서버에 연결한 뒤 이렇게 프롬프트를 입력한다. “온보딩 플로 페이지를 Figma로 캡처해 순서대로 배열해 줘.” Codex는 generate_figma_design 도구로 앱 페이지를 캡처해 디자인 프레임으로 캔버스에 올린다."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "가입부터 Google Sheets 연결까지 기존 온보딩 화면을 Figma 캔버스에 순서대로 배치한 모습"
               },
               {
                 "t": "p",
-                "x": "“Finch로 우리는 이러한 가능성을 건축 설계의 가장 이른 단계까지 넓힌다”고 Chaos CEO Iveta Cabajova는 말했다. Finch는 Chaos가 Enscape를 중심으로 구축한 검토·시각화·납품 도구에 첫 단계, 곧 건물의 형태를 잡는 일을 더한다."
+                "x": "프레임에 코멘트를 남긴 뒤 Codex에 프롬프트를 입력한다. “기존 디자인에 남긴 코멘트를 바탕으로 Airtable 연결 페이지를 디자인해 줘.” Figma의 MCP 서버를 통해 Codex는 파일 속 코멘트와 디자인 프레임에 접근한다. 몇 차례 다듬은 뒤 같은 레이아웃을 Google Sheets와 Notion 페이지에도 적용하도록 Codex에 요청한다."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "타워 프로젝트의 세대 구성 3D 모델을 보여주는 Finch 화면."
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "Airtable 재디자인의 레이아웃을 적용한 새 Google Sheets 페이지"
               },
               {
                 "t": "p",
-                "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 작업하며, Archie는 문 배치나 규정 준수 검토 같은 정밀 작업을 맡는다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
+                "x": "이어 Codex가 화면들을 클릭 가능한 프로토타입으로 엮고, Figma 에이전트가 이 플로를 코드 레이어로 바꾼다. 코드 레이어는 캔버스 위에서 실제 코드로 돌아가는 인터랙티브 프로토타입이다. 이제 Figma 파일 링크를 Codex에 넘기면, Codex가 그 디자인과 결정 사항을 바탕으로 코드베이스 수정을 시작할 수 있다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "“이 온보딩 플로를 코드 레이어로 변환해 줘.”라고 적힌 Figma 에이전트 프롬프트"
               }
             ]
           }
         },
         "ja": {
-          "headline": "ChaosがFinch買収\nEnscapeにAI設計",
-          "body": "Chaosは要件を設計案に変えるAIのFinchを買収し、Enscapeと組み合わせる。",
-          "mini_headline": "Chaos、Enscape向けにFinch買収",
+          "headline": "Figma MCPで\nアプリのコードをデザインに",
+          "body": "MCPで稼働中アプリのUIをFigmaに取り込み、Codexで再設計してコードに戻す。",
+          "mini_headline": "Figma MCP：コードからデザイン、再びコードへ",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaosは、AI-powered（AI搭載）の建築設計ソフトウェアFinchを手がけるArchFinch ABを買収した。条件は公表していない。Chaosはこの秋、リアルタイムのBIMデータ可視化・QAプラットフォームVyssualsも買収している。"
+                "x": "コードで直接作っていると、Figmaのデザインが追いつかないことがある。FigmaのModel Context Protocol(MCP)サーバーを使えば、アプリの現在の画面をすばやくキャンバスに取り込み、体験を確認しながら、画面を手で作り直すことなくコーディングエージェントにデザイン変更を頼める。このワークフローでは、銀行の取引データをGoogle SheetsやAirtableなどのツールへ自動送信する架空のWebアプリ、Tallyのオンボーディング体験の一部を再設計する。"
               },
               {
                 "t": "p",
-                "x": "現行版のFinchは、施主のブリーフと設計事務所独自の図面や基準を建築設計案に変換し、ブリーフの室データシート、住戸構成、事業収支（pro forma）の目標とリアルタイムで照合する。"
+                "x": "CodexをFigmaのMCPサーバーに接続したあと、こう指示する。「オンボーディングフローのページをFigmaにキャプチャして、順番に並べて」。Codexはgenerate_figma_designツールでアプリのページをキャプチャし、デザインフレームとしてキャンバスに配置する。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "サインアップからGoogle Sheets連携までの既存オンボーディング画面を、Figmaキャンバス上に順番に並べたもの"
               },
               {
                 "t": "p",
-                "x": "「Finchによって、こうした可能性を建築設計の最も初期の段階にまで広げる」とChaosのCEO、Iveta Cabajovaは述べた。Finchは、ChaosがEnscapeを軸に築いてきた検証・可視化・納品のツール群に、建物の形を決めるという最初の段階を加える。"
+                "x": "フレームにコメントを残してから、Codexに指示する。「既存デザインに付けたコメントをもとに、Airtable連携ページをデザインして」。FigmaのMCPサーバーにより、Codexはファイル内のコメントとデザインフレームにアクセスできる。何度かやり取りしたあと、同じレイアウトをGoogle SheetsとNotionのページにも適用するようCodexに頼む。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "タワープロジェクトの住戸構成3Dモデルを表示したFinchの画面。"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "Airtableの再設計のレイアウトを適用した、更新後のGoogle Sheetsページ"
               },
               {
                 "t": "p",
-                "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
+                "x": "続いてCodexが画面をつないでクリック可能なプロトタイプにし、Figmaエージェントがそのフローをコードレイヤーに変換する。コードレイヤーとは、キャンバス上で実際のコードが動くインタラクティブなプロトタイプだ。これでFigmaファイルのリンクをCodexに渡せば、Codexはそのデザインと決定事項をもとにコードベースの変更に取りかかれる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "「このオンボーディングフローをコードレイヤーに変換して」と入力したFigmaエージェントのプロンプト"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Chaos收购Finch\n为Enscape引入AI设计",
-          "body": "Chaos收购了能将客户需求转为设计方案的AI工具Finch，并计划与Enscape结合。",
-          "mini_headline": "Chaos为Enscape收购Finch",
+          "headline": "Figma MCP把运行中\n应用代码变成可编辑设计",
+          "body": "开发者借助MCP把在线应用的UI导入Figma，再引导Codex完成重新设计并回到代码。",
+          "mini_headline": "Figma MCP：从代码到设计，再回到代码",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos已收购AI-powered（AI驱动）建筑设计软件Finch的开发商ArchFinch AB，交易条款未披露。今年秋天早些时候，Chaos还收购了实时BIM数据可视化与QA平台Vyssuals。"
+                "x": "直接用代码开发时，Figma里的设计往往跟不上。借助Figma的Model Context Protocol（MCP）服务器，我可以把应用当前的界面快速搬到画布上，在那里审视体验，并让编码智能体修改设计，而无需手动重建界面。在这个工作流中，我要重新设计Tally的部分引导流程。Tally是一款虚构的网页应用，可把银行交易自动发送到Google Sheets、Airtable等工具。"
               },
               {
                 "t": "p",
-                "x": "当前版本的Finch可将客户的设计任务书以及事务所自身的图纸和标准转化为建筑设计方案，并实时对照任务书中的房间数据表、户型配比和财务测算（pro forma）目标进行比较。"
+                "x": "把Codex连接到Figma的MCP服务器后，我输入提示：“把引导流程的页面捕获到Figma中，并按顺序排列。”Codex使用generate_figma_design工具捕获应用页面，并将其作为设计框架放到画布上。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "从注册到连接Google Sheets的现有引导界面，在Figma画布上按顺序排列"
               },
               {
                 "t": "p",
-                "x": "“借助Finch，我们将这些可能性延伸到建筑设计的最早阶段。”Chaos首席执行官（CEO）Iveta Cabajova表示。Chaos围绕Enscape打造了测试、可视化和交付工具，Finch为其补上了第一步——塑造建筑形体。"
+                "x": "我在框架上留下评论，然后提示Codex：“根据我在现有设计上添加的评论，设计Airtable连接页面。”Figma的MCP服务器让Codex能够访问我文件中的评论和设计框架。经过几轮迭代后，我让Codex把同样的布局应用到Google Sheets和Notion页面。"
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "Finch界面，展示某塔楼项目的户型配比3D模型。"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "更新后的Google Sheets页面沿用了Airtable重新设计的布局。"
               },
               {
                 "t": "p",
-                "x": "用户与Finch的AI智能体Archie协同工作，Archie负责门的布置和合规检查等精细工作。Finch可与Rhino、Grasshopper、Revit、Autodesk Forma和Archicad配合使用。Chaos与Finch将于2026年12月17日和2027年1月14日举办线上直播研讨会。"
+                "x": "随后，Codex把这些界面串成可点击的原型，Figma智能体再把该流程转换为代码图层，即画布上由运行中代码支撑的交互式原型。这样一来，我就可以把Figma文件链接交给Codex，让它依据其中的设计和决策开始修改代码库。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "Figma智能体提示：“将此引导流程转换为代码图层。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Chaos compra Finch para llevar\ndiseño con IA a Enscape",
-          "body": "Chaos adquirió Finch, cuya IA convierte encargos en opciones de diseño de edificios, y planea unirla a Enscape.",
-          "mini_headline": "Chaos compra Finch para Enscape",
+          "headline": "Figma MCP pasa código en vivo\na diseños editables",
+          "body": "Un desarrollador lleva la UI de una app activa a Figma con MCP y guía a Codex en un rediseño que vuelve al código.",
+          "mini_headline": "Figma MCP: del código al diseño y de vuelta",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "Chaos ha adquirido ArchFinch AB, creadora de Finch, un software de diseño arquitectónico AI-powered (impulsado por IA), en condiciones no reveladas. A principios de este otoño, Chaos también adquirió Vyssuals, una plataforma de visualización de datos BIM y QA en tiempo real."
+                "x": "Cuando construyo directamente en código, mis diseños de Figma no siempre se mantienen al día. El servidor Model Context Protocol (MCP) de Figma me permite llevar rápidamente las pantallas actuales de la app al lienzo, donde puedo revisar la experiencia y pedir a un agente de programación que haga cambios de diseño sin recrear las pantallas a mano. En este flujo de trabajo, rediseño parte de la experiencia de incorporación de Tally, una app web ficticia que envía automáticamente transacciones bancarias a herramientas como Google Sheets y Airtable."
               },
               {
                 "t": "p",
-                "x": "La versión actual de Finch convierte el programa del cliente y los planos y estándares propios del estudio en opciones de diseño de edificios, que se comparan en tiempo real con las fichas de datos de espacios, la combinación de unidades y los objetivos pro forma del programa."
+                "x": "Tras conectar Codex al servidor MCP de Figma, escribo la instrucción: “Captura las páginas del flujo de incorporación en Figma y ordénalas en secuencia.” Codex usa la herramienta generate_figma_design para capturar las páginas de la app y llevarlas al lienzo como marcos de diseño."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+                "cap": "Las pantallas de incorporación existentes, desde el registro hasta la conexión con Google Sheets, dispuestas en secuencia en el lienzo de Figma"
               },
               {
                 "t": "p",
-                "x": "“Con Finch, extendemos estas posibilidades a las primeras etapas del diseño arquitectónico”, dijo la CEO de Chaos, Iveta Cabajova. Finch añade el primer paso —dar forma al edificio— a las herramientas de prueba, visualización y entrega que Chaos ha construido en torno a Enscape."
+                "x": "Dejo comentarios en los marcos y luego pido a Codex: “Diseña la página de conexión con Airtable a partir de los comentarios que he añadido al diseño existente.” El servidor MCP de Figma da a Codex acceso a los comentarios y a los marcos de diseño de mi archivo. Tras unas cuantas rondas, pido a Codex que aplique la misma maquetación a las páginas de Google Sheets y Notion."
               },
               {
                 "t": "img",
-                "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
-                "cap": "Una vista de Finch con un modelo 3D de combinación de unidades para un proyecto de torre."
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+                "cap": "La página de Google Sheets actualizada aplica la maquetación del rediseño de Airtable."
               },
               {
                 "t": "p",
-                "x": "Los usuarios trabajan junto a Archie, el agente de IA de Finch, que se encarga de tareas de precisión como la colocación de puertas y las comprobaciones de cumplimiento normativo. Finch funciona con Rhino, Grasshopper, Revit, Autodesk Forma y Archicad. Chaos y Finch celebrarán seminarios web en directo el 17 de diciembre de 2026 y el 14 de enero de 2027."
+                "x": "Después, Codex enlaza las pantallas en un prototipo navegable y el agente de Figma convierte el flujo en una capa de código: un prototipo interactivo respaldado por código en ejecución sobre el lienzo. Con eso, puedo dar a Codex un enlace al archivo de Figma para que use los diseños y las decisiones y empiece a hacer cambios en la base de código."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+                "cap": "Instrucción al agente de Figma: “Convierte este flujo de incorporación en una capa de código.”"
               }
             ]
           }
@@ -365,189 +425,165 @@
       }
     },
     {
-      "id": "sitepeel-designmd-mcp",
+      "id": "figma-community-connectors",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
-      "body": "Sitepeel은 페이지를 재서 DESIGN.md를 만들고 MCP 서버도 연다.",
-      "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
-      "tool": "Design Tokens",
-      "source": "DEV Community",
-      "url": "https://dev.to/paullovelace/sitepeel-turns-any-website-into-a-designmd-your-ai-agent-can-follow-2ioi",
-      "accent": "#2ec5c5",
-      "motif": "swatch",
+      "headline": "Figma 커뮤니티에\n에이전트용 커넥터 목록",
+      "body": "Figma Community 커넥터로 에이전트가 리서치·티켓·PRs를 주고받는다.",
+      "mini_headline": "Figma 에이전트 커넥터, Community에 등장",
+      "tool": "Figma",
+      "source": "Figma Release Notes",
+      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
+      "accent": "#3b6bff",
+      "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+            "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
           },
           {
             "t": "p",
-            "x": "DESIGN.md는 Google이 Stitch와 함께 내놓은 형식으로, 디자인 시스템을 Markdown 파일에 적어 둔다. 이 파일이 있으면 AI 코딩 에이전트는 막연한 느낌(vibe) 대신 명세를 따라 화면을 만든다. 2026년 12월 13일 Product Hunt에 오른 Sitepeel은 실제 웹사이트를 측정해 이 파일을 뽑아 준다."
+            "x": "이제 Figma Community에서 추천 커넥터를 둘러보고 검색할 수 있다. 커넥터를 연결하면 평소 쓰는 도구의 맥락을 Figma Design, FigJam, Slides, Specs, Make 어디서든 에이전트 작업에 끌어올 수 있다. 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓과 PRs를 불러와 작업에 반영하고, 반대로 Figma에서 각 도구로 업데이트를 바로 보낸다."
           },
           {
             "t": "p",
-            "x": "sitepeel.dev 무료 생성기에 링크를 붙여 넣으면 실제 렌더링된 값을 잰다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태까지 본다. 결과로 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md가 나온다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 올라 있다."
+            "x": "Community에서 커넥터를 써 보려면 커넥터 페이지에서 Try in을 누르고 사용할 Figma 파일을 고르면 된다. 처음 쓰는 커넥터라면 해당 서비스에 로그인해 계정부터 연결한다."
           },
           {
             "t": "p",
-            "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지까지 포함해 어느 페이지에서나 도구 15개를 한 도크에 모아 보여 준다. 무료 MCP 서버도 있어서 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 바로 가져온다."
-          },
-          {
-            "t": "p",
-            "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독자적으로 잰 결과일 뿐 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입용이지, 다른 브랜드를 베낀 제품을 내놓는 용도는 아니라는 설명이다."
+            "x": "Figma 파일 안 에이전트 채팅에서도 커넥터를 찾아 추가할 수 있다. + 버튼을 누르고 Connectors를 고른 뒤 Manage를 클릭하면 된다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Sitepeel turns any website\ninto a DESIGN.md for agents",
-          "body": "Sitepeel measures a live page's tokens into a free DESIGN.md, with an MCP server so coding agents follow it.",
-          "mini_headline": "Sitepeel makes\nDESIGN.md files",
+          "headline": "Figma Community now lists\nconnectors for its agent",
+          "body": "Featured connectors in Figma Community feed research, tickets and PRs into the Figma agent and push updates back out.",
+          "mini_headline": "Figma agent connectors land in Community",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md is a Markdown file that describes a design system in a format Google published with Stitch, so an AI coding agent builds to a spec instead of a vibe. Sitepeel, which surfaced on Product Hunt on December 13, 2026, generates that file by measuring a real website."
+                "x": "You can now browse and search for featured connectors in the Figma Community. Connectors let you bring context from the tools you already use into your work with the agent across Figma Design, FigJam, Slides, Specs, and Make. Pull in customer research, product data, team discussions, project tickets and PRs to shape your work, and send updates back to your tools directly from Figma."
               },
               {
                 "t": "p",
-                "x": "Paste a link into the free generator at sitepeel.dev and it measures what is actually rendered: computed colours, the type scale, spacing, corner radii, shadows and hover states. You get a visual style guide plus a DESIGN.md that passes the official linter. The library holds 409 ready-made brand files."
+                "x": "To try a connector from the Community, select Try in on the connector’s page, and choose a Figma file where you want to use it. If you’re using the connector for the first time, sign in to the service to connect your account."
               },
               {
                 "t": "p",
-                "x": "A free Chrome extension puts 15 tools in one dock on any page, including pages behind a login. There is also a free MCP server, so your coding agent can fetch a public site’s DESIGN.md, clone prompt, fonts, colours and tech stack itself."
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel says a generated DESIGN.md is an independent measurement of a public page, not the site’s official design system. Use it to learn and to prototype, not to ship a clone of someone else’s brand."
+                "x": "You can also browse and add connectors from the agent chat in a Figma file. Click + button, select Connectors, then click Manage."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
-          "body": "Sitepeel은 페이지를 재서 DESIGN.md를 만들고 MCP 서버도 연다.",
-          "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
+          "headline": "Figma 커뮤니티에\n에이전트용 커넥터 목록",
+          "body": "Figma Community 커넥터로 에이전트가 리서치·티켓·PRs를 주고받는다.",
+          "mini_headline": "Figma 에이전트 커넥터, Community에 등장",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md는 Google이 Stitch와 함께 내놓은 형식으로, 디자인 시스템을 Markdown 파일에 적어 둔다. 이 파일이 있으면 AI 코딩 에이전트는 막연한 느낌(vibe) 대신 명세를 따라 화면을 만든다. 2026년 12월 13일 Product Hunt에 오른 Sitepeel은 실제 웹사이트를 측정해 이 파일을 뽑아 준다."
+                "x": "이제 Figma Community에서 추천 커넥터를 둘러보고 검색할 수 있다. 커넥터를 연결하면 평소 쓰는 도구의 맥락을 Figma Design, FigJam, Slides, Specs, Make 어디서든 에이전트 작업에 끌어올 수 있다. 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓과 PRs를 불러와 작업에 반영하고, 반대로 Figma에서 각 도구로 업데이트를 바로 보낸다."
               },
               {
                 "t": "p",
-                "x": "sitepeel.dev 무료 생성기에 링크를 붙여 넣으면 실제 렌더링된 값을 잰다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태까지 본다. 결과로 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md가 나온다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 올라 있다."
+                "x": "Community에서 커넥터를 써 보려면 커넥터 페이지에서 Try in을 누르고 사용할 Figma 파일을 고르면 된다. 처음 쓰는 커넥터라면 해당 서비스에 로그인해 계정부터 연결한다."
               },
               {
                 "t": "p",
-                "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지까지 포함해 어느 페이지에서나 도구 15개를 한 도크에 모아 보여 준다. 무료 MCP 서버도 있어서 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 바로 가져온다."
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독자적으로 잰 결과일 뿐 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입용이지, 다른 브랜드를 베낀 제품을 내놓는 용도는 아니라는 설명이다."
+                "x": "Figma 파일 안 에이전트 채팅에서도 커넥터를 찾아 추가할 수 있다. + 버튼을 누르고 Connectors를 고른 뒤 Manage를 클릭하면 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Sitepeel、サイトを\nDESIGN.mdに変換",
-          "body": "Sitepeelはページを計測して無料のDESIGN.mdを作り、MCPサーバーも備える。",
-          "mini_headline": "SitepeelがDESIGN.mdを生成",
+          "headline": "Figmaコミュニティに\nエージェント用コネクタ",
+          "body": "Figma Communityの注目コネクタが、リサーチやPRsをエージェントとつなぐ。",
+          "mini_headline": "Figmaエージェント用コネクタがCommunityに登場",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.mdは、GoogleがStitchとともに公開した形式でデザインシステムを記述するMarkdownファイルだ。これによりAIコーディングエージェントは雰囲気(vibe)ではなく仕様に沿って画面を組み立てる。2026年12月13日にProduct Huntに登場したSitepeelは、実際のウェブサイトを計測してこのファイルを生成する。"
+                "x": "Figma Communityで、注目のコネクタを閲覧・検索できるようになった。コネクタを使えば、普段使っているツールのコンテキストを、Figma Design、FigJam、Slides、Specs、Makeにわたるエージェントとの作業に持ち込める。顧客リサーチや製品データ、チームの議論、プロジェクトのチケットやPRsを取り込んで作業に生かし、Figmaから直接各ツールへ更新を送り返せる。"
               },
               {
                 "t": "p",
-                "x": "sitepeel.devの無料ジェネレーターにリンクを貼り付けると、実際にレンダリングされた値を計測する。対象は計算後の色、タイプスケール、余白、角丸の半径、影、ホバー状態だ。ビジュアルスタイルガイドに加え、公式リンターを通過するDESIGN.mdが得られる。ライブラリには既製のブランドファイルが409件そろう。"
+                "x": "Communityのコネクタを試すには、コネクタのページでTry inを選び、使いたいFigmaファイルを指定する。初めて使うコネクタの場合は、そのサービスにサインインしてアカウントを接続する。"
               },
               {
                 "t": "p",
-                "x": "無料のChrome拡張機能は、ログインが必要なページも含め、あらゆるページで15のツールを一つのドックにまとめる。無料のMCPサーバーもあり、コーディングエージェントが公開サイトのDESIGN.md、クローン用プロンプト、フォント、色、技術スタックを自ら取得できる。"
-              },
-              {
-                "t": "p",
-                "x": "Sitepeelによると、生成されたDESIGN.mdは公開ページを独自に計測したものであり、そのサイトの公式デザインシステムではない。学習やプロトタイプに使うべきで、他社ブランドの複製を公開するために使うものではない。"
+                "x": "Figmaファイル内のエージェントチャットからも、コネクタを閲覧・追加できる。+ボタンをクリックし、Connectorsを選んでからManageをクリックする。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Sitepeel把任意网站\n转成DESIGN.md",
-          "body": "Sitepeel测量网页的设计令牌，生成免费DESIGN.md，并提供MCP服务器。",
-          "mini_headline": "Sitepeel生成DESIGN.md文件",
+          "headline": "Figma社区现已列出\n其智能体的连接器",
+          "body": "Figma Community精选连接器可把调研、工单和PRs导入智能体，并回传更新。",
+          "mini_headline": "Figma智能体连接器登陆Community",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md是一种Markdown文件，采用Google随Stitch发布的格式来描述设计系统，让AI编程智能体依照规范而非感觉（vibe）进行构建。2026年12月13日在Product Hunt上亮相的Sitepeel，通过测量真实网站来生成这一文件。"
+                "x": "现在可以在Figma Community中浏览和搜索精选连接器。借助连接器，你可以把常用工具中的上下文带入Figma Design、FigJam、Slides、Specs和Make中与智能体协作的工作。导入客户调研、产品数据、团队讨论、项目工单和PRs来推进工作，并直接从Figma把更新发回各个工具。"
               },
               {
                 "t": "p",
-                "x": "在sitepeel.dev的免费生成器中粘贴链接，它就会测量实际渲染出的内容：计算后的颜色、字号层级、间距、圆角半径、阴影和悬停状态。你会得到一份可视化风格指南，以及一份能通过官方linter检查的DESIGN.md。其资料库收录了409个现成的品牌文件。"
+                "x": "要试用Community中的连接器，请在连接器页面选择Try in，然后选择要使用它的Figma文件。首次使用该连接器时，需登录相应服务以关联账号。"
               },
               {
                 "t": "p",
-                "x": "免费的Chrome扩展可在任何页面（包括需要登录的页面）把15个工具集中到一个停靠栏中。此外还有免费的MCP服务器，让你的编程智能体能自行获取公开网站的DESIGN.md、克隆提示词、字体、颜色和技术栈。"
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel表示，生成的DESIGN.md是对公开页面的独立测量结果，并非该网站的官方设计系统。它适合用于学习和原型制作，而不应用来发布他人品牌的仿制品。"
+                "x": "也可以在Figma文件的智能体聊天中浏览并添加连接器。点击+按钮，选择Connectors，然后点击Manage。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sitepeel convierte cualquier web\nen un DESIGN.md para agentes",
-          "body": "Sitepeel mide los tokens de una página real y crea un DESIGN.md gratis, con un servidor MCP para agentes de código.",
-          "mini_headline": "Sitepeel crea archivos DESIGN.md",
+          "headline": "Figma Community ya incluye\nconectores para su agente",
+          "body": "Los conectores destacados de Figma Community llevan investigación, tickets y PRs al agente y devuelven cambios.",
+          "mini_headline": "Los conectores del agente de Figma llegan a Community",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md es un archivo Markdown que describe un sistema de diseño en un formato que Google publicó con Stitch, para que un agente de programación con AI construya según una especificación y no por intuición. Sitepeel, que apareció en Product Hunt el 13 de diciembre de 2026, genera ese archivo midiendo un sitio web real."
+                "x": "Ya es posible explorar y buscar conectores destacados en Figma Community. Los conectores permiten llevar el contexto de las herramientas que ya usas a tu trabajo con el agente en Figma Design, FigJam, Slides, Specs y Make. Incorpora investigación de clientes, datos de producto, conversaciones del equipo, tickets de proyecto y PRs para dar forma a tu trabajo, y envía actualizaciones de vuelta a tus herramientas directamente desde Figma."
               },
               {
                 "t": "p",
-                "x": "Basta con pegar un enlace en el generador gratuito de sitepeel.dev para que mida lo que realmente se renderiza: colores calculados, escala tipográfica, espaciado, radios de esquina, sombras y estados hover. El resultado es una guía de estilo visual y un DESIGN.md que supera el linter oficial. La biblioteca reúne 409 archivos de marca listos para usar."
+                "x": "Para probar un conector desde Community, selecciona Try in en la página del conector y elige el archivo de Figma donde quieras usarlo. Si es la primera vez que usas el conector, inicia sesión en el servicio para conectar tu cuenta."
               },
               {
                 "t": "p",
-                "x": "Una extensión gratuita de Chrome reúne 15 herramientas en un solo panel en cualquier página, incluidas las que requieren inicio de sesión. También hay un servidor MCP gratuito, para que tu agente de programación obtenga por sí mismo el DESIGN.md, el prompt de clonación, las fuentes, los colores y el stack tecnológico de un sitio público."
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel aclara que un DESIGN.md generado es una medición independiente de una página pública, no el sistema de diseño oficial del sitio. Sirve para aprender y crear prototipos, no para lanzar un clon de la marca de otros."
+                "x": "También puedes explorar y añadir conectores desde el chat del agente en un archivo de Figma. Haz clic en el botón +, selecciona Connectors y luego haz clic en Manage."
               }
             ]
           }
@@ -555,121 +591,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Sitepeel, 사이트를\nDESIGN.md로 변환",
-          "body": "Sitepeel은 페이지를 측정해 DESIGN.md를 만들고 MCP 서버도 연다.",
-          "mini_headline": "Sitepeel, DESIGN.md 파일 생성",
+          "headline": "Figma 커뮤니티에\n에이전트용 커넥터 목록",
+          "body": "Figma Community 커넥터로 에이전트가 리서치·티켓·PRs를 주고받는다.",
+          "mini_headline": "Figma 에이전트 커넥터, Community에 등장",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md는 Google이 Stitch와 함께 공개한 형식으로 디자인 시스템을 설명하는 Markdown 파일이다. 덕분에 AI 코딩 에이전트는 막연한 느낌(vibe)이 아니라 명세에 맞춰 화면을 만든다. 2026년 12월 13일 Product Hunt에 등장한 Sitepeel은 실제 웹사이트를 측정해 이 파일을 만든다."
+                "x": "이제 Figma Community에서 추천 커넥터를 둘러보고 검색할 수 있다. 커넥터를 쓰면 이미 사용 중인 도구의 맥락을 Figma Design, FigJam, Slides, Specs, Make 전반에서 에이전트와 하는 작업으로 가져올 수 있다. 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓과 PRs를 불러와 작업에 반영하고, Figma에서 바로 각 도구로 업데이트를 보낼 수 있다."
               },
               {
                 "t": "p",
-                "x": "sitepeel.dev의 무료 생성기에 링크를 붙여 넣으면 실제로 렌더링된 값을 측정한다. 계산된 색상, 타입 스케일, 간격, 모서리 반경, 그림자, 호버 상태가 대상이다. 결과물은 시각적 스타일 가이드와 공식 린터를 통과하는 DESIGN.md다. 라이브러리에는 바로 쓸 수 있는 브랜드 파일 409개가 있다."
+                "x": "Community에서 커넥터를 써 보려면 커넥터 페이지에서 Try in을 선택하고, 사용할 Figma 파일을 고르면 된다. 커넥터를 처음 쓴다면 해당 서비스에 로그인해 계정을 연결한다."
               },
               {
                 "t": "p",
-                "x": "무료 Chrome 확장 프로그램은 로그인이 필요한 페이지를 포함해 어떤 페이지에서든 도구 15개를 한 도크에 모아 준다. 무료 MCP 서버도 있어 코딩 에이전트가 공개 사이트의 DESIGN.md, 클론 프롬프트, 폰트, 색상, 기술 스택을 직접 가져올 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel은 생성된 DESIGN.md가 공개 페이지를 독립적으로 측정한 결과일 뿐, 해당 사이트의 공식 디자인 시스템은 아니라고 밝힌다. 학습과 프로토타입에 쓰고, 다른 브랜드의 복제품을 내놓는 데 쓰지는 말아야 한다."
+                "x": "Figma 파일의 에이전트 채팅에서도 커넥터를 둘러보고 추가할 수 있다. + 버튼을 누르고 Connectors를 선택한 뒤 Manage를 클릭한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Sitepeel、サイトを\nDESIGN.mdに変換",
-          "body": "Sitepeelはページを計測して無料のDESIGN.mdを作り、MCPサーバーも備える。",
-          "mini_headline": "SitepeelがDESIGN.mdを生成",
+          "headline": "Figmaコミュニティに\nエージェント用コネクタ",
+          "body": "Figma Communityの注目コネクタが、リサーチやPRsをエージェントとつなぐ。",
+          "mini_headline": "Figmaエージェント用コネクタがCommunityに登場",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.mdは、GoogleがStitchとともに公開した形式でデザインシステムを記述するMarkdownファイルだ。これによりAIコーディングエージェントは雰囲気(vibe)ではなく仕様に沿って画面を組み立てる。2026年12月13日にProduct Huntに登場したSitepeelは、実際のウェブサイトを計測してこのファイルを生成する。"
+                "x": "Figma Communityで、注目のコネクタを閲覧・検索できるようになった。コネクタを使えば、普段使っているツールのコンテキストを、Figma Design、FigJam、Slides、Specs、Makeにわたるエージェントとの作業に持ち込める。顧客リサーチや製品データ、チームの議論、プロジェクトのチケットやPRsを取り込んで作業に生かし、Figmaから直接各ツールへ更新を送り返せる。"
               },
               {
                 "t": "p",
-                "x": "sitepeel.devの無料ジェネレーターにリンクを貼り付けると、実際にレンダリングされた値を計測する。対象は計算後の色、タイプスケール、余白、角丸の半径、影、ホバー状態だ。ビジュアルスタイルガイドに加え、公式リンターを通過するDESIGN.mdが得られる。ライブラリには既製のブランドファイルが409件そろう。"
+                "x": "Communityのコネクタを試すには、コネクタのページでTry inを選び、使いたいFigmaファイルを指定する。初めて使うコネクタの場合は、そのサービスにサインインしてアカウントを接続する。"
               },
               {
                 "t": "p",
-                "x": "無料のChrome拡張機能は、ログインが必要なページも含め、あらゆるページで15のツールを一つのドックにまとめる。無料のMCPサーバーもあり、コーディングエージェントが公開サイトのDESIGN.md、クローン用プロンプト、フォント、色、技術スタックを自ら取得できる。"
-              },
-              {
-                "t": "p",
-                "x": "Sitepeelによると、生成されたDESIGN.mdは公開ページを独自に計測したものであり、そのサイトの公式デザインシステムではない。学習やプロトタイプに使うべきで、他社ブランドの複製を公開するために使うものではない。"
+                "x": "Figmaファイル内のエージェントチャットからも、コネクタを閲覧・追加できる。+ボタンをクリックし、Connectorsを選んでからManageをクリックする。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Sitepeel把任意网站\n转成DESIGN.md",
-          "body": "Sitepeel测量网页的设计令牌，生成免费DESIGN.md，并提供MCP服务器。",
-          "mini_headline": "Sitepeel生成DESIGN.md文件",
+          "headline": "Figma社区现已列出\n其智能体的连接器",
+          "body": "Figma Community精选连接器可把调研、工单和PRs导入智能体，并回传更新。",
+          "mini_headline": "Figma智能体连接器登陆Community",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md是一种Markdown文件，采用Google随Stitch发布的格式来描述设计系统，让AI编程智能体依照规范而非感觉（vibe）进行构建。2026年12月13日在Product Hunt上亮相的Sitepeel，通过测量真实网站来生成这一文件。"
+                "x": "现在可以在Figma Community中浏览和搜索精选连接器。借助连接器，你可以把常用工具中的上下文带入Figma Design、FigJam、Slides、Specs和Make中与智能体协作的工作。导入客户调研、产品数据、团队讨论、项目工单和PRs来推进工作，并直接从Figma把更新发回各个工具。"
               },
               {
                 "t": "p",
-                "x": "在sitepeel.dev的免费生成器中粘贴链接，它就会测量实际渲染出的内容：计算后的颜色、字号层级、间距、圆角半径、阴影和悬停状态。你会得到一份可视化风格指南，以及一份能通过官方linter检查的DESIGN.md。其资料库收录了409个现成的品牌文件。"
+                "x": "要试用Community中的连接器，请在连接器页面选择Try in，然后选择要使用它的Figma文件。首次使用该连接器时，需登录相应服务以关联账号。"
               },
               {
                 "t": "p",
-                "x": "免费的Chrome扩展可在任何页面（包括需要登录的页面）把15个工具集中到一个停靠栏中。此外还有免费的MCP服务器，让你的编程智能体能自行获取公开网站的DESIGN.md、克隆提示词、字体、颜色和技术栈。"
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel表示，生成的DESIGN.md是对公开页面的独立测量结果，并非该网站的官方设计系统。它适合用于学习和原型制作，而不应用来发布他人品牌的仿制品。"
+                "x": "也可以在Figma文件的智能体聊天中浏览并添加连接器。点击+按钮，选择Connectors，然后点击Manage。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sitepeel convierte cualquier web\nen un DESIGN.md para agentes",
-          "body": "Sitepeel mide los tokens de una página real y crea un DESIGN.md gratis, con un servidor MCP para agentes de código.",
-          "mini_headline": "Sitepeel crea archivos DESIGN.md",
+          "headline": "Figma Community ya incluye\nconectores para su agente",
+          "body": "Los conectores destacados de Figma Community llevan investigación, tickets y PRs al agente y devuelven cambios.",
+          "mini_headline": "Los conectores del agente de Figma llegan a Community",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fsitepeel-design-md-generator-ai-coding-agents-cover.webp"
+                "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
               },
               {
                 "t": "p",
-                "x": "DESIGN.md es un archivo Markdown que describe un sistema de diseño en un formato que Google publicó con Stitch, para que un agente de programación con AI construya según una especificación y no por intuición. Sitepeel, que apareció en Product Hunt el 13 de diciembre de 2026, genera ese archivo midiendo un sitio web real."
+                "x": "Ya es posible explorar y buscar conectores destacados en Figma Community. Los conectores permiten llevar el contexto de las herramientas que ya usas a tu trabajo con el agente en Figma Design, FigJam, Slides, Specs y Make. Incorpora investigación de clientes, datos de producto, conversaciones del equipo, tickets de proyecto y PRs para dar forma a tu trabajo, y envía actualizaciones de vuelta a tus herramientas directamente desde Figma."
               },
               {
                 "t": "p",
-                "x": "Basta con pegar un enlace en el generador gratuito de sitepeel.dev para que mida lo que realmente se renderiza: colores calculados, escala tipográfica, espaciado, radios de esquina, sombras y estados hover. El resultado es una guía de estilo visual y un DESIGN.md que supera el linter oficial. La biblioteca reúne 409 archivos de marca listos para usar."
+                "x": "Para probar un conector desde Community, selecciona Try in en la página del conector y elige el archivo de Figma donde quieras usarlo. Si es la primera vez que usas el conector, inicia sesión en el servicio para conectar tu cuenta."
               },
               {
                 "t": "p",
-                "x": "Una extensión gratuita de Chrome reúne 15 herramientas en un solo panel en cualquier página, incluidas las que requieren inicio de sesión. También hay un servidor MCP gratuito, para que tu agente de programación obtenga por sí mismo el DESIGN.md, el prompt de clonación, las fuentes, los colores y el stack tecnológico de un sitio público."
-              },
-              {
-                "t": "p",
-                "x": "Sitepeel aclara que un DESIGN.md generado es una medición independiente de una página pública, no el sistema de diseño oficial del sitio. Sirve para aprender y crear prototipos, no para lanzar un clon de la marca de otros."
+                "x": "También puedes explorar y añadir conectores desde el chat del agente en un archivo de Figma. Haz clic en el botón +, selecciona Connectors y luego haz clic en Manage."
               }
             ]
           }
@@ -677,431 +697,271 @@
       }
     },
     {
-      "id": "mixfont-slop-sans",
-      "source_lang": "ko",
+      "id": "seed3d-3-bytedance",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "믹스폰트 '슬롭 산스'\nAI풍 글자를 서체로",
-      "body": "믹스폰트는 AI 포스터 특유의 비뚤어진 글자를 손으로 그려 서체로 만들었다.",
-      "mini_headline": "AI풍 글자, 서체가 되다",
+      "headline": "ByteDance 신작\nSeed3D 3.0은 8K",
+      "body": "Seed3D 3.0은 이미지 한~여섯 장으로 부품이 나뉜 3D 객체를 만든다.",
+      "mini_headline": "Seed3D 3.0, 이미지를 3D 부품으로",
       "tool": "KeyShot",
-      "source": "Design Compass",
-      "url": "https://designcompass.org/2026/12/11/mixfont-slop-sans-ai-typeface/",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+            "t": "p",
+            "x": "ByteDance에 따르면 Seed3D 3.0은 최대 4K 지오메트리와 8K 텍스처의 3D 객체를 생성하며, 산업 디자인과 물리 시뮬레이션 같은 실무 워크플로를 노린다. 디테일 수준은 초기 디자인부터 3D 프린팅용 모델까지 다섯 단계 중에서 고르고, 참조 이미지 한 장에서 여섯 장으로 객체의 형태와 색상, 패턴을 조절한다. 빛에 사실적으로 반응하는 재질도 만든다. ByteDance는 전문가 120명이 참여한 내부 테스트에서 Seed3D 3.0이 비교 대상 모델들을 지오메트리와 텍스처 모두에서 앞섰다고 밝혔다."
+          },
+          {
+            "t": "video",
+            "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
           },
           {
             "t": "p",
-            "x": "믹스폰트(Mixfont)가 AI로 만든 포스터에서 볼 법한 글자를 손으로 그려 서체 ‘슬롭 산스(Slop Sans)’를 만들었습니다. 믹스폰트는 이 서체를 “AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다”는 농담으로 소개합니다. 글자마다 조금씩 어긋난 비례와 거친 인상을 살리기 위해 제작자가 한 글자씩 직접 설계하고 검토했습니다."
+            "x": "Seed3D 3.0은 복잡한 객체를 부품 단위로 쪼개고, 부품마다 빈틈없이 닫힌 표면을 만든다고 ByteDance는 설명한다. 각 부품을 따로 편집한 뒤 제자리에 정확히 다시 끼울 수 있다. 그래서 시스템은 AI 에이전트로 질량과 마찰, 관절을 더해 로봇 테스트에 곧장 쓸 시뮬레이션 모델을 만든다. 다만 Seed3D 3.0은 얼굴, 아주 작은 글자, 폴리곤 수가 적은 모델에 아직 약하다고 ByteDance는 인정했다. 단순한 모델을 생성하는 기능은 개발 중이다."
           },
           {
             "t": "p",
-            "x": "서체의 성격은 견본에 쓰인 문장에서도 드러납니다. 기본 굵기에는 “목표에 따라 다릅니다”라는 답변을, 굵은 글씨에는 “저는 대규모 언어 모델입니다”라는 자기소개를 넣었습니다. 기울임꼴 견본은 “예시를 하나 더 드릴까요?”라는 질문으로 끝납니다. 글자 모양은 이미지 생성 AI에서, 그 글자로 읽는 문장은 챗봇의 말투에서 가져왔습니다."
-          },
-          {
-            "t": "p",
-            "x": "슬롭 산스는 포스터에 박힌 글자를 편집할 수 있는 텍스트로 옮겼습니다. 디자이너는 원하는 문구를 입력한 뒤 굵기를 200에서 700까지 조절하고 기울임 정도도 바꿀 수 있습니다. 영문 대소문자와 숫자, 악센트가 붙은 라틴 문자 등을 포함해 총 322자를 담았습니다. 한글은 지원 범위에서 빠져 있습니다."
-          },
-          {
-            "t": "p",
-            "x": "공식 페이지에서는 같은 문장의 크기와 자간을 바꾸거나 문자표에서 글자 하나를 골라 크게 볼 수 있습니다. 믹스폰트는 슬롭 산스를 SIL 오픈 폰트 라이선스로 무료 배포합니다."
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-          },
-          {
-            "t": "img",
-            "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+            "x": "Seed3D 3.0은 Jimeng에서 써 볼 수 있다. ByteDance는 Volcengine으로 제공할 API를 발표했지만 출시일과 가격은 밝히지 않았다. Scenario 같은 외부 업체는 이미 이 모델을 API로 내놓았다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "믹스폰트 '슬롭 산스'\nAI풍 글자를 서체로",
-          "body": "믹스폰트는 AI 포스터 특유의 비뚤어진 글자를 손으로 그려 서체로 만들었다.",
-          "mini_headline": "AI풍 글자, 서체가 되다",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "믹스폰트(Mixfont)가 AI로 만든 포스터에서 볼 법한 글자를 손으로 그려 서체 ‘슬롭 산스(Slop Sans)’를 만들었습니다. 믹스폰트는 이 서체를 “AI가 가장 좋아하는 폰트를 이제 사람도 쓸 수 있다”는 농담으로 소개합니다. 글자마다 조금씩 어긋난 비례와 거친 인상을 살리기 위해 제작자가 한 글자씩 직접 설계하고 검토했습니다."
-              },
-              {
-                "t": "p",
-                "x": "서체의 성격은 견본에 쓰인 문장에서도 드러납니다. 기본 굵기에는 “목표에 따라 다릅니다”라는 답변을, 굵은 글씨에는 “저는 대규모 언어 모델입니다”라는 자기소개를 넣었습니다. 기울임꼴 견본은 “예시를 하나 더 드릴까요?”라는 질문으로 끝납니다. 글자 모양은 이미지 생성 AI에서, 그 글자로 읽는 문장은 챗봇의 말투에서 가져왔습니다."
-              },
-              {
-                "t": "p",
-                "x": "슬롭 산스는 포스터에 박힌 글자를 편집할 수 있는 텍스트로 옮겼습니다. 디자이너는 원하는 문구를 입력한 뒤 굵기를 200에서 700까지 조절하고 기울임 정도도 바꿀 수 있습니다. 영문 대소문자와 숫자, 악센트가 붙은 라틴 문자 등을 포함해 총 322자를 담았습니다. 한글은 지원 범위에서 빠져 있습니다."
-              },
-              {
-                "t": "p",
-                "x": "공식 페이지에서는 같은 문장의 크기와 자간을 바꾸거나 문자표에서 글자 하나를 골라 크게 볼 수 있습니다. 믹스폰트는 슬롭 산스를 SIL 오픈 폰트 라이선스로 무료 배포합니다."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
-              }
-            ]
-          }
-        },
         "en": {
-          "headline": "Mixfont's 'Slop Sans' makes\nAI poster lettering a font",
-          "body": "Mixfont hand-drew the warped lettering typical of AI posters and turned it into a typeface.",
-          "mini_headline": "AI lettering becomes a typeface",
+          "headline": "ByteDance Seed3D 3.0 builds\n3D objects with 8K textures",
+          "body": "Seed3D 3.0 turns one to six images into 3D objects with separable parts, at five detail levels from design to 3D print.",
+          "mini_headline": "Seed3D 3.0: images to 3D parts",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+                "t": "p",
+                "x": "ByteDance says Seed3D 3.0 generates 3D objects with up to 4K geometry and 8K textures for production workflows such as industrial design and physics simulations. Users can choose from five levels of detail, from an initial design to a model for 3D printing, and use one to six reference images to control an object's shape, colors, and patterns. The model also generates materials that respond realistically to light. In internal tests with 120 professionals, ByteDance found that Seed3D 3.0 outperformed the other models it tested on both geometry and textures."
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Mixfont hand-drew lettering of the kind seen on posters made with AI to create the typeface ‘Slop Sans.’ Mixfont introduces it with a joke: “Now people can use the font AI likes best, too.” To keep the slightly off proportions and rough feel of each letter, the maker designed and reviewed every character by hand."
+                "x": "According to ByteDance, Seed3D 3.0 breaks complex objects into parts, each with a watertight surface. You can edit each part separately and fit it precisely back into place. That lets the system use AI agents to add mass, friction, and joints and produce simulation models ready for robot testing. ByteDance says Seed3D 3.0 still struggles with faces, very small text, and models with low polygon counts. The company is working on a feature for generating simple models."
               },
               {
                 "t": "p",
-                "x": "The typeface’s character also shows in its specimen text. The regular weight carries the answer “It depends on your goals,” and the bold weight the self-introduction “I am a large language model.” The italic specimen ends with the question “Would you like another example?” The letterforms come from image-generating AI, and the sentences set in them borrow a chatbot’s tone."
-              },
-              {
-                "t": "p",
-                "x": "Slop Sans moves the lettering stuck in posters into editable text. Designers can type any phrase, then adjust the weight from 200 to 700 and change the slant. It contains 322 characters in total, including upper- and lowercase Latin letters, numerals and accented Latin characters. Hangul is not supported."
-              },
-              {
-                "t": "p",
-                "x": "On the official page, visitors can change the size and letter spacing of the same sentence, or pick a single glyph from the character map to view it large. Mixfont distributes Slop Sans for free under the SIL Open Font License."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Mixfontの新書体\nAI風の文字をフォントに",
-          "body": "MixfontはAIポスター特有のゆがんだ文字を手描きし、書体にした。",
-          "mini_headline": "AI風の文字が書体に",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Mixfontが、AIで作ったポスターで見かけるような文字を手で描き、書体「Slop Sans」を制作した。Mixfontはこの書体を「AIがいちばん好きなフォントを、これからは人間も使える」という冗談で紹介している。文字ごとに少しずつずれた比率と粗い印象を生かすため、制作者は一文字ずつ自ら設計し、検証した。"
-              },
-              {
-                "t": "p",
-                "x": "書体の性格は見本の文章にも表れている。標準のウェイトには「目標によって異なります」という回答を、太字には「私は大規模言語モデルです」という自己紹介を入れた。イタリックの見本は「例をもう一つお見せしましょうか?」という問いで終わる。文字の形は画像生成AIから、その文字で読む文章はチャットボットの口調から取っている。"
-              },
-              {
-                "t": "p",
-                "x": "Slop Sansは、ポスターに焼き付いた文字を編集できるテキストに移し替えた。デザイナーは好きな文言を入力し、ウェイトを200から700まで調整でき、傾きの度合いも変えられる。英字の大文字・小文字と数字、アクセント付きのラテン文字などを含め、計322字を収める。ハングルは対象外だ。"
-              },
-              {
-                "t": "p",
-                "x": "公式ページでは、同じ文章のサイズや字間を変えたり、文字表から一文字を選んで拡大表示したりできる。MixfontはSlop SansをSIL Open Font Licenseで無料配布している。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Mixfont新字体\n把AI风文字做成字体",
-          "body": "Mixfont将AI海报特有的歪斜字形逐一手绘，做成了一款字体。",
-          "mini_headline": "AI风文字变成字体",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Mixfont手绘了AI生成海报中常见的那种字母，制作出字体“Slop Sans”。Mixfont用一句玩笑介绍它：“AI最喜欢的字体，现在人类也能用了。”为了保留每个字母略显错位的比例和粗糙的观感，设计者逐字亲自设计并检查。"
-              },
-              {
-                "t": "p",
-                "x": "这款字体的个性也体现在样张文字里。常规字重放的是“这取决于你的目标”这句回答，粗体放的是“我是一个大型语言模型”这句自我介绍，斜体样张则以“要不要我再举一个例子？”这个问题收尾。字形取自图像生成AI，用这些字形排出的句子则借用了聊天机器人的口吻。"
-              },
-              {
-                "t": "p",
-                "x": "Slop Sans把印在海报上的字母变成了可编辑的文本。设计师输入任意文字后，可以在200到700之间调节字重，也能改变倾斜程度。字体共收录322个字符，包括英文大小写字母、数字和带重音符号的拉丁字母等，但不支持韩文。"
-              },
-              {
-                "t": "p",
-                "x": "在官方页面上，可以改变同一句子的字号和字距，或从字符表中挑出单个字形放大查看。Mixfont以SIL Open Font License免费发布Slop Sans。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+                "x": "You can try Seed3D 3.0 on Jimeng. ByteDance announced an API through Volcengine, though it didn't share a launch date or pricing. Third-party providers such as Scenario already list the model for API access."
               }
             ]
           }
         },
         "es": {
-          "headline": "Mixfont convierte en fuente\nlas letras típicas de la AI",
-          "body": "Mixfont dibujó a mano las letras torcidas típicas de los carteles de AI y las convirtió en una tipografía.",
-          "mini_headline": "Letras de AI hechas tipografía",
+          "headline": "ByteDance Seed3D 3.0 crea\nobjetos 3D con texturas 8K",
+          "body": "Seed3D 3.0 convierte de una a seis imágenes en objetos 3D con piezas separables y cinco niveles de detalle.",
+          "mini_headline": "Seed3D 3.0: de imágenes a piezas 3D",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+                "t": "p",
+                "x": "ByteDance afirma que Seed3D 3.0 genera objetos 3D con geometría de hasta 4K y texturas de 8K para flujos de producción como el diseño industrial y las simulaciones físicas. Los usuarios pueden elegir entre cinco niveles de detalle, desde un diseño inicial hasta un modelo para impresión 3D, y usar de una a seis imágenes de referencia para controlar la forma, los colores y los patrones de un objeto. El modelo también genera materiales que reaccionan a la luz de forma realista. En pruebas internas con 120 profesionales, ByteDance comprobó que Seed3D 3.0 superó a los demás modelos evaluados tanto en geometría como en texturas."
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Mixfont dibujó a mano letras como las que se ven en carteles hechos con AI y creó con ellas la tipografía ‘Slop Sans’. Mixfont la presenta con una broma: “Ahora las personas también pueden usar la fuente favorita de la AI”. Para conservar las proporciones algo desajustadas y el aspecto tosco de cada letra, su autor diseñó y revisó cada carácter uno por uno."
+                "x": "Según ByteDance, Seed3D 3.0 divide los objetos complejos en piezas, cada una con una superficie estanca. Cada pieza puede editarse por separado y volver a encajarse con precisión en su sitio. Eso permite que el sistema use agentes de AI para añadir masa, fricción y articulaciones, y producir modelos de simulación listos para pruebas con robots. ByteDance señala que Seed3D 3.0 aún tiene dificultades con rostros, textos muy pequeños y modelos con pocos polígonos. La empresa trabaja en una función para generar modelos sencillos."
               },
               {
                 "t": "p",
-                "x": "El carácter de la tipografía se nota también en las frases de sus muestras. El peso normal lleva la respuesta “Depende de tus objetivos”, y la negrita, la presentación “Soy un modelo de lenguaje grande”. La muestra en cursiva termina con la pregunta “¿Quieres que te dé otro ejemplo?”. La forma de las letras viene de la AI generadora de imágenes, y las frases que se leen con ellas, del tono de un chatbot."
+                "x": "Seed3D 3.0 puede probarse en Jimeng. ByteDance anunció una API a través de Volcengine, aunque no dio a conocer fecha de lanzamiento ni precios. Proveedores externos como Scenario ya ofrecen el modelo mediante API."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "ByteDance 신작\nSeed3D 3.0은 8K",
+          "body": "Seed3D 3.0은 이미지 한~여섯 장으로 부품이 나뉜 3D 객체를 만든다.",
+          "mini_headline": "Seed3D 3.0, 이미지를 3D 부품으로",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDance에 따르면 Seed3D 3.0은 최대 4K 지오메트리와 8K 텍스처의 3D 객체를 생성하며, 산업 디자인과 물리 시뮬레이션 같은 실무 워크플로를 노린다. 디테일 수준은 초기 디자인부터 3D 프린팅용 모델까지 다섯 단계 중에서 고르고, 참조 이미지 한 장에서 여섯 장으로 객체의 형태와 색상, 패턴을 조절한다. 빛에 사실적으로 반응하는 재질도 만든다. ByteDance는 전문가 120명이 참여한 내부 테스트에서 Seed3D 3.0이 비교 대상 모델들을 지오메트리와 텍스처 모두에서 앞섰다고 밝혔다."
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Slop Sans traslada las letras fijadas en los carteles a texto editable. Los diseñadores pueden escribir cualquier frase y ajustar el peso de 200 a 700, además de cambiar la inclinación. Incluye 322 caracteres en total, entre ellos mayúsculas y minúsculas latinas, números y letras latinas con acento. El hangul no está incluido."
+                "x": "Seed3D 3.0은 복잡한 객체를 부품 단위로 쪼개고, 부품마다 빈틈없이 닫힌 표면을 만든다고 ByteDance는 설명한다. 각 부품을 따로 편집한 뒤 제자리에 정확히 다시 끼울 수 있다. 그래서 시스템은 AI 에이전트로 질량과 마찰, 관절을 더해 로봇 테스트에 곧장 쓸 시뮬레이션 모델을 만든다. 다만 Seed3D 3.0은 얼굴, 아주 작은 글자, 폴리곤 수가 적은 모델에 아직 약하다고 ByteDance는 인정했다. 단순한 모델을 생성하는 기능은 개발 중이다."
               },
               {
                 "t": "p",
-                "x": "En la página oficial se puede cambiar el tamaño y el espaciado de una misma frase, o elegir un carácter en el mapa de caracteres para verlo en grande. Mixfont distribuye Slop Sans gratis con la licencia SIL Open Font License."
+                "x": "Seed3D 3.0은 Jimeng에서 써 볼 수 있다. ByteDance는 Volcengine으로 제공할 API를 발표했지만 출시일과 가격은 밝히지 않았다. Scenario 같은 외부 업체는 이미 이 모델을 API로 내놓았다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "ByteDanceの3D生成\nSeed3D 3.0は8K",
+          "body": "Seed3D 3.0は一～六枚の画像から部品を分けられる3Dオブジェクトを作る。",
+          "mini_headline": "Seed3D 3.0：画像から3D部品へ",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDanceによると、Seed3D 3.0は最大4K のジオメトリと8K のテクスチャを備えた3Dオブジェクトを生成し、工業デザインや物理シミュレーションといった制作ワークフローに向けたものだ。ユーザーは初期デザインから3Dプリント用モデルまで五段階の詳細度を選べ、一～六枚の参照画像でオブジェクトの形状、色、パターンを制御できる。モデルは光にリアルに反応するマテリアルも生成する。ByteDanceは専門家120人による社内テストで、Seed3D 3.0がジオメトリとテクスチャの両面で比較した他のモデルを上回ったとしている。"
               },
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
+                "t": "p",
+                "x": "ByteDanceによれば、Seed3D 3.0は複雑なオブジェクトを部品に分解し、各部品は隙間のない閉じた表面を持つ。部品ごとに個別に編集し、元の位置へ正確に戻せる。これによりシステムはAIエージェントを使って質量、摩擦、関節を加え、ロボットのテストにそのまま使えるシミュレーションモデルを作れる。ByteDanceは、Seed3D 3.0が顔やごく小さな文字、ポリゴン数の少ないモデルをまだ苦手としていると認めている。同社は簡素なモデルを生成する機能を開発中だ。"
               },
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+                "t": "p",
+                "x": "Seed3D 3.0はJimengで試せる。ByteDanceはVolcengine経由のAPIを発表したが、提供開始日や価格は明らかにしていない。Scenarioなどのサードパーティ事業者はすでにこのモデルをAPI経由で提供している。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "ByteDance发布\nSeed3D 3.0支持8K",
+          "body": "Seed3D 3.0可将一至六张图像转为部件可拆分的3D物体，细节分五档。",
+          "mini_headline": "Seed3D 3.0：从图像到3D部件",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDance表示，Seed3D 3.0可生成几何精度最高4K 、纹理最高8K 的3D物体，面向工业设计和物理仿真等生产工作流。用户可在从初始设计到3D打印模型的五个细节级别中选择，并用一至六张参考图像控制物体的形状、颜色和图案。该模型还能生成对光线作出真实反应的材质。ByteDance称，在有120名专业人士参与的内部测试中，Seed3D 3.0在几何和纹理两方面均优于其测试的其他模型。"
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
+              },
+              {
+                "t": "p",
+                "x": "据ByteDance介绍，Seed3D 3.0会把复杂物体拆分为多个部件，每个部件都有严密封闭的表面。每个部件可单独编辑，再精确装回原位。这样系统便能借助AI智能体添加质量、摩擦和关节，生成可直接用于机器人测试的仿真模型。ByteDance表示，Seed3D 3.0在处理人脸、极小的文字以及低多边形数量的模型时仍有困难。该公司正在开发生成简单模型的功能。"
+              },
+              {
+                "t": "p",
+                "x": "用户可在Jimeng上试用Seed3D 3.0。ByteDance宣布将通过Volcengine提供API，但未公布上线日期和价格。Scenario等第三方服务商已将该模型列入API服务。"
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Mixfont's 'Slop Sans' makes\nAI poster lettering a font",
-          "body": "Mixfont hand-drew the warped lettering typical of AI posters and turned it into a typeface.",
-          "mini_headline": "AI lettering becomes a typeface",
+        "es": {
+          "headline": "ByteDance Seed3D 3.0 crea\nobjetos 3D con texturas 8K",
+          "body": "Seed3D 3.0 convierte de una a seis imágenes en objetos 3D con piezas separables y cinco niveles de detalle.",
+          "mini_headline": "Seed3D 3.0: de imágenes a piezas 3D",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+                "t": "p",
+                "x": "ByteDance afirma que Seed3D 3.0 genera objetos 3D con geometría de hasta 4K y texturas de 8K para flujos de producción como el diseño industrial y las simulaciones físicas. Los usuarios pueden elegir entre cinco niveles de detalle, desde un diseño inicial hasta un modelo para impresión 3D, y usar de una a seis imágenes de referencia para controlar la forma, los colores y los patrones de un objeto. El modelo también genera materiales que reaccionan a la luz de forma realista. En pruebas internas con 120 profesionales, ByteDance comprobó que Seed3D 3.0 superó a los demás modelos evaluados tanto en geometría como en texturas."
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Mixfont hand-drew lettering of the kind seen on posters made with AI to create the typeface ‘Slop Sans.’ Mixfont introduces it with a joke: “Now people can use the font AI likes best, too.” To keep the slightly off proportions and rough feel of each letter, the maker designed and reviewed every character by hand."
+                "x": "Según ByteDance, Seed3D 3.0 divide los objetos complejos en piezas, cada una con una superficie estanca. Cada pieza puede editarse por separado y volver a encajarse con precisión en su sitio. Eso permite que el sistema use agentes de AI para añadir masa, fricción y articulaciones, y producir modelos de simulación listos para pruebas con robots. ByteDance señala que Seed3D 3.0 aún tiene dificultades con rostros, textos muy pequeños y modelos con pocos polígonos. La empresa trabaja en una función para generar modelos sencillos."
               },
               {
                 "t": "p",
-                "x": "The typeface’s character also shows in its specimen text. The regular weight carries the answer “It depends on your goals,” and the bold weight the self-introduction “I am a large language model.” The italic specimen ends with the question “Would you like another example?” The letterforms come from image-generating AI, and the sentences set in them borrow a chatbot’s tone."
+                "x": "Seed3D 3.0 puede probarse en Jimeng. ByteDance anunció una API a través de Volcengine, aunque no dio a conocer fecha de lanzamiento ni precios. Proveedores externos como Scenario ya ofrecen el modelo mediante API."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "ByteDance 신작\nSeed3D 3.0은 8K",
+          "body": "Seed3D 3.0은 이미지 한~여섯 장으로 부품 분리형 3D 객체를 만든다.",
+          "mini_headline": "Seed3D 3.0: 이미지를 3D 부품으로",
+          "full": {
+            "mode": "full",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "ByteDance에 따르면 Seed3D 3.0은 최대 4K 지오메트리와 8K 텍스처를 갖춘 3D 객체를 생성하며, 산업 디자인과 물리 시뮬레이션 같은 실무 워크플로를 겨냥한다. 사용자는 초기 디자인부터 3D 프린팅용 모델까지 다섯 단계의 디테일 수준 가운데 하나를 고를 수 있고, 한 장에서 여섯 장의 참조 이미지로 객체의 형태와 색상, 패턴을 조절할 수 있다. 모델은 빛에 사실적으로 반응하는 재질도 만든다. ByteDance는 전문가 120명이 참여한 내부 테스트에서 Seed3D 3.0이 비교한 다른 모델보다 지오메트리와 텍스처 모두에서 앞섰다고 밝혔다."
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Slop Sans moves the lettering stuck in posters into editable text. Designers can type any phrase, then adjust the weight from 200 to 700 and change the slant. It contains 322 characters in total, including upper- and lowercase Latin letters, numerals and accented Latin characters. Hangul is not supported."
+                "x": "ByteDance에 따르면 Seed3D 3.0은 복잡한 객체를 부품 단위로 나누며, 각 부품은 빈틈없이 닫힌 표면을 갖는다. 부품마다 따로 편집한 뒤 제자리에 정확히 다시 맞출 수 있다. 덕분에 시스템은 AI 에이전트로 질량, 마찰, 관절을 더해 로봇 테스트에 바로 쓸 시뮬레이션 모델을 만든다. ByteDance는 Seed3D 3.0이 아직 얼굴, 아주 작은 글자, 폴리곤 수가 적은 모델에 약하다고 밝혔다. 회사는 단순한 모델을 생성하는 기능을 개발하고 있다."
               },
               {
                 "t": "p",
-                "x": "On the official page, visitors can change the size and letter spacing of the same sentence, or pick a single glyph from the character map to view it large. Mixfont distributes Slop Sans for free under the SIL Open Font License."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+                "x": "Seed3D 3.0은 Jimeng에서 써볼 수 있다. ByteDance는 Volcengine을 통한 API를 발표했지만 출시일과 가격은 공개하지 않았다. Scenario 같은 외부 업체는 이미 이 모델을 API로 제공하고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Mixfontの新書体\nAI風の文字をフォントに",
-          "body": "MixfontはAIポスター特有のゆがんだ文字を手描きし、書体にした。",
-          "mini_headline": "AI風の文字が書体に",
+          "headline": "ByteDanceの3D生成\nSeed3D 3.0は8K",
+          "body": "Seed3D 3.0は一～六枚の画像から部品を分けられる3Dオブジェクトを作る。",
+          "mini_headline": "Seed3D 3.0：画像から3D部品へ",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+                "t": "p",
+                "x": "ByteDanceによると、Seed3D 3.0は最大4K のジオメトリと8K のテクスチャを備えた3Dオブジェクトを生成し、工業デザインや物理シミュレーションといった制作ワークフローに向けたものだ。ユーザーは初期デザインから3Dプリント用モデルまで五段階の詳細度を選べ、一～六枚の参照画像でオブジェクトの形状、色、パターンを制御できる。モデルは光にリアルに反応するマテリアルも生成する。ByteDanceは専門家120人による社内テストで、Seed3D 3.0がジオメトリとテクスチャの両面で比較した他のモデルを上回ったとしている。"
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Mixfontが、AIで作ったポスターで見かけるような文字を手で描き、書体「Slop Sans」を制作した。Mixfontはこの書体を「AIがいちばん好きなフォントを、これからは人間も使える」という冗談で紹介している。文字ごとに少しずつずれた比率と粗い印象を生かすため、制作者は一文字ずつ自ら設計し、検証した。"
+                "x": "ByteDanceによれば、Seed3D 3.0は複雑なオブジェクトを部品に分解し、各部品は隙間のない閉じた表面を持つ。部品ごとに個別に編集し、元の位置へ正確に戻せる。これによりシステムはAIエージェントを使って質量、摩擦、関節を加え、ロボットのテストにそのまま使えるシミュレーションモデルを作れる。ByteDanceは、Seed3D 3.0が顔やごく小さな文字、ポリゴン数の少ないモデルをまだ苦手としていると認めている。同社は簡素なモデルを生成する機能を開発中だ。"
               },
               {
                 "t": "p",
-                "x": "書体の性格は見本の文章にも表れている。標準のウェイトには「目標によって異なります」という回答を、太字には「私は大規模言語モデルです」という自己紹介を入れた。イタリックの見本は「例をもう一つお見せしましょうか?」という問いで終わる。文字の形は画像生成AIから、その文字で読む文章はチャットボットの口調から取っている。"
-              },
-              {
-                "t": "p",
-                "x": "Slop Sansは、ポスターに焼き付いた文字を編集できるテキストに移し替えた。デザイナーは好きな文言を入力し、ウェイトを200から700まで調整でき、傾きの度合いも変えられる。英字の大文字・小文字と数字、アクセント付きのラテン文字などを含め、計322字を収める。ハングルは対象外だ。"
-              },
-              {
-                "t": "p",
-                "x": "公式ページでは、同じ文章のサイズや字間を変えたり、文字表から一文字を選んで拡大表示したりできる。MixfontはSlop SansをSIL Open Font Licenseで無料配布している。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+                "x": "Seed3D 3.0はJimengで試せる。ByteDanceはVolcengine経由のAPIを発表したが、提供開始日や価格は明らかにしていない。Scenarioなどのサードパーティ事業者はすでにこのモデルをAPI経由で提供している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Mixfont新字体\n把AI风文字做成字体",
-          "body": "Mixfont将AI海报特有的歪斜字形逐一手绘，做成了一款字体。",
-          "mini_headline": "AI风文字变成字体",
+          "headline": "ByteDance发布\nSeed3D 3.0支持8K",
+          "body": "Seed3D 3.0可将一至六张图像转为部件可拆分的3D物体，细节分五档。",
+          "mini_headline": "Seed3D 3.0：从图像到3D部件",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
+                "t": "p",
+                "x": "ByteDance表示，Seed3D 3.0可生成几何精度最高4K 、纹理最高8K 的3D物体，面向工业设计和物理仿真等生产工作流。用户可在从初始设计到3D打印模型的五个细节级别中选择，并用一至六张参考图像控制物体的形状、颜色和图案。该模型还能生成对光线作出真实反应的材质。ByteDance称，在有120名专业人士参与的内部测试中，Seed3D 3.0在几何和纹理两方面均优于其测试的其他模型。"
+              },
+              {
+                "t": "video",
+                "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
               },
               {
                 "t": "p",
-                "x": "Mixfont手绘了AI生成海报中常见的那种字母，制作出字体“Slop Sans”。Mixfont用一句玩笑介绍它：“AI最喜欢的字体，现在人类也能用了。”为了保留每个字母略显错位的比例和粗糙的观感，设计者逐字亲自设计并检查。"
+                "x": "据ByteDance介绍，Seed3D 3.0会把复杂物体拆分为多个部件，每个部件都有严密封闭的表面。每个部件可单独编辑，再精确装回原位。这样系统便能借助AI智能体添加质量、摩擦和关节，生成可直接用于机器人测试的仿真模型。ByteDance表示，Seed3D 3.0在处理人脸、极小的文字以及低多边形数量的模型时仍有困难。该公司正在开发生成简单模型的功能。"
               },
               {
                 "t": "p",
-                "x": "这款字体的个性也体现在样张文字里。常规字重放的是“这取决于你的目标”这句回答，粗体放的是“我是一个大型语言模型”这句自我介绍，斜体样张则以“要不要我再举一个例子？”这个问题收尾。字形取自图像生成AI，用这些字形排出的句子则借用了聊天机器人的口吻。"
-              },
-              {
-                "t": "p",
-                "x": "Slop Sans把印在海报上的字母变成了可编辑的文本。设计师输入任意文字后，可以在200到700之间调节字重，也能改变倾斜程度。字体共收录322个字符，包括英文大小写字母、数字和带重音符号的拉丁字母等，但不支持韩文。"
-              },
-              {
-                "t": "p",
-                "x": "在官方页面上，可以改变同一句子的字号和字距，或从字符表中挑出单个字形放大查看。Mixfont以SIL Open Font License免费发布Slop Sans。"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Mixfont convierte en fuente\nlas letras típicas de la AI",
-          "body": "Mixfont dibujó a mano las letras torcidas típicas de los carteles de AI y las convirtió en una tipografía.",
-          "mini_headline": "Letras de AI hechas tipografía",
-          "full": {
-            "mode": "full",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-1-web-thumbnail.jpg"
-              },
-              {
-                "t": "p",
-                "x": "Mixfont dibujó a mano letras como las que se ven en carteles hechos con AI y creó con ellas la tipografía ‘Slop Sans’. Mixfont la presenta con una broma: “Ahora las personas también pueden usar la fuente favorita de la AI”. Para conservar las proporciones algo desajustadas y el aspecto tosco de cada letra, su autor diseñó y revisó cada carácter uno por uno."
-              },
-              {
-                "t": "p",
-                "x": "El carácter de la tipografía se nota también en las frases de sus muestras. El peso normal lleva la respuesta “Depende de tus objetivos”, y la negrita, la presentación “Soy un modelo de lenguaje grande”. La muestra en cursiva termina con la pregunta “¿Quieres que te dé otro ejemplo?”. La forma de las letras viene de la AI generadora de imágenes, y las frases que se leen con ellas, del tono de un chatbot."
-              },
-              {
-                "t": "p",
-                "x": "Slop Sans traslada las letras fijadas en los carteles a texto editable. Los diseñadores pueden escribir cualquier frase y ajustar el peso de 200 a 700, además de cambiar la inclinación. Incluye 322 caracteres en total, entre ellos mayúsculas y minúsculas latinas, números y letras latinas con acento. El hangul no está incluido."
-              },
-              {
-                "t": "p",
-                "x": "En la página oficial se puede cambiar el tamaño y el espaciado de una misma frase, o elegir un carácter en el mapa de caracteres para verlo en grande. Mixfont distribuye Slop Sans gratis con la licencia SIL Open Font License."
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-3-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-4-scaled.jpg"
-              },
-              {
-                "t": "img",
-                "src": "https://designcompass.org/wp-content/uploads/2026/12/Slop-Sans-Final-5-scaled.jpg"
+                "x": "用户可在Jimeng上试用Seed3D 3.0。ByteDance宣布将通过Volcengine提供API，但未公布上线日期和价格。Scenario等第三方服务商已将该模型列入API服务。"
               }
             ]
           }
@@ -1109,15 +969,15 @@
       }
     },
     {
-      "id": "sans-ai-rmit-typeface",
-      "source_lang": "ko",
+      "id": "claude-phone-widgets",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 스크래퍼 막는\n서체 '산스 AI'",
-      "body": "산스 AI는 글자를 무작위 유니코드로 바꿔 스크래퍼에겐 무의미한 문자열만 남긴다.",
-      "mini_headline": "AI 막는 서체 산스 AI",
+      "headline": "Claude, 프롬프트로\n맞춤 폰 위젯 제작",
+      "body": "Claude가 프롬프트로 iPhone·iPad·Android 위젯을 만든다.",
+      "mini_headline": "Claude, 홈 화면 위젯을 만든다",
       "tool": "AI Workflow",
-      "source": "Design+ (디자인플러스)",
-      "url": "https://design.co.kr/article/184776/",
+      "source": "Claude",
+      "url": "https://claude.com/blog/make-widgets",
       "accent": "#ff5a4d",
       "motif": "frame",
       "full": {
@@ -1125,395 +985,395 @@
         "blocks": [
           {
             "t": "p",
-            "x": "‘Sans AI’는 보이는 글자 모양과 뒷단 코드를 분리해 AI의 무단 데이터 수집을 차단하는 타이포그래피 기반 보안 도구다. 호주 RMIT 대학교 미디어·커뮤니케이션 학부와 핀란드 헬싱키의 타입 디자인 스튜디오 ‘퍼블릭 레터스(Public Letters)’가 호주작가조합(AWG), TBWA멜버른과 협력해 선보였다."
+            "x": "다음 회의 메모나 출시 전 남은 작업처럼 휴대폰에서 바로 확인하고 싶은 내용을 이제 개인 위젯으로 만들 수 있다. 무엇을 보고 싶은지, 어떤 모습이면 좋을지 Claude에게 말하기만 하면 된다. Claude는 연결된 앱에서 세부 정보를 가져오고, 고치고 싶은 부분은 요청하면 바뀐다. 위젯은 Pro, Max, Ultra 플랜에서 베타로 제공된다."
           },
           {
             "t": "video",
-            "yt": "Zg4Y4iAKcc4"
+            "yt": "Vyf_xvsn4Os"
           },
           {
             "t": "p",
-            "x": "에이노 코르칼라(Eino Korkala)와 다니엘 쿨(Daniel Coull)이 설계한 Sans AI는 화면에 보이는 글리프와 유니코드를 서로 다르게 연결했다. 크롬 확장 프로그램이나 전용 변환기로 보호 처리하면 각 글자에 무작위 코드를 할당하고 해당 문서만을 위한 복제 웹 폰트를 생성한다. 사람은 글자를 자연스럽게 읽지만, 코드값으로 문장을 수집하는 AI 봇은 외계어만 긁어가게 된다."
+            "x": "회의 준비. “다음 회의와 그 회의에 필요한 정보, 참가 버튼을 담은 Home Screen 위젯을 만들어 줘.”"
           },
           {
             "t": "img",
-            "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-            "cap": "Sans AI를 적용한 문장이 AI 크롤링 봇에게 해독 불가능한 외계어로 수집되는 모습을 시각화한 그래픽. 출처 RMIT University"
+            "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+            "cap": "Join 버튼이 달린 다음 회의 위젯"
           },
           {
             "t": "p",
-            "x": "조형 면에서는 1960년대 IBM ‘셀렉트릭’ 타자기용 고정폭 서체를 복각해 쿠리어(Courier)와 규격이 일치한다. 4가지 스타일, 호주 원주민 언어 특수 문자를 포함한 395개 문자 세트로 구성되며, 모든 변환은 외부 서버 없이 사용자 컴퓨터 안에서만 작동한다."
+            "x": "출시 카운트다운. “1월 14일 출시까지 남은 날을 세고, 남은 일인 QA, 가격 페이지, 보도 자료 키트를 보여 주는 Home Screen 위젯을 만들어 줘.”"
           },
           {
             "t": "img",
-            "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-            "cap": "보호할 문장을 드래그해 마우스 우클릭으로 글자 코드를 뒤섞어 가리는 단계. 출처 RMIT University"
+            "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+            "cap": "출시까지 31일 남았다고 알리고 남은 작업 세 개를 띄운 카운트다운 위젯"
           },
           {
             "t": "p",
-            "x": "화면 캡처 방식까지 막을 수는 없고, 스크린 리더 같은 접근성 기능과 충돌하는 점은 숙제다. RMIT 측은 스크린 리더 호환성 개선 작업을 진행 중이며, 그전까지 교내 학생용 학습 자료에는 이 서체를 쓰지 않도록 권고하고 있다."
+            "x": "위젯마다 Claude에 연결한 앱 하나나 사용자가 승인한 웹사이트를 쓸 수 있다. Claude 앱을 닫아도 위젯은 계속 업데이트되며, 보통 15~60분마다 새로 고침된다. Android에서는 목록을 스크롤하거나 위젯에 바로 입력할 수 있고, 배경화면에 맞춰 위젯을 꾸밀 수도 있다. iOS 26.4 이상 또는 Android 12 이상이 필요하다."
           }
         ]
       },
       "text": {
-        "ko": {
-          "headline": "AI 스크래퍼 막는\n서체 '산스 AI'",
-          "body": "산스 AI는 글자를 무작위 유니코드로 바꿔 스크래퍼에겐 무의미한 문자열만 남긴다.",
-          "mini_headline": "AI 막는 서체 산스 AI",
+        "en": {
+          "headline": "Claude builds custom phone\nwidgets from a text prompt",
+          "body": "Claude can now generate custom Home Screen widgets for iPhone, iPad and Android from a prompt, in beta on paid plans.",
+          "mini_headline": "Claude makes home-screen widgets",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "‘Sans AI’는 보이는 글자 모양과 뒷단 코드를 분리해 AI의 무단 데이터 수집을 차단하는 타이포그래피 기반 보안 도구다. 호주 RMIT 대학교 미디어·커뮤니케이션 학부와 핀란드 헬싱키의 타입 디자인 스튜디오 ‘퍼블릭 레터스(Public Letters)’가 호주작가조합(AWG), TBWA멜버른과 협력해 선보였다."
+                "x": "You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. Widgets are available in beta on Pro, Max, and Ultra plans."
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "에이노 코르칼라(Eino Korkala)와 다니엘 쿨(Daniel Coull)이 설계한 Sans AI는 화면에 보이는 글리프와 유니코드를 서로 다르게 연결했다. 크롬 확장 프로그램이나 전용 변환기로 보호 처리하면 각 글자에 무작위 코드를 할당하고 해당 문서만을 위한 복제 웹 폰트를 생성한다. 사람은 글자를 자연스럽게 읽지만, 코드값으로 문장을 수집하는 AI 봇은 외계어만 긁어가게 된다."
+                "x": "Meeting prep. “Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "Sans AI를 적용한 문장이 AI 크롤링 봇에게 해독 불가능한 외계어로 수집되는 모습을 시각화한 그래픽. 출처 RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Next meeting widget with a Join button"
               },
               {
                 "t": "p",
-                "x": "조형 면에서는 1960년대 IBM ‘셀렉트릭’ 타자기용 고정폭 서체를 복각해 쿠리어(Courier)와 규격이 일치한다. 4가지 스타일, 호주 원주민 언어 특수 문자를 포함한 395개 문자 세트로 구성되며, 모든 변환은 외부 서버 없이 사용자 컴퓨터 안에서만 작동한다."
+                "x": "Launch countdown. “Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "보호할 문장을 드래그해 마우스 우클릭으로 글자 코드를 뒤섞어 가리는 단계. 출처 RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "Launch countdown widget showing 31 days left and three remaining tasks"
               },
               {
                 "t": "p",
-                "x": "화면 캡처 방식까지 막을 수는 없고, 스크린 리더 같은 접근성 기능과 충돌하는 점은 숙제다. RMIT 측은 스크린 리더 호환성 개선 작업을 진행 중이며, 그전까지 교내 학생용 학습 자료에는 이 서체를 쓰지 않도록 권고하고 있다."
+                "x": "Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper. Widgets require iOS 26.4 or later, or Android 12 or later."
               }
             ]
           }
         },
-        "en": {
-          "headline": "Sans AI, a typeface built\nto block AI scrapers",
-          "body": "Sans AI swaps letters for random Unicode, leaving scrapers with nothing but meaningless strings.",
-          "mini_headline": "Sans AI, the typeface that blocks AI",
+        "ko": {
+          "headline": "Claude, 프롬프트로\n맞춤 폰 위젯 제작",
+          "body": "Claude가 프롬프트로 iPhone·iPad·Android 위젯을 만든다.",
+          "mini_headline": "Claude, 홈 화면 위젯을 만든다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "‘Sans AI’ is a typography-based security tool that separates the visible letterforms from the code behind them to block unauthorized AI data collection. It was launched by the School of Media and Communication at RMIT University in Australia and ‘Public Letters,’ a type design studio in Helsinki, Finland, in collaboration with the Australian Writers’ Guild (AWG) and TBWA Melbourne."
+                "x": "다음 회의 메모나 출시 전 남은 작업처럼 휴대폰에서 바로 확인하고 싶은 내용을 이제 개인 위젯으로 만들 수 있다. 무엇을 보고 싶은지, 어떤 모습이면 좋을지 Claude에게 말하기만 하면 된다. Claude는 연결된 앱에서 세부 정보를 가져오고, 고치고 싶은 부분은 요청하면 바뀐다. 위젯은 Pro, Max, Ultra 플랜에서 베타로 제공된다."
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Designed by Eino Korkala and Daniel Coull, Sans AI maps the glyphs shown on screen to different Unicode values. When text is protected with the Chrome extension or a dedicated converter, each character is assigned a random code and a cloned web font is generated for that document alone. People read the letters normally, but AI bots that collect sentences by code value scrape only gibberish."
+                "x": "회의 준비. “다음 회의와 그 회의에 필요한 정보, 참가 버튼을 담은 Home Screen 위젯을 만들어 줘.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "A graphic visualizing how text set in Sans AI is collected by AI crawling bots as undecipherable gibberish. Source: RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Join 버튼이 달린 다음 회의 위젯"
               },
               {
                 "t": "p",
-                "x": "In form, it revives a 1960s monospaced typeface for the IBM ‘Selectric’ typewriter and matches the metrics of Courier. It comes in 4 styles with a set of 395 characters that includes special characters for Australian Aboriginal languages, and all conversion runs only on the user’s computer, with no external server."
+                "x": "출시 카운트다운. “1월 14일 출시까지 남은 날을 세고, 남은 일인 QA, 가격 페이지, 보도 자료 키트를 보여 주는 Home Screen 위젯을 만들어 줘.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "The step of dragging over the text to protect and right-clicking to scramble and hide its character codes. Source: RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "출시까지 31일 남았다고 알리고 남은 작업 세 개를 띄운 카운트다운 위젯"
               },
               {
                 "t": "p",
-                "x": "It cannot stop screen captures, and its conflict with accessibility features such as screen readers remains an open problem. RMIT is working to improve screen reader compatibility and, until then, recommends that the typeface not be used in learning materials for its students."
+                "x": "위젯마다 Claude에 연결한 앱 하나나 사용자가 승인한 웹사이트를 쓸 수 있다. Claude 앱을 닫아도 위젯은 계속 업데이트되며, 보통 15~60분마다 새로 고침된다. Android에서는 목록을 스크롤하거나 위젯에 바로 입력할 수 있고, 배경화면에 맞춰 위젯을 꾸밀 수도 있다. iOS 26.4 이상 또는 Android 12 이상이 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIスクレイパーを防ぐ\n書体「Sans AI」",
-          "body": "Sans AIは文字を無作為なUnicodeに変え、スクレイパーに無意味な文字列だけ残す。",
-          "mini_headline": "AIを防ぐ書体Sans AI",
+          "headline": "Claude、プロンプトで\nスマホのウィジェット作成",
+          "body": "Claudeがプロンプトから、iPhone・iPad・Android用ウィジェットを作る。",
+          "mini_headline": "Claudeがホーム画面ウィジェットを作成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "「Sans AI」は、見た目の字形と裏側のコードを切り離し、AIによる無断のデータ収集を防ぐタイポグラフィベースのセキュリティツールだ。オーストラリアのRMIT大学メディア・コミュニケーション学部と、フィンランド・ヘルシンキのタイプデザインスタジオ「Public Letters」が、オーストラリア作家組合(AWG)、TBWAメルボルンと協力して発表した。"
+                "x": "次の会議のメモやローンチ前に残ったタスクなど、スマホですばやく確認したい情報を自分用のウィジェットにできるようになった。何を表示したいか、どんな見た目にしたいかをClaudeに伝えるだけだ。Claudeは接続したアプリから詳細を取り込める。変えたい点があれば頼めばよい。ウィジェットはPro、Max、Ultraプランでベータ提供される。"
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Eino KorkalaとDaniel Coullが設計したSans AIは、画面に表示されるグリフとUnicodeを異なる形で対応させた。Chrome拡張機能や専用の変換ツールで保護処理を行うと、各文字にランダムなコードが割り当てられ、その文書専用の複製Webフォントが生成される。人は文字を自然に読めるが、コード値で文章を収集するAIボットは意味不明な文字列しか取得できない。"
+                "x": "会議の準備。「次の会議と、そのために知っておくべきこと、参加ボタンを載せたHome Screenウィジェットを作って」"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "Sans AIを適用した文章が、AIクローリングボットには解読不能な文字列として収集される様子を視覚化したグラフィック。出典 RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Joinボタン付きの次の会議ウィジェット"
               },
               {
                 "t": "p",
-                "x": "造形面では、1960年代のIBM「Selectric」タイプライター用の等幅書体を復刻しており、Courierと寸法が一致する。4つのスタイルと、オーストラリア先住民の言語の特殊文字を含む395字の文字セットで構成され、すべての変換は外部サーバーを使わずユーザーのコンピューター内だけで行われる。"
+                "x": "ローンチのカウントダウン。「1月14日のローンチまでの日数を数え、残っている作業としてQA、価格ページ、プレスキットを並べるHome Screenウィジェットを作って」"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "保護したい文章をドラッグし、右クリックで文字コードをかき混ぜて隠す段階。出典 RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "残り31日と、残る三つのタスクを表示したローンチのカウントダウンウィジェット"
               },
               {
                 "t": "p",
-                "x": "画面キャプチャーまでは防げず、スクリーンリーダーなどのアクセシビリティ機能と衝突する点は課題だ。RMITはスクリーンリーダーとの互換性の改善を進めており、それまでは学内の学生向け学習資料にこの書体を使わないよう勧めている。"
+                "x": "各ウィジェットは、Claudeに接続したアプリ一つ、または承認したWebサイトを利用できる。ウィジェットはClaudeアプリを閉じていても更新を続け、通常15～60分ごとに再読み込みされる。Androidでは、リストのスクロールやウィジェットへの直接入力、壁紙に合わせた見た目の調整もできる。ウィジェットにはiOS 26.4以降またはAndroid 12以降が必要だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "阻挡AI爬虫的\n字体Sans AI",
-          "body": "Sans AI把字符换成随机Unicode，爬虫只能抓到毫无意义的字符串。",
-          "mini_headline": "防AI字体Sans AI",
+          "headline": "Claude用一句提示\n生成定制手机小组件",
+          "body": "Claude现可根据提示为iPhone、iPad和Android生成主屏幕小组件。",
+          "mini_headline": "Claude可制作主屏幕小组件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "“Sans AI”是一款基于字体排印的安全工具，它把可见的字形与背后的代码分离，以阻止AI未经授权收集数据。该工具由澳大利亚RMIT大学媒体与传播学院和芬兰赫尔辛基的字体设计工作室“Public Letters”联合推出，合作方还有澳大利亚作家协会（AWG）和TBWA墨尔本。"
+                "x": "现在，你可以为想在手机上快速查看的内容制作个人小组件，比如下一场会议的笔记或上线前剩下的任务。告诉Claude你想看什么、希望它是什么样子即可。Claude可以从你连接的应用中提取细节；想改动什么，直接提出即可。小组件以测试版形式向Pro、Max和Ultra方案开放。"
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Sans AI由Eino Korkala和Daniel Coull设计，让屏幕上显示的字形与Unicode编码错位对应。用户通过Chrome扩展或专用转换器进行保护处理后，每个字符都会被分配一个随机编码，并生成仅供该文档使用的复制网页字体。人能正常阅读这些文字，但按编码值抓取句子的AI机器人只能抓到一堆乱码。"
+                "x": "会议准备。“帮我做一个Home Screen小组件，显示我的下一场会议、需要了解的信息，以及一个加入按钮。”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "示意图：使用Sans AI的文字被AI爬虫机器人抓取后成为无法解读的乱码。来源 RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "带有Join按钮的下一场会议小组件"
               },
               {
                 "t": "p",
-                "x": "在造型上，它复刻了1960年代IBM“Selectric”打字机所用的等宽字体，规格与Courier一致。字体包含4种样式和395个字符，其中有澳大利亚原住民语言的特殊字符；所有转换都只在用户电脑本地进行，不经过外部服务器。"
+                "x": "上线倒计时。“帮我做一个Home Screen小组件，倒数到我们1月14日上线，并列出剩余事项：QA、定价页面和新闻资料包。”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "选中要保护的文字，单击鼠标右键打乱并隐藏字符编码的步骤。来源 RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "显示还剩31天及三项待办任务的上线倒计时小组件"
               },
               {
                 "t": "p",
-                "x": "它无法阻止截屏，与屏幕阅读器等无障碍功能存在冲突也是待解决的问题。RMIT正在改进与屏幕阅读器的兼容性，在此之前建议校内面向学生的学习资料不要使用这款字体。"
+                "x": "每个小组件可以使用一个已连接到Claude的应用，或你批准的网站。即使关闭Claude应用，小组件也会继续更新，通常每15到60分钟刷新一次。在Android上，你还可以滚动列表、直接在小组件中输入，并让它与壁纸相配。小组件需要iOS 26.4或更高版本，或Android 12或更高版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sans AI, la tipografía que\nfrena a los scrapers de AI",
-          "body": "Sans AI cambia las letras por Unicode aleatorio y a los scrapers solo les deja cadenas sin sentido.",
-          "mini_headline": "Sans AI, la tipografía que frena a la AI",
+          "headline": "Claude crea widgets de móvil\ncon una instrucción de texto",
+          "body": "Claude ya genera widgets de Home Screen para iPhone, iPad y Android con una instrucción, en beta en planes de pago.",
+          "mini_headline": "Claude crea widgets para la pantalla de inicio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "‘Sans AI’ es una herramienta de seguridad basada en la tipografía que separa la forma visible de las letras del código que hay detrás para bloquear la recopilación no autorizada de datos por parte de la AI. La presentaron la Escuela de Medios y Comunicación de la universidad australiana RMIT y el estudio de diseño tipográfico ‘Public Letters’, de Helsinki (Finlandia), en colaboración con el Gremio de Escritores de Australia (AWG) y TBWA Melbourne."
+                "x": "Ahora puedes crear widgets personales para lo que quieras consultar rápidamente en el teléfono, como las notas de tu próxima reunión o las tareas pendientes antes de un lanzamiento. Dile a Claude qué quieres ver y cómo debe verse. Claude puede incorporar detalles de una app que conectes y, si quieres cambiar algo, basta con pedirlo. Los widgets están disponibles en beta en los planes Pro, Max y Ultra."
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Diseñada por Eino Korkala y Daniel Coull, Sans AI vincula de forma distinta los glifos que se ven en pantalla y sus valores Unicode. Al proteger un texto con la extensión de Chrome o con un conversor propio, se asigna un código aleatorio a cada letra y se genera una fuente web clonada exclusiva para ese documento. Las personas leen el texto con normalidad, pero los bots de AI que recopilan frases por su valor de código solo se llevan galimatías."
+                "x": "Preparación de reuniones. “Hazme un widget de Home Screen con mi próxima reunión, lo que necesito saber para ella y un botón para unirme.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "Gráfico que muestra cómo un texto con Sans AI llega a los bots de rastreo de AI como un galimatías indescifrable. Fuente: RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Widget de la próxima reunión con un botón Join"
               },
               {
                 "t": "p",
-                "x": "En lo formal, recupera una tipografía monoespaciada de la década de 1960 para la máquina de escribir ‘Selectric’ de IBM y coincide en métricas con Courier. Consta de 4 estilos y un juego de 395 caracteres que incluye caracteres especiales de lenguas aborígenes australianas, y toda la conversión se hace solo en el ordenador del usuario, sin servidores externos."
+                "x": "Cuenta atrás para el lanzamiento. “Hazme un widget de Home Screen con la cuenta atrás hasta nuestro lanzamiento del 14 de enero y lo que queda pendiente: QA, la página de precios y el kit de prensa.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "Paso en el que se arrastra el texto que se quiere proteger y, con un clic derecho, se mezclan y ocultan los códigos de sus caracteres. Fuente: RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "Widget de cuenta atrás para el lanzamiento que muestra 31 días restantes y tres tareas pendientes"
               },
               {
                 "t": "p",
-                "x": "No puede impedir las capturas de pantalla, y el conflicto con funciones de accesibilidad como los lectores de pantalla sigue pendiente. RMIT trabaja en mejorar la compatibilidad con lectores de pantalla y, mientras tanto, recomienda no usar la tipografía en materiales de estudio para sus estudiantes."
+                "x": "Cada widget puede usar una app que hayas conectado a Claude o sitios web que apruebes. Los widgets siguen actualizándose con la app de Claude cerrada, normalmente cada 15 a 60 minutos. En Android, además, puedes desplazarte por listas, escribir directamente en un widget y adaptarlo a tu fondo de pantalla. Los widgets requieren iOS 26.4 o posterior, o Android 12 o posterior."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "en": {
-          "headline": "Sans AI, a typeface built\nto block AI scrapers",
-          "body": "Sans AI swaps letters for random Unicode, leaving scrapers with nothing but meaningless strings.",
-          "mini_headline": "Sans AI, the typeface that blocks AI",
+        "ko": {
+          "headline": "Claude, 프롬프트로\n맞춤 폰 위젯 제작",
+          "body": "Claude가 프롬프트로 iPhone·iPad·Android 위젯을 만든다.",
+          "mini_headline": "Claude, 홈 화면 위젯을 만든다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "‘Sans AI’ is a typography-based security tool that separates the visible letterforms from the code behind them to block unauthorized AI data collection. It was launched by the School of Media and Communication at RMIT University in Australia and ‘Public Letters,’ a type design studio in Helsinki, Finland, in collaboration with the Australian Writers’ Guild (AWG) and TBWA Melbourne."
+                "x": "이제 다음 회의 메모나 출시 전 남은 작업처럼 휴대폰에서 빠르게 확인하고 싶은 내용을 개인 위젯으로 만들 수 있다. 무엇을 보고 싶은지, 어떤 모습이면 좋을지 Claude에게 말하면 된다. Claude는 연결한 앱에서 세부 정보를 가져올 수 있고, 바꾸고 싶은 부분이 있으면 요청만 하면 된다. 위젯은 Pro, Max, Ultra 플랜에서 베타로 제공된다."
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Designed by Eino Korkala and Daniel Coull, Sans AI maps the glyphs shown on screen to different Unicode values. When text is protected with the Chrome extension or a dedicated converter, each character is assigned a random code and a cloned web font is generated for that document alone. People read the letters normally, but AI bots that collect sentences by code value scrape only gibberish."
+                "x": "회의 준비. “다음 회의와 그 회의에 필요한 정보, 참가 버튼을 담은 Home Screen 위젯을 만들어 줘.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "A graphic visualizing how text set in Sans AI is collected by AI crawling bots as undecipherable gibberish. Source: RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Join 버튼이 있는 다음 회의 위젯"
               },
               {
                 "t": "p",
-                "x": "In form, it revives a 1960s monospaced typeface for the IBM ‘Selectric’ typewriter and matches the metrics of Courier. It comes in 4 styles with a set of 395 characters that includes special characters for Australian Aboriginal languages, and all conversion runs only on the user’s computer, with no external server."
+                "x": "출시 카운트다운. “1월 14일 출시까지 남은 날을 세고, 남은 일인 QA, 가격 페이지, 보도 자료 키트를 보여 주는 Home Screen 위젯을 만들어 줘.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "The step of dragging over the text to protect and right-clicking to scramble and hide its character codes. Source: RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "출시까지 31일 남았다고 표시하고 남은 작업 세 개를 보여 주는 카운트다운 위젯"
               },
               {
                 "t": "p",
-                "x": "It cannot stop screen captures, and its conflict with accessibility features such as screen readers remains an open problem. RMIT is working to improve screen reader compatibility and, until then, recommends that the typeface not be used in learning materials for its students."
+                "x": "각 위젯은 Claude에 연결한 앱 하나 또는 사용자가 승인한 웹사이트를 쓸 수 있다. 위젯은 Claude 앱을 닫아도 계속 업데이트되며, 보통 15~60분마다 새로 고쳐진다. Android에서는 목록을 스크롤하고, 위젯에 바로 입력하고, 배경화면에 맞춰 위젯을 꾸밀 수도 있다. 위젯을 쓰려면 iOS 26.4 이상 또는 Android 12 이상이 필요하다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIスクレイパーを防ぐ\n書体「Sans AI」",
-          "body": "Sans AIは文字を無作為なUnicodeに変え、スクレイパーに無意味な文字列だけ残す。",
-          "mini_headline": "AIを防ぐ書体Sans AI",
+          "headline": "Claude、プロンプトで\nスマホのウィジェット作成",
+          "body": "Claudeがプロンプトから、iPhone・iPad・Android用ウィジェットを作る。",
+          "mini_headline": "Claudeがホーム画面ウィジェットを作成",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "「Sans AI」は、見た目の字形と裏側のコードを切り離し、AIによる無断のデータ収集を防ぐタイポグラフィベースのセキュリティツールだ。オーストラリアのRMIT大学メディア・コミュニケーション学部と、フィンランド・ヘルシンキのタイプデザインスタジオ「Public Letters」が、オーストラリア作家組合(AWG)、TBWAメルボルンと協力して発表した。"
+                "x": "次の会議のメモやローンチ前に残ったタスクなど、スマホですばやく確認したい情報を自分用のウィジェットにできるようになった。何を表示したいか、どんな見た目にしたいかをClaudeに伝えるだけだ。Claudeは接続したアプリから詳細を取り込める。変えたい点があれば頼めばよい。ウィジェットはPro、Max、Ultraプランでベータ提供される。"
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Eino KorkalaとDaniel Coullが設計したSans AIは、画面に表示されるグリフとUnicodeを異なる形で対応させた。Chrome拡張機能や専用の変換ツールで保護処理を行うと、各文字にランダムなコードが割り当てられ、その文書専用の複製Webフォントが生成される。人は文字を自然に読めるが、コード値で文章を収集するAIボットは意味不明な文字列しか取得できない。"
+                "x": "会議の準備。「次の会議と、そのために知っておくべきこと、参加ボタンを載せたHome Screenウィジェットを作って」"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "Sans AIを適用した文章が、AIクローリングボットには解読不能な文字列として収集される様子を視覚化したグラフィック。出典 RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Joinボタン付きの次の会議ウィジェット"
               },
               {
                 "t": "p",
-                "x": "造形面では、1960年代のIBM「Selectric」タイプライター用の等幅書体を復刻しており、Courierと寸法が一致する。4つのスタイルと、オーストラリア先住民の言語の特殊文字を含む395字の文字セットで構成され、すべての変換は外部サーバーを使わずユーザーのコンピューター内だけで行われる。"
+                "x": "ローンチのカウントダウン。「1月14日のローンチまでの日数を数え、残っている作業としてQA、価格ページ、プレスキットを並べるHome Screenウィジェットを作って」"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "保護したい文章をドラッグし、右クリックで文字コードをかき混ぜて隠す段階。出典 RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "残り31日と、残る三つのタスクを表示したローンチのカウントダウンウィジェット"
               },
               {
                 "t": "p",
-                "x": "画面キャプチャーまでは防げず、スクリーンリーダーなどのアクセシビリティ機能と衝突する点は課題だ。RMITはスクリーンリーダーとの互換性の改善を進めており、それまでは学内の学生向け学習資料にこの書体を使わないよう勧めている。"
+                "x": "各ウィジェットは、Claudeに接続したアプリ一つ、または承認したWebサイトを利用できる。ウィジェットはClaudeアプリを閉じていても更新を続け、通常15～60分ごとに再読み込みされる。Androidでは、リストのスクロールやウィジェットへの直接入力、壁紙に合わせた見た目の調整もできる。ウィジェットにはiOS 26.4以降またはAndroid 12以降が必要だ。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "阻挡AI爬虫的\n字体Sans AI",
-          "body": "Sans AI把字符换成随机Unicode，爬虫只能抓到毫无意义的字符串。",
-          "mini_headline": "防AI字体Sans AI",
+          "headline": "Claude用一句提示\n生成定制手机小组件",
+          "body": "Claude现可根据提示为iPhone、iPad和Android生成主屏幕小组件。",
+          "mini_headline": "Claude可制作主屏幕小组件",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "“Sans AI”是一款基于字体排印的安全工具，它把可见的字形与背后的代码分离，以阻止AI未经授权收集数据。该工具由澳大利亚RMIT大学媒体与传播学院和芬兰赫尔辛基的字体设计工作室“Public Letters”联合推出，合作方还有澳大利亚作家协会（AWG）和TBWA墨尔本。"
+                "x": "现在，你可以为想在手机上快速查看的内容制作个人小组件，比如下一场会议的笔记或上线前剩下的任务。告诉Claude你想看什么、希望它是什么样子即可。Claude可以从你连接的应用中提取细节；想改动什么，直接提出即可。小组件以测试版形式向Pro、Max和Ultra方案开放。"
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Sans AI由Eino Korkala和Daniel Coull设计，让屏幕上显示的字形与Unicode编码错位对应。用户通过Chrome扩展或专用转换器进行保护处理后，每个字符都会被分配一个随机编码，并生成仅供该文档使用的复制网页字体。人能正常阅读这些文字，但按编码值抓取句子的AI机器人只能抓到一堆乱码。"
+                "x": "会议准备。“帮我做一个Home Screen小组件，显示我的下一场会议、需要了解的信息，以及一个加入按钮。”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "示意图：使用Sans AI的文字被AI爬虫机器人抓取后成为无法解读的乱码。来源 RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "带有Join按钮的下一场会议小组件"
               },
               {
                 "t": "p",
-                "x": "在造型上，它复刻了1960年代IBM“Selectric”打字机所用的等宽字体，规格与Courier一致。字体包含4种样式和395个字符，其中有澳大利亚原住民语言的特殊字符；所有转换都只在用户电脑本地进行，不经过外部服务器。"
+                "x": "上线倒计时。“帮我做一个Home Screen小组件，倒数到我们1月14日上线，并列出剩余事项：QA、定价页面和新闻资料包。”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "选中要保护的文字，单击鼠标右键打乱并隐藏字符编码的步骤。来源 RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "显示还剩31天及三项待办任务的上线倒计时小组件"
               },
               {
                 "t": "p",
-                "x": "它无法阻止截屏，与屏幕阅读器等无障碍功能存在冲突也是待解决的问题。RMIT正在改进与屏幕阅读器的兼容性，在此之前建议校内面向学生的学习资料不要使用这款字体。"
+                "x": "每个小组件可以使用一个已连接到Claude的应用，或你批准的网站。即使关闭Claude应用，小组件也会继续更新，通常每15到60分钟刷新一次。在Android上，你还可以滚动列表、直接在小组件中输入，并让它与壁纸相配。小组件需要iOS 26.4或更高版本，或Android 12或更高版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Sans AI, la tipografía que\nfrena a los scrapers de AI",
-          "body": "Sans AI cambia las letras por Unicode aleatorio y a los scrapers solo les deja cadenas sin sentido.",
-          "mini_headline": "Sans AI, la tipografía que frena a la AI",
+          "headline": "Claude crea widgets de móvil\ncon una instrucción de texto",
+          "body": "Claude ya genera widgets de Home Screen para iPhone, iPad y Android con una instrucción, en beta en planes de pago.",
+          "mini_headline": "Claude crea widgets para la pantalla de inicio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "p",
-                "x": "‘Sans AI’ es una herramienta de seguridad basada en la tipografía que separa la forma visible de las letras del código que hay detrás para bloquear la recopilación no autorizada de datos por parte de la AI. La presentaron la Escuela de Medios y Comunicación de la universidad australiana RMIT y el estudio de diseño tipográfico ‘Public Letters’, de Helsinki (Finlandia), en colaboración con el Gremio de Escritores de Australia (AWG) y TBWA Melbourne."
+                "x": "Ahora puedes crear widgets personales para lo que quieras consultar rápidamente en el teléfono, como las notas de tu próxima reunión o las tareas pendientes antes de un lanzamiento. Dile a Claude qué quieres ver y cómo debe verse. Claude puede incorporar detalles de una app que conectes y, si quieres cambiar algo, basta con pedirlo. Los widgets están disponibles en beta en los planes Pro, Max y Ultra."
               },
               {
                 "t": "video",
-                "yt": "Zg4Y4iAKcc4"
+                "yt": "Vyf_xvsn4Os"
               },
               {
                 "t": "p",
-                "x": "Diseñada por Eino Korkala y Daniel Coull, Sans AI vincula de forma distinta los glifos que se ven en pantalla y sus valores Unicode. Al proteger un texto con la extensión de Chrome o con un conversor propio, se asigna un código aleatorio a cada letra y se genera una fuente web clonada exclusiva para ese documento. Las personas leen el texto con normalidad, pero los bots de AI que recopilan frases por su valor de código solo se llevan galimatías."
+                "x": "Preparación de reuniones. “Hazme un widget de Home Screen con mi próxima reunión, lo que necesito saber para ella y un botón para unirme.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101404/20261211011402-20261211_011402-832x407.jpg",
-                "cap": "Gráfico que muestra cómo un texto con Sans AI llega a los bots de rastreo de AI como un galimatías indescifrable. Fuente: RMIT University"
+                "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+                "cap": "Widget de la próxima reunión con un botón Join"
               },
               {
                 "t": "p",
-                "x": "En lo formal, recupera una tipografía monoespaciada de la década de 1960 para la máquina de escribir ‘Selectric’ de IBM y coincide en métricas con Courier. Consta de 4 estilos y un juego de 395 caracteres que incluye caracteres especiales de lenguas aborígenes australianas, y toda la conversión se hace solo en el ordenador del usuario, sin servidores externos."
+                "x": "Cuenta atrás para el lanzamiento. “Hazme un widget de Home Screen con la cuenta atrás hasta nuestro lanzamiento del 14 de enero y lo que queda pendiente: QA, la página de precios y el kit de prensa.”"
               },
               {
                 "t": "img",
-                "src": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/12/11101500/20261211011500-obscure-832x494.jpg",
-                "cap": "Paso en el que se arrastra el texto que se quiere proteger y, con un clic derecho, se mezclan y ocultan los códigos de sus caracteres. Fuente: RMIT University"
+                "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+                "cap": "Widget de cuenta atrás para el lanzamiento que muestra 31 días restantes y tres tareas pendientes"
               },
               {
                 "t": "p",
-                "x": "No puede impedir las capturas de pantalla, y el conflicto con funciones de accesibilidad como los lectores de pantalla sigue pendiente. RMIT trabaja en mejorar la compatibilidad con lectores de pantalla y, mientras tanto, recomienda no usar la tipografía en materiales de estudio para sus estudiantes."
+                "x": "Cada widget puede usar una app que hayas conectado a Claude o sitios web que apruebes. Los widgets siguen actualizándose con la app de Claude cerrada, normalmente cada 15 a 60 minutos. En Android, además, puedes desplazarte por listas, escribir directamente en un widget y adaptarlo a tu fondo de pantalla. Los widgets requieren iOS 26.4 o posterior, o Android 12 o posterior."
               }
             ]
           }
@@ -1521,285 +1381,195 @@
       }
     },
     {
-      "id": "cintoo-ai-studio-mcp",
+      "id": "supernova-figma-to-code-audit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
-      "body": "Cintoo AI Studio와 MCP가 P&ID 도면과 3D 스캔을 잇는다.",
-      "mini_headline": "Cintoo, 도면과 스캔 연결",
-      "tool": "Text-to-CAD",
-      "source": "Robotics & Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/11/cintoo-launches-ai-studio-to-connect-engineering-drawings-with-physical-assets/108580/",
-      "accent": "#eb367f",
-      "motif": "cube",
+      "headline": "Supernova가 비교한\nFigma-to-code",
+      "body": "Supernova가 Figma MCP 등 세 방식의 off-token 값을 셌다.",
+      "mini_headline": "Supernova, Figma-to-code 경로 평가",
+      "tool": "Design Tokens",
+      "source": "Supernova",
+      "url": "https://www.supernova.io/blog/figma-to-code-design-system-mcp",
+      "accent": "#2ec5c5",
+      "motif": "swatch",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+            "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
           },
           {
             "t": "p",
-            "x": "Cintoo가 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다. 산업 현장 팀이 엔지니어링 도면과 시설 3D 스캔을 연결하도록 돕는 도구다."
+            "x": "Supernova가 통제된 조건에서 직접 진행한 화면 감사에서, Figma MCP로 받은 가공 전 Figma 컨텍스트는 design-system 계약 16개 중 0개를 해결했다. 컴포넌트를 모두 처음부터 다시 만들면서 하드코딩된 hex·픽셀 리터럴을 16개나 쏟아냈다. 부분적인 Figma Code Connect 템플릿을 더하자 해결된 계약이 16개 중 4개로 늘었지만, 원시 리터럴 10개가 여전히 남았고 @acme/ui 컴포넌트 2개가 빠졌다. 프레임 컨텍스트를 Supernova MCP와 함께 쓰자 16개 중 16개 계약이 모두 해결됐다고 Supernova는 밝혔다."
           },
           {
             "t": "p",
-            "x": "커넥터를 쓰면 이미 쓰던 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 붙이고, 자연어로 물어 자산을 찾고, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+            "x": "Supernova는 정식 컴포넌트 네 개, 사용 중단된 컴포넌트 한 개, 시맨틱 CSS 커스텀 속성 여덟 개로 이뤄진 TypeScript·React 픽스처(Team Access & Billing Settings Drawer)를 만들고, 문서화된 서버 페이로드를 기준으로 세 구성을 감사했다. 이번 감사는 실시간 multi-run LLM 샘플링이 아니라 4-component 픽스처 하나를 테스트한 결과이며, 다른 모델을 쓰거나 Code Connect를 전부 적용하면 수치가 달라진다고 Supernova는 덧붙였다."
+          },
+          {
+            "t": "img",
+            "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+            "cap": "16개 계약을 기준으로 Figma MCP, Code Connect+Figma MCP, Supernova MCP를 비교한 Supernova 자료"
           },
           {
             "t": "p",
-            "x": "팀은 AI Studio에서 Cintoo 안에 맞춤형 애플리케이션을 만들어 호스팅하고, 기존 권한을 그대로 둔 채 동료와 협력업체에 공유한다."
-          },
-          {
-            "t": "p",
-            "x": "첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설을 겨냥했다. 배관 계장도를 읽고 3D 스캔에서 설비를 찾아낸 뒤 도면 태그를 실제 자산과 잇는다."
-          },
-          {
-            "t": "p",
-            "x": "엔지니어가 도면에서 밸브를 고르면 스캔된 시설 안의 위치가 관련 문서와 함께 뜬다. 팀은 단계마다 결과를 검토하고 고칠 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Cintoo는 AI Studio로 만든 애플리케이션이 실행할 때마다 대규모 언어 모델 토큰을 쓰지 않아도 되고, 프로젝트 데이터는 자사 플랫폼 밖으로 나가지 않는다고 설명한다."
-          },
-          {
-            "t": "p",
-            "x": "회사는 고객의 초기 프로젝트를 돕기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 석유·가스 기업 여러 곳이 이미 얼리 액세스에 들어왔다."
+            "x": "모든 구현은 tsc --noEmit에서 TypeScript 오류 하나 없이 컴파일됐다. Supernova는 표준 CI 타입 검사만으로는 하드코딩된 스타일 드리프트를 전혀 잡지 못한다는 사실이 이 결과로 드러났다고 설명한다. 그래서 Supernova는 디자이너가 그린 것은 Figma MCP로, 코드베이스가 허용하는 것은 Supernova MCP로 확인하도록 둘을 함께 쓰라고 권한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Cintoo AI Studio links\ndrawings to 3D scans",
-          "body": "Cintoo's AI Studio and MCP connector link P&ID drawings to 3D scans so teams can query both through AI assistants.",
-          "mini_headline": "Cintoo links\ndrawings to scans",
+          "headline": "Supernova benchmarks three\nFigma-to-code setups",
+          "body": "Supernova's own audit of Figma MCP, Code Connect and its MCP counts off-token literals, missing components and drift.",
+          "mini_headline": "Supernova rates Figma-to-code paths",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo has introduced AI Studio and a Model Context Protocol (MCP) connector to help industrial teams connect engineering drawings with 3D scans of their facilities."
+                "x": "In Supernova's own controlled screen audit, raw Figma context over Figma MCP resolved 0 of 16 design-system contracts, emitting 16 hardcoded hex and pixel literals while rebuilding every component from scratch. Adding partial Figma Code Connect templates raised resolution to 4 of 16 contracts, yet still left 10 raw literals and 2 missing @acme/ui components. Pairing frame context with Supernova MCP resolved all 16 of 16 contracts, according to Supernova."
               },
               {
                 "t": "p",
-                "x": "The connector allows users to connect existing AI assistants to reality capture and BIM/CAD data, find assets using natural-language queries and automate quality control and asset management workflows."
+                "x": "Supernova built a TypeScript and React fixture (a Team Access & Billing Settings Drawer) with four canonical components, one deprecated component and eight semantic CSS custom properties, and audited three setups against documented server payloads. Supernova notes the audit tests one 4-component fixture rather than live multi-run LLM sampling, and that different models or full Code Connect coverage change the counts."
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "Supernova's comparison of Figma MCP, Code Connect plus Figma MCP, and Supernova MCP across 16 contracts"
               },
               {
                 "t": "p",
-                "x": "AI Studio enables teams to build and host custom applications within Cintoo, sharing them with colleagues and contractors under their existing permissions."
-              },
-              {
-                "t": "p",
-                "x": "The company’s initial contextualization applications are designed for oil and gas facilities. They read piping and instrumentation diagrams, identify equipment in 3D scans and link drawing tags to physical assets."
-              },
-              {
-                "t": "p",
-                "x": "Engineers can select a valve on a drawing and view its location in the scanned facility alongside related documentation. Teams can review and correct the results at each stage."
-              },
-              {
-                "t": "p",
-                "x": "Dominique Pouliquen, CEO of Cintoo: “Our customers already have AI assistants that they use and trust but these lack an accurate picture of their sites.”"
-              },
-              {
-                "t": "p",
-                "x": "Cintoo says applications built in AI Studio can operate without consuming large language model tokens each time they are used, while project data remains within its platform."
-              },
-              {
-                "t": "p",
-                "x": "The company has established an AI Solutions Team in Europe and the US to support customers with their initial projects. Several oil and gas companies have already participated in early access, according to Cintoo."
+                "x": "Every implementation compiled with zero TypeScript errors under tsc --noEmit, which Supernova says shows standard CI type checks catch none of the hardcoded styling drift. Supernova recommends pairing Figma MCP, for what the designer drew, with Supernova MCP, for what the codebase permits."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
-          "body": "Cintoo AI Studio와 MCP가 P&ID 도면과 3D 스캔을 잇는다.",
-          "mini_headline": "Cintoo, 도면과 스캔 연결",
+          "headline": "Supernova가 비교한\nFigma-to-code",
+          "body": "Supernova가 Figma MCP 등 세 방식의 off-token 값을 셌다.",
+          "mini_headline": "Supernova, Figma-to-code 경로 평가",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo가 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다. 산업 현장 팀이 엔지니어링 도면과 시설 3D 스캔을 연결하도록 돕는 도구다."
+                "x": "Supernova가 통제된 조건에서 직접 진행한 화면 감사에서, Figma MCP로 받은 가공 전 Figma 컨텍스트는 design-system 계약 16개 중 0개를 해결했다. 컴포넌트를 모두 처음부터 다시 만들면서 하드코딩된 hex·픽셀 리터럴을 16개나 쏟아냈다. 부분적인 Figma Code Connect 템플릿을 더하자 해결된 계약이 16개 중 4개로 늘었지만, 원시 리터럴 10개가 여전히 남았고 @acme/ui 컴포넌트 2개가 빠졌다. 프레임 컨텍스트를 Supernova MCP와 함께 쓰자 16개 중 16개 계약이 모두 해결됐다고 Supernova는 밝혔다."
               },
               {
                 "t": "p",
-                "x": "커넥터를 쓰면 이미 쓰던 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 붙이고, 자연어로 물어 자산을 찾고, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+                "x": "Supernova는 정식 컴포넌트 네 개, 사용 중단된 컴포넌트 한 개, 시맨틱 CSS 커스텀 속성 여덟 개로 이뤄진 TypeScript·React 픽스처(Team Access & Billing Settings Drawer)를 만들고, 문서화된 서버 페이로드를 기준으로 세 구성을 감사했다. 이번 감사는 실시간 multi-run LLM 샘플링이 아니라 4-component 픽스처 하나를 테스트한 결과이며, 다른 모델을 쓰거나 Code Connect를 전부 적용하면 수치가 달라진다고 Supernova는 덧붙였다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "16개 계약을 기준으로 Figma MCP, Code Connect+Figma MCP, Supernova MCP를 비교한 Supernova 자료"
               },
               {
                 "t": "p",
-                "x": "팀은 AI Studio에서 Cintoo 안에 맞춤형 애플리케이션을 만들어 호스팅하고, 기존 권한을 그대로 둔 채 동료와 협력업체에 공유한다."
-              },
-              {
-                "t": "p",
-                "x": "첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설을 겨냥했다. 배관 계장도를 읽고 3D 스캔에서 설비를 찾아낸 뒤 도면 태그를 실제 자산과 잇는다."
-              },
-              {
-                "t": "p",
-                "x": "엔지니어가 도면에서 밸브를 고르면 스캔된 시설 안의 위치가 관련 문서와 함께 뜬다. 팀은 단계마다 결과를 검토하고 고칠 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo는 AI Studio로 만든 애플리케이션이 실행할 때마다 대규모 언어 모델 토큰을 쓰지 않아도 되고, 프로젝트 데이터는 자사 플랫폼 밖으로 나가지 않는다고 설명한다."
-              },
-              {
-                "t": "p",
-                "x": "회사는 고객의 초기 프로젝트를 돕기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 석유·가스 기업 여러 곳이 이미 얼리 액세스에 들어왔다."
+                "x": "모든 구현은 tsc --noEmit에서 TypeScript 오류 하나 없이 컴파일됐다. Supernova는 표준 CI 타입 검사만으로는 하드코딩된 스타일 드리프트를 전혀 잡지 못한다는 사실이 이 결과로 드러났다고 설명한다. 그래서 Supernova는 디자이너가 그린 것은 Figma MCP로, 코드베이스가 허용하는 것은 Supernova MCP로 확인하도록 둘을 함께 쓰라고 권한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cintoo、図面と3D\nAI Studioで連結",
-          "body": "CintooのAI StudioとMCPコネクタがP&ID図面を3Dスキャンと結ぶ。",
-          "mini_headline": "Cintoo、図面とスキャンを連結",
+          "headline": "Supernovaが比較\nFigma-to-code",
+          "body": "SupernovaがFigma MCPなど三方式のoff-tokenリテラルや欠落を数えた。",
+          "mini_headline": "SupernovaがFigma-to-codeの手法を評価",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintooは、産業分野のチームがエンジニアリング図面と施設の3Dスキャンを結び付けられるよう、AI StudioとModel Context Protocol(MCP)コネクタを発表した。"
+                "x": "Supernovaが自社で実施した統制された画面監査では、Figma MCP経由の生のFigmaコンテキストはdesign-systemの契約16件のうち0件しか解決できず、すべてのコンポーネントを一から作り直しながら、ハードコードされたhexやピクセルのリテラルを16個出力した。部分的なFigma Code Connectテンプレートを加えると解決数は16件中4件に増えたが、なお生のリテラル10個が残り、@acme/uiのコンポーネント2個が欠けていた。Supernovaによると、フレームのコンテキストをSupernova MCPと組み合わせると、16件中16件すべての契約が解決した。"
               },
               {
                 "t": "p",
-                "x": "このコネクタにより、ユーザーは既存のAIアシスタントをリアリティキャプチャやBIM/CADのデータに接続し、自然言語の問い合わせで資産を検索し、品質管理や資産管理のワークフローを自動化できる。"
+                "x": "Supernovaは、正規コンポーネント四つ、非推奨コンポーネント一つ、セマンティックなCSSカスタムプロパティ八つを備えたTypeScriptとReactのフィクスチャ(Team Access & Billing Settings Drawer)を作り、文書化されたサーバーペイロードに照らして三つの構成を監査した。Supernovaは、この監査がライブのmulti-run LLMサンプリングではなく、4-componentのフィクスチャ一つを検証したものであり、別のモデルやCode Connectの完全な適用で数値は変わると注記している。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "16件の契約について、Figma MCP、Code Connect+Figma MCP、Supernova MCPを比較したSupernovaの図"
               },
               {
                 "t": "p",
-                "x": "AI Studioでは、チームがCintoo内でカスタムアプリケーションを構築・ホストし、既存の権限のまま同僚や協力会社と共有できる。"
-              },
-              {
-                "t": "p",
-                "x": "同社の最初のコンテキスト化アプリケーションは石油・ガス施設向けに設計されている。配管計装図を読み取り、3Dスキャン内の機器を特定し、図面上のタグを実際の資産に結び付ける。"
-              },
-              {
-                "t": "p",
-                "x": "エンジニアは図面上のバルブを選択し、スキャンされた施設内での位置を関連文書とともに確認できる。チームは各段階で結果を確認し、修正できる。"
-              },
-              {
-                "t": "p",
-                "x": "CintooのCEO、Dominique Pouliquenは「顧客はすでに日常的に使い、信頼しているAIアシスタントを持っているが、それらは現場の正確な姿を把握していない」と語る。"
-              },
-              {
-                "t": "p",
-                "x": "Cintooによると、AI Studioで構築したアプリケーションは使うたびに大規模言語モデルのトークンを消費することなく動作し、プロジェクトデータは同社のプラットフォーム内にとどまる。"
-              },
-              {
-                "t": "p",
-                "x": "同社は顧客の初期プロジェクトを支援するため、欧州とUS(米国)にAI Solutions Teamを設置した。Cintooによれば、すでに複数の石油・ガス企業がアーリーアクセスに参加している。"
+                "x": "すべての実装はtsc --noEmitでTypeScriptエラーがゼロのままコンパイルされた。Supernovaによれば、これは標準的なCIの型チェックではハードコードされたスタイルのドリフトを一つも検出できないことを示している。Supernovaは、デザイナーが描いたものにはFigma MCPを、コードベースが許容するものにはSupernova MCPを、組み合わせて使うよう勧めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cintoo把图纸与3D\n扫描连进AI Studio",
-          "body": "Cintoo的AI Studio与MCP连接器把P&ID图纸和3D扫描连在一起。",
-          "mini_headline": "Cintoo连接图纸与扫描",
+          "headline": "Supernova评测三种\nFigma-to-code",
+          "body": "Supernova自测Figma MCP等三种方案，统计off-token字面量与偏移。",
+          "mini_headline": "Supernova评估Figma-to-code路径",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo推出了AI Studio和Model Context Protocol（MCP）连接器，帮助工业团队把工程图纸与设施的3D扫描关联起来。"
+                "x": "在Supernova自行开展的受控界面审计中，通过Figma MCP获取的原始Figma上下文在16项design-system契约中解决了0项，在从头重建所有组件的同时输出了16个硬编码的hex和像素字面量。加入部分Figma Code Connect模板后，解决数提升到16项中的4项，但仍留下10个原始字面量，并缺失2个@acme/ui组件。据Supernova称，将框架上下文与Supernova MCP搭配使用后，16项契约中的16项全部得到解决。"
               },
               {
                 "t": "p",
-                "x": "借助该连接器，用户可以把现有的AI助手接入实景采集数据和BIM/CAD数据，用自然语言查询查找资产，并让质量控制和资产管理工作流自动化。"
+                "x": "Supernova构建了一个TypeScript和React测试夹具（Team Access & Billing Settings Drawer），包含四个规范组件、一个已弃用组件和八个语义化CSS自定义属性，并对照有文档记录的服务器载荷审计了三种配置。Supernova指出，此次审计测试的是单个4-component夹具，而非实时multi-run LLM采样；换用其他模型或完整覆盖Code Connect都会改变计数结果。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "Supernova针对16项契约，对比Figma MCP、Code Connect加Figma MCP以及Supernova MCP"
               },
               {
                 "t": "p",
-                "x": "AI Studio让团队能在Cintoo内构建和托管定制应用，并按现有权限与同事和承包商共享。"
-              },
-              {
-                "t": "p",
-                "x": "该公司首批情境化应用面向油气设施设计，能读取管道及仪表流程图，在3D扫描中识别设备，并把图纸标签与实物资产关联。"
-              },
-              {
-                "t": "p",
-                "x": "工程师可以在图纸上选中一个阀门，查看它在扫描设施中的位置以及相关文档。团队可以在每个阶段审核并修正结果。"
-              },
-              {
-                "t": "p",
-                "x": "Cintoo CEO Dominique Pouliquen表示：“我们的客户已经有了自己在用、也信任的AI助手，但这些助手缺乏对其现场的准确认识。”"
-              },
-              {
-                "t": "p",
-                "x": "Cintoo称，在AI Studio中构建的应用每次使用时无需消耗大语言模型token即可运行，项目数据也始终留在其平台内。"
-              },
-              {
-                "t": "p",
-                "x": "该公司已在欧洲和美国（US）组建AI Solutions Team，支持客户开展首批项目。据Cintoo介绍，已有多家油气公司参与了早期试用。"
+                "x": "所有实现在tsc --noEmit下均以零个TypeScript错误通过编译。Supernova认为，这说明标准CI类型检查完全捕捉不到硬编码样式造成的偏移。Supernova建议将Figma MCP（对应设计师画了什么）与Supernova MCP（对应代码库允许什么）搭配使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cintoo AI Studio enlaza\nplanos con escaneos 3D",
-          "body": "AI Studio y el conector MCP de Cintoo enlazan planos P&ID con escaneos 3D para consultarlos con asistentes de AI.",
-          "mini_headline": "Cintoo enlaza planos y escaneos",
+          "headline": "Supernova compara tres flujos\nFigma-to-code",
+          "body": "Supernova audita Figma MCP, Code Connect y su MCP y cuenta literales off-token, componentes ausentes y desvíos.",
+          "mini_headline": "Supernova evalúa rutas Figma-to-code",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo ha presentado AI Studio y un conector Model Context Protocol (MCP) para ayudar a los equipos industriales a vincular los planos de ingeniería con los escaneos 3D de sus instalaciones."
+                "x": "En la auditoría controlada de pantallas que realizó la propia Supernova, el contexto bruto de Figma a través de Figma MCP resolvió 0 de 16 contratos de design-system y emitió 16 literales hex y de píxeles fijados en el código, mientras reconstruía cada componente desde el principio. Añadir plantillas parciales de Figma Code Connect elevó la resolución a 4 de 16 contratos, pero aún dejó 10 literales sin procesar y 2 componentes de @acme/ui ausentes. Combinar el contexto del marco con Supernova MCP resolvió los 16 de 16 contratos, según Supernova."
               },
               {
                 "t": "p",
-                "x": "El conector permite conectar los asistentes de AI existentes con datos de captura de la realidad y de BIM/CAD, localizar activos mediante consultas en lenguaje natural y automatizar flujos de control de calidad y gestión de activos."
+                "x": "Supernova creó un fixture de TypeScript y React (un Team Access & Billing Settings Drawer) con cuatro componentes canónicos, un componente obsoleto y ocho propiedades personalizadas de CSS semánticas, y auditó tres configuraciones frente a payloads de servidor documentados. Supernova señala que la auditoría prueba un único fixture 4-component, no un muestreo multi-run de LLM en vivo, y que otros modelos o una cobertura completa de Code Connect cambian los recuentos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "Comparación de Supernova entre Figma MCP, Code Connect más Figma MCP y Supernova MCP en 16 contratos"
               },
               {
                 "t": "p",
-                "x": "AI Studio permite a los equipos crear y alojar aplicaciones personalizadas dentro de Cintoo y compartirlas con colegas y contratistas según sus permisos actuales."
-              },
-              {
-                "t": "p",
-                "x": "Las primeras aplicaciones de contextualización de la empresa están pensadas para instalaciones de petróleo y gas. Leen diagramas de tuberías e instrumentación, identifican equipos en los escaneos 3D y vinculan las etiquetas de los planos con los activos físicos."
-              },
-              {
-                "t": "p",
-                "x": "Los ingenieros pueden seleccionar una válvula en un plano y ver su ubicación en la instalación escaneada junto con la documentación relacionada. Los equipos pueden revisar y corregir los resultados en cada etapa."
-              },
-              {
-                "t": "p",
-                "x": "Dominique Pouliquen, CEO de Cintoo: “Nuestros clientes ya tienen asistentes de AI que usan y en los que confían, pero a estos les falta una imagen precisa de sus emplazamientos”."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo afirma que las aplicaciones creadas en AI Studio pueden funcionar sin consumir tokens de modelos de lenguaje grandes cada vez que se usan, y que los datos del proyecto permanecen dentro de su plataforma."
-              },
-              {
-                "t": "p",
-                "x": "La empresa ha creado un AI Solutions Team en Europa y Estados Unidos (US) para apoyar a los clientes en sus primeros proyectos. Según Cintoo, varias empresas de petróleo y gas ya han participado en el acceso anticipado."
+                "x": "Todas las implementaciones compilaron con cero errores de TypeScript con tsc --noEmit, lo que, según Supernova, muestra que las comprobaciones de tipos estándar de CI no detectan nada de la deriva de estilos fijados en el código. Supernova recomienda combinar Figma MCP, para lo que dibujó el diseñador, con Supernova MCP, para lo que permite la base de código."
               }
             ]
           }
@@ -1807,185 +1577,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Cintoo 도면·3D스캔\nAI Studio로 연결",
-          "body": "Cintoo AI Studio와 MCP가 P&ID 도면을 3D 스캔과 잇는다.",
-          "mini_headline": "Cintoo, 도면과 스캔 연결",
+          "headline": "Supernova가 비교한\nFigma-to-code",
+          "body": "Supernova가 Figma MCP 등 세 방식의 off-token 값을 셌다.",
+          "mini_headline": "Supernova, Figma-to-code 경로 평가",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo가 산업 현장 팀이 엔지니어링 도면과 시설의 3D 스캔을 연결하도록 돕는 AI Studio와 Model Context Protocol(MCP) 커넥터를 내놓았다."
+                "x": "Supernova가 자체적으로 통제된 조건에서 진행한 화면 감사에서, Figma MCP로 받은 가공되지 않은 Figma 컨텍스트는 design-system 계약 16개 중 0개를 해결했다. 모든 컴포넌트를 처음부터 다시 만들면서 하드코딩된 hex·픽셀 리터럴 16개를 쏟아냈다. 부분적인 Figma Code Connect 템플릿을 더하자 해결된 계약은 16개 중 4개로 늘었지만, 여전히 원시 리터럴 10개가 남았고 @acme/ui 컴포넌트 2개가 빠졌다. Supernova에 따르면 프레임 컨텍스트를 Supernova MCP와 함께 쓰자 16개 중 16개 계약이 모두 해결됐다."
               },
               {
                 "t": "p",
-                "x": "이 커넥터로 사용자는 기존 AI 비서를 리얼리티 캡처 데이터와 BIM/CAD 데이터에 연결하고, 자연어 질의로 자산을 찾으며, 품질 관리와 자산 관리 워크플로를 자동화할 수 있다."
+                "x": "Supernova는 정식 컴포넌트 네 개, 사용 중단된 컴포넌트 한 개, 시맨틱 CSS 커스텀 속성 여덟 개를 갖춘 TypeScript·React 픽스처(Team Access & Billing Settings Drawer)를 만들고, 문서화된 서버 페이로드를 기준으로 세 가지 구성을 감사했다. Supernova는 이 감사가 실시간 multi-run LLM 샘플링이 아니라 4-component 픽스처 하나를 테스트한 것이며, 다른 모델을 쓰거나 Code Connect를 전부 적용하면 수치가 달라진다고 밝혔다."
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "16개 계약을 기준으로 Figma MCP, Code Connect+Figma MCP, Supernova MCP를 비교한 Supernova 자료"
               },
               {
                 "t": "p",
-                "x": "AI Studio에서는 팀이 Cintoo 안에서 맞춤형 애플리케이션을 만들고 호스팅하며, 기존 권한 그대로 동료와 협력업체에 공유할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "회사의 첫 맥락화(contextualization) 애플리케이션은 석유·가스 시설용으로 설계됐다. 배관 계장도를 읽고, 3D 스캔에서 설비를 식별해 도면 태그를 실제 자산과 연결한다."
-              },
-              {
-                "t": "p",
-                "x": "엔지니어는 도면에서 밸브를 선택해 스캔된 시설 안의 위치를 관련 문서와 함께 볼 수 있다. 팀은 단계마다 결과를 검토하고 바로잡을 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo CEO Dominique Pouliquen은 “고객들은 이미 쓰고 신뢰하는 AI 비서를 갖고 있지만, 그 비서들은 현장의 정확한 모습을 알지 못한다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo는 AI Studio로 만든 애플리케이션이 쓸 때마다 대규모 언어 모델 토큰을 소모하지 않고도 작동하며, 프로젝트 데이터는 자사 플랫폼 안에 머문다고 설명한다."
-              },
-              {
-                "t": "p",
-                "x": "회사는 고객의 초기 프로젝트를 지원하기 위해 유럽과 미국(US)에 AI Solutions Team을 꾸렸다. Cintoo에 따르면 이미 여러 석유·가스 기업이 얼리 액세스에 참여했다."
+                "x": "모든 구현은 tsc --noEmit에서 TypeScript 오류 하나 없이 컴파일됐다. Supernova는 이 결과가 표준 CI 타입 검사로는 하드코딩된 스타일 드리프트를 전혀 잡아내지 못한다는 점을 보여 준다고 설명한다. Supernova는 디자이너가 그린 것은 Figma MCP로, 코드베이스가 허용하는 것은 Supernova MCP로 확인하도록 둘을 함께 쓰라고 권한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Cintoo、図面と3D\nAI Studioで連結",
-          "body": "CintooのAI StudioとMCPコネクタがP&ID図面を3Dスキャンと結ぶ。",
-          "mini_headline": "Cintoo、図面とスキャンを連結",
+          "headline": "Supernovaが比較\nFigma-to-code",
+          "body": "SupernovaがFigma MCPなど三方式のoff-tokenリテラルや欠落を数えた。",
+          "mini_headline": "SupernovaがFigma-to-codeの手法を評価",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintooは、産業分野のチームがエンジニアリング図面と施設の3Dスキャンを結び付けられるよう、AI StudioとModel Context Protocol(MCP)コネクタを発表した。"
+                "x": "Supernovaが自社で実施した統制された画面監査では、Figma MCP経由の生のFigmaコンテキストはdesign-systemの契約16件のうち0件しか解決できず、すべてのコンポーネントを一から作り直しながら、ハードコードされたhexやピクセルのリテラルを16個出力した。部分的なFigma Code Connectテンプレートを加えると解決数は16件中4件に増えたが、なお生のリテラル10個が残り、@acme/uiのコンポーネント2個が欠けていた。Supernovaによると、フレームのコンテキストをSupernova MCPと組み合わせると、16件中16件すべての契約が解決した。"
               },
               {
                 "t": "p",
-                "x": "このコネクタにより、ユーザーは既存のAIアシスタントをリアリティキャプチャやBIM/CADのデータに接続し、自然言語の問い合わせで資産を検索し、品質管理や資産管理のワークフローを自動化できる。"
+                "x": "Supernovaは、正規コンポーネント四つ、非推奨コンポーネント一つ、セマンティックなCSSカスタムプロパティ八つを備えたTypeScriptとReactのフィクスチャ(Team Access & Billing Settings Drawer)を作り、文書化されたサーバーペイロードに照らして三つの構成を監査した。Supernovaは、この監査がライブのmulti-run LLMサンプリングではなく、4-componentのフィクスチャ一つを検証したものであり、別のモデルやCode Connectの完全な適用で数値は変わると注記している。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "16件の契約について、Figma MCP、Code Connect+Figma MCP、Supernova MCPを比較したSupernovaの図"
               },
               {
                 "t": "p",
-                "x": "AI Studioでは、チームがCintoo内でカスタムアプリケーションを構築・ホストし、既存の権限のまま同僚や協力会社と共有できる。"
-              },
-              {
-                "t": "p",
-                "x": "同社の最初のコンテキスト化アプリケーションは石油・ガス施設向けに設計されている。配管計装図を読み取り、3Dスキャン内の機器を特定し、図面上のタグを実際の資産に結び付ける。"
-              },
-              {
-                "t": "p",
-                "x": "エンジニアは図面上のバルブを選択し、スキャンされた施設内での位置を関連文書とともに確認できる。チームは各段階で結果を確認し、修正できる。"
-              },
-              {
-                "t": "p",
-                "x": "CintooのCEO、Dominique Pouliquenは「顧客はすでに日常的に使い、信頼しているAIアシスタントを持っているが、それらは現場の正確な姿を把握していない」と語る。"
-              },
-              {
-                "t": "p",
-                "x": "Cintooによると、AI Studioで構築したアプリケーションは使うたびに大規模言語モデルのトークンを消費することなく動作し、プロジェクトデータは同社のプラットフォーム内にとどまる。"
-              },
-              {
-                "t": "p",
-                "x": "同社は顧客の初期プロジェクトを支援するため、欧州とUS(米国)にAI Solutions Teamを設置した。Cintooによれば、すでに複数の石油・ガス企業がアーリーアクセスに参加している。"
+                "x": "すべての実装はtsc --noEmitでTypeScriptエラーがゼロのままコンパイルされた。Supernovaによれば、これは標準的なCIの型チェックではハードコードされたスタイルのドリフトを一つも検出できないことを示している。Supernovaは、デザイナーが描いたものにはFigma MCPを、コードベースが許容するものにはSupernova MCPを、組み合わせて使うよう勧めている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Cintoo把图纸与3D\n扫描连进AI Studio",
-          "body": "Cintoo的AI Studio与MCP连接器把P&ID图纸和3D扫描连在一起。",
-          "mini_headline": "Cintoo连接图纸与扫描",
+          "headline": "Supernova评测三种\nFigma-to-code",
+          "body": "Supernova自测Figma MCP等三种方案，统计off-token字面量与偏移。",
+          "mini_headline": "Supernova评估Figma-to-code路径",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo推出了AI Studio和Model Context Protocol（MCP）连接器，帮助工业团队把工程图纸与设施的3D扫描关联起来。"
+                "x": "在Supernova自行开展的受控界面审计中，通过Figma MCP获取的原始Figma上下文在16项design-system契约中解决了0项，在从头重建所有组件的同时输出了16个硬编码的hex和像素字面量。加入部分Figma Code Connect模板后，解决数提升到16项中的4项，但仍留下10个原始字面量，并缺失2个@acme/ui组件。据Supernova称，将框架上下文与Supernova MCP搭配使用后，16项契约中的16项全部得到解决。"
               },
               {
                 "t": "p",
-                "x": "借助该连接器，用户可以把现有的AI助手接入实景采集数据和BIM/CAD数据，用自然语言查询查找资产，并让质量控制和资产管理工作流自动化。"
+                "x": "Supernova构建了一个TypeScript和React测试夹具（Team Access & Billing Settings Drawer），包含四个规范组件、一个已弃用组件和八个语义化CSS自定义属性，并对照有文档记录的服务器载荷审计了三种配置。Supernova指出，此次审计测试的是单个4-component夹具，而非实时multi-run LLM采样；换用其他模型或完整覆盖Code Connect都会改变计数结果。"
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "Supernova针对16项契约，对比Figma MCP、Code Connect加Figma MCP以及Supernova MCP"
               },
               {
                 "t": "p",
-                "x": "AI Studio让团队能在Cintoo内构建和托管定制应用，并按现有权限与同事和承包商共享。"
-              },
-              {
-                "t": "p",
-                "x": "该公司首批情境化应用面向油气设施设计，能读取管道及仪表流程图，在3D扫描中识别设备，并把图纸标签与实物资产关联。"
-              },
-              {
-                "t": "p",
-                "x": "工程师可以在图纸上选中一个阀门，查看它在扫描设施中的位置以及相关文档。团队可以在每个阶段审核并修正结果。"
-              },
-              {
-                "t": "p",
-                "x": "Cintoo CEO Dominique Pouliquen表示：“我们的客户已经有了自己在用、也信任的AI助手，但这些助手缺乏对其现场的准确认识。”"
-              },
-              {
-                "t": "p",
-                "x": "Cintoo称，在AI Studio中构建的应用每次使用时无需消耗大语言模型token即可运行，项目数据也始终留在其平台内。"
-              },
-              {
-                "t": "p",
-                "x": "该公司已在欧洲和美国（US）组建AI Solutions Team，支持客户开展首批项目。据Cintoo介绍，已有多家油气公司参与了早期试用。"
+                "x": "所有实现在tsc --noEmit下均以零个TypeScript错误通过编译。Supernova认为，这说明标准CI类型检查完全捕捉不到硬编码样式造成的偏移。Supernova建议将Figma MCP（对应设计师画了什么）与Supernova MCP（对应代码库允许什么）搭配使用。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cintoo AI Studio enlaza\nplanos con escaneos 3D",
-          "body": "AI Studio y el conector MCP de Cintoo enlazan planos P&ID con escaneos 3D para consultarlos con asistentes de AI.",
-          "mini_headline": "Cintoo enlaza planos y escaneos",
+          "headline": "Supernova compara tres flujos\nFigma-to-code",
+          "body": "Supernova audita Figma MCP, Code Connect y su MCP y cuenta literales off-token, componentes ausentes y desvíos.",
+          "mini_headline": "Supernova evalúa rutas Figma-to-code",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Cintoo-AI-Studio-PID.png"
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
               },
               {
                 "t": "p",
-                "x": "Cintoo ha presentado AI Studio y un conector Model Context Protocol (MCP) para ayudar a los equipos industriales a vincular los planos de ingeniería con los escaneos 3D de sus instalaciones."
+                "x": "En la auditoría controlada de pantallas que realizó la propia Supernova, el contexto bruto de Figma a través de Figma MCP resolvió 0 de 16 contratos de design-system y emitió 16 literales hex y de píxeles fijados en el código, mientras reconstruía cada componente desde el principio. Añadir plantillas parciales de Figma Code Connect elevó la resolución a 4 de 16 contratos, pero aún dejó 10 literales sin procesar y 2 componentes de @acme/ui ausentes. Combinar el contexto del marco con Supernova MCP resolvió los 16 de 16 contratos, según Supernova."
               },
               {
                 "t": "p",
-                "x": "El conector permite conectar los asistentes de AI existentes con datos de captura de la realidad y de BIM/CAD, localizar activos mediante consultas en lenguaje natural y automatizar flujos de control de calidad y gestión de activos."
+                "x": "Supernova creó un fixture de TypeScript y React (un Team Access & Billing Settings Drawer) con cuatro componentes canónicos, un componente obsoleto y ocho propiedades personalizadas de CSS semánticas, y auditó tres configuraciones frente a payloads de servidor documentados. Supernova señala que la auditoría prueba un único fixture 4-component, no un muestreo multi-run de LLM en vivo, y que otros modelos o una cobertura completa de Code Connect cambian los recuentos."
+              },
+              {
+                "t": "img",
+                "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+                "cap": "Comparación de Supernova entre Figma MCP, Code Connect más Figma MCP y Supernova MCP en 16 contratos"
               },
               {
                 "t": "p",
-                "x": "AI Studio permite a los equipos crear y alojar aplicaciones personalizadas dentro de Cintoo y compartirlas con colegas y contratistas según sus permisos actuales."
-              },
-              {
-                "t": "p",
-                "x": "Las primeras aplicaciones de contextualización de la empresa están pensadas para instalaciones de petróleo y gas. Leen diagramas de tuberías e instrumentación, identifican equipos en los escaneos 3D y vinculan las etiquetas de los planos con los activos físicos."
-              },
-              {
-                "t": "p",
-                "x": "Los ingenieros pueden seleccionar una válvula en un plano y ver su ubicación en la instalación escaneada junto con la documentación relacionada. Los equipos pueden revisar y corregir los resultados en cada etapa."
-              },
-              {
-                "t": "p",
-                "x": "Dominique Pouliquen, CEO de Cintoo: “Nuestros clientes ya tienen asistentes de AI que usan y en los que confían, pero a estos les falta una imagen precisa de sus emplazamientos”."
-              },
-              {
-                "t": "p",
-                "x": "Cintoo afirma que las aplicaciones creadas en AI Studio pueden funcionar sin consumir tokens de modelos de lenguaje grandes cada vez que se usan, y que los datos del proyecto permanecen dentro de su plataforma."
-              },
-              {
-                "t": "p",
-                "x": "La empresa ha creado un AI Solutions Team en Europa y Estados Unidos (US) para apoyar a los clientes en sus primeros proyectos. Según Cintoo, varias empresas de petróleo y gas ya han participado en el acceso anticipado."
+                "x": "Todas las implementaciones compilaron con cero errores de TypeScript con tsc --noEmit, lo que, según Supernova, muestra que las comprobaciones de tipos estándar de CI no detectan nada de la deriva de estilos fijados en el código. Supernova recomienda combinar Figma MCP, para lo que dibujó el diseñador, con Supernova MCP, para lo que permite la base de código."
               }
             ]
           }

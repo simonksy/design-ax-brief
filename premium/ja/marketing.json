@@ -8658,6 +8658,134 @@
           "x": "「カード会員(Card Members)は、よく知り愛着のあるブランドから自分に合った価値を得られるので、Amex Offersを気に入っている」とAmerican Expressは述べた。発表では、どのカードが対象か、OpenAIに対価が支払われるか、プラグインがどのデータを共有するか、頼まれずに示される特典にどう表示が付くかは明らかにされていない。"
         }
       ]
+    },
+    "marketing/muse-art-of-tea-conversions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+          "cap": "写真: Smith Collection/Gado / Contributor"
+        },
+        {
+          "t": "p",
+          "x": "9月、AIプラットフォームからArt of Teaへのコンバージョンを最も多くもたらしていたのはChatGPTで、同ブランドのウェブサイトに約3,000件のオーガニックコンバージョンを送っていた。11月にはその数が267件にまで落ち込んだ。一方、9月8日に公開されたMetaのMuseは、11月に約2,500件のオーガニックコンバージョンを生んだ。"
+        },
+        {
+          "t": "p",
+          "x": "Art of Teaのグロース担当ディレクター、Lisa Burtonは「ほとんど一夜にして流れが変わったようだ」と語る。Museでの追加のコンバージョン約1,000件は同ブランドの有料Instagram広告の一つから生まれたもので、今月はこれまでにShopifyのエージェント注文タブを通じてMuse経由の取引が15件記録されている。"
+        },
+        {
+          "t": "p",
+          "x": "これらの数字は一つのブランドの、Cyber Week前後の短い期間のものだ。OpenAIの広報担当者は数字は比較できないとし、ChatGPTの週間ユーザーが12億人(1.2 billion)を超える点を挙げた。"
+        },
+        {
+          "t": "p",
+          "x": "Profoundの研究者Allison Huangは83,000件を超えるユーザーとのやり取りを分析し、Museの会話の28%に購買意図があるのに対し、ChatGPTでは17%だったと明らかにした。少なくとも三人の広告バイヤーは、Metaのプラットフォーム内でまだ効果測定ができないため、MuseのROIを把握できないと述べた。"
+        }
+      ]
+    },
+    "marketing/google-search-shrinkflation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "検索にシュリンクフレーションの兆しが見え始めている。AlphabetはGoogleでの検索数がここ五年で最も速いペースで伸びているとするが、有料クリックの伸びはそれ以前の二四半期でいずれも13%だったのが、第三四半期には8%に鈍化した。その一方でクリック単価は上がり続けた。Alphabetの開示資料によると、CPCの上昇率は第二四半期が3%、第三四半期が4%だった。"
+        },
+        {
+          "t": "p",
+          "x": "AccuraCastのFarhad Divechaは「AI Overviewsでの広告の露出を見ると、広告主が競える枠はずっと少ない。つまり、目立つ数少ない枠の価格はずっと高くなる」と述べた。"
+        },
+        {
+          "t": "p",
+          "x": "Digidayのタウンホールに参加したエージェンシー幹部らは、クライアントは検索予算を削っていないものの、多くの消費者が「広告をクリックせず」、AI Overviewsやオーガニックの検索結果から必要な情報を得ていると話した。あるエージェンシーは、来年クライアントの検索予算の約15%を別の用途に移すことを検討している。"
+        },
+        {
+          "t": "p",
+          "x": "Performance Maxを使えば、検索から引き揚げた予算が別のGoogle製品に回る。WPP Mediaは、生成型検索の広告収入が来年には倍以上に増え、約$23 billion に達すると予測する。Kate Scott-Dawkinsの言葉を借りれば「管理されたカニバリゼーション(managed cannibalization)」だ。"
+        }
+      ]
+    },
+    "marketing/dingell-medical-deepfakes-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+          "cap": "Dingellの法案は、健康広告で実在の医師のAIディープフェイクを禁じ、プラットフォームを提訴できるようにする"
+        },
+        {
+          "t": "p",
+          "x": "Debbie Dingell下院議員(D-Mich.)は2026年12月10日、Stop Medical Deepfakes Act(H.R. 11337)を提出した。法案は、医療製品の販売や健康情報の提供に使われる、免許を持つ実在の医師のAI生成(AI-generated)の複製を禁じる。"
+        },
+        {
+          "t": "p",
+          "x": "対象は、免許を持つ医師が製品を推奨したり医療上の助言をしたりしているかのように偽って見せる音声、動画、視聴覚コンテンツで、架空の医師やテキストのみのチャットボットは含まない。責任は、故意、無謀、過失による行為に適用される。"
+        },
+        {
+          "t": "p",
+          "x": "プラットフォームはこうしたコンテンツをAI生成(AI-generated)と表示し、法律違反だと知った時点、または合理的に知り得た時点で削除しなければならない。削除期限は定めていない。執行はFTCが担い、被害を受けた個人は連邦裁判所でプラットフォームを提訴でき、紛争前の仲裁条項でこうした訴訟を妨げることはできない。"
+        },
+        {
+          "t": "p",
+          "x": "明確に表示された風刺やパロディ、合成であると開示した正当な報道や研究、医師が書面で許可したコンテンツは対象外となる。共同提案者は記載されておらず、第119議会は2027年1月3日に閉会する。American Medical Association(米国医師会)は法案を支持している。"
+        }
+      ]
+    },
+    "marketing/john-lewis-chatgpt-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+          "cap": "John Lewis"
+        },
+        {
+          "t": "p",
+          "x": "John Lewisは自社サイトにAIアシスタントを導入しただけでなく、OpenAIと提携し、ChatGPT内にスポンサー付きエージェントも投入する。"
+        },
+        {
+          "t": "p",
+          "x": "John LewisはUK(英国)で初めて、OpenAIと提携してChatGPT内にスポンサー付きエージェントを立ち上げる小売業者となった。初期テストの一環として提供されるこの機能は、ChatGPT内でAI搭載(AI-powered)のクリスマスギフト選びの相棒として働く。"
+        },
+        {
+          "t": "p",
+          "x": "買い物客はJohn Lewisの広告を見ると「start chat」を選んで同社のAI担当者と直接会話でき、興味、年齢、予算といった情報を伝えて厳選されたおすすめを見たうえで、johnlewis.comに移って購入を完了する。"
+        },
+        {
+          "t": "p",
+          "x": "John Lewisは自社ウェブサイトでも少数の顧客を対象に独自の対話型AI Assistantのテストを始めており、クリスマスに向けてアプリにも広げる。300,000点を超える商品の中から、個々の客に合わせたおすすめを提示する。"
+        },
+        {
+          "t": "p",
+          "x": "John Lewisのチーフ・デジタル&オムニチャネル・オフィサー、Dom McBrienは、これは「オンラインで人々が当社の商品を見つける方法を刷新する、より広い戦略における心躍る一歩だ」と述べた。"
+        }
+      ]
+    },
+    "marketing/amazon-ads-mcp-audiences-delete": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+          "cap": "AmazonはAIエージェントによる広告オーディエンスの作成と削除を可能にした。削除したオーディエンスは元に戻らない"
+        },
+        {
+          "t": "p",
+          "x": "Amazonは2026年12月10日、六つのAmazon Ads API v1オーディエンス操作を「すべてのAmazon Ads API開発者が利用可能」にした。QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience、DeleteAudienceである。Amazon Ads MCPサーバーにはcreate_audience、update_audience、delete_audienceの三つのツールが追加され、AIアシスタントはオーディエンスを読み取るだけでなく変更もできるようになった。"
+        },
+        {
+          "t": "p",
+          "x": "作成は一度に1〜10件、取得・更新・削除は1〜100件まで扱える。Queryオーディエンスと類似(lookalike)オーディエンスはSponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television、Amazon DSPで使え、データセット、行動、組み合わせ、イベントベースのオーディエンスはAmazon DSP限定である。"
+        },
+        {
+          "t": "p",
+          "x": "リリースノートはCreateAudienceが「Sponsored AdsおよびAmazon DSPの広告主」向けだとするが、Get startedガイドは作成を編集権限を持つAmazon DSP広告主に限っている。"
+        },
+        {
+          "t": "p",
+          "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
+        }
+      ]
     }
   }
 }

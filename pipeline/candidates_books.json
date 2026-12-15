@@ -1,8 +1,161 @@
 {
   "section": "books",
-  "now_iso": "2026-12-13T22:00:38Z",
+  "now_iso": "2026-12-14T22:54:53Z",
   "window_hours": 336,
   "items": [
+    {
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "source": "404 Media",
+      "published_iso": "2026-12-14T15:51:10Z",
+      "excerpt": "Internal Meta presentations surfaced in the authors' lawsuit show 'Project Vellum': the company considered buying book chains or private libraries and hiring an 'army of contractors' to scan and destroy up to 20 million physical books to feed its AI models.",
+      "og_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png",
+      "category": "books"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge",
+      "published_iso": "2026-12-14T15:27:04+00:00",
+      "excerpt": "Publishers' court filings say Meta tried to sidestep book-piracy liability by buying and destructively scanning physical copies instead of licensing them for Llama training.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "books"
+    },
+    {
+      "title": "세종대왕·디오게네스가 저자라고? 철학서 AI로 '쪼개기 출판' 들통나…",
+      "url": "https://www.chosun.com/culture-life/book/2026/12/15/R66VFQG5AFAD7KJW5VMVODSWJY/",
+      "source": "조선일보",
+      "published_iso": "2026-12-14T05:13:03Z",
+      "excerpt": "Publisher Motive put historical figures such as King Sejong and Diogenes on the covers as 'authors' of AI-assisted philosophy books spread across 16 imprints; after exposure it dropped its suit against a critic and pulped and withdrew the titles.",
+      "og_image": "https://www.chosun.com/resizer/v2/5KWOSSWHI5AD5BE4Q4LYPBPKHM.jpg?auth=2001333720d57e49de63d8110a1456c12945df5641358989f5e82c3d3ac708af&width=788&height=413&smart=true",
+      "category": "books"
+    },
+    {
+      "title": "디오게네스 등 '가짜 저자' 철학전집 논란…출판사 \"전량 폐기\"",
+      "url": "https://www.yna.co.kr/view/AKR20261214110800005",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-14T15:05:51+09:00",
+      "excerpt": "Yonhap: the publisher of a philosophy series crediting Diogenes and other historical figures as authors apologised and will destroy all copies amid claims the books were mass-produced with AI.",
+      "og_image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214110800005_02_i_P4.jpg",
+      "category": "books"
+    },
+    {
+      "title": "출협, AI 학습용 책 거래 창구 'K-Pub Data' 문 열었다",
+      "url": "https://www.kyosu.net/news/articleView.html?idxno=213771",
+      "source": "교수신문",
+      "published_iso": "2026-12-14T14:24:33+09:00",
+      "excerpt": "The Korean Publishers Association opened 'K-Pub Data', a pilot platform where AI companies search author-consented books and request training licences; pricing and contract decisions stay with each publisher. (Off-list outlet: priority KPA launch hook.)",
+      "og_image": "https://cdn.kyosu.net/news/photo/202612/213771_217345_237.png",
+      "category": "books"
+    },
+    {
+      "title": "Some Publishers to Give Their Share of Anthropic Settlement to Authors",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102015-some-publishers-giving-their-share-of-anthropic-settlement-to-authors.html",
+      "source": "Publishers Weekly",
+      "published_iso": "2026-12-14T00:00:00-05:00",
+      "excerpt": "Columbia Global Reports, She Writes Press and Wizards of the Coast (and reportedly Amazon Publishing) are letting eligible authors collect the full ~$3,000 per-work award from the $1.5bn Bartz v. Anthropic settlement instead of splitting it.",
+      "og_image": "https://www.publishersweekly.com/images/data/ARTICLE_PHOTO/photo/000/133/133390-2.JPG",
+      "category": "books"
+    },
+    {
+      "title": "IA : les éditeurs coréens alertent sur les risques des contrats d'entraînement",
+      "url": "https://actualitte.com/article/135846/technologie/ia-les-editeurs-coreens-alertent-sur-les-risques-des-contrats-d-entrainement",
+      "source": "ActuaLitté",
+      "published_iso": "2026-12-12T14:12:00+01:00",
+      "excerpt": "On the eve of its AI-licensing marketplace launch, Korea's main publishers' body warns members about the risks in AI training contracts and sets out what clauses to watch.",
+      "og_image": "https://actualitte.com/uploads/images/ia-les-editeurs-coreens-alertent-sur-les-risques-des-contrats-d-entrainement-6b1d4705b4a05174551805.webp",
+      "category": "books"
+    },
+    {
+      "title": "【日本雑誌協会の会員社79サイトを調査】robots.txtでAIクローラーを名指ししていたのは11.8%",
+      "url": "https://prtimes.jp/main/html/rd/p/000000285.000137731.html",
+      "source": "PR TIMES (Uravation)",
+      "published_iso": "2026-12-14T11:00:02+09:00",
+      "excerpt": "A survey of 79 websites run by Japan Magazine Publishers Association members found only 11.8% name AI crawlers in robots.txt, 5.3% fully block ChatGPT's search bot, and just three have an llms.txt.",
+      "og_image": "https://prcdn.freetls.fastly.net/release_image/137731/285/137731-285-8d0de93ca4b01553a7c3017c07e83f46-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "category": "books"
+    },
+    {
+      "title": "Link-U、\"一点に賢い\"独自AI「Link-U Nano AI」を開発",
+      "url": "https://prtimes.jp/main/html/rd/p/000000138.000038982.html",
+      "source": "PR TIMES (Link-U)",
+      "published_iso": "2026-12-14T15:30:01+09:00",
+      "excerpt": "Manga-app operator Link-U built a small single-purpose AI model that cuts manga page image file sizes by about 90% for its digital comics distribution.",
+      "og_image": "https://prcdn.freetls.fastly.net/release_image/38982/138/38982-138-a56ae3e43546e196b6498a50eb37eb3e-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "category": "books"
+    },
+    {
+      "title": "AI vs. AI detector: Pangram 'scandals' roil internet",
+      "url": "https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html",
+      "source": "Phys.org (AFP)",
+      "published_iso": "2026-12-14T02:00:00Z",
+      "excerpt": "AFP round-up of authors publicly accused via Pangram scores, from a Caine Prize winner cleared by the prize committee to Thelyson Orelien, whose publisher confirmed AI use. (Off-list: on-list outlets had no fresh Pangram-wide piece.)",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/results-from-an-ai-tex.jpg",
+      "category": "books"
+    },
+    {
+      "title": "Committee to screen AI-generated fake books at Chennai Book Fair",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/committee-to-screen-ai-generated-fake-books-at-chennai-book-fair/articleshow/136708217.cms",
+      "source": "The Times of India",
+      "published_iso": "2026-12-14T03:41:00+05:30",
+      "excerpt": "BAPASI will form a committee to screen and remove AI-generated, pirated or authorless books from stalls at the 50th Chennai Book Fair. (Off-list: concrete book-fair policy.)",
+      "og_image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+      "category": "books"
+    },
+    {
+      "title": "천재교과서, AI 디지털 교육자료 현장 활용성 강화",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030545",
+      "source": "매일일보",
+      "published_iso": "2026-12-14T11:49:34+09:00",
+      "excerpt": "Textbook publisher Chunjae is revising its AI digital learning materials with teacher feedback ahead of 2027 classrooms, running hands-on sessions for 100 Daegu teachers. (Off-list: AI textbook hook.)",
+      "og_image": "https://cdn.m-i.kr/news/photo/202612/2030545_2031663_143.jpeg",
+      "category": "books"
+    },
+    {
+      "title": "연세대 대학도서관발전연구소, 서울도서관과 'AI 서울시 백과' 개발",
+      "url": "https://www.kyosu.net/news/articleView.html?idxno=213762",
+      "source": "교수신문",
+      "published_iso": "2026-12-14T13:36:32+09:00",
+      "excerpt": "Yonsei's library research institute and Seoul Library began piloting 'AI Seoul Encyclopedia', an AI search service over the library's Seoul-related collections. (Off-list: library AI reading/search.)",
+      "og_image": "https://cdn.kyosu.net/news/photo/202612/213762_217336_4925.jpg",
+      "category": "books"
+    },
+    {
+      "title": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
+      "source": "Anime News Network",
+      "published_iso": "2026-12-05T05:15:00-05:00",
+      "excerpt": "AI localization company Orange Inc.'s emaqi e-bookstore will debut six manga series in English for the first time in December using its AI-assisted translation pipeline.",
+      "og_image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ6/cms/news.10/244480/261204-ginva-pr.jpg",
+      "category": "books"
+    },
+    {
+      "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+      "source": "TorrentFreak",
+      "published_iso": "2026-12-09T09:25:33+00:00",
+      "excerpt": "An amended complaint by music publishers says Dario Amodei admitted in discovery that he approved torrenting the LibGen pirate book library, and seeks to hold him personally liable.",
+      "og_image": null,
+      "category": "books"
+    },
+    {
+      "title": "The Bookseller launches industry-wide survey on artificial intelligence",
+      "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
+      "source": "The Bookseller",
+      "published_iso": "2026-12-10T08:45:00Z",
+      "excerpt": "The Bookseller is running a survey on how AI is being used across the book trade and how it is affecting working practices, creative work and professional relationships.",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/572/Artificial-Intelligence-SHUTTERSTOCK1.jpg",
+      "category": "books"
+    },
+    {
+      "title": "Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives...",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocol/",
+      "source": "The Scholarly Kitchen",
+      "published_iso": "2026-12-11T10:30:06+00:00",
+      "excerpt": "CCC's Roy Kaufman interviews an early-career researcher on AI in scholarly publishing and the risks of outsourcing thinking to the machine, first of a four-part series.",
+      "og_image": null,
+      "category": "books"
+    },
     {
       "title": "Droit d'auteur : une victoire judiciaire majeure pour l'IA",
       "url": "https://actualitte.com/article/135852/droit-justice/droit-d-auteur-une-victoire-judiciaire-majeure-pour-l-ia",
@@ -13,16 +166,6 @@
       "og_image": "https://actualitte.com/uploads/images/droit-d-auteur-une-victoire-judiciaire-majeure-pour-l-ia-6b1ea7d137768378058999.jpg"
     },
     {
-      "title": "Plus de 170 écrivains tracent des lignes rouges entre littérature et livres à l'IA",
-      "url": "https://www.huffingtonpost.fr/tech-futurs/article/plus-de-170-ecrivains-tracent-des-lignes-rouges-entre-litterature-et-livres-a-l-ia_373958.html",
-      "source": "HuffPost France",
-      "category": "books",
-      "published_iso": "2026-12-13T20:05:03+01:00",
-      "excerpt": "In a Le Monde op-ed, Virginie Despentes, Hervé Le Tellier and more than 170 writers demand that AI-generated texts no longer be presented or sold as 'books' by platforms and retailers.",
-      "og_image": "https://focus.huffingtonpost.fr/2026/10/27/32/0/6240/3510/1820/1023/75/0/56cf8ba_upload-1-8votwpfzwazy-afp-20260902-hl-jmdelage-3273972-v1-highres-prixgoncourt2026un.jpg",
-      "note": "Off-list (original Le Monde tribune is paywalled: https://www.lemonde.fr/en/opinion/article/2026/12/13/ai-generated-content-are-not-books-over-170-writers-warn-of-threats-to-creation-and-knowledge_6748907_23.html)"
-    },
-    {
       "title": "“AI 안 썼는데 출판 퇴짜”…작가들 떨게 하는 AI탐지기, 믿어도 될까",
       "url": "https://biz.heraldcorp.com/article/10967061",
       "source": "헤럴드경제",
@@ -31,16 +174,6 @@
       "excerpt": "AI 작성 여부 판별 서비스가 확산하면서 탐지 결과가 작가의 창작 진위와 출판 가능성을 가르는 변수로 떠올랐고, 탐지 기술의 정확성과 판정 기준을 둘러싼 논란도 커지고 있다.",
       "og_image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.b0468689ca6a43689eb4ced36f20404d_P1.png",
       "note": "Off-list Korean daily; AI-detector rejection of manuscripts angle"
-    },
-    {
-      "title": "웹툰 'AI 작화'에 1020이 더 부정적…40대의 2.5배",
-      "url": "https://www.etnews.com/20261211000286",
-      "source": "전자신문",
-      "category": "books",
-      "published_iso": "2026-12-13T16:00:00+09:00",
-      "excerpt": "한국콘텐츠진흥원 '2026 만화산업백서' 조사(이용자 3000명)에서 웹툰 작화에 AI를 쓰는 데 부정적이라는 응답이 10대 45.2% 등 젊은 층에서 가장 높았지만, 번역·배경 생성·추천 등 보조 공정에는 긍정 응답이 더 많았다.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.fc9b837c7ff647ea909df1881b7690ec_P1.png",
-      "note": "Off-list; KOCCA comics white paper survey numbers"
     },
     {
       "title": "Black Authors Face Costly Fallout From AI Writing Accusations",
@@ -62,26 +195,6 @@
       "og_image": "https://www.voiceoverherald.com/wp-content/uploads/2026/12/hero-68.jpg"
     },
     {
-      "title": "The Bookseller launches industry-wide survey on artificial intelligence",
-      "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
-      "source": "The Bookseller",
-      "category": "books",
-      "published_iso": "2026-12-10T08:45:00Z",
-      "excerpt": "The Bookseller is running a survey to explore how artificial intelligence is being used across the book trade and how it is affecting working practices, creative work and professional relationships.",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/572/Artificial-Intelligence-SHUTTERSTOCK1.jpg",
-      "note": "Survey launch only (no results yet)"
-    },
-    {
-      "title": "Bloomsbury receives £7.2m in first Anthropic settlement",
-      "url": "https://www.thebookseller.com/news/bloomsbury-receives-72m-in-first-anthropic-settlement",
-      "source": "The Bookseller",
-      "category": "books",
-      "published_iso": "2026-12-07T08:45:00Z",
-      "excerpt": "Bloomsbury has received £7.2m ($9.3m) in the first payment from the $1.5bn Anthropic (Bartz) book-piracy settlement — a confirmed publisher payout.",
-      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/691/Anthropic-c-gguy_Shutterstock.com.jpg",
-      "note": "Confirmed payment (brief allows Bartz items only for confirmed payments); not in archive"
-    },
-    {
       "title": "Booksellers fear AI giants are buying their stock to shred it",
       "url": "https://www.aol.com/articles/booksellers-fear-ai-giants-buying-111224000.html",
       "source": "AOL (syndicated)",
@@ -90,16 +203,6 @@
       "excerpt": "Second-hand and antiquarian booksellers such as Ireland's MW Books report thousands of euros in orders from North American buyers they suspect are linked to AI firms that destructively scan books for training, as in Anthropic's 'Project Panama'.",
       "og_image": "https://hermes.media.static.aol.com/media/2026/12/10/32a9fe93-0e0c-3d30-ad4d-a7fdc72eb1f5/ed04ac4c-ddd4-4a1d-9dc7-2884a8dc9b7f.jpeg",
       "note": "Off-list syndication; original outlet likely UK/Irish paper"
-    },
-    {
-      "title": "Wie sich Verlage gegen die Flut an KI-«Schrottbüchern» wehren",
-      "url": "https://www.srf.ch/kultur/literatur/neue-labels-wie-sich-verlage-gegen-die-flut-an-ki-schrottbuechern-wehren",
-      "source": "SRF",
-      "category": "books",
-      "published_iso": "2026-12-10T08:23:47+01:00",
-      "excerpt": "AI-generated books are flooding the market; publishers are turning to 'Ohne KI' (AI-free) labels — but how reliable are those promises?",
-      "og_image": "https://www.srf.ch/static/cms/images/branded_srf/7519d85.jpg",
-      "note": "Off-list Swiss public broadcaster"
     },
     {
       "title": "大賞は商業制作契約を確約！読切マンガ32作品を一挙公開――「PixAI Manga Contest 2026」読者投票",
@@ -131,26 +234,6 @@
       "note": "Industry AI-guideline roundup; Geulhangari is context — prefer only if guideline details are new"
     },
     {
-      "title": "출판인회의, 글항아리 AI 번역 사태에 \"출판 신뢰 훼손\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211144300005",
-      "source": "연합뉴스",
-      "category": "books",
-      "published_iso": "2026-12-11T17:05:13+09:00",
-      "excerpt": "한국출판인회의가 AI 번역 후 가상 번역자를 내세운 글항아리 사태에 유감을 표하고, 출판 현장의 AI 사용 원칙 정착에 속도를 내겠다고 밝혔다.",
-      "og_image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211144300005_02_i_P4.jpg",
-      "note": "Geulhangari saga (deprioritized) — association pledge, not a sanction"
-    },
-    {
-      "title": "Anthropic settlement payments reportedly reach authors",
-      "url": "https://www.neoteo.com/en/anthropic-copyright-settlement-payments-reportedly-reach-authors",
-      "source": "NeoTeo",
-      "category": "books",
-      "published_iso": "2026-12-11T13:24:34+00:00",
-      "excerpt": "Citing Handelsblatt, initial payments under Anthropic's $1.5bn book-copyright settlement are reportedly reaching authors; explainer on the payout schedule.",
-      "og_image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fanthropic-copyright-settlement-payments-reportedly-reach-authors",
-      "note": "Off-list; overlaps Bloomsbury payout item"
-    },
-    {
       "title": "TIME's Person of the Year Is a Piracy Kingpin",
       "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
       "source": "404 Media",
@@ -169,16 +252,6 @@
       "excerpt": "Viwoods has rolled out the next-generation AiPaper Pro and AiPaper Go E Ink note-taking tablets with Android 16, built-in AI features and the new W3 EMR stylus on Amazon.",
       "og_image": "https://media.goodereader.com/blog/uploads/images/2026/12/09215425/711ldsXp5tL_AC_SL1500_-copy.png",
       "note": "Device retail availability; AI-reading-assistant angle is thin"
-    },
-    {
-      "title": "Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives ...",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/",
-      "source": "The Scholarly Kitchen",
-      "category": "books",
-      "published_iso": "2026-12-11T10:30:06+00:00",
-      "excerpt": "An early-career researcher and CCC's Roy Kaufman discuss AI in scholarly publishing, publishing incentives and the risks of outsourcing thinking to the machine.",
-      "og_image": null,
-      "note": "Interview; weak news value"
     }
   ]
 }

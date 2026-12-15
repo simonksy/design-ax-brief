@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "marketing",
   "items": [
     {
       "tool": "Marketing",
-      "category": "marketing",
       "accent": "#ff8a3d",
       "motif": "frame",
-      "title": "Amazon lets AI agents create and delete advertising audiences",
-      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-13T19:16:12Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
-      "excerpt": "On Dec 10 Amazon opened six Audiences operations in Amazon Ads API v1 to all developers and added create/update/delete audience tools to its Amazon Ads MCP server, so AI agents can build and remove targeting audiences. Query and lookalike audiences work across sponsored ads and Amazon DSP; dataset, behavioral and event-based audiences are DSP-only; beta, deletions permanent.",
-      "rationale": "Follow-up to the 11-26 Amazon Ads MCP upgrade card: the Dec 10 release adds new audience create/update/delete tools, so AI agents can now build and permanently delete targeting audiences. That changes how retail-media targeting gets run."
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-14T17:00:00+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+      "excerpt": "Gemini agent (US, Canada, Australia, South Korea) can research and monitor products, place orders via Universal Commerce Protocol and call businesses for availability/pricing.",
+      "rationale": "Google actually ships the shopping agent reported as a plan on 12-02 — a new buying surface brands must sell into via UCP; assigned to marketing by the orchestrator."
     },
     {
       "tool": "Marketing",
-      "category": "marketing",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "IAB Tech Lab proposes 47 new labels for the content ads run beside",
-      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
-      "source": "PPC Land",
-      "published_iso": "2026-12-13T20:28:29Z",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/iab-tech-lab-content-taxonomy-3-2-47-new-categories-pigeonhole-wall.jpg",
-      "excerpt": "IAB Tech Lab's draft Content Taxonomy 3.2 adds 47 categories (Crime, Disasters, Law) plus GumGum-written inclusion/exclusion rules designed as prompt context and fine-tuning material so LLMs classify pages consistently for brand-suitability ad placement; comments open until Jan 8, 2027.",
-      "rationale": "Industry-standard draft written for LLMs to classify pages for brand suitability, with a comment deadline (Jan 8, 2027) that ad-tech and brand-safety teams can act on."
+      "title": "Meta's Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
+      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+      "source": "ADWEEK",
+      "published_iso": "2026-12-14T05:00:28-05:00",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=600&h=315&crop=1",
+      "excerpt": "In November, Art of Tea logged nearly 2,500 organic conversions from Meta's Muse agent, about 1,000 more from paid ads and its first 15 purchases inside the agent; ChatGPT drove 267.",
+      "rationale": "The single Muse item allowed today, chosen for its new brand-level number: first hard conversion data comparing Muse and ChatGPT as sales/ad surfaces."
     },
     {
       "tool": "Marketing",
-      "category": "marketing",
       "accent": "#f5a623",
       "motif": "frame",
-      "title": "\"뉴턴도 쇼핑에 빠뜨렸다\"…이커머스 광고판 흔드는 AI",
-      "url": "https://www.inews24.com/view/2036600",
-      "source": "아이뉴스24",
-      "published_iso": "2026-12-14T06:00:00+09:00",
-      "og_image": "https://image.inews24.com/v1/19eb49314bc4e9.jpg",
-      "excerpt": "11번가는 생성형 AI로 만든 그랜드십일절 광고로 집행 예산을 전년 대비 32% 줄이고도 조회수 1900만회(+111%), VTR 2배, SNS CTR 3배를 기록했다. G마켓은 AI가 노출·입찰가를 자동 조정하는 'AI Product Ads'를, 카페24는 자사몰 관리자에서 챗GPT 광고 운영을 붙였다.",
-      "rationale": "Hard Korean numbers on an AI-made ad campaign (11번가: 32% less budget, +111% views, 3x CTR) and G마켓's new AI-bidding ad product."
+      "title": "Search shrinkflation is setting in, and Google is still the one cashing in",
+      "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
+      "source": "Digiday",
+      "published_iso": "2026-12-14T05:01:00+00:00",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg",
+      "excerpt": "Google paid-click growth slowed to 8% in Q3 while CPCs keep rising; agencies say AI answers and limited ad space in AI Overviews squeeze advertisers, with PMax absorbing more spend.",
+      "rationale": "Direct budget impact for search advertisers: AI Overviews shrink paid inventory while CPCs climb and spend drifts into PMax."
     },
     {
       "tool": "Marketing",
-      "category": "marketing",
       "accent": "#7928ca",
       "motif": "frame",
-      "title": "AI 쓸수록 마일리지 쌓여 쇼핑몰 등서 활용할수도",
-      "url": "https://www.mk.co.kr/news/it/12233047",
-      "source": "매일경제",
-      "published_iso": "2026-12-13T17:30:05+09:00",
-      "og_image": "https://static.mk.co.kr/facebook_mknews.jpg",
-      "excerpt": "정부가 15일 정식 출시하는 무료 국민 AI 서비스 '모두의 AI'에 사용량·데이터 제공에 따라 쇼핑몰 등에서 쓰는 마일리지 보상을 검토 중이다. 광고와 고도화 기능 유료화는 허용했지만 광고를 어디에 얼마나 붙일지, 이용자 데이터를 광고에 쓸 수 있는지 기준은 아직 공개되지 않았다.",
-      "rationale": "Korea's state-backed free AI service launches Dec 15 with ads permitted and shopping-mileage rewards under review — a new AI-assistant ad surface for Korean advertisers, though its ad and data rules are still undisclosed."
+      "title": "Dingell bill would let people sue platforms over AI clones of real doctors",
+      "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/",
+      "source": "PPC Land",
+      "published_iso": "2026-12-14T22:05:00Z",
+      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+      "excerpt": "The Stop Medical Deepfakes Act (H.R. 11337) targets AI replicas of licensed physicians used to sell medical products; platforms must label and remove them, FTC enforces, and harmed people can sue platforms.",
+      "rationale": "New US bill creating platform liability for AI doctor-clone ads — changes what health advertisers and ad platforms can run."
     },
     {
       "tool": "Marketing",
-      "category": "marketing",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "title": "'The stuff works': WPP's CTO says agentic buying is now a commercial problem, not a tech one",
-      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
-      "source": "Digiday",
-      "published_iso": "2026-12-11T05:01:00+00:00",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp",
-      "excerpt": "WPP's buying agent is ready to start trading, its CTO says, but the market of seller agents it is meant to trade with still needs developing - the bottleneck for agentic media buying is now commercial terms, not technology.",
-      "rationale": "The largest holding company says its buying agent is ready to trade and that commercial terms with seller agents, not technology, are now the bottleneck. This is the weakest of the five picks."
+      "title": "John Lewis becomes first UK retailer to offer sponsored agent within ChatGPT",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
+      "source": "Retail Gazette",
+      "published_iso": "2026-12-14T14:20:22+00:00",
+      "og_image": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+      "excerpt": "In an initial test, shoppers who see a John Lewis ad in ChatGPT can tap 'start chat' to talk to the retailer's AI gifting agent before clicking through to buy; John Lewis is also testing its own on-site assistant.",
+      "rationale": "First UK retailer to run ChatGPT's sponsored-agent ad format: a concrete brand deployment of a new conversational ad unit."
     }
   ],
   "dedup": {
     "checks": {
-      "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/": {
+      "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/": {
         "verdict": "follow-up",
-        "nearest": "https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/",
-        "new_action": "Dec 10 release: Amazon opened six Audiences operations in Amazon Ads API v1 to all developers and added new create/update/delete audience tools to the Amazon Ads MCP server (beta, deletions permanent). The 11-26 card only announced the optional Dec 8 MCP version upgrade."
+        "nearest": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "new_action": "Google officially launches the Gemini agent in US/Canada/Australia/South Korea, placing orders via Universal Commerce Protocol and calling businesses; 12-02 card was only a report of plans (history_match 11-30 ppc.land AI checkout terms is more distant)."
       },
-      "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/": {
+      "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/": {
         "verdict": "new",
-        "nearest": "https://ppc.land/iab-europe-gives-publishers-a-90-day-plan-for-ai-bots-deals-and-ads/",
+        "nearest": "https://www.adweek.com/commerce/ai-agent-traffic-to-surge-150x-this-cyber-week-driven-mostly-by-meta-muse/",
         "new_action": ""
       },
-      "https://www.inews24.com/view/2036600": {
+      "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261209000368",
+        "nearest": "https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/",
         "new_action": ""
       },
-      "https://www.mk.co.kr/news/it/12233047": {
+      "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261205000099",
+        "nearest": "https://www.news1.kr/economy/trend/6359058",
         "new_action": ""
       },
-      "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/": {
+      "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/": {
         "verdict": "new",
-        "nearest": "https://digiday.com/media-buying/ai-is-turning-ad-tech-into-a-fight-for-the-brain-behind-the-buy/",
+        "nearest": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
         "new_action": ""
       }
     },
-    "note": "Re-judged after the orchestrator's archive scan: the Amazon audiences pick is about the same Amazon Ads MCP server as the 11-26 card, which only announced the optional Dec 8 version upgrade. The new article reports a separate Dec 10 release: Audiences operations in Ads API v1 opened to all developers, and audience create/update/delete tools added to the MCP server. It is kept as a follow-up with nearest set to the 11-26 card. No candidate was a near-verbatim repeat. The inews24 roundup mentions Cafe24's ChatGPT ads (carded 12-10), but its main news is new: 11번가's AI-made campaign results and G마켓's AI Product Ads. It is about ads, unlike the 12-13 Yonhap story on retailers joining Muse/Dots. The WPP CTO interview is history_match 'related' to the 11-16 Digiday card and on the theme of the 12-11 Butler/Till card, but it reports WPP's own agent status, so it is kept as new and is the weakest pick. Skipped: #8 Smart Bidding help-doc update (follows the 12-07 card; brief says skip). #6 Meta Muse ad spend / stalled growth (Muse carded 12-07/12-08/12-11/12-12; this is business analysis of Meta promoting its own app, so AI is incidental to the marketing angle). #2 Amazon change-log audit gap (would be a 3rd PPC Land pick, over the ≤2 cap). #5 Digiday agencies/programmatic analysis (commentary, overlaps the WPP pick and the 12-06 AdCP card). #7 Ulta CMO interview (evergreen interview). Outlets: PPC Land x2, Digiday, 아이뉴스24, 매일경제. 모두의 AI could also be read as policy; check that politics did not pick the same mk.co.kr/모두의 AI story."
+    "note": "Dropped as duplicates/running-story repeats: AdExchanger 12-14 daily roundup (Muse/Instinct, roundup format; Muse cap of one), Social Media Today 'Muse is failing to hold user attention' (Muse cap of one, ADWEEK has the stronger number), PPC Land Amazon change-log (analysis follow-up of the 12-14 Amazon AI-agent audiences card, no new release), Byline Kakao '단골' (preview of the 12-16 reveal, follows the 11-19 Kakao agentic-commerce card), Digiday AI-visibility creator agencies + Marketing Dive Publicis Le CLIC (one cluster; agency practice launch, related to 11-29 creator card - not taken). Off-topic or weak: Digiday in-house/agency fees (agency economics), PYMNTS AI shopping hosts (funding-led), PYMNTS NYC surveillance pricing (AI not explicit), NRF policy initiative (no concrete action), SEJ AI Mode forecasts (contributor analysis overlapping Digiday pick), SEJ GA4 tracking gaps (organic measurement, related to 12-08 GA4 card). Runner-up not taken: 전자신문 Instagram AI accounts up 17x. Cross-section: could not exact-grep published_urls.json (Read-only agent); orchestrator should scan for Gemini agent / John Lewis / H.R. 11337 across sections. Retail Gazette is off the marketing whitelist (no allowed outlet carried the story)."
   }
 }

@@ -7780,6 +7780,167 @@
           "x": "FDA's Jared Seehafer says enhanced postmarket monitoring will be key for generative AI medical devices, with formal guidance expected by fiscal year 2027."
         }
       ]
+    },
+    "medicine/parkland-ai-drift-fingerprint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+          "cap": "Parkland Memorial Hospital in Dallas"
+        },
+        {
+          "t": "p",
+          "x": "About two years ago, Parkland Health, the large public safety-net health system in Dallas, started tracking generative AI clinical tools by message volume, character count, and average character length. \"We started understanding the kind of fingerprint of what these things look like,\" said Brett Moran, chief health officer at Parkland."
+        },
+        {
+          "t": "p",
+          "x": "After a model update, the output of one predictive algorithm shifted; Parkland temporarily suspended the tool, consulted the developer, and fixed it. Monitoring also caught an adult-validated deterioration tool being used on a pediatric patient; it was revalidated for that population."
+        },
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+          "cap": "Brett Moran, chief health officer at Parkland"
+        },
+        {
+          "t": "p",
+          "x": "Moran warns most safety-net hospitals lack the resources for such monitoring, risking a \"two-tier AI ecosystem in health care.\" He argues for subsidies or incentives so developers validate tools, and Parkland now asks trusted partners for version control. Its generative AI also reads notes to flag incidental findings needing follow-up."
+        }
+      ]
+    },
+    "medicine/coreline-neurocad-billing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
+        },
+        {
+          "t": "p",
+          "x": "[Dailypharm, reporter Hwang Byung-woo] Coreline Soft said the period during which its brain hemorrhage reading support software 'AVIEW NeuroCAD' can be billed as a non-covered service has been extended by 1 year."
+        },
+        {
+          "t": "p",
+          "x": "The usage period, which had been set to end at the close of this year, has been extended, so hospitals that have adopted the software can bill it as a non-covered service in 2027 as well."
+        },
+        {
+          "t": "p",
+          "x": "AVIEW NeuroCAD analyzes non-contrast brain computed tomography (CT) images for the presence and volume of hemorrhage and suggests reading priority. In 2023 it was selected as an innovative medical technology after the integrated review and evaluation for innovative medical devices. After it received notice in April 2024 of the result of its innovative medical technology use report from the National Evidence-based Healthcare Collaborating Agency (NECA), adopting hospitals were able to bill it as a non-covered service."
+        },
+        {
+          "t": "p",
+          "x": "According to the company, cumulative usage in the first 9 months after it became a paid service in May 2024 was 10,000 cases. Recent annual usage is about 60,000 cases, which on a monthly-average basis is about 4.5 times the level of the early paid period. Inje University Ilsan Paik Hospital, Gumi Cha Hospital, Sejong Chungnam National University Hospital and Sahmyook Busan Hospital are among the adopters. The company expects the extension to let it keep its existing revenue base while continuing to build real-world evidence for formal listing under national health insurance."
+        },
+        {
+          "t": "p",
+          "x": "According to NECA, as of September this year 47 innovative medical technologies were in use at 2586 medical institutions, and 22 of them were undergoing clinical studies."
+        },
+        {
+          "t": "p",
+          "x": "At a roundtable last November, the agency proposed building a registry in which multiple medical institutions take part and using evidence gathered in real-world care for technology reassessment and coverage decisions. With the 'immediate market entry medical technology system' taking effect in January this year and simplifying market entry procedures, proving clinical and economic value after entry has emerged as a challenge."
+        },
+        {
+          "t": "p",
+          "x": "In emergency medicine, a proposal to provide separate compensation for reading support AI has also been put forward. A commissioned study by the Health Insurance Review and Assessment Service released last July proposed extending insurance coverage, when certain conditions are met, to reading support AI used at emergency medical institutions without full-time reading specialists and in medically underserved areas."
+        },
+        {
+          "t": "p",
+          "x": "Coreline Soft is expanding its emergency medicine AI business on the strength of the network of medical institutions it built by supplying AVIEW NeuroCAD. Following brain hemorrhage, it plans to widen its product line to 'AVIEW Aorta' for aortic disease, 'AVIEW PE' for pulmonary embolism and 'AVIEW BoneFX' for fractures. Its strategy is to raise revenue per institution by supplying products to new medical institutions while also providing additional products to existing adopters."
+        },
+        {
+          "t": "p",
+          "x": "Cumulative domestic revenue through Q3 this year rose 30.9% from a year earlier. Domestic pay-per-use (PPU) revenue, charged according to actual usage, rose 61% over the same period. The company said that overseas it plans to grow usage-based revenue in major lung cancer screening programs, including in Germany, and at home to secure repeat-use demand centered on emergency medicine and general health checkups."
+        }
+      ]
+    },
+    "medicine/pacs-ai-six-sites": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform. Integration, resource planning and feedback capture remain constraints alongside model validation. At one center, nine angiography models ran in the background, with expected finite quantitative outputs present in 7360 of 7875 model jobs (93.5%) across 2743 studies. Publishing model-specific readiness and distinguishing operational feasibility from clinical authorization are governance practices; effects on patient outcomes remain unestablished."
+        }
+      ]
+    },
+    "medicine/breast-pathology-genai-variance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Commercial generative artificial intelligence (AI) showed different reading patterns from model to model when analyzing breast cancer pathology images. Even high-accuracy models missed certain cancer types or presented pathology findings that did not actually exist, and the study concluded that at this stage they are difficult to use as standalone diagnostic tools."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+          "cap": "Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital"
+        },
+        {
+          "t": "p",
+          "x": "A research team led by Professor Kang Young-jun of breast and thyroid surgery at The Catholic University of Korea Incheon St. Mary's Hospital announced on the 14th the results of a comparative analysis of how well commercial multimodal large language models (LLM), including Claude Sonnet 4.6, Gemini 2.5 Pro and GPT-5.5, read breast cancer pathology images."
+        },
+        {
+          "t": "p",
+          "x": "The study covered pathology slides from 427 patients diagnosed with invasive breast cancer at Incheon St. Mary's Hospital in 2019–2020. The researchers built a set of about 7000 pathology images, including whole-tissue and magnified images, had each of the three models perform patient-level reads, and compared a total of 1281 results with pathologists' reads."
+        },
+        {
+          "t": "p",
+          "x": "The analysis showed that the AI models differed more in the direction of their errors than in simple accuracy."
+        },
+        {
+          "t": "p",
+          "x": "Claude had the highest accuracy in distinguishing cancer types, at 87.4%, but classified all 39 relatively rare breast cancer cases as other types. Model-specific biases also appeared in assessing histologic grade. Claude tended to assign grade 2, Gemini grade 3 and GPT-5.5 grade 1, showing that the same lesion could get different results depending on the model."
+        },
+        {
+          "t": "p",
+          "x": "Cases of generating findings not present in the pathology images were also identified. On images without lymphovascular invasion, Gemini interpreted 26 cases as showing invasion, and even on images containing no tumor tissue at all, the AI gave a cancer grade in 14 of 15 cases. The researchers said the results show the need to check for generative AI's tendency to produce information that departs from the facts."
+        },
+        {
+          "t": "p",
+          "x": "The team said the analysis was significant in confirming, beyond a comparison of AI model accuracy, that each model can make errors in different ways. It stressed that even when AI is used in pathology diagnosis, its results should not be taken at face value and must always be verified by pathologists."
+        },
+        {
+          "t": "p",
+          "x": "\"Commercial AI showed different error patterns from model to model in breast cancer pathology reading, and we also found cases where it presented pathology findings that did not actually exist,\" Kang said. \"Sufficient validation must come first before AI is used in clinical practice, and the final diagnosis should be based on the pathologist's judgment.\""
+        },
+        {
+          "t": "p",
+          "x": "The findings were published in 'Breast Cancer Research (IF 6.2)', an international journal in the breast cancer field."
+        }
+      ]
+    },
+    "medicine/google-retinopathy-million": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+          "cap": "A masked patient rests her chin on a retinal fundus camera during a diabetic retinopathy eye screening."
+        },
+        {
+          "t": "p",
+          "x": "Ten years after its 2016 JAMA paper on using machine learning to detect diabetic retinopathy, Google Research says its AI research model has enabled partners to conduct over one million AI-powered screenings across hundreds of clinics in India, Thailand, and Australia."
+        },
+        {
+          "t": "p",
+          "x": "The 2016 model was trained on more than 128,000 retinal images graded by a panel of 54 ophthalmologists, with accuracy on par with ophthalmologists. Today a nurse photographs the back of the eye and a partner's software using the model can flag signs of disease during the visit."
+        },
+        {
+          "t": "video",
+          "yt": "UwyRYSQ5CGU"
+        },
+        {
+          "t": "p",
+          "x": "Google licensed the model to local partners: Forus Health and Aurolab in India and Perceptra in Thailand have secured local regulatory approvals, while Lions Eye Institute uses it in Australia. The partners aim to provide over 6 million screenings in 10 years at no cost to patients."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+          "cap": "With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok."
+        },
+        {
+          "t": "p",
+          "x": "In Thailand the model was integrated into the national screening program across more than 140 hospitals; in India, Aravind's network scaled to about 1,000 screenings a day across more than 100 hospitals and rural vision centers."
+        },
+        {
+          "t": "p",
+          "x": "Google says the biggest lesson is that lasting clinical impact depends as much on long-term partnerships as on novel technology, and points to its open MedGemma models, downloaded over 10 million times."
+        }
+      ]
     }
   }
 }

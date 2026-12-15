@@ -1,215 +1,227 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "music",
   "cards": [
     {
-      "id": "vaelis-tensorpunk-resampler",
+      "id": "suno-v61-wild",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
-      "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
-      "mini_headline": "VAELIS 잠재공간 리샘플러",
+      "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
+      "body": "Suno v6.1은 보컬을 다듬고 프롬프트도 잘 따라 v6 음질 불만에 답했다.",
+      "mini_headline": "Suno v6.1, 보컬 선명해져",
       "tool": "Music",
-      "source": "Synthtopia",
-      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
+      "source": "Suno",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "yt": "8AIZyMvI7rg"
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새 소리로 바꿔 주는 뉴럴 리샘플러 VAELIS를 내놨다."
+            "x": "v6.1은 오늘부터 구독자에게 풀린다. 커뮤니티 피드백에서 나온 개선점을 구체적으로 반영했다. 바탕이 된 v6는 Suno가 업계 파트너 WMG, BMG, Believe와 함께 개발하는 모델 세대다."
           },
           {
             "t": "p",
-            "x": "VAELIS는 기존 이펙트에 기대는 대신 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 그 안에서 LatentFX, 텍스트 프롬프트 같은 컨트롤로 소리를 다듬고 다시 오디오로 렌더링한다."
+            "x": "v6를 두고 가장 많이 나온 불만은 먹먹한 음질과, 곡이 길어질수록 음질이 떨어지는 문제였다. 새 모델은 음질을 고르게 유지하는 쪽으로 조정됐다. 보컬은 깨끗해지고 여러 언어에서 발음이 더 정확해졌다. 악기 소리는 더 선명하고 힘 있어졌으며, 품질이 곡 처음부터 끝까지 유지되고 보컬과 악기 사이 스템 번짐도 줄었다."
           },
           {
             "t": "p",
-            "x": "샘플은 최대 네 개까지 불러올 수 있다. 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑하고, Refine 컨트롤로 결과물이 원본에서 얼마나 멀어질지 정한다. Directions 시스템은 따뜻함, 펀치감, 공기감 쪽으로 소리를 밀어 주는데, 자기 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+            "x": "v6.1은 길고 자세한 프롬프트를 더 잘 따른다. MIDI 컨디셔닝도 개선돼 프롬프트로 지정한 멜로디나 악보에 한층 가깝게 맞춘다. 대괄호 안에 넣는 프로덕션 큐에도 더 잘 반응해 듀엣 만들기가 한결 수월해졌다."
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "Pitch 모드에서는 생성한 사운드를 건반 악기처럼 연주할 수 있고, 내장 웨이브테이블 신스를 샘플 위에 겹쳐 쓸 수도 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리한다. 원래 오디오는 밑에 깔아 둔 채 박자에 맞춰 변화를 준다."
-          },
-          {
-            "t": "p",
-            "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자 컴퓨터에서 로컬로 돈다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149, 2027년 1월 1일부터는 $199다. 14일 무료 체험도 있다."
+            "x": "v6.1-wild는 예측 가능성을 조금 내주고 폭을 넓혔다. v6-wild의 다채로운 악기 구성과 톤, 음색은 그대로 살리면서 생성할 때마다 멜로디도 더 다양하게 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고 미니멀한 실험 트랙은 악기 사이 여백을 그대로 지킨다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Tensorpunk VAELIS resamples\naudio in latent space",
-          "body": "VAELIS encodes audio into Stable Audio 3.0's latent space so producers can reshape samples and full tracks locally.",
-          "mini_headline": "VAELIS latent resampler",
+          "headline": "Suno ships v6.1 with crisper\nvocals and a wild variant",
+          "body": "Suno's v6.1 answers the muffled-audio complaints about v6 with crisper vocals and tighter prompt adherence.",
+          "mini_headline": "Suno v6.1 sharpens vocals",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk has released VAELIS, a neural resampler that uses diffusion models to transform samples and full tracks into new sounds."
+                "x": "v6.1 is rolling out to subscribers today with specific improvements stemming from community feedback. It builds on v6, a generation of models Suno is developing with industry partners WMG, BMG and Believe."
               },
               {
                 "t": "p",
-                "x": "Rather than relying only on conventional effects, VAELIS encodes audio into the latent space of Stable Audio 3.0 models, where users can reshape it with LatentFX, text prompts and other controls before rendering it back to audio."
+                "x": "Muffled audio and fidelity degradation in longer songs were some of the most common pieces of feedback about v6. The model is tuned to emphasize consistent fidelity: cleaner vocals pronounced more accurately across languages, clearer and stronger instruments, quality that holds from the first second to the last, and less stem bleed between vocals and instruments."
               },
               {
                 "t": "p",
-                "x": "Users can load up to four samples and morph between them with a crossfader or X/Y pad. A Refine control adjusts how far the result moves from its source, while the Directions system lets users push sounds toward qualities such as warmth, punch or air, and train custom directions from their own sample collections."
+                "x": "v6.1 listens better to longer, more detailed prompts, and improved MIDI conditioning means it more closely follows a prompted melody or score. It also responds better to instructions in brackets – production cues – which helps support better duets."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitch mode turns generated sounds into playable keyboard instruments, and an integrated wavetable synth can be layered with samples. DJ mode processes full tracks across two decks, applying changes in time with the music while keeping the original audio underneath."
-              },
-              {
-                "t": "p",
-                "x": "Processing runs locally on the user’s computer rather than through a cloud rendering service. VAELIS is available for $99 through December 20, then $149 through December 31 and $199 from January 1, 2027. A 14-day free trial is also available."
+                "x": "v6.1-wild trades a bit of predictability for range: beyond v6-wild's variety in instrumentation, tone and timbre, it brings more varied melodies every time you create, and is better for fringe genres – your punk song will have gritty vocals and your minimal experimental track will keep the space in between instruments."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
-          "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
-          "mini_headline": "VAELIS 잠재공간 리샘플러",
+          "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
+          "body": "Suno v6.1은 보컬을 다듬고 프롬프트도 잘 따라 v6 음질 불만에 답했다.",
+          "mini_headline": "Suno v6.1, 보컬 선명해져",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새 소리로 바꿔 주는 뉴럴 리샘플러 VAELIS를 내놨다."
+                "x": "v6.1은 오늘부터 구독자에게 풀린다. 커뮤니티 피드백에서 나온 개선점을 구체적으로 반영했다. 바탕이 된 v6는 Suno가 업계 파트너 WMG, BMG, Believe와 함께 개발하는 모델 세대다."
               },
               {
                 "t": "p",
-                "x": "VAELIS는 기존 이펙트에 기대는 대신 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 그 안에서 LatentFX, 텍스트 프롬프트 같은 컨트롤로 소리를 다듬고 다시 오디오로 렌더링한다."
+                "x": "v6를 두고 가장 많이 나온 불만은 먹먹한 음질과, 곡이 길어질수록 음질이 떨어지는 문제였다. 새 모델은 음질을 고르게 유지하는 쪽으로 조정됐다. 보컬은 깨끗해지고 여러 언어에서 발음이 더 정확해졌다. 악기 소리는 더 선명하고 힘 있어졌으며, 품질이 곡 처음부터 끝까지 유지되고 보컬과 악기 사이 스템 번짐도 줄었다."
               },
               {
                 "t": "p",
-                "x": "샘플은 최대 네 개까지 불러올 수 있다. 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑하고, Refine 컨트롤로 결과물이 원본에서 얼마나 멀어질지 정한다. Directions 시스템은 따뜻함, 펀치감, 공기감 쪽으로 소리를 밀어 주는데, 자기 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+                "x": "v6.1은 길고 자세한 프롬프트를 더 잘 따른다. MIDI 컨디셔닝도 개선돼 프롬프트로 지정한 멜로디나 악보에 한층 가깝게 맞춘다. 대괄호 안에 넣는 프로덕션 큐에도 더 잘 반응해 듀엣 만들기가 한결 수월해졌다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitch 모드에서는 생성한 사운드를 건반 악기처럼 연주할 수 있고, 내장 웨이브테이블 신스를 샘플 위에 겹쳐 쓸 수도 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리한다. 원래 오디오는 밑에 깔아 둔 채 박자에 맞춰 변화를 준다."
-              },
-              {
-                "t": "p",
-                "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자 컴퓨터에서 로컬로 돈다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149, 2027년 1월 1일부터는 $199다. 14일 무료 체험도 있다."
+                "x": "v6.1-wild는 예측 가능성을 조금 내주고 폭을 넓혔다. v6-wild의 다채로운 악기 구성과 톤, 음색은 그대로 살리면서 생성할 때마다 멜로디도 더 다양하게 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고 미니멀한 실험 트랙은 악기 사이 여백을 그대로 지킨다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tensorpunkの新作\nVAELIS、潜在空間で加工",
-          "body": "VAELISはStable Audio 3.0の潜在空間で音源をローカル加工する。",
-          "mini_headline": "VAELIS 潜在空間リサンプラー",
+          "headline": "Suno v6.1公開\nボーカル明瞭化とwild版",
+          "body": "Suno v6.1はボーカルを鮮明にし、v6のこもった音への不満に応えた。",
+          "mini_headline": "Suno v6.1、ボーカルが鮮明に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunkは、拡散モデルを使ってサンプルや楽曲全体を新しいサウンドに変えるニューラル・リサンプラー「VAELIS」をリリースした。"
+                "x": "v6.1は本日から購読者向けに順次提供され、コミュニティのフィードバックに基づく具体的な改良を盛り込んだ。土台となるv6は、Sunoが業界パートナーのWMG、BMG、Believeと共同で開発しているモデル世代である。"
               },
               {
                 "t": "p",
-                "x": "VAELISは従来のエフェクトだけに頼らず、オーディオをStable Audio 3.0モデルの潜在空間にエンコードする。ユーザーはそこでLatentFXやテキストプロンプトなどのコントロールを使って音を作り変え、再びオーディオとしてレンダリングする。"
+                "x": "v6に寄せられたフィードバックで特に多かったのは、こもった音と、長い曲での音質劣化だった。新モデルは一貫した音質を重視して調整されている。多言語でより正確に発音されるクリアなボーカル、より明瞭で力強い楽器音、曲の頭から終わりまで保たれる品質、そしてボーカルと楽器の間のステムの混ざり込みの低減である。"
               },
               {
                 "t": "p",
-                "x": "サンプルは最大四つまで読み込め、クロスフェーダーやX/Yパッドでそれらの間をモーフィングできる。Refineコントロールは結果が元の音からどれだけ離れるかを調整し、Directionsシステムでは温かみ、パンチ、空気感といった方向へ音を押し出せる。手持ちのサンプル集から独自の方向を学習させることもできる。"
+                "x": "v6.1は長く詳細なプロンプトをより的確に反映し、改良されたMIDIコンディショニングにより、指定したメロディや譜面により忠実に従う。角括弧内の指示、つまりプロダクションキューへの反応も良くなり、デュエットを作りやすくなった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitchモードは生成した音を演奏可能な鍵盤楽器に変え、内蔵のウェーブテーブル・シンセをサンプルと重ねられる。DJモードは二つのデッキで楽曲全体を処理し、元の音を下に残したまま音楽のタイミングに合わせて変化を加える。"
-              },
-              {
-                "t": "p",
-                "x": "処理はクラウドのレンダリングサービスではなく、ユーザーのコンピューター上でローカルに行われる。VAELISの価格は12月20日まで$99、12月31日まで$149、2027年1月1日以降は$199となる。14日間の無料トライアルも用意されている。"
+                "x": "v6.1-wildは予測しやすさを少し犠牲にして幅を広げた。v6-wildが持つ楽器編成、トーン、音色の多様さに加え、生成のたびにより変化に富んだメロディを生み、ニッチなジャンルにも強い。パンクの曲ならざらついたボーカルになり、ミニマルな実験的トラックなら楽器同士の間合いが保たれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tensorpunk推出\nVAELIS潜空间重采样",
-          "body": "VAELIS将音频编码进Stable Audio 3.0的潜空间，可在本地重塑采样与整曲。",
-          "mini_headline": "VAELIS潜空间重采样器",
+          "headline": "Suno发布v6.1\n人声更清晰，另推wild版",
+          "body": "Suno v6.1以更清晰的人声和更好的提示词遵循度，回应了对v6声音发闷的抱怨。",
+          "mini_headline": "Suno v6.1人声更清晰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk发布了VAELIS，这是一款利用扩散模型将采样和整首曲目转化为全新声音的神经重采样器。"
+                "x": "v6.1今天起向订阅用户推送，其中的具体改进源自社区反馈。它以v6为基础；v6是Suno与行业伙伴WMG、BMG和Believe共同开发的一代模型。"
               },
               {
                 "t": "p",
-                "x": "VAELIS并不只依赖传统效果器，而是将音频编码进Stable Audio 3.0模型的潜空间，用户可在其中借助LatentFX、文本提示词等控制项重塑声音，再渲染回音频。"
+                "x": "声音发闷、长歌曲中音质下降，是用户对v6最常见的反馈之一。新模型的调校着重于音质的一致性：人声更干净，在各种语言中发音更准确；乐器更清晰有力；音质从头到尾保持如一；人声与乐器之间的分轨串音也更少。"
               },
               {
                 "t": "p",
-                "x": "用户最多可载入四个采样，并通过交叉推子或X/Y板在它们之间变形过渡。Refine控制项用于调节结果偏离原声的程度，Directions系统则可把声音推向温暖、冲击力或空气感等特质，还能用自己的采样库训练自定义方向。"
+                "x": "v6.1能更好地理解更长、更详细的提示词，改进后的MIDI条件控制也让它更贴近提示中给出的旋律或乐谱。它对方括号中的指令（即制作提示）反应也更好，有助于生成更好的二重唱。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitch模式可将生成的声音变成可演奏的键盘乐器，内置的波表合成器也能与采样叠加。DJ模式可在两个碟台上处理整首曲目，在保留底层原始音频的同时，随音乐节拍施加变化。"
-              },
-              {
-                "t": "p",
-                "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
+                "x": "v6.1-wild以少许可预测性换取更大的表现幅度：除了v6-wild在配器、音调与音色上的多样性，它每次生成的旋律也更多变，更适合小众曲风——朋克歌曲会有粗粝的人声，极简实验音轨则会保留乐器之间的空间。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tensorpunk VAELIS remuestrea\naudio en el espacio latente",
-          "body": "VAELIS lleva el audio al espacio latente de Stable Audio 3.0 para remodelar muestras y temas completos en local.",
-          "mini_headline": "VAELIS, remuestreador latente",
+          "headline": "Suno lanza v6.1 con voces más\nnítidas y una variante wild",
+          "body": "La v6.1 de Suno responde a las quejas por el audio apagado de v6 con voces más nítidas y mayor fidelidad al prompt.",
+          "mini_headline": "Suno v6.1 afina las voces",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk ha lanzado VAELIS, un remuestreador neuronal que usa modelos de difusión para transformar muestras y pistas completas en sonidos nuevos."
+                "x": "v6.1 llega hoy a los suscriptores con mejoras concretas surgidas de los comentarios de la comunidad. Se basa en v6, una generación de modelos que Suno desarrolla con los socios del sector WMG, BMG y Believe."
               },
               {
                 "t": "p",
-                "x": "En lugar de depender solo de efectos convencionales, VAELIS codifica el audio en el espacio latente de los modelos Stable Audio 3.0, donde los usuarios pueden remodelarlo con LatentFX, instrucciones de texto y otros controles antes de devolverlo a audio."
+                "x": "El audio apagado y la pérdida de fidelidad en canciones largas estuvieron entre las críticas más frecuentes a v6. El modelo está ajustado para priorizar una fidelidad constante: voces más limpias y mejor pronunciadas en distintos idiomas, instrumentos más claros y potentes, una calidad que se mantiene de principio a fin y menos filtración entre las pistas de voz e instrumentos."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden cargar hasta cuatro muestras y transformar una en otra con un crossfader o un pad X/Y. El control Refine ajusta cuánto se aleja el resultado de su origen, mientras que el sistema Directions permite llevar los sonidos hacia cualidades como calidez, pegada o aire, y entrenar direcciones propias a partir de sus colecciones de muestras."
+                "x": "v6.1 sigue mejor los prompts largos y detallados, y un condicionamiento MIDI mejorado hace que se ciña más a la melodía o partitura indicada. También responde mejor a las instrucciones entre corchetes —indicaciones de producción—, lo que ayuda a lograr mejores dúos."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "El modo Pitch convierte los sonidos generados en instrumentos de teclado tocables, y un sintetizador de tablas de ondas integrado puede superponerse a las muestras. El modo DJ procesa pistas completas en dos platos y aplica los cambios a tiempo con la música, manteniendo debajo el audio original."
-              },
-              {
-                "t": "p",
-                "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
+                "x": "v6.1-wild cambia algo de previsibilidad por amplitud: además de la variedad de instrumentación, tono y timbre de v6-wild, ofrece melodías más variadas en cada creación y funciona mejor con géneros minoritarios: una canción punk tendrá voces ásperas y una pista experimental minimalista conservará el espacio entre los instrumentos."
               }
             ]
           }
@@ -217,137 +229,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Tensorpunk의\nVAELIS 잠재공간 변환",
-          "body": "VAELIS는 Stable Audio 3.0 잠재공간에서 음원을 로컬로 가공한다.",
-          "mini_headline": "VAELIS 잠재공간 리샘플러",
+          "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
+          "body": "Suno v6.1은 보컬을 다듬고 프롬프트를 잘 따라 v6의 음질 불만에 답했다.",
+          "mini_headline": "Suno v6.1, 보컬 선명해져",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk가 확산 모델로 샘플과 곡 전체를 새로운 사운드로 바꾸는 뉴럴 리샘플러 VAELIS를 공개했다."
+                "x": "v6.1은 오늘부터 구독자에게 배포되며, 커뮤니티 피드백에서 나온 구체적인 개선 사항을 담았다. 바탕이 된 v6는 Suno가 업계 파트너인 WMG, BMG, Believe와 함께 개발 중인 모델 세대다."
               },
               {
                 "t": "p",
-                "x": "VAELIS는 기존 이펙트에만 기대지 않고 오디오를 Stable Audio 3.0 모델의 잠재 공간으로 인코딩한다. 사용자는 이 공간에서 LatentFX, 텍스트 프롬프트 등 여러 컨트롤로 소리를 다듬은 뒤 다시 오디오로 렌더링한다."
+                "x": "v6에 관한 피드백 가운데 가장 흔한 것은 먹먹한 음질과 긴 곡에서 음질이 떨어지는 문제였다. 새 모델은 일관된 음질에 초점을 맞춰 조정됐다. 여러 언어에서 더 정확하게 발음하는 깨끗한 보컬, 더 선명하고 힘 있는 악기 소리, 곡의 처음부터 끝까지 유지되는 품질, 보컬과 악기 사이의 스템 번짐 감소가 그 내용이다."
               },
               {
                 "t": "p",
-                "x": "샘플은 최대 네 개까지 불러올 수 있고, 크로스페이더나 X/Y 패드로 샘플 사이를 오가며 모핑한다. Refine 컨트롤은 결과물이 원본에서 얼마나 멀어질지 조절하고, Directions 시스템은 따뜻함, 펀치감, 공기감 같은 방향으로 소리를 밀어 준다. 자신의 샘플 컬렉션으로 맞춤 방향을 학습시킬 수도 있다."
+                "x": "v6.1은 더 길고 자세한 프롬프트를 더 잘 따르고, 개선된 MIDI 컨디셔닝 덕분에 프롬프트로 지정한 멜로디나 악보에 더 가깝게 맞춘다. 대괄호 안 지시어, 즉 프로덕션 큐에도 더 잘 반응해 듀엣을 만들기가 한결 수월해졌다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitch 모드는 생성한 사운드를 연주 가능한 건반 악기로 바꾸고, 내장 웨이브테이블 신스를 샘플과 겹쳐 쓸 수 있다. DJ 모드는 두 덱에 걸쳐 곡 전체를 처리하며, 원래 오디오를 밑에 유지한 채 음악 박자에 맞춰 변화를 적용한다."
-              },
-              {
-                "t": "p",
-                "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자의 컴퓨터에서 로컬로 이뤄진다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149이며 2027년 1월 1일부터 $199다. 14일 무료 체험도 제공한다."
+                "x": "v6.1-wild는 예측 가능성을 조금 내주는 대신 폭을 넓혔다. v6-wild가 보여 준 악기 구성, 톤, 음색의 다양성에 더해 생성할 때마다 더 다양한 멜로디를 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고, 미니멀한 실험 트랙은 악기 사이의 여백을 그대로 지킨다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Tensorpunkの新作\nVAELIS、潜在空間で加工",
-          "body": "VAELISはStable Audio 3.0の潜在空間で音源をローカル加工する。",
-          "mini_headline": "VAELIS 潜在空間リサンプラー",
+          "headline": "Suno v6.1公開\nボーカル明瞭化とwild版",
+          "body": "Suno v6.1はボーカルを鮮明にし、v6のこもった音への不満に応えた。",
+          "mini_headline": "Suno v6.1、ボーカルが鮮明に",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunkは、拡散モデルを使ってサンプルや楽曲全体を新しいサウンドに変えるニューラル・リサンプラー「VAELIS」をリリースした。"
+                "x": "v6.1は本日から購読者向けに順次提供され、コミュニティのフィードバックに基づく具体的な改良を盛り込んだ。土台となるv6は、Sunoが業界パートナーのWMG、BMG、Believeと共同で開発しているモデル世代である。"
               },
               {
                 "t": "p",
-                "x": "VAELISは従来のエフェクトだけに頼らず、オーディオをStable Audio 3.0モデルの潜在空間にエンコードする。ユーザーはそこでLatentFXやテキストプロンプトなどのコントロールを使って音を作り変え、再びオーディオとしてレンダリングする。"
+                "x": "v6に寄せられたフィードバックで特に多かったのは、こもった音と、長い曲での音質劣化だった。新モデルは一貫した音質を重視して調整されている。多言語でより正確に発音されるクリアなボーカル、より明瞭で力強い楽器音、曲の頭から終わりまで保たれる品質、そしてボーカルと楽器の間のステムの混ざり込みの低減である。"
               },
               {
                 "t": "p",
-                "x": "サンプルは最大四つまで読み込め、クロスフェーダーやX/Yパッドでそれらの間をモーフィングできる。Refineコントロールは結果が元の音からどれだけ離れるかを調整し、Directionsシステムでは温かみ、パンチ、空気感といった方向へ音を押し出せる。手持ちのサンプル集から独自の方向を学習させることもできる。"
+                "x": "v6.1は長く詳細なプロンプトをより的確に反映し、改良されたMIDIコンディショニングにより、指定したメロディや譜面により忠実に従う。角括弧内の指示、つまりプロダクションキューへの反応も良くなり、デュエットを作りやすくなった。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitchモードは生成した音を演奏可能な鍵盤楽器に変え、内蔵のウェーブテーブル・シンセをサンプルと重ねられる。DJモードは二つのデッキで楽曲全体を処理し、元の音を下に残したまま音楽のタイミングに合わせて変化を加える。"
-              },
-              {
-                "t": "p",
-                "x": "処理はクラウドのレンダリングサービスではなく、ユーザーのコンピューター上でローカルに行われる。VAELISの価格は12月20日まで$99、12月31日まで$149、2027年1月1日以降は$199となる。14日間の無料トライアルも用意されている。"
+                "x": "v6.1-wildは予測しやすさを少し犠牲にして幅を広げた。v6-wildが持つ楽器編成、トーン、音色の多様さに加え、生成のたびにより変化に富んだメロディを生み、ニッチなジャンルにも強い。パンクの曲ならざらついたボーカルになり、ミニマルな実験的トラックなら楽器同士の間合いが保たれる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Tensorpunk推出\nVAELIS潜空间重采样",
-          "body": "VAELIS将音频编码进Stable Audio 3.0的潜空间，可在本地重塑采样与整曲。",
-          "mini_headline": "VAELIS潜空间重采样器",
+          "headline": "Suno发布v6.1\n人声更清晰，另推wild版",
+          "body": "Suno v6.1以更清晰的人声和更好的提示词遵循度，回应了对v6声音发闷的抱怨。",
+          "mini_headline": "Suno v6.1人声更清晰",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk发布了VAELIS，这是一款利用扩散模型将采样和整首曲目转化为全新声音的神经重采样器。"
+                "x": "v6.1今天起向订阅用户推送，其中的具体改进源自社区反馈。它以v6为基础；v6是Suno与行业伙伴WMG、BMG和Believe共同开发的一代模型。"
               },
               {
                 "t": "p",
-                "x": "VAELIS并不只依赖传统效果器，而是将音频编码进Stable Audio 3.0模型的潜空间，用户可在其中借助LatentFX、文本提示词等控制项重塑声音，再渲染回音频。"
+                "x": "声音发闷、长歌曲中音质下降，是用户对v6最常见的反馈之一。新模型的调校着重于音质的一致性：人声更干净，在各种语言中发音更准确；乐器更清晰有力；音质从头到尾保持如一；人声与乐器之间的分轨串音也更少。"
               },
               {
                 "t": "p",
-                "x": "用户最多可载入四个采样，并通过交叉推子或X/Y板在它们之间变形过渡。Refine控制项用于调节结果偏离原声的程度，Directions系统则可把声音推向温暖、冲击力或空气感等特质，还能用自己的采样库训练自定义方向。"
+                "x": "v6.1能更好地理解更长、更详细的提示词，改进后的MIDI条件控制也让它更贴近提示中给出的旋律或乐谱。它对方括号中的指令（即制作提示）反应也更好，有助于生成更好的二重唱。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Pitch模式可将生成的声音变成可演奏的键盘乐器，内置的波表合成器也能与采样叠加。DJ模式可在两个碟台上处理整首曲目，在保留底层原始音频的同时，随音乐节拍施加变化。"
-              },
-              {
-                "t": "p",
-                "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
+                "x": "v6.1-wild以少许可预测性换取更大的表现幅度：除了v6-wild在配器、音调与音色上的多样性，它每次生成的旋律也更多变，更适合小众曲风——朋克歌曲会有粗粝的人声，极简实验音轨则会保留乐器之间的空间。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Tensorpunk VAELIS remuestrea\naudio en el espacio latente",
-          "body": "VAELIS lleva el audio al espacio latente de Stable Audio 3.0 para remodelar muestras y temas completos en local.",
-          "mini_headline": "VAELIS, remuestreador latente",
+          "headline": "Suno lanza v6.1 con voces más\nnítidas y una variante wild",
+          "body": "La v6.1 de Suno responde a las quejas por el audio apagado de v6 con voces más nítidas y mayor fidelidad al prompt.",
+          "mini_headline": "Suno v6.1 afina las voces",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "yt": "8AIZyMvI7rg"
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Tensorpunk ha lanzado VAELIS, un remuestreador neuronal que usa modelos de difusión para transformar muestras y pistas completas en sonidos nuevos."
+                "x": "v6.1 llega hoy a los suscriptores con mejoras concretas surgidas de los comentarios de la comunidad. Se basa en v6, una generación de modelos que Suno desarrolla con los socios del sector WMG, BMG y Believe."
               },
               {
                 "t": "p",
-                "x": "En lugar de depender solo de efectos convencionales, VAELIS codifica el audio en el espacio latente de los modelos Stable Audio 3.0, donde los usuarios pueden remodelarlo con LatentFX, instrucciones de texto y otros controles antes de devolverlo a audio."
+                "x": "El audio apagado y la pérdida de fidelidad en canciones largas estuvieron entre las críticas más frecuentes a v6. El modelo está ajustado para priorizar una fidelidad constante: voces más limpias y mejor pronunciadas en distintos idiomas, instrumentos más claros y potentes, una calidad que se mantiene de principio a fin y menos filtración entre las pistas de voz e instrumentos."
               },
               {
                 "t": "p",
-                "x": "Los usuarios pueden cargar hasta cuatro muestras y transformar una en otra con un crossfader o un pad X/Y. El control Refine ajusta cuánto se aleja el resultado de su origen, mientras que el sistema Directions permite llevar los sonidos hacia cualidades como calidez, pegada o aire, y entrenar direcciones propias a partir de sus colecciones de muestras."
+                "x": "v6.1 sigue mejor los prompts largos y detallados, y un condicionamiento MIDI mejorado hace que se ciña más a la melodía o partitura indicada. También responde mejor a las instrucciones entre corchetes —indicaciones de producción—, lo que ayuda a lograr mejores dúos."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "El modo Pitch convierte los sonidos generados en instrumentos de teclado tocables, y un sintetizador de tablas de ondas integrado puede superponerse a las muestras. El modo DJ procesa pistas completas en dos platos y aplica los cambios a tiempo con la música, manteniendo debajo el audio original."
-              },
-              {
-                "t": "p",
-                "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
+                "x": "v6.1-wild cambia algo de previsibilidad por amplitud: además de la variedad de instrumentación, tono y timbre de v6-wild, ofrece melodías más variadas en cada creación y funciona mejor con géneros minoritarios: una canción punk tendrá voces ásperas y una pista experimental minimalista conservará el espacio entre los instrumentos."
               }
             ]
           }
@@ -355,15 +375,15 @@
       }
     },
     {
-      "id": "music-ai-viking-slop-video",
+      "id": "aiode-open-platform",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
-      "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
-      "mini_headline": "AI 바이킹 영상 화제",
+      "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
+      "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
+      "mini_headline": "Aiode, AI 도구 개방",
       "tool": "Music",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "source": "MusicTech",
+      "url": "https://musictech.com/news/industry/aiode-open-platform/",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
@@ -371,197 +391,203 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+            "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+            "cap": "출처: Aiode"
           },
           {
             "t": "p",
-            "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 날을 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+            "x": "7월 BandLab Technologies가 인수한 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 내놓았다. 자체 소프트웨어를 만드는 뮤지션과 개발자는 API 하나로 Aiode의 AI 모델을 가져다 쓸 수 있다."
           },
           {
             "t": "p",
-            "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에서는 AI “가족”이 Tel Aviv에서 함께 노래하고, Ivar가 엇박으로 손뼉을 치는 사이 Knut가 브레이크댄스를 춘다."
+            "x": "기능은 크게 세 가지다. 기존 녹음에 맞춰 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾는 비트 매핑이다."
           },
           {
             "t": "p",
-            "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+            "x": "Aiode가 기대하는 쓰임새는 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등이다. 회사는 모든 모델을 라이선스를 받은, 출처 추적이 가능한 오디오로 학습했다고 밝혔다."
           },
           {
             "t": "p",
-            "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 있는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 쉽게 되풀이한다는 얘기다."
+            "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
           },
           {
             "t": "p",
-            "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에 AI 슬롭이 넘쳐나자 최근 Meta와 YouTube는 단속 계획을 내놨다."
+            "x": "Aiode Open Platform은 지금 공개 베타로 쓸 수 있다. 무료 플랜과 월 $10~$100 유료 구독이 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "An AI slop Viking video\nwins over the internet",
-          "body": "Iron Peak Records' AI-generated Viking video drew millions of views, monetizing even the critics who mock it.",
-          "mini_headline": "AI Viking video goes viral",
+          "headline": "Aiode opens its licensed AI\nmusic tools to developers",
+          "body": "BandLab-owned Aiode now lets outside developers build its licensed-data AI music models into their own software.",
+          "mini_headline": "Aiode opens its AI tools",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "Credit: Aiode"
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking, an AI-generated music video in which a Norseman sings to his son about his future as a fearless warrior, has been viewed millions of times across platforms including YouTube, TikTok and Facebook since its release just over a month ago."
+                "x": "Following its acquisition by BandLab Technologies in July, AI music tool developer Aiode has launched Aiode Open Platform, which allows musicians and developers making their own software to access Aiode’s AI models via a single API."
               },
               {
                 "t": "p",
-                "x": "Spin-off videos from Iron Peak Records, the creator of One Day, Little Viking, feature the AI “family” singing together in Tel Aviv, and Knut breakdancing while Ivar claps offbeat."
+                "x": "It offers three core capabilities: stem generation (new instrumental performances based on an existing recording), stem separation using natural language prompts like “separate the acoustic guitars”, and beat mapping that detects downbeats, tempo and time signature."
               },
               {
                 "t": "p",
-                "x": "“AI slop monetizes even its critics,” said Paramveer Dhillon, an associate professor at the University of Michigan who studies LLMs and creativity. “You don’t have to like it to participate in its economy. You just have to engage with it.”"
+                "x": "Aiode hopes the models will be used in DJ software and hardware, video games, music-synced lighting systems and more, and says they have been trained on fully licensed and traceable audio."
               },
               {
                 "t": "p",
-                "x": "Scholars of Norse history note that the video’s braids and undercuts “come from the [Netflix] TV show Vikings,” and that AI-generated work, which feeds off content already in existence, is highly susceptible to recreating such stereotypes and inaccuracies."
+                "x": "“Whether someone is writing a song, editing a video, or working with an AI assistant, we want them to be able to use Aiode’s technology without leaving the tool they’re already working in,” says CEO and Co-Founder Idan Dobrecki."
               },
               {
                 "t": "p",
-                "x": "“The lipsyncing is bad, the kid’s dancing but his feet are also floating off the ground, and the singing sounds like butt rock or gas-station metal,” said rock critic Martin Popoff. On Facebook and YouTube, AI slop runs rampant, so much so Meta and YouTube recently announced plans to crack down on it."
+                "x": "Aiode Open Platform is available now in public beta, with a free plan plus paid subscriptions from $10 to $100 per month."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
-          "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
-          "mini_headline": "AI 바이킹 영상 화제",
+          "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
+          "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
+          "mini_headline": "Aiode, AI 도구 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "출처: Aiode"
               },
               {
                 "t": "p",
-                "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 날을 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+                "x": "7월 BandLab Technologies가 인수한 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 내놓았다. 자체 소프트웨어를 만드는 뮤지션과 개발자는 API 하나로 Aiode의 AI 모델을 가져다 쓸 수 있다."
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에서는 AI “가족”이 Tel Aviv에서 함께 노래하고, Ivar가 엇박으로 손뼉을 치는 사이 Knut가 브레이크댄스를 춘다."
+                "x": "기능은 크게 세 가지다. 기존 녹음에 맞춰 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾는 비트 매핑이다."
               },
               {
                 "t": "p",
-                "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+                "x": "Aiode가 기대하는 쓰임새는 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등이다. 회사는 모든 모델을 라이선스를 받은, 출처 추적이 가능한 오디오로 학습했다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 있는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 쉽게 되풀이한다는 얘기다."
+                "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에 AI 슬롭이 넘쳐나자 최근 Meta와 YouTube는 단속 계획을 내놨다."
+                "x": "Aiode Open Platform은 지금 공개 베타로 쓸 수 있다. 무료 플랜과 월 $10~$100 유료 구독이 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIスロップのバイキング動画\nネットを魅了",
-          "body": "Iron Peak RecordsのAIバイキング動画は数百万回再生、批判さえ収益化した。",
-          "mini_headline": "AIバイキング動画が拡散",
+          "headline": "Aiode、ライセンスAI\n音楽ツールを開発者に開放",
+          "body": "BandLab-ownedのAiodeが、AI音楽モデルを外部開発者に開放した。",
+          "mini_headline": "Aiode、AIツールを開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "提供: Aiode"
               },
               {
                 "t": "p",
-                "x": "北欧の男が息子に、恐れを知らない戦士としての未来を歌って聞かせるAI生成（AI-generated）のミュージックビデオ「One Day, Little Viking」は、公開からひと月余りでYouTube、TikTok、Facebookなどのプラットフォームで数百万回視聴された。"
+                "x": "7月にBandLab Technologiesに買収されたAI音楽ツール開発企業Aiodeが、Aiode Open Platformを公開した。独自のソフトウェアを作るミュージシャンや開発者が、単一のAPIでAiodeのAIモデルを利用できる。"
               },
               {
                 "t": "p",
-                "x": "「One Day, Little Viking」を制作したIron Peak Recordsのスピンオフ動画では、AIの「家族」がTel Avivでそろって歌ったり、Ivarが裏拍で手をたたく中Knutがブレイクダンスを披露したりしている。"
+                "x": "中核となる機能は三つある。既存の録音をもとに新たな楽器演奏を生成するステム生成、「アコースティックギターを分離して」といった自然言語プロンプトによるステム分離、そしてダウンビート、テンポ、拍子を検出するビートマッピングだ。"
               },
               {
                 "t": "p",
-                "x": "「AIスロップは批判する人さえ収益化する」と、LLMsと創造性を研究するUniversity of Michigan准教授のParamveer Dhillonは言う。「その経済に参加するのに、好きである必要はない。ただ反応すればいいのだ」"
+                "x": "AiodeはこれらのモデルがDJ用のソフトウェアやハードウェア、ビデオゲーム、音楽と連動する照明システムなどで使われることを期待しており、完全にライセンスを取得し出所をたどれる音声で学習させたとしている。"
               },
               {
                 "t": "p",
-                "x": "北欧史の研究者らは、動画の三つ編みやアンダーカットは「[Netflix]のTVドラマ『Vikings』から来たもの」だと指摘する。既存のコンテンツを糧にするAI生成（AI-generated）作品は、こうしたステレオタイプや不正確さを再生産しやすいという。"
+                "x": "「曲を書くときも、動画を編集するときも、AIアシスタントと作業するときも、いま使っているツールを離れずにAiodeの技術を使えるようにしたい」と、CEO兼共同創業者（Co-Founder）のIdan Dobreckiは語る。"
               },
               {
                 "t": "p",
-                "x": "「リップシンクはひどく、子どもは踊っているが足は地面から浮いていて、歌はバットロックかガソリンスタンド・メタルのようだ」とロック評論家のMartin Popoffは語る。FacebookやYouTubeではAIスロップがあふれ、MetaとYouTubeが最近、取り締まり計画を発表したほどだ。"
+                "x": "Aiode Open Platformはパブリックベータとして提供中で、無料プランのほか、月額$10から$100の有料サブスクリプションがある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI粗制维京视频\n俘获全网",
-          "body": "Iron Peak Records的AI维京视频播放量达数百万，连嘲讽者也被变现。",
-          "mini_headline": "AI维京视频走红",
+          "headline": "Aiode向开发者开放\n授权数据AI音乐工具",
+          "body": "BandLab-owned的Aiode向外部开发者开放其授权数据AI音乐模型。",
+          "mini_headline": "Aiode开放AI工具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "图片来源：Aiode"
               },
               {
                 "t": "p",
-                "x": "AI生成（AI-generated）音乐视频《One Day, Little Viking》讲述一位北欧男子向儿子歌唱他将成为无畏战士的未来，自一个多月前发布以来，已在YouTube、TikTok、Facebook等平台累计获得数百万次观看。"
+                "x": "AI音乐工具开发商Aiode在7月被BandLab Technologies收购后，推出了Aiode Open Platform，让开发自有软件的音乐人和开发者通过单一API调用Aiode的AI模型。"
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking的创作者Iron Peak Records还推出了衍生视频，内容包括AI“一家人”在Tel Aviv齐声歌唱，以及Knut跳霹雳舞、Ivar在一旁拍错节拍。"
+                "x": "它提供三项核心功能：分轨生成（基于现有录音生成新的器乐演奏）、通过“分离原声吉他”这类自然语言提示进行分轨分离，以及检测强拍、速度和拍号的节拍映射。"
               },
               {
                 "t": "p",
-                "x": "“AI垃圾内容连批评者都能变现，”研究LLMs与创造力的University of Michigan副教授Paramveer Dhillon说，“你不必喜欢它，也能参与它的经济。你只需要与它互动。”"
+                "x": "Aiode希望这些模型能用于DJ软件和硬件、电子游戏、随音乐同步的灯光系统等场景，并表示模型完全使用经授权、可溯源的音频训练。"
               },
               {
                 "t": "p",
-                "x": "北欧历史学者指出，视频中的发辫和削边发型“来自[Netflix] TV剧Vikings”，而依赖既有内容生成的AI生成（AI-generated）作品，极易复制此类刻板印象与错误。"
+                "x": "CEO兼联合创始人（Co-Founder）Idan Dobrecki说：“无论是写歌、剪视频，还是与AI助手协作，我们都希望用户无需离开正在使用的工具，就能用上Aiode的技术。”"
               },
               {
                 "t": "p",
-                "x": "“对口型很差，孩子在跳舞，脚却离地飘着，歌声听起来像烂俗摇滚或加油站金属，”摇滚乐评人Martin Popoff说。AI垃圾内容在Facebook和YouTube上泛滥成灾，以至于Meta和YouTube最近宣布将予以打击。"
+                "x": "Aiode Open Platform现已开放公测，提供免费方案，以及每月$10至$100的付费订阅。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un video vikingo de AI slop\nconquista internet",
-          "body": "El video vikingo hecho con AI de Iron Peak Records suma millones de vistas y monetiza hasta a sus críticos burlones.",
-          "mini_headline": "Un video vikingo de AI se viraliza",
+          "headline": "Aiode abre sus herramientas AI\ncon licencia a desarrolladores",
+          "body": "Aiode (BandLab-owned) abre a desarrolladores externos sus modelos de música AI con datos licenciados.",
+          "mini_headline": "Aiode abre sus herramientas AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "Crédito: Aiode"
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking, un videoclip generado con AI (AI-generated) en el que un nórdico le canta a su hijo sobre su futuro como guerrero intrépido, acumula millones de reproducciones en plataformas como YouTube, TikTok y Facebook desde su estreno hace poco más de un mes."
+                "x": "Tras su adquisición por BandLab Technologies en julio, Aiode, desarrolladora de herramientas musicales con AI, lanzó Aiode Open Platform, que permite a músicos y desarrolladores que crean su propio software acceder a los modelos de AI de Aiode mediante una única API."
               },
               {
                 "t": "p",
-                "x": "Los videos derivados de Iron Peak Records, creador de One Day, Little Viking, muestran a la “familia” AI cantando junta en Tel Aviv, y a Knut bailando breakdance mientras Ivar aplaude a destiempo."
+                "x": "Ofrece tres funciones principales: generación de stems (nuevas interpretaciones instrumentales a partir de una grabación existente), separación de stems con prompts en lenguaje natural como “separa las guitarras acústicas” y mapeo de ritmo que detecta tiempos fuertes, tempo y compás."
               },
               {
                 "t": "p",
-                "x": "“El AI slop monetiza incluso a sus críticos”, dijo Paramveer Dhillon, profesor asociado de la University of Michigan que estudia los LLMs y la creatividad. “No tiene que gustarte para participar en su economía. Solo tienes que interactuar con él”."
+                "x": "Aiode espera que los modelos se usen en software y hardware para DJ, videojuegos, sistemas de iluminación sincronizados con la música y más, y afirma que se entrenaron con audio totalmente licenciado y rastreable."
               },
               {
                 "t": "p",
-                "x": "Los especialistas en historia nórdica señalan que las trenzas y los undercuts del video “vienen de la serie de TV [Netflix] Vikings”, y que el trabajo generado con AI (AI-generated), que se alimenta de contenido ya existente, es muy propenso a recrear estereotipos e inexactitudes como esos."
+                "x": "“Ya sea que alguien esté escribiendo una canción, editando un video o trabajando con un asistente de AI, queremos que pueda usar la tecnología de Aiode sin salir de la herramienta en la que ya trabaja”, dice Idan Dobrecki, CEO y cofundador (Co-Founder)."
               },
               {
                 "t": "p",
-                "x": "“El lipsync es malo, el niño baila pero sus pies también flotan sobre el suelo, y el canto suena a butt rock o a metal de gasolinera”, dijo el crítico de rock Martin Popoff. En Facebook y YouTube el AI slop prolifera tanto que Meta y YouTube anunciaron hace poco planes para frenarlo."
+                "x": "Aiode Open Platform ya está disponible en beta pública, con un plan gratuito y suscripciones de pago de $10 a $100 al mes."
               }
             ]
           }
@@ -569,137 +595,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "AI 슬롭 바이킹 영상\n인터넷을 사로잡다",
-          "body": "Iron Peak Records AI 바이킹송이 수백만 뷰로 조롱도 수익화했다.",
-          "mini_headline": "AI 바이킹 영상 화제",
+          "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
+          "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
+          "mini_headline": "Aiode, AI 도구 개방",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "출처: Aiode"
               },
               {
                 "t": "p",
-                "x": "노르드인 아버지가 아들에게 용맹한 전사로 자랄 미래를 노래하는 AI 생성(AI-generated) 뮤직비디오 One Day, Little Viking은 공개된 지 한 달 남짓 만에 YouTube, TikTok, Facebook 등 여러 플랫폼에서 수백만 회 조회됐다."
+                "x": "7월 BandLab Technologies에 인수된 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 출시했다. 자체 소프트웨어를 만드는 뮤지션과 개발자가 하나의 API로 Aiode의 AI 모델을 쓸 수 있게 해 준다."
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking을 만든 Iron Peak Records의 스핀오프 영상에는 AI “가족”이 Tel Aviv에서 함께 노래하는 장면, Ivar가 엇박으로 손뼉을 치는 동안 Knut가 브레이크댄스를 추는 장면이 담겼다."
+                "x": "핵심 기능은 세 가지다. 기존 녹음을 바탕으로 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾아내는 비트 매핑이다."
               },
               {
                 "t": "p",
-                "x": "“AI 슬롭은 비판하는 사람까지 수익으로 만든다.” LLMs와 창의성을 연구하는 University of Michigan 부교수 Paramveer Dhillon의 말이다. “그 경제에 참여하는 데 좋아할 필요는 없다. 그저 반응하기만 하면 된다.”"
+                "x": "Aiode는 이 모델들이 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등에 쓰이길 기대한다. 모델은 모두 라이선스를 받았고 출처를 추적할 수 있는 오디오로 학습했다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "노르드 역사 연구자들은 영상 속 땋은 머리와 언더컷이 “[Netflix] TV 드라마 Vikings에서 온 것”이라고 지적한다. 이미 존재하는 콘텐츠를 먹고 자라는 AI 생성(AI-generated) 작품은 이런 고정관념과 오류를 되풀이하기 매우 쉽다는 것이다."
+                "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
               },
               {
                 "t": "p",
-                "x": "“립싱크는 엉망이고, 아이는 춤을 추는데 발이 땅에서 떠 있으며, 노래는 버트 록이나 주유소 메탈처럼 들린다.” 록 평론가 Martin Popoff의 평이다. Facebook과 YouTube에는 AI 슬롭이 넘쳐나, 최근 Meta와 YouTube가 단속 계획을 발표하기에 이르렀다."
+                "x": "Aiode Open Platform은 현재 공개 베타로 이용할 수 있으며, 무료 플랜과 월 $10~$100의 유료 구독을 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AIスロップのバイキング動画\nネットを魅了",
-          "body": "Iron Peak RecordsのAIバイキング動画は数百万回再生、批判さえ収益化した。",
-          "mini_headline": "AIバイキング動画が拡散",
+          "headline": "Aiode、ライセンスAI\n音楽ツールを開発者に開放",
+          "body": "BandLab-ownedのAiodeが、AI音楽モデルを外部開発者に開放した。",
+          "mini_headline": "Aiode、AIツールを開放",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "提供: Aiode"
               },
               {
                 "t": "p",
-                "x": "北欧の男が息子に、恐れを知らない戦士としての未来を歌って聞かせるAI生成（AI-generated）のミュージックビデオ「One Day, Little Viking」は、公開からひと月余りでYouTube、TikTok、Facebookなどのプラットフォームで数百万回視聴された。"
+                "x": "7月にBandLab Technologiesに買収されたAI音楽ツール開発企業Aiodeが、Aiode Open Platformを公開した。独自のソフトウェアを作るミュージシャンや開発者が、単一のAPIでAiodeのAIモデルを利用できる。"
               },
               {
                 "t": "p",
-                "x": "「One Day, Little Viking」を制作したIron Peak Recordsのスピンオフ動画では、AIの「家族」がTel Avivでそろって歌ったり、Ivarが裏拍で手をたたく中Knutがブレイクダンスを披露したりしている。"
+                "x": "中核となる機能は三つある。既存の録音をもとに新たな楽器演奏を生成するステム生成、「アコースティックギターを分離して」といった自然言語プロンプトによるステム分離、そしてダウンビート、テンポ、拍子を検出するビートマッピングだ。"
               },
               {
                 "t": "p",
-                "x": "「AIスロップは批判する人さえ収益化する」と、LLMsと創造性を研究するUniversity of Michigan准教授のParamveer Dhillonは言う。「その経済に参加するのに、好きである必要はない。ただ反応すればいいのだ」"
+                "x": "AiodeはこれらのモデルがDJ用のソフトウェアやハードウェア、ビデオゲーム、音楽と連動する照明システムなどで使われることを期待しており、完全にライセンスを取得し出所をたどれる音声で学習させたとしている。"
               },
               {
                 "t": "p",
-                "x": "北欧史の研究者らは、動画の三つ編みやアンダーカットは「[Netflix]のTVドラマ『Vikings』から来たもの」だと指摘する。既存のコンテンツを糧にするAI生成（AI-generated）作品は、こうしたステレオタイプや不正確さを再生産しやすいという。"
+                "x": "「曲を書くときも、動画を編集するときも、AIアシスタントと作業するときも、いま使っているツールを離れずにAiodeの技術を使えるようにしたい」と、CEO兼共同創業者（Co-Founder）のIdan Dobreckiは語る。"
               },
               {
                 "t": "p",
-                "x": "「リップシンクはひどく、子どもは踊っているが足は地面から浮いていて、歌はバットロックかガソリンスタンド・メタルのようだ」とロック評論家のMartin Popoffは語る。FacebookやYouTubeではAIスロップがあふれ、MetaとYouTubeが最近、取り締まり計画を発表したほどだ。"
+                "x": "Aiode Open Platformはパブリックベータとして提供中で、無料プランのほか、月額$10から$100の有料サブスクリプションがある。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI粗制维京视频\n俘获全网",
-          "body": "Iron Peak Records的AI维京视频播放量达数百万，连嘲讽者也被变现。",
-          "mini_headline": "AI维京视频走红",
+          "headline": "Aiode向开发者开放\n授权数据AI音乐工具",
+          "body": "BandLab-owned的Aiode向外部开发者开放其授权数据AI音乐模型。",
+          "mini_headline": "Aiode开放AI工具",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "图片来源：Aiode"
               },
               {
                 "t": "p",
-                "x": "AI生成（AI-generated）音乐视频《One Day, Little Viking》讲述一位北欧男子向儿子歌唱他将成为无畏战士的未来，自一个多月前发布以来，已在YouTube、TikTok、Facebook等平台累计获得数百万次观看。"
+                "x": "AI音乐工具开发商Aiode在7月被BandLab Technologies收购后，推出了Aiode Open Platform，让开发自有软件的音乐人和开发者通过单一API调用Aiode的AI模型。"
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking的创作者Iron Peak Records还推出了衍生视频，内容包括AI“一家人”在Tel Aviv齐声歌唱，以及Knut跳霹雳舞、Ivar在一旁拍错节拍。"
+                "x": "它提供三项核心功能：分轨生成（基于现有录音生成新的器乐演奏）、通过“分离原声吉他”这类自然语言提示进行分轨分离，以及检测强拍、速度和拍号的节拍映射。"
               },
               {
                 "t": "p",
-                "x": "“AI垃圾内容连批评者都能变现，”研究LLMs与创造力的University of Michigan副教授Paramveer Dhillon说，“你不必喜欢它，也能参与它的经济。你只需要与它互动。”"
+                "x": "Aiode希望这些模型能用于DJ软件和硬件、电子游戏、随音乐同步的灯光系统等场景，并表示模型完全使用经授权、可溯源的音频训练。"
               },
               {
                 "t": "p",
-                "x": "北欧历史学者指出，视频中的发辫和削边发型“来自[Netflix] TV剧Vikings”，而依赖既有内容生成的AI生成（AI-generated）作品，极易复制此类刻板印象与错误。"
+                "x": "CEO兼联合创始人（Co-Founder）Idan Dobrecki说：“无论是写歌、剪视频，还是与AI助手协作，我们都希望用户无需离开正在使用的工具，就能用上Aiode的技术。”"
               },
               {
                 "t": "p",
-                "x": "“对口型很差，孩子在跳舞，脚却离地飘着，歌声听起来像烂俗摇滚或加油站金属，”摇滚乐评人Martin Popoff说。AI垃圾内容在Facebook和YouTube上泛滥成灾，以至于Meta和YouTube最近宣布将予以打击。"
+                "x": "Aiode Open Platform现已开放公测，提供免费方案，以及每月$10至$100的付费订阅。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un video vikingo de AI slop\nconquista internet",
-          "body": "El video vikingo hecho con AI de Iron Peak Records suma millones de vistas y monetiza hasta a sus críticos burlones.",
-          "mini_headline": "Un video vikingo de AI se viraliza",
+          "headline": "Aiode abre sus herramientas AI\ncon licencia a desarrolladores",
+          "body": "Aiode (BandLab-owned) abre a desarrolladores externos sus modelos de música AI con datos licenciados.",
+          "mini_headline": "Aiode abre sus herramientas AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&dpr=1&s=none&crop=none"
+                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
+                "cap": "Crédito: Aiode"
               },
               {
                 "t": "p",
-                "x": "One Day, Little Viking, un videoclip generado con AI (AI-generated) en el que un nórdico le canta a su hijo sobre su futuro como guerrero intrépido, acumula millones de reproducciones en plataformas como YouTube, TikTok y Facebook desde su estreno hace poco más de un mes."
+                "x": "Tras su adquisición por BandLab Technologies en julio, Aiode, desarrolladora de herramientas musicales con AI, lanzó Aiode Open Platform, que permite a músicos y desarrolladores que crean su propio software acceder a los modelos de AI de Aiode mediante una única API."
               },
               {
                 "t": "p",
-                "x": "Los videos derivados de Iron Peak Records, creador de One Day, Little Viking, muestran a la “familia” AI cantando junta en Tel Aviv, y a Knut bailando breakdance mientras Ivar aplaude a destiempo."
+                "x": "Ofrece tres funciones principales: generación de stems (nuevas interpretaciones instrumentales a partir de una grabación existente), separación de stems con prompts en lenguaje natural como “separa las guitarras acústicas” y mapeo de ritmo que detecta tiempos fuertes, tempo y compás."
               },
               {
                 "t": "p",
-                "x": "“El AI slop monetiza incluso a sus críticos”, dijo Paramveer Dhillon, profesor asociado de la University of Michigan que estudia los LLMs y la creatividad. “No tiene que gustarte para participar en su economía. Solo tienes que interactuar con él”."
+                "x": "Aiode espera que los modelos se usen en software y hardware para DJ, videojuegos, sistemas de iluminación sincronizados con la música y más, y afirma que se entrenaron con audio totalmente licenciado y rastreable."
               },
               {
                 "t": "p",
-                "x": "Los especialistas en historia nórdica señalan que las trenzas y los undercuts del video “vienen de la serie de TV [Netflix] Vikings”, y que el trabajo generado con AI (AI-generated), que se alimenta de contenido ya existente, es muy propenso a recrear estereotipos e inexactitudes como esos."
+                "x": "“Ya sea que alguien esté escribiendo una canción, editando un video o trabajando con un asistente de AI, queremos que pueda usar la tecnología de Aiode sin salir de la herramienta en la que ya trabaja”, dice Idan Dobrecki, CEO y cofundador (Co-Founder)."
               },
               {
                 "t": "p",
-                "x": "“El lipsync es malo, el niño baila pero sus pies también flotan sobre el suelo, y el canto suena a butt rock o a metal de gasolinera”, dijo el crítico de rock Martin Popoff. En Facebook y YouTube el AI slop prolifera tanto que Meta y YouTube anunciaron hace poco planes para frenarlo."
+                "x": "Aiode Open Platform ya está disponible en beta pública, con un plan gratuito y suscripciones de pago de $10 a $100 al mes."
               }
             ]
           }
@@ -707,141 +737,195 @@
       }
     },
     {
-      "id": "music-multicover-crosscultural",
+      "id": "nereus-nereid-synth",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "MultiCover로\n문화·악기 넘는 커버",
-      "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
-      "mini_headline": "MultiCover 문화 교차 커버",
+      "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾼다",
+      "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
+      "mini_headline": "Nereid, 신경망 기타 신스",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.13366",
+      "source": "Rekkerd.org",
+      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "연구진이 문화권과 악기를 가리지 않고 음악 커버를 생성하는 프레임워크 MultiCover를 내놨다. 서로 다른 음악 전통과 악기 편성 양식을 잇는 편곡 시스템의 토대 역할을 한다."
+            "t": "img",
+            "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "출발점은 최근 나온 피아노 커버 생성 모델 Pop2Piano다. 연구진은 세 가지 핵심 방향으로 그 역량을 넓혔다. (1) 새로 만든 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리용 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델로 품질을 객관적으로 평가하는 방법론을 도입했다."
+            "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 코드까지 그대로 신스 파트로 옮긴다. 특수 픽업이나 별도 하드웨어는 필요 없다."
           },
           {
             "t": "p",
-            "x": "실험에서 MultiCover는 새 문화·악기 영역으로 무리 없이 일반화됐고, Greek2Guitar로 영역 간 적응 가능성도 확인했다. 정량 평가 결과 생성된 커버는 목표 양식의 관습을 따르면서도 원곡의 핵심 음악적 특성을 지켰다. 기준 모델보다 나았고, 차이는 선율 충실도에서 가장 컸다. 데이터셋은 모두 공개돼 있다."
+            "x": "핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에 잡고, 아래로는 E1까지 따라간다. 학습에 쓰이지 않은 기타리스트의 녹음으로 단음을 피킹해 보면 약 13 ms 뒤 소리가 나고, 지연은 어느 음에서나 같다."
+          },
+          {
+            "t": "p",
+            "x": "추적한 음으로 Nereid에 내장된 사인·톱니·사각·오르간 보이스나 안에 불러온 VST3 신스를 연주하고, MIDI나 MPE로 DAW에 넘길 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 있다."
+          },
+          {
+            "t": "p",
+            "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid는 $27 USD에 팔리며 무료 7-day 데모도 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "MultiCover makes covers across\ncultures and instruments",
-          "body": "MultiCover extends Pop2Piano-style cover generation to render songs across cultural traditions and instruments.",
-          "mini_headline": "MultiCover cross-cultural covers",
+          "headline": "Nereid turns a plain guitar\ninto a polyphonic synth",
+          "body": "Nereid's neural note tracker follows up to eight guitar notes at once and sounds a picked note about 13 ms later.",
+          "mini_headline": "Nereid's neural guitar synth",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "We present MultiCover, a framework for generating music covers across both cultural domains and instruments. Our framework provides a foundation for music arrangement systems that can bridge diverse musical traditions and instrumentation styles."
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Building on the recent Pop2Piano model for piano cover generation, we extend its capabilities in three key directions: (1) developing Greek2Piano through fine-tuning on our new Greek music dataset to adapt to Greek repertoire; (2) creating Pop2Guitar by adapting the model using a guitar covers dataset; and (3) introducing an evaluation methodology that leverages pre-trained cover identification and acoustic music understanding models for objective quality assessment."
+                "x": "Nereus Audio has released Nereid, a guitar synth plugin for Windows and macOS (VST3/AU and standalone). It listens to a normal guitar through an audio interface and turns what is played into synth parts, chords included, with no special pickup or hardware."
               },
               {
                 "t": "p",
-                "x": "Our experiments demonstrate that MultiCover successfully generalizes to new cultural and instrumental domains, with Greek2Guitar suggesting cross-domain adaptability. Quantitative evaluation indicates that generated covers maintain essential musical characteristics of the original pieces while adapting to target stylistic conventions, improving over baselines, most clearly in melodic fidelity. All datasets are made publicly available."
+                "x": "Nereid is built around a neural note tracker trained on recordings of real guitar playing. It follows strummed chords, arpeggios, bends, slides and hammer-ons, up to eight notes at once, down to E1. On recordings of a guitarist the tracker never trained on, a single picked note sounds about 13 ms after the pick, and the delay is the same for every note."
+              },
+              {
+                "t": "p",
+                "x": "Tracked notes can play Nereid’s own sine, saw, square and organ voices or any VST3 synth loaded inside it, or go to the DAW as MIDI or MPE. The chain adds a talk box, a cassette 4-track preamp, chorus and a lo-fi reverb."
+              },
+              {
+                "t": "p",
+                "x": "“Most guitar-to-MIDI tools stop at the notes,” said founder David Rain. “I wanted to plug in my guitar and hear a finished synth sound straight away.” Nereid costs $27 USD, with a free 7-day demo."
               }
             ]
           }
         },
         "ko": {
-          "headline": "MultiCover로\n문화·악기 넘는 커버",
-          "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
-          "mini_headline": "MultiCover 문화 교차 커버",
+          "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾼다",
+          "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
+          "mini_headline": "Nereid, 신경망 기타 신스",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연구진이 문화권과 악기를 가리지 않고 음악 커버를 생성하는 프레임워크 MultiCover를 내놨다. 서로 다른 음악 전통과 악기 편성 양식을 잇는 편곡 시스템의 토대 역할을 한다."
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "출발점은 최근 나온 피아노 커버 생성 모델 Pop2Piano다. 연구진은 세 가지 핵심 방향으로 그 역량을 넓혔다. (1) 새로 만든 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리용 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델로 품질을 객관적으로 평가하는 방법론을 도입했다."
+                "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 코드까지 그대로 신스 파트로 옮긴다. 특수 픽업이나 별도 하드웨어는 필요 없다."
               },
               {
                 "t": "p",
-                "x": "실험에서 MultiCover는 새 문화·악기 영역으로 무리 없이 일반화됐고, Greek2Guitar로 영역 간 적응 가능성도 확인했다. 정량 평가 결과 생성된 커버는 목표 양식의 관습을 따르면서도 원곡의 핵심 음악적 특성을 지켰다. 기준 모델보다 나았고, 차이는 선율 충실도에서 가장 컸다. 데이터셋은 모두 공개돼 있다."
+                "x": "핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에 잡고, 아래로는 E1까지 따라간다. 학습에 쓰이지 않은 기타리스트의 녹음으로 단음을 피킹해 보면 약 13 ms 뒤 소리가 나고, 지연은 어느 음에서나 같다."
+              },
+              {
+                "t": "p",
+                "x": "추적한 음으로 Nereid에 내장된 사인·톱니·사각·오르간 보이스나 안에 불러온 VST3 신스를 연주하고, MIDI나 MPE로 DAW에 넘길 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 있다."
+              },
+              {
+                "t": "p",
+                "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid는 $27 USD에 팔리며 무료 7-day 데모도 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MultiCover、文化と\n楽器を越えるカバー生成",
-          "body": "MultiCoverはPop2Piano-style のカバー生成を文化と楽器へ広げる。",
-          "mini_headline": "MultiCoverの異文化カバー",
+          "headline": "Nereid、普通のギターを\nポリフォニックシンセに変える",
+          "body": "Nereidのニューラル音程トラッカーは最大8音を同時に追い、約13 msで発音する。",
+          "mini_headline": "Nereidのニューラル・ギターシンセ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我々は、文化領域と楽器の両方にまたがって音楽カバーを生成するフレームワーク、MultiCoverを提示する。このフレームワークは、多様な音楽伝統と楽器編成のスタイルを橋渡しする音楽アレンジシステムの基盤となる。"
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "ピアノカバー生成の最近のモデルであるPop2Pianoを土台に、その能力を三つの主要な方向へ拡張した。(1) 新たなギリシャ音楽データセットでファインチューニングし、ギリシャのレパートリーに適応させたGreek2Pianoを開発した。(2) ギターカバーのデータセットでモデルを適応させ、Pop2Guitarを作成した。(3) 事前学習済みのカバー識別モデルと音響的音楽理解モデルを活用し、品質を客観的に評価する手法を導入した。"
+                "x": "Nereus Audioは、Windows/macOS向け（VST3/AU、スタンドアロン）のギターシンセ・プラグインNereidを発売した。オーディオインターフェース経由で普通のギターの音を聴き取り、弾いた内容をコードも含めてシンセのパートに変える。特別なピックアップやハードウェアは要らない。"
               },
               {
                 "t": "p",
-                "x": "実験により、MultiCoverは新たな文化・楽器領域へうまく汎化し、Greek2Guitarは領域をまたぐ適応性を示唆した。定量評価では、生成されたカバーは目標とするスタイルの慣習に適応しつつ原曲の本質的な音楽的特徴を保ち、ベースラインを上回った。その差は旋律の忠実度で最も明確だった。すべてのデータセットは公開されている。"
+                "x": "Nereidの中核は、実際のギター演奏の録音で学習したニューラル音程トラッカーだ。ストロークのコード、アルペジオ、ベンド、スライド、ハンマリングを、最大八音まで同時に、下はE1まで追従する。トラッカーが学習していないギタリストの録音では、単音をピッキングしてから約13 ms後に音が鳴り、この遅延はどの音でも同じだ。"
+              },
+              {
+                "t": "p",
+                "x": "追従した音で、Nereid内蔵のサイン、ノコギリ、矩形、オルガンの各ボイスや、内部に読み込んだ任意のVST3シンセを鳴らせるほか、MIDIまたはMPEとしてDAWに送ることもできる。チェーンにはトークボックス、カセット4-trackプリアンプ、コーラス、ローファイ・リバーブが加わる。"
+              },
+              {
+                "t": "p",
+                "x": "「ほとんどのguitar-to-MIDIツールは音符を拾うところで止まってしまう」と創業者のDavid Rainは言う。「ギターをつないだら、すぐに完成したシンセサウンドを聴きたかった」。Nereidの価格は$27 USDで、無料の7-dayデモが用意されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MultiCover：跨文化\n跨乐器生成音乐翻唱",
-          "body": "MultiCover将Pop2Piano-style 翻弹生成扩展到不同文化传统与乐器。",
-          "mini_headline": "MultiCover跨文化翻唱",
+          "headline": "Nereid让普通吉他\n变身复音合成器",
+          "body": "Nereid的神经网络音符追踪器可同时追踪最多八个吉他音，拨弦后约13 ms 发声。",
+          "mini_headline": "Nereid神经网络吉他合成器",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我们提出 MultiCover，一个跨越文化领域与乐器生成音乐翻唱的框架。该框架为能够连接多元音乐传统与配器风格的音乐编曲系统奠定了基础。"
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "我们以近期用于钢琴翻弹生成的 Pop2Piano 模型为基础，从三个关键方向扩展其能力：(1) 在我们新建的希腊音乐数据集上微调，开发出适配希腊曲目的 Greek2Piano；(2) 利用吉他翻弹数据集调整模型，构建 Pop2Guitar；(3) 引入一套评估方法，借助预训练的翻唱识别模型和声学音乐理解模型进行客观质量评估。"
+                "x": "Nereus Audio推出吉他合成器插件Nereid，支持Windows和macOS（VST3/AU及独立运行版）。它通过音频接口收听普通吉他的声音，把演奏内容（包括和弦）转成合成器声部，无需特殊拾音器或硬件。"
               },
               {
                 "t": "p",
-                "x": "实验表明，MultiCover 能成功泛化到新的文化与乐器领域，Greek2Guitar 也显示出跨领域的适应能力。定量评估显示，生成的翻唱在适应目标风格惯例的同时保留了原曲的核心音乐特征，并优于基线，在旋律保真度上最为明显。所有数据集均已公开。"
+                "x": "Nereid的核心是一款用真实吉他演奏录音训练的神经网络音符追踪器。它能跟踪扫弦和弦、琶音、推弦、滑音和击弦，最多同时八个音，最低可到E1。在追踪器从未训练过的吉他手录音上，单个拨弦音约在拨弦后13 ms 发声，且每个音的延迟都相同。"
+              },
+              {
+                "t": "p",
+                "x": "追踪到的音符可以驱动Nereid自带的正弦、锯齿、方波和风琴音色，或其中加载的任意VST3合成器，也可以作为MIDI或MPE发送到DAW。效果链还加入了人声盒效果、卡带4-track前级、合唱和低保真混响。"
+              },
+              {
+                "t": "p",
+                "x": "创始人David Rain说：“大多数guitar-to-MIDI工具止步于音符。我想插上吉他，马上就听到成品合成器音色。”Nereid售价$27 USD，提供免费的7-day试用版。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MultiCover crea versiones entre\nculturas e instrumentos",
-          "body": "MultiCover extiende la generación de versiones Pop2Piano-style a distintas tradiciones culturales e instrumentos.",
-          "mini_headline": "MultiCover: versiones interculturales",
+          "headline": "Nereid convierte una guitarra\ncomún en un synth polifónico",
+          "body": "El rastreador neuronal de Nereid sigue hasta ocho notas de guitarra a la vez y suena unos 13 ms tras pulsar la cuerda.",
+          "mini_headline": "El synth de guitarra neuronal de Nereid",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Presentamos MultiCover, un marco para generar versiones musicales que abarcan tanto dominios culturales como instrumentos. Nuestro marco sienta las bases de sistemas de arreglo musical capaces de tender puentes entre tradiciones musicales y estilos de instrumentación diversos."
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "A partir del reciente modelo Pop2Piano para la generación de versiones para piano, ampliamos sus capacidades en tres direcciones clave: (1) desarrollamos Greek2Piano mediante un ajuste fino con nuestro nuevo conjunto de datos de música griega para adaptarlo al repertorio griego; (2) creamos Pop2Guitar adaptando el modelo con un conjunto de datos de versiones para guitarra; y (3) introdujimos una metodología de evaluación que aprovecha modelos preentrenados de identificación de versiones y de comprensión acústica de la música para una valoración objetiva de la calidad."
+                "x": "Nereus Audio lanzó Nereid, un plugin de sintetizador de guitarra para Windows y macOS (VST3/AU e independiente). Escucha una guitarra normal a través de una interfaz de audio y convierte lo que se toca en partes de sintetizador, acordes incluidos, sin pastillas ni hardware especiales."
               },
               {
                 "t": "p",
-                "x": "Nuestros experimentos demuestran que MultiCover generaliza con éxito a nuevos dominios culturales e instrumentales, y Greek2Guitar sugiere una adaptabilidad entre dominios. La evaluación cuantitativa indica que las versiones generadas conservan las características musicales esenciales de las piezas originales mientras se adaptan a las convenciones estilísticas de destino, y superan a los modelos de referencia, sobre todo en fidelidad melódica. Todos los conjuntos de datos están disponibles públicamente."
+                "x": "Nereid se basa en un rastreador neuronal de notas entrenado con grabaciones de guitarra real. Sigue acordes rasgueados, arpegios, bends, slides y hammer-ons, hasta ocho notas a la vez, y llega hasta E1. En grabaciones de un guitarrista con el que el rastreador nunca se entrenó, una nota pulsada suena unos 13 ms después del ataque, y el retardo es el mismo para todas las notas."
+              },
+              {
+                "t": "p",
+                "x": "Las notas rastreadas pueden tocar las voces propias de Nereid (seno, sierra, cuadrada y órgano) o cualquier sintetizador VST3 cargado dentro, o enviarse a la DAW como MIDI o MPE. La cadena añade un talk box, un preamplificador de casete 4-track, chorus y una reverb lo-fi."
+              },
+              {
+                "t": "p",
+                "x": "“La mayoría de las herramientas guitar-to-MIDI se quedan en las notas”, dijo el fundador David Rain. “Quería conectar mi guitarra y oír de inmediato un sonido de sintetizador terminado”. Nereid cuesta $27 USD, con una demo 7-day gratuita."
               }
             ]
           }
@@ -849,89 +933,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "MultiCover로\n문화·악기 넘는 커버",
-          "body": "MultiCover는 Pop2Piano-style 커버를 여러 문화·악기로 넓힌다.",
-          "mini_headline": "MultiCover 문화 교차 커버",
+          "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾸다",
+          "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
+          "mini_headline": "Nereid, 신경망 기타 신스",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "연구진은 문화 영역과 악기를 모두 아우르며 음악 커버를 생성하는 프레임워크 MultiCover를 제시한다. 이 프레임워크는 다양한 음악 전통과 악기 편성 양식을 잇는 음악 편곡 시스템의 토대가 된다."
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "피아노 커버 생성 모델인 최근의 Pop2Piano를 바탕으로, 연구진은 그 역량을 세 가지 핵심 방향으로 넓혔다. (1) 새로 구축한 그리스 음악 데이터셋으로 미세조정해 그리스 레퍼토리에 맞춘 Greek2Piano를 개발했고, (2) 기타 커버 데이터셋으로 모델을 조정해 Pop2Guitar를 만들었으며, (3) 사전 학습된 커버 식별 모델과 음향 음악 이해 모델을 활용해 품질을 객관적으로 평가하는 방법론을 도입했다."
+                "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 연주 내용을 코드까지 포함한 신스 파트로 바꾸며, 특수 픽업이나 하드웨어가 필요 없다."
               },
               {
                 "t": "p",
-                "x": "실험 결과 MultiCover는 새로운 문화·악기 영역으로 성공적으로 일반화되었고, Greek2Guitar는 영역 간 적응 가능성을 보여 주었다. 정량 평가에 따르면 생성된 커버는 목표 양식 관습에 맞추면서도 원곡의 핵심 음악적 특성을 유지했으며, 기준 모델보다 나았고 그 차이는 선율 충실도에서 가장 뚜렷했다. 모든 데이터셋은 공개되어 있다."
+                "x": "Nereid의 핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에, 낮게는 E1까지 따라간다. 추적기가 학습한 적 없는 기타리스트의 녹음에서 단음을 피킹하면 약 13 ms 뒤 소리가 나며, 이 지연은 모든 음에서 같다."
+              },
+              {
+                "t": "p",
+                "x": "추적된 음은 Nereid 자체의 사인·톱니·사각·오르간 보이스나 내부에 불러온 VST3 신스를 연주할 수 있고, MIDI나 MPE로 DAW에 보낼 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 들어 있다."
+              },
+              {
+                "t": "p",
+                "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid 가격은 $27 USD이며, 무료 7-day 데모를 제공한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "MultiCover、文化と\n楽器を越えるカバー生成",
-          "body": "MultiCoverはPop2Piano-style のカバー生成を文化と楽器へ広げる。",
-          "mini_headline": "MultiCoverの異文化カバー",
+          "headline": "Nereid、普通のギターを\nポリフォニックシンセに変える",
+          "body": "Nereidのニューラル音程トラッカーは最大8音を同時に追い、約13 msで発音する。",
+          "mini_headline": "Nereidのニューラル・ギターシンセ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我々は、文化領域と楽器の両方にまたがって音楽カバーを生成するフレームワーク、MultiCoverを提示する。このフレームワークは、多様な音楽伝統と楽器編成のスタイルを橋渡しする音楽アレンジシステムの基盤となる。"
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "ピアノカバー生成の最近のモデルであるPop2Pianoを土台に、その能力を三つの主要な方向へ拡張した。(1) 新たなギリシャ音楽データセットでファインチューニングし、ギリシャのレパートリーに適応させたGreek2Pianoを開発した。(2) ギターカバーのデータセットでモデルを適応させ、Pop2Guitarを作成した。(3) 事前学習済みのカバー識別モデルと音響的音楽理解モデルを活用し、品質を客観的に評価する手法を導入した。"
+                "x": "Nereus Audioは、Windows/macOS向け（VST3/AU、スタンドアロン）のギターシンセ・プラグインNereidを発売した。オーディオインターフェース経由で普通のギターの音を聴き取り、弾いた内容をコードも含めてシンセのパートに変える。特別なピックアップやハードウェアは要らない。"
               },
               {
                 "t": "p",
-                "x": "実験により、MultiCoverは新たな文化・楽器領域へうまく汎化し、Greek2Guitarは領域をまたぐ適応性を示唆した。定量評価では、生成されたカバーは目標とするスタイルの慣習に適応しつつ原曲の本質的な音楽的特徴を保ち、ベースラインを上回った。その差は旋律の忠実度で最も明確だった。すべてのデータセットは公開されている。"
+                "x": "Nereidの中核は、実際のギター演奏の録音で学習したニューラル音程トラッカーだ。ストロークのコード、アルペジオ、ベンド、スライド、ハンマリングを、最大八音まで同時に、下はE1まで追従する。トラッカーが学習していないギタリストの録音では、単音をピッキングしてから約13 ms後に音が鳴り、この遅延はどの音でも同じだ。"
+              },
+              {
+                "t": "p",
+                "x": "追従した音で、Nereid内蔵のサイン、ノコギリ、矩形、オルガンの各ボイスや、内部に読み込んだ任意のVST3シンセを鳴らせるほか、MIDIまたはMPEとしてDAWに送ることもできる。チェーンにはトークボックス、カセット4-trackプリアンプ、コーラス、ローファイ・リバーブが加わる。"
+              },
+              {
+                "t": "p",
+                "x": "「ほとんどのguitar-to-MIDIツールは音符を拾うところで止まってしまう」と創業者のDavid Rainは言う。「ギターをつないだら、すぐに完成したシンセサウンドを聴きたかった」。Nereidの価格は$27 USDで、無料の7-dayデモが用意されている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "MultiCover：跨文化\n跨乐器生成音乐翻唱",
-          "body": "MultiCover将Pop2Piano-style 翻弹生成扩展到不同文化传统与乐器。",
-          "mini_headline": "MultiCover跨文化翻唱",
+          "headline": "Nereid让普通吉他\n变身复音合成器",
+          "body": "Nereid的神经网络音符追踪器可同时追踪最多八个吉他音，拨弦后约13 ms 发声。",
+          "mini_headline": "Nereid神经网络吉他合成器",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "我们提出 MultiCover，一个跨越文化领域与乐器生成音乐翻唱的框架。该框架为能够连接多元音乐传统与配器风格的音乐编曲系统奠定了基础。"
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "我们以近期用于钢琴翻弹生成的 Pop2Piano 模型为基础，从三个关键方向扩展其能力：(1) 在我们新建的希腊音乐数据集上微调，开发出适配希腊曲目的 Greek2Piano；(2) 利用吉他翻弹数据集调整模型，构建 Pop2Guitar；(3) 引入一套评估方法，借助预训练的翻唱识别模型和声学音乐理解模型进行客观质量评估。"
+                "x": "Nereus Audio推出吉他合成器插件Nereid，支持Windows和macOS（VST3/AU及独立运行版）。它通过音频接口收听普通吉他的声音，把演奏内容（包括和弦）转成合成器声部，无需特殊拾音器或硬件。"
               },
               {
                 "t": "p",
-                "x": "实验表明，MultiCover 能成功泛化到新的文化与乐器领域，Greek2Guitar 也显示出跨领域的适应能力。定量评估显示，生成的翻唱在适应目标风格惯例的同时保留了原曲的核心音乐特征，并优于基线，在旋律保真度上最为明显。所有数据集均已公开。"
+                "x": "Nereid的核心是一款用真实吉他演奏录音训练的神经网络音符追踪器。它能跟踪扫弦和弦、琶音、推弦、滑音和击弦，最多同时八个音，最低可到E1。在追踪器从未训练过的吉他手录音上，单个拨弦音约在拨弦后13 ms 发声，且每个音的延迟都相同。"
+              },
+              {
+                "t": "p",
+                "x": "追踪到的音符可以驱动Nereid自带的正弦、锯齿、方波和风琴音色，或其中加载的任意VST3合成器，也可以作为MIDI或MPE发送到DAW。效果链还加入了人声盒效果、卡带4-track前级、合唱和低保真混响。"
+              },
+              {
+                "t": "p",
+                "x": "创始人David Rain说：“大多数guitar-to-MIDI工具止步于音符。我想插上吉他，马上就听到成品合成器音色。”Nereid售价$27 USD，提供免费的7-day试用版。"
               }
             ]
           }
         },
         "es": {
-          "headline": "MultiCover crea versiones entre\nculturas e instrumentos",
-          "body": "MultiCover extiende la generación de versiones Pop2Piano-style a distintas tradiciones culturales e instrumentos.",
-          "mini_headline": "MultiCover: versiones interculturales",
+          "headline": "Nereid convierte una guitarra\ncomún en un synth polifónico",
+          "body": "El rastreador neuronal de Nereid sigue hasta ocho notas de guitarra a la vez y suena unos 13 ms tras pulsar la cuerda.",
+          "mini_headline": "El synth de guitarra neuronal de Nereid",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Presentamos MultiCover, un marco para generar versiones musicales que abarcan tanto dominios culturales como instrumentos. Nuestro marco sienta las bases de sistemas de arreglo musical capaces de tender puentes entre tradiciones musicales y estilos de instrumentación diversos."
+                "t": "img",
+                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "A partir del reciente modelo Pop2Piano para la generación de versiones para piano, ampliamos sus capacidades en tres direcciones clave: (1) desarrollamos Greek2Piano mediante un ajuste fino con nuestro nuevo conjunto de datos de música griega para adaptarlo al repertorio griego; (2) creamos Pop2Guitar adaptando el modelo con un conjunto de datos de versiones para guitarra; y (3) introdujimos una metodología de evaluación que aprovecha modelos preentrenados de identificación de versiones y de comprensión acústica de la música para una valoración objetiva de la calidad."
+                "x": "Nereus Audio lanzó Nereid, un plugin de sintetizador de guitarra para Windows y macOS (VST3/AU e independiente). Escucha una guitarra normal a través de una interfaz de audio y convierte lo que se toca en partes de sintetizador, acordes incluidos, sin pastillas ni hardware especiales."
               },
               {
                 "t": "p",
-                "x": "Nuestros experimentos demuestran que MultiCover generaliza con éxito a nuevos dominios culturales e instrumentales, y Greek2Guitar sugiere una adaptabilidad entre dominios. La evaluación cuantitativa indica que las versiones generadas conservan las características musicales esenciales de las piezas originales mientras se adaptan a las convenciones estilísticas de destino, y superan a los modelos de referencia, sobre todo en fidelidad melódica. Todos los conjuntos de datos están disponibles públicamente."
+                "x": "Nereid se basa en un rastreador neuronal de notas entrenado con grabaciones de guitarra real. Sigue acordes rasgueados, arpegios, bends, slides y hammer-ons, hasta ocho notas a la vez, y llega hasta E1. En grabaciones de un guitarrista con el que el rastreador nunca se entrenó, una nota pulsada suena unos 13 ms después del ataque, y el retardo es el mismo para todas las notas."
+              },
+              {
+                "t": "p",
+                "x": "Las notas rastreadas pueden tocar las voces propias de Nereid (seno, sierra, cuadrada y órgano) o cualquier sintetizador VST3 cargado dentro, o enviarse a la DAW como MIDI o MPE. La cadena añade un talk box, un preamplificador de casete 4-track, chorus y una reverb lo-fi."
+              },
+              {
+                "t": "p",
+                "x": "“La mayoría de las herramientas guitar-to-MIDI se quedan en las notas”, dijo el fundador David Rain. “Quería conectar mi guitarra y oír de inmediato un sonido de sintetizador terminado”. Nereid cuesta $27 USD, con una demo 7-day gratuita."
               }
             ]
           }
@@ -939,219 +1059,195 @@
       }
     },
     {
-      "id": "music-fan-remixing-demand",
+      "id": "grissom-suno-tradebody-suit",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "팬 리믹스 열풍,\n팬들은 원할까",
-      "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
-      "mini_headline": "AI 리믹스, 팬은 원할까",
+      "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
+      "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계와 플랫폼을 고소했다.",
+      "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
       "tool": "Music",
-      "source": "Hypebot",
-      "url": "https://www.hypebot.com/everyone-is-building-fan-remixing-are-fans-actually-asking-for-it/",
+      "source": "CMU",
+      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "p",
-            "x": "2026년 내내 AI 생성(AI-generated) 팬 리믹스 헤드라인이 쏟아졌고, 이 기능들은 2027년 초 가까운 스트리밍 서비스에도 들어온다. 보도에 따르면 Spotify 팬 리믹스는 2027년 2월 Grammys 무렵 나올 예정이다. Premium 구독자가 월 $4-5를 더 내면 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "선발 주자 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 손본 것이라고 말한다. MIDiA 조사에서는 Q1 2026 기준 16~19세의 80%가 어떤 식으로든 오디오 변형에 관심을 보였다. 다만 이걸 AI로 하고 싶어 하는지는 다른 문제다. Gallup 조사에서 AI 전반에 희망을 느낀다는 Gen Z는 18%뿐이다."
-          },
-          {
-            "t": "p",
-            "x": "Udio는 Starstruck을 시연했고 ElevenLabs는 ElevenMusic을 내놨다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 열어 줄 수 있게 할 계획이고, KLAY는 세 메이저 음반사와 모두 계약했다."
-          },
-          {
             "t": "img",
-            "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-            "cap": "팬은 Deezer의 Remix Lab에서 스타일을 고르고 개별 요소를 조정한 뒤 자기 버전을 원곡과 비교해 볼 수 있다. Image: Deezer."
+            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "팬 리믹스에 참여할지는 비즈니스 결정이지만, 리믹스를 승인하는 건 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 뺄 수 있는지 공개적으로 밝힌 플랫폼은 아직 없다. Spotify는 요율도 배분 비율도 공개하지 않았다."
+            "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 그가 문제 삼은 것은 AI-generated 음악을 정의하고 표기하는 규칙이 잇따라 생기는 흐름과, AI-generated 트랙의 수익을 끊거나 아예 막는 스트리밍 서비스 정책이다."
           },
           {
             "t": "p",
-            "x": "팬 리믹스는 연속 재생과 정반대 행동을 요구한다. 알고리즘에 맡기지 않고 멈춰서 도구를 열고 뭔가를 만들어야 한다."
+            "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사와 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 곡을 완성한다. 2025년 7월부터 2026년 12월까지 약 400곡을 냈다고 한다."
+          },
+          {
+            "t": "p",
+            "x": "피고는 RIAA, A2IM, Recording Academy, SAG-AFTRA, Suno와 함께 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스다. 소장은 이들 사이에 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고, Tidal은 이런 트랙을 지운다."
+          },
+          {
+            "t": "p",
+            "x": "Grissom은 변호사 없이 혼자 소송을 끌고 있다. 앨라배마 법원은 이미 소장을 각하하고, 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Fan remixing is everywhere,\nbut do fans want it",
-          "body": "Spotify, Deezer, Suno, Udio and KLAY are all building AI fan-remix features, yet it is unclear fans are asking for it.",
-          "mini_headline": "Do fans want AI remixing",
+          "headline": "Suno user sues trade bodies\nand streamers over AI rules",
+          "body": "Suno creator Mark Grissom is suing trade bodies and streamers over how AI music is labelled and demonetised.",
+          "mini_headline": "Suno user sues over AI rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Headlines about AI-generated fan remixes were hard to escape in 2026, and these new features are set to reach a streaming service near you in early 2027. Spotify’s upcoming fan-remixing feature is reportedly scheduled to launch around the February 2027 Grammys; Premium subscribers will be able to pay an extra $4-5 per month to make covers and remixes of songs by participating artists."
-              },
-              {
-                "t": "p",
-                "x": "Deezer, the first mover, points to the fact that 30% of tracks shared on TikTok are already modified by users. MIDiA found that 80% of 16 to 19-year-olds were interested in some form of audio modification in Q1 2026. Whether they want to do it with AI is a separate question: only 18% of Gen Z feel hopeful about AI in general, according to Gallup."
-              },
-              {
-                "t": "p",
-                "x": "Udio has demoed Starstruck, ElevenLabs launched ElevenMusic, Suno will let artists opt their catalogs into fan remixing, and KLAY has signed agreements with all three majors."
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "Inside Deezer’s Remix Lab fans can choose a style, adjust individual elements, and compare their version with the original. Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Opting in to fan remixing is a business decision. However, approving a remix is an artistic one. So far no platform has said publicly whether an artist can set limits, reject a specific remix, or pull a song out later, and Spotify hasn’t disclosed the rates or the split."
+                "x": "An American Suno-using music creator has sued pretty much the entire record industry over the rapidly emerging rules for defining and labelling AI-generated music, and streaming services’ policies to demonetise or block AI-generated tracks."
               },
               {
                 "t": "p",
-                "x": "Fan remixing also asks for the opposite of continuous play: instead of letting the algorithm take over, you have to stop, open a tool, and start making something."
+                "x": "Mark Grissom, doing business as Grissom Music Group, writes lyrics, hooks, choruses and narrative structure and uses Suno to turn them into finished songs; he says he published approximately 400 songs between July 2025 and December 2026."
+              },
+              {
+                "t": "p",
+                "x": "The lawsuit targets RIAA, A2IM, the Recording Academy and SAG-AFTRA, plus Suno and the streaming services run by Tidal, Apple and YouTube, alleging a “market-exclusion scheme”. IFPI’s proposed AI-generated label would cover tracks where the “lead vocal performance” or “key instrumental performance” were AI-generated; YouTube is demonetising AI tracks on its premium music service and Tidal is removing them."
+              },
+              {
+                "t": "p",
+                "x": "Grissom is representing himself, and the Alabama court has already struck down the lawsuit and told him to file an amended complaint with “greater concision and clarity” by the end of the month."
               }
             ]
           }
         },
         "ko": {
-          "headline": "팬 리믹스 열풍,\n팬들은 원할까",
-          "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
-          "mini_headline": "AI 리믹스, 팬은 원할까",
+          "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
+          "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계와 플랫폼을 고소했다.",
+          "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026년 내내 AI 생성(AI-generated) 팬 리믹스 헤드라인이 쏟아졌고, 이 기능들은 2027년 초 가까운 스트리밍 서비스에도 들어온다. 보도에 따르면 Spotify 팬 리믹스는 2027년 2월 Grammys 무렵 나올 예정이다. Premium 구독자가 월 $4-5를 더 내면 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "선발 주자 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 손본 것이라고 말한다. MIDiA 조사에서는 Q1 2026 기준 16~19세의 80%가 어떤 식으로든 오디오 변형에 관심을 보였다. 다만 이걸 AI로 하고 싶어 하는지는 다른 문제다. Gallup 조사에서 AI 전반에 희망을 느낀다는 Gen Z는 18%뿐이다."
-              },
-              {
-                "t": "p",
-                "x": "Udio는 Starstruck을 시연했고 ElevenLabs는 ElevenMusic을 내놨다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 열어 줄 수 있게 할 계획이고, KLAY는 세 메이저 음반사와 모두 계약했다."
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "팬은 Deezer의 Remix Lab에서 스타일을 고르고 개별 요소를 조정한 뒤 자기 버전을 원곡과 비교해 볼 수 있다. Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "팬 리믹스에 참여할지는 비즈니스 결정이지만, 리믹스를 승인하는 건 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 뺄 수 있는지 공개적으로 밝힌 플랫폼은 아직 없다. Spotify는 요율도 배분 비율도 공개하지 않았다."
+                "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 그가 문제 삼은 것은 AI-generated 음악을 정의하고 표기하는 규칙이 잇따라 생기는 흐름과, AI-generated 트랙의 수익을 끊거나 아예 막는 스트리밍 서비스 정책이다."
               },
               {
                 "t": "p",
-                "x": "팬 리믹스는 연속 재생과 정반대 행동을 요구한다. 알고리즘에 맡기지 않고 멈춰서 도구를 열고 뭔가를 만들어야 한다."
+                "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사와 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 곡을 완성한다. 2025년 7월부터 2026년 12월까지 약 400곡을 냈다고 한다."
+              },
+              {
+                "t": "p",
+                "x": "피고는 RIAA, A2IM, Recording Academy, SAG-AFTRA, Suno와 함께 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스다. 소장은 이들 사이에 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고, Tidal은 이런 트랙을 지운다."
+              },
+              {
+                "t": "p",
+                "x": "Grissom은 변호사 없이 혼자 소송을 끌고 있다. 앨라배마 법원은 이미 소장을 각하하고, 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ファンリミックス花盛り\nだがファンは望むか",
-          "body": "Spotify・Deezer・Suno・Udio・KLAYのAIリミックス、需要は不透明だ。",
-          "mini_headline": "ファンはAIリミックスを望むか",
+          "headline": "Suno利用者がAI規則で\n業界団体と配信を提訴",
+          "body": "Suno利用者のMark GrissomがAI音楽を巡り業界団体と配信各社を提訴した。",
+          "mini_headline": "Suno利用者、AI規則で提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年はAI生成（AI-generated）のファンリミックスをめぐる見出しを避けて通れなかったが、こうした新機能は2027年初めに身近なストリーミングサービスにも届く見通しだ。報道によれば、Spotifyのファンリミックス機能は2027年2月のGrammys前後に開始される予定で、Premium会員は月$4-5を追加で払えば、参加アーティストの楽曲をカバーやリミックスできるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "先行するDeezerは、TikTokで共有されるトラックの30%がすでにユーザーによって改変されている点を挙げる。MIDiAの調査では、Q1 2026に16〜19歳の80%が何らかの音声改変に関心を示した。それをAIでやりたいかは別問題だ。Gallupによれば、AI全般に希望を感じるGen Zは18%にとどまる。"
-              },
-              {
-                "t": "p",
-                "x": "UdioはStarstruckをデモ公開し、ElevenLabsはElevenMusicを発表した。Sunoはアーティストが自分のカタログをファンリミックスに開放できるようにする予定で、KLAYは三大メジャーすべてと契約を結んだ。"
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "DeezerのRemix Labでは、ファンがスタイルを選び、個々の要素を調整し、自分のバージョンを原曲と比べられる。Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "ファンリミックスへの参加はビジネス上の判断だ。しかし、リミックスの承認は芸術上の判断である。アーティストが制限を設けたり、特定のリミックスを拒否したり、後から楽曲を引き上げたりできるかを公に明らかにしたプラットフォームはまだなく、Spotifyも料率や配分を開示していない。"
+                "x": "Sunoを使う（Suno-using）米国の音楽クリエイターが、事実上レコード業界全体を提訴した。争点は、AI-generatedの音楽を定義・表示する規則が急速に整いつつあることと、AI-generatedのトラックを収益化対象から外したりブロックしたりするストリーミングサービスの方針である。"
               },
               {
                 "t": "p",
-                "x": "ファンリミックスは連続再生とは正反対のことも求める。アルゴリズムに任せるのではなく、手を止め、ツールを開き、何かを作り始めなければならない。"
+                "x": "Grissom Music Groupの名で活動するMark Grissomは、歌詞、フック、コーラス、物語構成を自ら書き、Sunoで完成曲に仕上げている。2025年7月から2026年12月までに約400曲を公開したという。"
+              },
+              {
+                "t": "p",
+                "x": "訴えの対象はRIAA、A2IM、Recording Academy、SAG-AFTRAに加え、Sunoと、Tidal、Apple、YouTubeが運営するストリーミングサービスで、「市場排除の企み」があったと主張している。IFPIが提案するAI-generatedラベルは、「リードボーカルの演奏」または「主要な楽器演奏」がAIで生成されたトラックを対象とする。YouTubeはプレミアム音楽サービスでAIトラックの収益化を停止し、Tidalは削除を進めている。"
+              },
+              {
+                "t": "p",
+                "x": "Grissomは弁護士を立てずに本人訴訟を起こしているが、アラバマ州の裁判所はすでに訴えを退け、月末までに「より簡潔かつ明瞭に」書き直した修正訴状を出すよう命じた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "粉丝混音遍地开花，\n粉丝真的想要吗",
-          "body": "Spotify、Deezer、Suno、Udio和KLAY竞相推出AI粉丝混音，需求存疑。",
-          "mini_headline": "粉丝想要AI混音吗",
+          "headline": "Suno用户就AI规则\n起诉行业组织与流媒体",
+          "body": "Suno创作者Mark Grissom就AI音乐标注与去货币化起诉行业组织和流媒体平台。",
+          "mini_headline": "Suno用户就AI规则提起诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年，关于AI生成（AI-generated）粉丝混音的新闻标题几乎无处不在，而这些新功能预计将在2027年初登陆你身边的流媒体服务。据报道，Spotify即将推出的粉丝混音功能计划在2027年2月Grammys前后上线；Premium订阅用户每月额外支付$4-5，即可对参与艺人的歌曲进行翻唱和混音。"
-              },
-              {
-                "t": "p",
-                "x": "先行者Deezer指出，TikTok上分享的曲目中已有30%经过用户改动。MIDiA发现，在Q1 2026，16至19岁人群中有80%对某种形式的音频改编感兴趣。他们是否想用AI来做则是另一个问题：据Gallup调查，只有18%的Gen Z对AI整体抱有希望。"
-              },
-              {
-                "t": "p",
-                "x": "Udio演示了Starstruck，ElevenLabs推出了ElevenMusic，Suno将允许艺人把自己的曲库开放给粉丝混音，KLAY则已与三大唱片公司全部签约。"
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "在Deezer的Remix Lab中，粉丝可以选择风格、调整单个元素，并将自己的版本与原曲对比。Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "选择加入粉丝混音是商业决定，而批准一首混音则是艺术决定。目前还没有平台公开说明艺人能否设定限制、拒绝某个混音或日后撤回歌曲，Spotify也未披露费率和分成比例。"
+                "x": "一位使用Suno的（Suno-using）美国音乐创作者几乎把整个唱片业告上了法庭，起因是界定和标注AI-generated音乐的规则正迅速成形，以及流媒体服务对AI-generated曲目去货币化或屏蔽的政策。"
               },
               {
                 "t": "p",
-                "x": "粉丝混音还要求与连续播放截然相反的行为：不是让算法接管，而是要停下来、打开工具、动手创作。"
+                "x": "以Grissom Music Group名义经营的Mark Grissom自己创作歌词、钩子段落、副歌和叙事结构，再用Suno制作成完整歌曲；他称自己在2025年7月至2026年12月间发布了约400首歌。"
+              },
+              {
+                "t": "p",
+                "x": "被告包括RIAA、A2IM、Recording Academy和SAG-AFTRA，以及Suno和Tidal、Apple、YouTube旗下的流媒体服务，诉状指控存在“市场排斥计划”。IFPI提议的AI-generated标签将适用于“主唱演出”或“主要器乐演出”由AI生成的曲目；YouTube正在其高级音乐服务上对AI曲目去货币化，Tidal则在下架这类曲目。"
+              },
+              {
+                "t": "p",
+                "x": "Grissom未聘律师、自行出庭，阿拉巴马州法院已驳回此诉，并要求他在月底前提交一份“更简洁、更清晰”的修正诉状。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Remezclas de fans por doquier,\npero ¿las quieren los fans?",
-          "body": "Spotify, Deezer, Suno, Udio y KLAY desarrollan remezclas de fans con AI, pero no está claro que los fans las pidan.",
-          "mini_headline": "¿Quieren los fans remezclas con AI?",
+          "headline": "Usuario de Suno demanda a la\nindustria por las reglas de AI",
+          "body": "Mark Grissom, creador que usa Suno, demanda a gremios y plataformas por cómo se etiqueta y desmonetiza la música AI.",
+          "mini_headline": "Usuario de Suno demanda por reglas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los titulares sobre remezclas de fans generadas con AI (AI-generated) fueron difíciles de evitar en 2026, y estas nuevas funciones llegarán a un servicio de streaming cercano a principios de 2027. Según informes, la función de remezclas de fans de Spotify se lanzará en torno a los Grammys de febrero de 2027; los suscriptores Premium podrán pagar $4-5 extra al mes para hacer versiones y remezclas de canciones de los artistas participantes."
-              },
-              {
-                "t": "p",
-                "x": "Deezer, pionera en este terreno, señala que el 30% de las pistas compartidas en TikTok ya están modificadas por los usuarios. MIDiA halló que el 80% de los jóvenes de 16 a 19 años estaba interesado en alguna forma de modificación de audio en el Q1 2026. Otra cuestión es si quieren hacerlo con AI: según Gallup, solo el 18% de la Gen Z se siente esperanzado ante la AI en general."
-              },
-              {
-                "t": "p",
-                "x": "Udio ha mostrado Starstruck, ElevenLabs lanzó ElevenMusic, Suno permitirá a los artistas incluir sus catálogos en la remezcla de fans y KLAY ha firmado acuerdos con las tres grandes discográficas."
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "En Remix Lab de Deezer, los fans pueden elegir un estilo, ajustar elementos individuales y comparar su versión con la original. Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Sumarse a la remezcla de fans es una decisión de negocio. Aprobar una remezcla, en cambio, es una decisión artística. Hasta ahora ninguna plataforma ha dicho públicamente si un artista puede fijar límites, rechazar una remezcla concreta o retirar una canción más adelante, y Spotify no ha revelado las tarifas ni el reparto."
+                "x": "Un creador musical estadounidense que usa Suno (Suno-using) demandó prácticamente a toda la industria discográfica por las normas que surgen con rapidez para definir y etiquetar la música AI-generated, y por las políticas de los servicios de streaming para desmonetizar o bloquear las pistas AI-generated."
               },
               {
                 "t": "p",
-                "x": "La remezcla de fans también pide lo contrario de la reproducción continua: en vez de dejar que el algoritmo tome el control, hay que parar, abrir una herramienta y empezar a crear algo."
+                "x": "Mark Grissom, que opera como Grissom Music Group, escribe letras, hooks, estribillos y estructura narrativa, y usa Suno para convertirlos en canciones terminadas; afirma haber publicado unas 400 canciones entre julio de 2025 y diciembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "La demanda apunta contra RIAA, A2IM, la Recording Academy y SAG-AFTRA, además de Suno y los servicios de streaming de Tidal, Apple y YouTube, y alega un “plan de exclusión del mercado”. La etiqueta AI-generated propuesta por IFPI abarcaría las pistas en las que la “interpretación vocal principal” o la “interpretación instrumental clave” se hayan generado con AI; YouTube está desmonetizando las pistas de AI en su servicio de música premium y Tidal las está retirando."
+              },
+              {
+                "t": "p",
+                "x": "Grissom se representa a sí mismo, y el tribunal de Alabama ya desestimó la demanda y le ordenó presentar una demanda enmendada con “mayor concisión y claridad” antes de fin de mes."
               }
             ]
           }
@@ -1159,141 +1255,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "팬 리믹스 열풍,\n팬들은 원할까",
-          "body": "Spotify·Deezer·Suno·Udio·KLAY AI 리믹스, 수요 미지수다.",
-          "mini_headline": "AI 리믹스, 팬은 원할까",
+          "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
+          "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계·플랫폼을 고소했다.",
+          "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026년에는 AI 생성(AI-generated) 팬 리믹스에 관한 헤드라인을 피하기 어려웠고, 이 새 기능들은 2027년 초 가까운 스트리밍 서비스에 찾아올 예정이다. 보도에 따르면 Spotify의 팬 리믹스 기능은 2027년 2월 Grammys 무렵 출시될 예정이며, Premium 구독자는 월 $4-5를 추가로 내고 참여 아티스트의 곡을 커버하거나 리믹스할 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "선발 주자인 Deezer는 TikTok에서 공유되는 트랙의 30%가 이미 사용자가 변형한 것이라고 짚는다. MIDiA 조사에서는 Q1 2026에 16~19세의 80%가 어떤 형태로든 오디오 변형에 관심을 보였다. 이를 AI로 하고 싶어 하는지는 별개 문제다. Gallup에 따르면 AI 전반에 희망을 느끼는 Gen Z는 18%에 그친다."
-              },
-              {
-                "t": "p",
-                "x": "Udio는 Starstruck을 시연했고, ElevenLabs는 ElevenMusic을 출시했다. Suno는 아티스트가 자기 카탈로그를 팬 리믹스에 허용할 수 있게 할 예정이고, KLAY는 세 메이저 음반사 모두와 계약을 맺었다."
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "Deezer의 Remix Lab에서 팬들은 스타일을 고르고 개별 요소를 조정한 뒤 자신의 버전을 원곡과 비교할 수 있다. Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "팬 리믹스 참여는 비즈니스 결정이다. 그러나 리믹스 승인은 예술적 결정이다. 아티스트가 한도를 정하거나 특정 리믹스를 거부하거나 나중에 곡을 빼낼 수 있는지 공개적으로 밝힌 플랫폼은 아직 없고, Spotify는 요율도 배분 비율도 공개하지 않았다."
+                "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 쟁점은 AI-generated 음악을 정의하고 표기하는 규칙이 빠르게 생겨나는 흐름과, AI-generated 트랙의 수익을 끊거나 차단하는 스트리밍 서비스의 정책이다."
               },
               {
                 "t": "p",
-                "x": "팬 리믹스는 연속 재생과 정반대의 행동도 요구한다. 알고리즘에 맡기는 대신 멈추고, 도구를 열고, 무언가를 만들기 시작해야 한다."
+                "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사, 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 완성곡을 만든다. 그는 2025년 7월부터 2026년 12월까지 약 400곡을 발표했다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "소송 상대는 RIAA, A2IM, Recording Academy, SAG-AFTRA와 Suno, 그리고 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스로, 소장은 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고 있고, Tidal은 이런 트랙을 삭제하고 있다."
+              },
+              {
+                "t": "p",
+                "x": "Grissom은 변호사 없이 직접 소송을 하고 있으며, 앨라배마 법원은 이미 소장을 각하하고 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ファンリミックス花盛り\nだがファンは望むか",
-          "body": "Spotify・Deezer・Suno・Udio・KLAYのAIリミックス、需要は不透明だ。",
-          "mini_headline": "ファンはAIリミックスを望むか",
+          "headline": "Suno利用者がAI規則で\n業界団体と配信を提訴",
+          "body": "Suno利用者のMark GrissomがAI音楽を巡り業界団体と配信各社を提訴した。",
+          "mini_headline": "Suno利用者、AI規則で提訴",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年はAI生成（AI-generated）のファンリミックスをめぐる見出しを避けて通れなかったが、こうした新機能は2027年初めに身近なストリーミングサービスにも届く見通しだ。報道によれば、Spotifyのファンリミックス機能は2027年2月のGrammys前後に開始される予定で、Premium会員は月$4-5を追加で払えば、参加アーティストの楽曲をカバーやリミックスできるようになる。"
-              },
-              {
-                "t": "p",
-                "x": "先行するDeezerは、TikTokで共有されるトラックの30%がすでにユーザーによって改変されている点を挙げる。MIDiAの調査では、Q1 2026に16〜19歳の80%が何らかの音声改変に関心を示した。それをAIでやりたいかは別問題だ。Gallupによれば、AI全般に希望を感じるGen Zは18%にとどまる。"
-              },
-              {
-                "t": "p",
-                "x": "UdioはStarstruckをデモ公開し、ElevenLabsはElevenMusicを発表した。Sunoはアーティストが自分のカタログをファンリミックスに開放できるようにする予定で、KLAYは三大メジャーすべてと契約を結んだ。"
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "DeezerのRemix Labでは、ファンがスタイルを選び、個々の要素を調整し、自分のバージョンを原曲と比べられる。Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "ファンリミックスへの参加はビジネス上の判断だ。しかし、リミックスの承認は芸術上の判断である。アーティストが制限を設けたり、特定のリミックスを拒否したり、後から楽曲を引き上げたりできるかを公に明らかにしたプラットフォームはまだなく、Spotifyも料率や配分を開示していない。"
+                "x": "Sunoを使う（Suno-using）米国の音楽クリエイターが、事実上レコード業界全体を提訴した。争点は、AI-generatedの音楽を定義・表示する規則が急速に整いつつあることと、AI-generatedのトラックを収益化対象から外したりブロックしたりするストリーミングサービスの方針である。"
               },
               {
                 "t": "p",
-                "x": "ファンリミックスは連続再生とは正反対のことも求める。アルゴリズムに任せるのではなく、手を止め、ツールを開き、何かを作り始めなければならない。"
+                "x": "Grissom Music Groupの名で活動するMark Grissomは、歌詞、フック、コーラス、物語構成を自ら書き、Sunoで完成曲に仕上げている。2025年7月から2026年12月までに約400曲を公開したという。"
+              },
+              {
+                "t": "p",
+                "x": "訴えの対象はRIAA、A2IM、Recording Academy、SAG-AFTRAに加え、Sunoと、Tidal、Apple、YouTubeが運営するストリーミングサービスで、「市場排除の企み」があったと主張している。IFPIが提案するAI-generatedラベルは、「リードボーカルの演奏」または「主要な楽器演奏」がAIで生成されたトラックを対象とする。YouTubeはプレミアム音楽サービスでAIトラックの収益化を停止し、Tidalは削除を進めている。"
+              },
+              {
+                "t": "p",
+                "x": "Grissomは弁護士を立てずに本人訴訟を起こしているが、アラバマ州の裁判所はすでに訴えを退け、月末までに「より簡潔かつ明瞭に」書き直した修正訴状を出すよう命じた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "粉丝混音遍地开花，\n粉丝真的想要吗",
-          "body": "Spotify、Deezer、Suno、Udio和KLAY竞相推出AI粉丝混音，需求存疑。",
-          "mini_headline": "粉丝想要AI混音吗",
+          "headline": "Suno用户就AI规则\n起诉行业组织与流媒体",
+          "body": "Suno创作者Mark Grissom就AI音乐标注与去货币化起诉行业组织和流媒体平台。",
+          "mini_headline": "Suno用户就AI规则提起诉讼",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "2026年，关于AI生成（AI-generated）粉丝混音的新闻标题几乎无处不在，而这些新功能预计将在2027年初登陆你身边的流媒体服务。据报道，Spotify即将推出的粉丝混音功能计划在2027年2月Grammys前后上线；Premium订阅用户每月额外支付$4-5，即可对参与艺人的歌曲进行翻唱和混音。"
-              },
-              {
-                "t": "p",
-                "x": "先行者Deezer指出，TikTok上分享的曲目中已有30%经过用户改动。MIDiA发现，在Q1 2026，16至19岁人群中有80%对某种形式的音频改编感兴趣。他们是否想用AI来做则是另一个问题：据Gallup调查，只有18%的Gen Z对AI整体抱有希望。"
-              },
-              {
-                "t": "p",
-                "x": "Udio演示了Starstruck，ElevenLabs推出了ElevenMusic，Suno将允许艺人把自己的曲库开放给粉丝混音，KLAY则已与三大唱片公司全部签约。"
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "在Deezer的Remix Lab中，粉丝可以选择风格、调整单个元素，并将自己的版本与原曲对比。Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "选择加入粉丝混音是商业决定，而批准一首混音则是艺术决定。目前还没有平台公开说明艺人能否设定限制、拒绝某个混音或日后撤回歌曲，Spotify也未披露费率和分成比例。"
+                "x": "一位使用Suno的（Suno-using）美国音乐创作者几乎把整个唱片业告上了法庭，起因是界定和标注AI-generated音乐的规则正迅速成形，以及流媒体服务对AI-generated曲目去货币化或屏蔽的政策。"
               },
               {
                 "t": "p",
-                "x": "粉丝混音还要求与连续播放截然相反的行为：不是让算法接管，而是要停下来、打开工具、动手创作。"
+                "x": "以Grissom Music Group名义经营的Mark Grissom自己创作歌词、钩子段落、副歌和叙事结构，再用Suno制作成完整歌曲；他称自己在2025年7月至2026年12月间发布了约400首歌。"
+              },
+              {
+                "t": "p",
+                "x": "被告包括RIAA、A2IM、Recording Academy和SAG-AFTRA，以及Suno和Tidal、Apple、YouTube旗下的流媒体服务，诉状指控存在“市场排斥计划”。IFPI提议的AI-generated标签将适用于“主唱演出”或“主要器乐演出”由AI生成的曲目；YouTube正在其高级音乐服务上对AI曲目去货币化，Tidal则在下架这类曲目。"
+              },
+              {
+                "t": "p",
+                "x": "Grissom未聘律师、自行出庭，阿拉巴马州法院已驳回此诉，并要求他在月底前提交一份“更简洁、更清晰”的修正诉状。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Remezclas de fans por doquier,\npero ¿las quieren los fans?",
-          "body": "Spotify, Deezer, Suno, Udio y KLAY desarrollan remezclas de fans con AI, pero no está claro que los fans las pidan.",
-          "mini_headline": "¿Quieren los fans remezclas con AI?",
+          "headline": "Usuario de Suno demanda a la\nindustria por las reglas de AI",
+          "body": "Mark Grissom, creador que usa Suno, demanda a gremios y plataformas por cómo se etiqueta y desmonetiza la música AI.",
+          "mini_headline": "Usuario de Suno demanda por reglas de AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "p",
-                "x": "Los titulares sobre remezclas de fans generadas con AI (AI-generated) fueron difíciles de evitar en 2026, y estas nuevas funciones llegarán a un servicio de streaming cercano a principios de 2027. Según informes, la función de remezclas de fans de Spotify se lanzará en torno a los Grammys de febrero de 2027; los suscriptores Premium podrán pagar $4-5 extra al mes para hacer versiones y remezclas de canciones de los artistas participantes."
-              },
-              {
-                "t": "p",
-                "x": "Deezer, pionera en este terreno, señala que el 30% de las pistas compartidas en TikTok ya están modificadas por los usuarios. MIDiA halló que el 80% de los jóvenes de 16 a 19 años estaba interesado en alguna forma de modificación de audio en el Q1 2026. Otra cuestión es si quieren hacerlo con AI: según Gallup, solo el 18% de la Gen Z se siente esperanzado ante la AI en general."
-              },
-              {
-                "t": "p",
-                "x": "Udio ha mostrado Starstruck, ElevenLabs lanzó ElevenMusic, Suno permitirá a los artistas incluir sus catálogos en la remezcla de fans y KLAY ha firmado acuerdos con las tres grandes discográficas."
-              },
-              {
                 "t": "img",
-                "src": "https://substackcdn.com/image/fetch/$s_!ZhUC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc46b6f95-e509-408f-b4e4-deb095831f1b_2048x911.png",
-                "cap": "En Remix Lab de Deezer, los fans pueden elegir un estilo, ajustar elementos individuales y comparar su versión con la original. Image: Deezer."
+                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Sumarse a la remezcla de fans es una decisión de negocio. Aprobar una remezcla, en cambio, es una decisión artística. Hasta ahora ninguna plataforma ha dicho públicamente si un artista puede fijar límites, rechazar una remezcla concreta o retirar una canción más adelante, y Spotify no ha revelado las tarifas ni el reparto."
+                "x": "Un creador musical estadounidense que usa Suno (Suno-using) demandó prácticamente a toda la industria discográfica por las normas que surgen con rapidez para definir y etiquetar la música AI-generated, y por las políticas de los servicios de streaming para desmonetizar o bloquear las pistas AI-generated."
               },
               {
                 "t": "p",
-                "x": "La remezcla de fans también pide lo contrario de la reproducción continua: en vez de dejar que el algoritmo tome el control, hay que parar, abrir una herramienta y empezar a crear algo."
+                "x": "Mark Grissom, que opera como Grissom Music Group, escribe letras, hooks, estribillos y estructura narrativa, y usa Suno para convertirlos en canciones terminadas; afirma haber publicado unas 400 canciones entre julio de 2025 y diciembre de 2026."
+              },
+              {
+                "t": "p",
+                "x": "La demanda apunta contra RIAA, A2IM, la Recording Academy y SAG-AFTRA, además de Suno y los servicios de streaming de Tidal, Apple y YouTube, y alega un “plan de exclusión del mercado”. La etiqueta AI-generated propuesta por IFPI abarcaría las pistas en las que la “interpretación vocal principal” o la “interpretación instrumental clave” se hayan generado con AI; YouTube está desmonetizando las pistas de AI en su servicio de música premium y Tidal las está retirando."
+              },
+              {
+                "t": "p",
+                "x": "Grissom se representa a sí mismo, y el tribunal de Alabama ya desestimó la demanda y le ordenó presentar una demanda enmendada con “mayor concisión y claridad” antes de fin de mes."
               }
             ]
           }
@@ -1301,141 +1381,219 @@
       }
     },
     {
-      "id": "music-oneclass-fake-detection",
+      "id": "sgae-ai-licence-cancels",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
-      "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
-      "mini_headline": "가짜로 찾는 AI 음악",
+      "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
+      "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
+      "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
       "tool": "Music",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.14491",
+      "source": "InterSpace Music",
+      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
         "mode": "full",
         "blocks": [
           {
-            "t": "p",
-            "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션에 쓸 믿을 만한 탐지 기술이 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 거기서 벗어난 것을 걸러낸다. 연구진은 반대로 생성 음악의 분포를 직접 모델링해도 똑같이 통하는지 물었다. MusicDET의 정규화 흐름 프레임워크 위에서 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional) 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
+            "t": "img",
+            "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+            "cap": ""
           },
           {
             "t": "p",
-            "x": "핵심 결과는 SONICS에서 가짜 분포 모델링이 분포 내 전략으로 유효하다는 것이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 위양성률 0.14%를 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델에 견줄 만했다. 특히 fake-only 모델링은 실제 음악의 밀도 추정이 전혀 필요 없고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다."
+            "x": "SGAE에 따르면 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악 대신 AI-generated 트랙을 튼다. 다만 이 스페인 저작권 관리 단체는 해지된 라이선스가 몇 건인지, 영향받는 수입이 얼마인지는 공개하지 않았다."
           },
           {
             "t": "p",
-            "x": "연구진은 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계도 기록했다. 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않았다. 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이에 세 갈래 트레이드오프가 있다는 뜻이다."
+            "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 했다. 예로 든 것은 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”이다."
+          },
+          {
+            "t": "p",
+            "x": "SGAE는 7월 브뤼셀에 서한을 보내 생성형 AI에 맞설 법적 보호를 요청했다. 서한에 따르면 MuzakIA, Ondeon 등 저작권료가 없다는 AI 음악 라이브러리를 쓴다며 라이선스가 필요 없다고 주장하는 업체가 늘고 있다. 그 결과 라이선스 거부와 해지 요청, 요율 인하 요구가 잇따른다."
+          },
+          {
+            "t": "p",
+            "x": "SGAE가 2025년 9월 내놓은 연구는 생성형 AI 탓에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있다고 봤다. 2025~2028년 누적 영향은 160~180 million 유로로 추정했다. 다만 이 수치는 최근 발언 이전에 나온 것이라 라이선스 해지의 영향은 측정하지 않았다."
+          },
+          {
+            "t": "p",
+            "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos가 실시한 조사에서는 응답자 80%가 AI-generated 음악에 표기가 필요하다고 답했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "AI music detection that models\nthe fake, not the real",
-          "body": "Rather than model real music, this one-class detector learns the distribution of AI-generated tracks to flag them.",
-          "mini_headline": "Detecting AI music by the fake",
+          "headline": "Spanish shops drop licences\nfor royalty-free AI music",
+          "body": "Spain's SGAE says shops and gyms drop licences for AI music, and sees up to 28% of copyright revenue at risk in 2028.",
+          "mini_headline": "AI music cuts SGAE licences",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI-generated music (AIGM) is flooding streaming platforms, necessitating reliable detection for tagging and moderation. Existing likelihood-based detectors model the distribution of real music and flag deviations from it; we ask whether the inverse is equally viable--modeling the distribution of generated music directly. Building on the normalizing-flow framework of MusicDET, we compare three distribution-modeling directions--real-only, fake-only (our inversion), and class-conditional--to a discriminative transformer baseline (SpecTTTra)."
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Our central result is that modeling the fake distribution is a viable in-distribution strategy on SONICS: a one-class flow trained only on AI music attains 0.71% EER and a 0.14% false-positive rate at 95% recall, competitive with the class-conditional (0.23% EER) and discriminative (0.55% EER) models. Importantly, our fake-only modeling approach requires no density estimate of real music and, unlike real-only modeling, produces scores that actually separate real from AI music."
+                "x": "SGAE says some shops and gyms are canceling music licenses and replacing human-created music with AI-generated tracks. The Spanish collecting society has not disclosed how many licenses have been canceled or how much revenue is affected."
               },
               {
                 "t": "p",
-                "x": "We additionally quantify false-positive rates--rarely reported in prior work--document reproducibility limitations, and show that no modeling direction transfers to unseen generators, exposing a three-way trade-off between in-distribution accuracy, cross-generator generalization, and low FPR."
+                "x": "“We are already seeing it in our day-to-day work,” SGAE director general Cristina Perpiñá-Robert said in comments published on December 6. She described “shops or gyms that terminate SGAE licenses and replace human music with synthetic music.”"
+              },
+              {
+                "t": "p",
+                "x": "In July, SGAE sent a letter to Brussels seeking legal protection in response to generative AI. It said businesses increasingly claimed they did not need a license because they used supposedly royalty-free AI music libraries, including MuzakIA and Ondeon, leading to license refusals, termination requests and demands for lower rates."
+              },
+              {
+                "t": "p",
+                "x": "A study SGAE presented in September 2025 estimated that generative AI could put up to 28% of music copyright revenue at risk in 2028, with a cumulative impact of between 160 and 180 million euros between 2025 and 2028. Those estimates predate the latest comments and do not measure the effect of canceled licenses."
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert also called for “transparency and labeling obligations.” In a Deezer and Ipsos survey, 80 % of respondents said AI-generated music should be labeled."
               }
             ]
           }
         },
         "ko": {
-          "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
-          "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
-          "mini_headline": "가짜로 찾는 AI 음악",
+          "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
+          "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
+          "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션에 쓸 믿을 만한 탐지 기술이 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 거기서 벗어난 것을 걸러낸다. 연구진은 반대로 생성 음악의 분포를 직접 모델링해도 똑같이 통하는지 물었다. MusicDET의 정규화 흐름 프레임워크 위에서 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional) 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "핵심 결과는 SONICS에서 가짜 분포 모델링이 분포 내 전략으로 유효하다는 것이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 위양성률 0.14%를 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델에 견줄 만했다. 특히 fake-only 모델링은 실제 음악의 밀도 추정이 전혀 필요 없고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다."
+                "x": "SGAE에 따르면 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악 대신 AI-generated 트랙을 튼다. 다만 이 스페인 저작권 관리 단체는 해지된 라이선스가 몇 건인지, 영향받는 수입이 얼마인지는 공개하지 않았다."
               },
               {
                 "t": "p",
-                "x": "연구진은 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계도 기록했다. 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않았다. 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이에 세 갈래 트레이드오프가 있다는 뜻이다."
+                "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 했다. 예로 든 것은 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”이다."
+              },
+              {
+                "t": "p",
+                "x": "SGAE는 7월 브뤼셀에 서한을 보내 생성형 AI에 맞설 법적 보호를 요청했다. 서한에 따르면 MuzakIA, Ondeon 등 저작권료가 없다는 AI 음악 라이브러리를 쓴다며 라이선스가 필요 없다고 주장하는 업체가 늘고 있다. 그 결과 라이선스 거부와 해지 요청, 요율 인하 요구가 잇따른다."
+              },
+              {
+                "t": "p",
+                "x": "SGAE가 2025년 9월 내놓은 연구는 생성형 AI 탓에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있다고 봤다. 2025~2028년 누적 영향은 160~180 million 유로로 추정했다. 다만 이 수치는 최근 발언 이전에 나온 것이라 라이선스 해지의 영향은 측정하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos가 실시한 조사에서는 응답자 80%가 AI-generated 음악에 표기가 필요하다고 답했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "本物でなく偽物を\nモデル化するAI音楽検出",
-          "body": "本物の音楽ではなくAI生成曲の分布を学習し、それを見分けるワンクラス検出器だ。",
-          "mini_headline": "偽物側から見抜くAI音楽",
+          "headline": "スペインの店舗が\n無料AI音楽で契約解除",
+          "body": "スペインのSGAEは、AI音楽による2028年の著作権収入の最大28%が危ういと見る。",
+          "mini_headline": "AI音楽でSGAEのライセンス減少",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI生成音楽（AI-generated music、AIGM）がストリーミングプラットフォームにあふれ、タグ付けやモデレーションのための信頼できる検出が求められている。既存の尤度ベースの検出器は本物の音楽の分布をモデル化し、そこからの逸脱を検出する。本研究はその逆、すなわち生成音楽の分布を直接モデル化する方法も同様に有効かを問う。MusicDETの正規化フローの枠組みを土台に、real-only、fake-only（本研究の反転）、class-conditionalという三つの分布モデリングの方向性を、識別型Transformerのベースライン（SpecTTTra）と比較した。"
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "中心的な結果は、偽物の分布をモデル化することがSONICSにおいて有効な分布内戦略だという点だ。AI音楽のみで学習したワンクラスのフローは、EER 0.71%、再現率95%時の偽陽性率0.14%を達成し、class-conditional（EER 0.23%）や識別型（EER 0.55%）のモデルに匹敵した。重要なのは、このfake-onlyモデリングが本物の音楽の密度推定を一切必要とせず、real-onlyモデリングと違って本物とAI音楽を実際に分離するスコアを出す点である。"
+                "x": "SGAEによると、一部の店舗やジムが音楽ライセンスを解約し、人間が作った音楽をAI-generatedのトラックに置き換えている。このスペインの著作権管理団体は、解約されたライセンスの数や影響を受ける収入額を明らかにしていない。"
               },
               {
                 "t": "p",
-                "x": "さらに、先行研究ではほとんど報告されてこなかった偽陽性率を定量化し、再現性の限界を記録したうえで、どのモデリング方向も未知の生成器には転移しないことを示した。これにより、分布内の精度、生成器をまたぐ汎化、低いFPRの三者間のトレードオフが浮き彫りになった。"
+                "x": "「日々の業務の中で、すでにそれを目にしている」。SGAEのCristina Perpiñá-Robert事務局長は、12月6日に公表されたコメントでこう述べ、「SGAEのライセンスを解約し、人間の音楽を合成音楽に置き換える店舗やジム」について語った。"
+              },
+              {
+                "t": "p",
+                "x": "SGAEは7月、生成AIへの対応として法的保護を求める書簡をブリュッセルに送った。その中で、MuzakIAやOndeonなど、ロイヤリティフリーとされるAI音楽ライブラリを使っているためライセンスは不要だと主張する事業者が増え、ライセンスの拒否、解約の申し入れ、料率引き下げの要求につながっているとした。"
+              },
+              {
+                "t": "p",
+                "x": "SGAEが2025年9月に発表した調査は、生成AIによって2028年に音楽著作権収入の最大28%が危険にさらされ、2025年から2028年までの累積影響は160〜180 million ユーロに上ると推計した。これらの推計は今回のコメントより前のもので、ライセンス解約の影響は測っていない。"
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robertは「透明性と表示の義務」も求めた。DeezerとIpsosの調査では、回答者の80%がAI-generatedの音楽には表示が必要だと答えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI音乐检测改为\n建模伪造而非真实",
-          "body": "这种单类检测器不建模真实音乐，而是学习AI生成曲目的分布来识别它们。",
-          "mini_headline": "以假识假的AI音乐检测",
+          "headline": "西班牙商家弃用版权许可\n改用免版税AI音乐",
+          "body": "西班牙SGAE称商家和健身房因AI音乐退订许可，预计2028年最多28%版权收入受威胁。",
+          "mini_headline": "AI音乐冲击SGAE许可",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI生成音乐（AI-generated music，AIGM）正大量涌入流媒体平台，标注和审核亟需可靠的检测手段。现有基于似然的检测器对真实音乐的分布建模，并标记偏离该分布的样本；我们提出的问题是，反过来直接对生成音乐的分布建模是否同样可行。我们在MusicDET的归一化流框架基础上，将三种分布建模方向——仅真实（real-only）、仅伪造（fake-only，即我们的反转方案）和类别条件（class-conditional）——与判别式Transformer基线（SpecTTTra）进行比较。"
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "我们的核心结论是，在SONICS上，对伪造分布建模是一种可行的分布内策略：仅用AI音乐训练的单类流模型取得0.71%的EER，在95%召回率下误报率为0.14%，与类别条件模型（0.23% EER）和判别式模型（0.55% EER）相当。重要的是，我们的fake-only建模方法无需对真实音乐进行密度估计，而且不同于real-only建模，它给出的分数确实能区分真实音乐与AI音乐。"
+                "x": "SGAE表示，一些商店和健身房正在取消音乐许可，用AI-generated曲目取代人类创作的音乐。这家西班牙著作权集体管理组织没有披露被取消的许可数量，也没有说明受影响的收入规模。"
               },
               {
                 "t": "p",
-                "x": "我们还量化了以往研究中鲜有报告的误报率，记录了可复现性方面的局限，并表明没有任何一种建模方向能迁移到未见过的生成器，由此揭示了分布内准确率、跨生成器泛化与低FPR三者之间的权衡。"
+                "x": "SGAE总干事Cristina Perpiñá-Robert在12月6日发表的评论中说：“我们在日常工作中已经看到了这种情况。”她描述了“终止SGAE许可、用合成音乐取代人类音乐的商店或健身房”。"
+              },
+              {
+                "t": "p",
+                "x": "7月，SGAE致信布鲁塞尔，寻求针对生成式AI的法律保护。信中称，越来越多的企业声称自己使用的是MuzakIA、Ondeon等号称免版税的AI音乐库，因此无需许可，由此出现了拒绝许可、要求终止许可和要求降低费率的情况。"
+              },
+              {
+                "t": "p",
+                "x": "SGAE于2025年9月发布的一项研究估计，生成式AI到2028年可能使最多28%的音乐版权收入面临风险，2025年至2028年间的累计影响在160至180 million 欧元之间。这些估算早于最新的评论，也没有衡量取消许可带来的影响。"
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert还呼吁设立“透明度和标注义务”。在Deezer与Ipsos的一项调查中，80%的受访者表示AI-generated音乐应当加以标注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Detectar música hecha con AI\nmodelando lo falso, no lo real",
-          "body": "En vez de modelar la música real, este detector de una clase aprende la distribución de las pistas hechas con AI.",
-          "mini_headline": "Detectar música AI por lo falso",
+          "headline": "Comercios españoles cancelan\nlicencias y pasan a música AI",
+          "body": "La SGAE dice que tiendas y gimnasios dejan licencias por música AI y ve en riesgo hasta el 28% de ingresos en 2028.",
+          "mini_headline": "La música AI recorta licencias de la SGAE",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "La música generada con AI (AI-generated music, AIGM) inunda las plataformas de streaming, lo que exige una detección fiable para el etiquetado y la moderación. Los detectores existentes basados en verosimilitud modelan la distribución de la música real y señalan las desviaciones respecto a ella; nosotros nos preguntamos si lo inverso es igual de viable: modelar directamente la distribución de la música generada. Partiendo del marco de flujos normalizadores de MusicDET, comparamos tres direcciones de modelado de distribuciones —solo real (real-only), solo falsa (fake-only, nuestra inversión) y condicionada a la clase (class-conditional)— con una línea base de transformer discriminativo (SpecTTTra)."
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Nuestro resultado central es que modelar la distribución falsa es una estrategia viable dentro de la distribución en SONICS: un flujo de una clase entrenado solo con música AI alcanza un 0.71% de EER y una tasa de falsos positivos del 0.14% con un 95% de recall, competitivo con los modelos condicionado a la clase (0.23% EER) y discriminativo (0.55% EER). Es importante que nuestro enfoque fake-only no requiere ninguna estimación de densidad de la música real y, a diferencia del modelado real-only, produce puntuaciones que realmente separan la música real de la música AI."
+                "x": "La SGAE afirma que algunas tiendas y gimnasios están cancelando sus licencias musicales y sustituyendo la música creada por personas por pistas AI-generated. La entidad española de gestión colectiva no ha revelado cuántas licencias se han cancelado ni cuántos ingresos se ven afectados."
               },
               {
                 "t": "p",
-                "x": "Además, cuantificamos las tasas de falsos positivos —rara vez reportadas en trabajos previos—, documentamos limitaciones de reproducibilidad y mostramos que ninguna dirección de modelado se transfiere a generadores no vistos, lo que revela un equilibrio a tres bandas entre la precisión dentro de la distribución, la generalización entre generadores y una FPR baja."
+                "x": "“Ya lo estamos viendo en nuestro día a día”, dijo la directora general de la SGAE, Cristina Perpiñá-Robert, en declaraciones publicadas el 6 de diciembre. Describió “tiendas o gimnasios que dan de baja las licencias de la SGAE y sustituyen la música humana por música sintética”."
+              },
+              {
+                "t": "p",
+                "x": "En julio, la SGAE envió una carta a Bruselas en la que pedía protección legal frente a la AI generativa. Señaló que cada vez más negocios alegaban no necesitar licencia porque usaban bibliotecas de música AI supuestamente libres de derechos, como MuzakIA y Ondeon, lo que derivaba en rechazos de licencias, solicitudes de baja y exigencias de tarifas más bajas."
+              },
+              {
+                "t": "p",
+                "x": "Un estudio que la SGAE presentó en septiembre de 2025 estimó que la AI generativa podría poner en riesgo hasta el 28% de los ingresos por derechos de autor musicales en 2028, con un impacto acumulado de entre 160 y 180 millones de euros entre 2025 y 2028. Esas estimaciones son anteriores a las últimas declaraciones y no miden el efecto de las licencias canceladas."
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert también pidió “obligaciones de transparencia y etiquetado”. En una encuesta de Deezer e Ipsos, el 80 % de los encuestados dijo que la música AI-generated debería etiquetarse."
               }
             ]
           }
@@ -1443,89 +1601,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "진짜 말고 가짜를\n모델링한 AI 음악 탐지",
-          "body": "실제 음악 대신 AI 생성곡의 분포를 학습해 판별하는 단일 클래스 탐지기다.",
-          "mini_headline": "가짜로 찾는 AI 음악",
+          "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
+          "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
+          "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI 생성 음악(AI-generated music, AIGM)이 스트리밍 플랫폼에 쏟아지면서 태깅과 모더레이션을 위한 신뢰할 만한 탐지가 필요해졌다. 기존 우도 기반 탐지기는 실제 음악의 분포를 모델링하고 그 분포에서 벗어난 것을 걸러낸다. 연구진은 그 반대, 즉 생성 음악의 분포를 직접 모델링하는 방식도 똑같이 유효한지 묻는다. MusicDET의 정규화 흐름 프레임워크를 바탕으로 실제 음악만(real-only), 가짜 음악만(fake-only, 연구진의 역전 방식), 클래스 조건부(class-conditional)라는 세 가지 분포 모델링 방향을 판별형 트랜스포머 기준 모델(SpecTTTra)과 비교했다."
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "핵심 결과는 가짜 분포를 모델링하는 것이 SONICS에서 유효한 분포 내 전략이라는 점이다. AI 음악만으로 학습한 단일 클래스 흐름은 0.71% EER, 95% 재현율에서 0.14% 위양성률을 기록해 클래스 조건부(0.23% EER) 모델, 판별형(0.55% EER) 모델과 견줄 만했다. 중요한 점은 fake-only 모델링 방식이 실제 음악의 밀도 추정을 전혀 필요로 하지 않고, real-only 모델링과 달리 실제 음악과 AI 음악을 실제로 가르는 점수를 낸다는 것이다."
+                "x": "SGAE는 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악을 AI-generated 트랙으로 바꾸고 있다고 밝혔다. 이 스페인 저작권 관리 단체는 해지된 라이선스 수나 영향받는 수입 규모는 공개하지 않았다."
               },
               {
                 "t": "p",
-                "x": "연구진은 또 선행 연구에서 거의 보고되지 않던 위양성률을 정량화하고 재현성의 한계를 기록했으며, 어떤 모델링 방향도 처음 보는 생성기로는 전이되지 않음을 보였다. 이는 분포 내 정확도, 생성기 간 일반화, 낮은 FPR 사이의 세 갈래 트레이드오프를 드러낸다."
+                "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 말했다. 그는 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”을 사례로 들었다."
+              },
+              {
+                "t": "p",
+                "x": "SGAE는 7월 생성형 AI에 대응한 법적 보호를 요청하는 서한을 브뤼셀에 보냈다. 서한에서 SGAE는 MuzakIA, Ondeon 등 저작권료가 없다고 알려진 AI 음악 라이브러리를 쓴다는 이유로 라이선스가 필요 없다고 주장하는 업체가 늘고 있으며, 이 때문에 라이선스 거부와 해지 요청, 요율 인하 요구가 이어진다고 밝혔다."
+              },
+              {
+                "t": "p",
+                "x": "SGAE가 2025년 9월 발표한 연구는 생성형 AI 때문에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있고, 2025~2028년 누적 영향은 160~180 million 유로에 이를 것으로 추정했다. 이 추정치는 최근 발언보다 앞선 것이며, 라이선스 해지의 영향은 측정하지 않았다."
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos의 조사에서 응답자의 80%가 AI-generated 음악에는 표기가 필요하다고 답했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "本物でなく偽物を\nモデル化するAI音楽検出",
-          "body": "本物の音楽ではなくAI生成曲の分布を学習し、それを見分けるワンクラス検出器だ。",
-          "mini_headline": "偽物側から見抜くAI音楽",
+          "headline": "スペインの店舗が\n無料AI音楽で契約解除",
+          "body": "スペインのSGAEは、AI音楽による2028年の著作権収入の最大28%が危ういと見る。",
+          "mini_headline": "AI音楽でSGAEのライセンス減少",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI生成音楽（AI-generated music、AIGM）がストリーミングプラットフォームにあふれ、タグ付けやモデレーションのための信頼できる検出が求められている。既存の尤度ベースの検出器は本物の音楽の分布をモデル化し、そこからの逸脱を検出する。本研究はその逆、すなわち生成音楽の分布を直接モデル化する方法も同様に有効かを問う。MusicDETの正規化フローの枠組みを土台に、real-only、fake-only（本研究の反転）、class-conditionalという三つの分布モデリングの方向性を、識別型Transformerのベースライン（SpecTTTra）と比較した。"
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "中心的な結果は、偽物の分布をモデル化することがSONICSにおいて有効な分布内戦略だという点だ。AI音楽のみで学習したワンクラスのフローは、EER 0.71%、再現率95%時の偽陽性率0.14%を達成し、class-conditional（EER 0.23%）や識別型（EER 0.55%）のモデルに匹敵した。重要なのは、このfake-onlyモデリングが本物の音楽の密度推定を一切必要とせず、real-onlyモデリングと違って本物とAI音楽を実際に分離するスコアを出す点である。"
+                "x": "SGAEによると、一部の店舗やジムが音楽ライセンスを解約し、人間が作った音楽をAI-generatedのトラックに置き換えている。このスペインの著作権管理団体は、解約されたライセンスの数や影響を受ける収入額を明らかにしていない。"
               },
               {
                 "t": "p",
-                "x": "さらに、先行研究ではほとんど報告されてこなかった偽陽性率を定量化し、再現性の限界を記録したうえで、どのモデリング方向も未知の生成器には転移しないことを示した。これにより、分布内の精度、生成器をまたぐ汎化、低いFPRの三者間のトレードオフが浮き彫りになった。"
+                "x": "「日々の業務の中で、すでにそれを目にしている」。SGAEのCristina Perpiñá-Robert事務局長は、12月6日に公表されたコメントでこう述べ、「SGAEのライセンスを解約し、人間の音楽を合成音楽に置き換える店舗やジム」について語った。"
+              },
+              {
+                "t": "p",
+                "x": "SGAEは7月、生成AIへの対応として法的保護を求める書簡をブリュッセルに送った。その中で、MuzakIAやOndeonなど、ロイヤリティフリーとされるAI音楽ライブラリを使っているためライセンスは不要だと主張する事業者が増え、ライセンスの拒否、解約の申し入れ、料率引き下げの要求につながっているとした。"
+              },
+              {
+                "t": "p",
+                "x": "SGAEが2025年9月に発表した調査は、生成AIによって2028年に音楽著作権収入の最大28%が危険にさらされ、2025年から2028年までの累積影響は160〜180 million ユーロに上ると推計した。これらの推計は今回のコメントより前のもので、ライセンス解約の影響は測っていない。"
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robertは「透明性と表示の義務」も求めた。DeezerとIpsosの調査では、回答者の80%がAI-generatedの音楽には表示が必要だと答えた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI音乐检测改为\n建模伪造而非真实",
-          "body": "这种单类检测器不建模真实音乐，而是学习AI生成曲目的分布来识别它们。",
-          "mini_headline": "以假识假的AI音乐检测",
+          "headline": "西班牙商家弃用版权许可\n改用免版税AI音乐",
+          "body": "西班牙SGAE称商家和健身房因AI音乐退订许可，预计2028年最多28%版权收入受威胁。",
+          "mini_headline": "AI音乐冲击SGAE许可",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "AI生成音乐（AI-generated music，AIGM）正大量涌入流媒体平台，标注和审核亟需可靠的检测手段。现有基于似然的检测器对真实音乐的分布建模，并标记偏离该分布的样本；我们提出的问题是，反过来直接对生成音乐的分布建模是否同样可行。我们在MusicDET的归一化流框架基础上，将三种分布建模方向——仅真实（real-only）、仅伪造（fake-only，即我们的反转方案）和类别条件（class-conditional）——与判别式Transformer基线（SpecTTTra）进行比较。"
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "我们的核心结论是，在SONICS上，对伪造分布建模是一种可行的分布内策略：仅用AI音乐训练的单类流模型取得0.71%的EER，在95%召回率下误报率为0.14%，与类别条件模型（0.23% EER）和判别式模型（0.55% EER）相当。重要的是，我们的fake-only建模方法无需对真实音乐进行密度估计，而且不同于real-only建模，它给出的分数确实能区分真实音乐与AI音乐。"
+                "x": "SGAE表示，一些商店和健身房正在取消音乐许可，用AI-generated曲目取代人类创作的音乐。这家西班牙著作权集体管理组织没有披露被取消的许可数量，也没有说明受影响的收入规模。"
               },
               {
                 "t": "p",
-                "x": "我们还量化了以往研究中鲜有报告的误报率，记录了可复现性方面的局限，并表明没有任何一种建模方向能迁移到未见过的生成器，由此揭示了分布内准确率、跨生成器泛化与低FPR三者之间的权衡。"
+                "x": "SGAE总干事Cristina Perpiñá-Robert在12月6日发表的评论中说：“我们在日常工作中已经看到了这种情况。”她描述了“终止SGAE许可、用合成音乐取代人类音乐的商店或健身房”。"
+              },
+              {
+                "t": "p",
+                "x": "7月，SGAE致信布鲁塞尔，寻求针对生成式AI的法律保护。信中称，越来越多的企业声称自己使用的是MuzakIA、Ondeon等号称免版税的AI音乐库，因此无需许可，由此出现了拒绝许可、要求终止许可和要求降低费率的情况。"
+              },
+              {
+                "t": "p",
+                "x": "SGAE于2025年9月发布的一项研究估计，生成式AI到2028年可能使最多28%的音乐版权收入面临风险，2025年至2028年间的累计影响在160至180 million 欧元之间。这些估算早于最新的评论，也没有衡量取消许可带来的影响。"
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert还呼吁设立“透明度和标注义务”。在Deezer与Ipsos的一项调查中，80%的受访者表示AI-generated音乐应当加以标注。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Detectar música hecha con AI\nmodelando lo falso, no lo real",
-          "body": "En vez de modelar la música real, este detector de una clase aprende la distribución de las pistas hechas con AI.",
-          "mini_headline": "Detectar música AI por lo falso",
+          "headline": "Comercios españoles cancelan\nlicencias y pasan a música AI",
+          "body": "La SGAE dice que tiendas y gimnasios dejan licencias por música AI y ve en riesgo hasta el 28% de ingresos en 2028.",
+          "mini_headline": "La música AI recorta licencias de la SGAE",
           "full": {
             "mode": "full",
             "blocks": [
               {
-                "t": "p",
-                "x": "La música generada con AI (AI-generated music, AIGM) inunda las plataformas de streaming, lo que exige una detección fiable para el etiquetado y la moderación. Los detectores existentes basados en verosimilitud modelan la distribución de la música real y señalan las desviaciones respecto a ella; nosotros nos preguntamos si lo inverso es igual de viable: modelar directamente la distribución de la música generada. Partiendo del marco de flujos normalizadores de MusicDET, comparamos tres direcciones de modelado de distribuciones —solo real (real-only), solo falsa (fake-only, nuestra inversión) y condicionada a la clase (class-conditional)— con una línea base de transformer discriminativo (SpecTTTra)."
+                "t": "img",
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
+                "cap": ""
               },
               {
                 "t": "p",
-                "x": "Nuestro resultado central es que modelar la distribución falsa es una estrategia viable dentro de la distribución en SONICS: un flujo de una clase entrenado solo con música AI alcanza un 0.71% de EER y una tasa de falsos positivos del 0.14% con un 95% de recall, competitivo con los modelos condicionado a la clase (0.23% EER) y discriminativo (0.55% EER). Es importante que nuestro enfoque fake-only no requiere ninguna estimación de densidad de la música real y, a diferencia del modelado real-only, produce puntuaciones que realmente separan la música real de la música AI."
+                "x": "La SGAE afirma que algunas tiendas y gimnasios están cancelando sus licencias musicales y sustituyendo la música creada por personas por pistas AI-generated. La entidad española de gestión colectiva no ha revelado cuántas licencias se han cancelado ni cuántos ingresos se ven afectados."
               },
               {
                 "t": "p",
-                "x": "Además, cuantificamos las tasas de falsos positivos —rara vez reportadas en trabajos previos—, documentamos limitaciones de reproducibilidad y mostramos que ninguna dirección de modelado se transfiere a generadores no vistos, lo que revela un equilibrio a tres bandas entre la precisión dentro de la distribución, la generalización entre generadores y una FPR baja."
+                "x": "“Ya lo estamos viendo en nuestro día a día”, dijo la directora general de la SGAE, Cristina Perpiñá-Robert, en declaraciones publicadas el 6 de diciembre. Describió “tiendas o gimnasios que dan de baja las licencias de la SGAE y sustituyen la música humana por música sintética”."
+              },
+              {
+                "t": "p",
+                "x": "En julio, la SGAE envió una carta a Bruselas en la que pedía protección legal frente a la AI generativa. Señaló que cada vez más negocios alegaban no necesitar licencia porque usaban bibliotecas de música AI supuestamente libres de derechos, como MuzakIA y Ondeon, lo que derivaba en rechazos de licencias, solicitudes de baja y exigencias de tarifas más bajas."
+              },
+              {
+                "t": "p",
+                "x": "Un estudio que la SGAE presentó en septiembre de 2025 estimó que la AI generativa podría poner en riesgo hasta el 28% de los ingresos por derechos de autor musicales en 2028, con un impacto acumulado de entre 160 y 180 millones de euros entre 2025 y 2028. Esas estimaciones son anteriores a las últimas declaraciones y no miden el efecto de las licencias canceladas."
+              },
+              {
+                "t": "p",
+                "x": "Perpiñá-Robert también pidió “obligaciones de transparencia y etiquetado”. En una encuesta de Deezer e Ipsos, el 80 % de los encuestados dijo que la música AI-generated debería etiquetarse."
               }
             ]
           }

@@ -14393,6 +14393,145 @@
           "x": "Poet Hwang In-chan said, “It seems that people who basically don't know poetry well used AI to write poems.” Poet Park So-ran asked in return, “If they didn't say they used AI, did they really not use it? Can we believe that?” The judges were more worried about distrust settling over human writing."
         }
       ]
+    },
+    "books/books-kpub-data-license": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Korean Publishers Association said it began a pilot run on the 14th of 'K-Pub Data' (www.kpubdata.ai), a platform that helps broker licenses for publishing data used in AI training. Publishers list the books they are willing to offer for AI training, and AI companies browse them and send usage inquiries."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.kyosu.net/news/photo/202612/213771_217345_237.png",
+          "cap": "The first screen of the K-Pub Data pilot service. Photo: Korean Publishers Association"
+        },
+        {
+          "t": "p",
+          "x": "In Korea, most publishers are small and found it hard to negotiate with AI companies one by one and sort out rights, while AI companies had no single place to find rights-cleared data. In a September survey by the Korean Publishers Society, 62.7% of publishers said they would allow AI training if conditions such as financial compensation were met."
+        },
+        {
+          "t": "p",
+          "x": "The process runs in the order 'search → inquiry → negotiation → contract.' Publishers may register only books for which they have obtained the author's permission. AI companies browse books by Korean Decimal Classification (KDC) field or by subject; when they submit an inquiry stating the purpose, scope and period of use, it goes to the relevant publisher and the two sides work out the terms."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.kyosu.net/news/photo/202612/213771_217347_242.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Publishers decide how much to charge and whether to sign a contract. The association is drawing up criteria (a guide) for setting fees. Once a contract is signed, the AI company receives cleaned and verified data or digital book files such as PDF and EPUB. The association plans to refine features during the pilot period and grow the number of participating publishers and registered books."
+        }
+      ]
+    },
+    "books/books-motive-fake-authors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ZBVWPZQ5FFHWTHOG3FPRBTB2PQ.jpg",
+          "cap": "Philosophy books attributed to King Sejong, Wittgenstein and Diogenes, published by 'Motive.' They were sold with historical figures named as authors. None of these figures ever wrote such books. /Kyobo Book Centre"
+        },
+        {
+          "t": "p",
+          "x": "The publisher 'Motive' has been releasing books that name famous historical figures such as King Sejong, Descartes and Diogenes as authors. The person presumed to have actually written most of each book was listed as the 'translator.' Motive's head recently said in a media interview that the company actively uses AI in publishing."
+        },
+        {
+          "t": "p",
+          "x": "When writer Kim Jun-seok, who runs the Instagram account 'People Who Want to Be Cultured,' criticized the practice, Motive filed a complaint against him for defamation and obstruction of business, among other things. In an apology on the 14th, Motive said it had withdrawn the complaint and would stop selling its philosophy and historical-figure series and take them out of print. It also said it would discard all copies of the books found to be problematic and clearly disclose AI use and authorship from now on. Kim said, “Books that are close to AI slop are disrupting the market.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/PCIBA4E3XZGU3EGUNKWTN4RWBU.jpg",
+          "cap": "A post by writer Kim Jun-seok, who runs 'Gyoissa.' /Instagram 'People Who Want to Be Cultured (Gyoissa)'"
+        },
+        {
+          "t": "p",
+          "x": "The publisher turned out to have been running a total of 16 publishing brands at once, including Philo, Origin, Gyeol and Triad. Lee Ji-yeon, a professor of library and information science at Yonsei University, said, “Above all, readers should be able to know whether AI was used when they buy a book.”"
+        }
+      ]
+    },
+    "books/books-chennai-fair-screen": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Chennai: The Book Sellers and Publishers Association of South India (BAPASI) will appoint a screening committee to identify and weed out fake books generated using AI at the 50th Chennai Book Fair, scheduled to be held from Jan 7 to 19."
+        },
+        {
+          "t": "p",
+          "x": "“The committee will examine the books and new titles at the book fair. They will check for books without authors, false information and pirated editions. If any stalls or publishers come out with such books, they will be removed from the book fair,” said R S Shanmugam, president of BAPASI."
+        },
+        {
+          "t": "p",
+          "x": "Publishers are using AI for translation and to generate images for children’s books. “The publishing industry also needs to adopt new technology. However, there is no place for fake books and our members do not bring out such books,” he said."
+        },
+        {
+          "t": "p",
+          "x": "For the golden jubilee edition of the book fair, BAPASI plans to have more than 1,000 book stalls and organise several events at the YMCA grounds. “We are planning to organise more events this year. We plan to conduct a marathon and other events for city college students to create awareness about the fair,” Shanmugam said."
+        },
+        {
+          "t": "p",
+          "x": "BAPASI has organised an online slogan competition for college students on the topic of reading books. The association also plans to honour all Tamil authors who have won Sahitya Akademi awards, at the event. Like last year, the fair is likely to have exclusive spaces for children, including storytelling sessions."
+        }
+      ]
+    },
+    "books/books-seoul-ai-encyclopedia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.kyosu.net/news/photo/202612/213762_217336_4925.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Yonsei University's Research Institute for Academic Library Development said it had developed the AI search service 'AI Seoul Encyclopedia' with Seoul Library and began a pilot run on the 8th."
+        },
+        {
+          "t": "p",
+          "x": "AI Seoul Encyclopedia is the first AI search service among Korea's local governments to apply retrieval-augmented generation (RAG). When users ask questions in everyday language, it uses RAG to search for relevant materials and generates answers based on them. It cites a source for every sentence of an answer and provides the original pages and quoted passages it relied on."
+        },
+        {
+          "t": "p",
+          "x": "The search covers some 26,000 volumes, about 2.8 million pages, of public materials in 12 fields, including urban planning, administration, culture and the environment, published by the Seoul Metropolitan Government from 1952 to 2026. Users can search the administrative and policy materials the city has built up over more than 70 years in everyday language and check the original text behind each answer."
+        },
+        {
+          "t": "p",
+          "x": "The institute handled the service's design and validation, while Seoul Library provided the materials and runs the service. The institute validated the design by having ordinary citizens, policy practitioners and policy researchers carry out real search tasks."
+        },
+        {
+          "t": "p",
+          "x": "Lee Ji-yeon, director of the institute, said, “The goal of this research was to let citizens find and use scattered public materials when they need them, and to check the evidence behind them as well.”"
+        },
+        {
+          "t": "p",
+          "x": "The service does not use outside commercial AI and runs on a system managed directly by the Seoul Metropolitan Government. With optical character recognition (OCR), it can search even image-based documents and the figures in tables of statistical materials, yearbooks and budget documents. It is available on the Seoul Library website (https://lib.seoul.go.kr/)."
+        },
+        {
+          "t": "p",
+          "x": "The service is a research output of a consortium-type project under the Global Humanities and Social Sciences Convergence Research Support Program of the Ministry of Education and the National Research Foundation of Korea. The consortium led by the institute was the sole selectee for the consortium-type program launched in 2025 and receives 2 billion won a year for up to five years. 'AI Seoul Encyclopedia' is its first service for citizens, unveiled one year after the research began."
+        }
+      ]
+    },
+    "books/books-writers-ai-redlines": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://focus.huffingtonpost.fr/2026/10/27/32/0/6240/3510/1820/1023/75/0/56cf8ba_upload-1-8votwpfzwazy-afp-20260902-hl-jmdelage-3273972-v1-highres-prixgoncourt2026unepartiedesselecti.jpg"
+        },
+        {
+          "t": "p",
+          "x": "In an op-ed published in Le Monde on Sunday, December 13, Virginie Despentes, Hervé Le Tellier and more than 170 writers call for texts produced by artificial intelligence to be clearly identified and no longer marketed under the name of books."
+        },
+        {
+          "t": "p",
+          "x": "Their aim is not to deny the emergence of new artistic forms, but to prevent them from being confused with human literary creation. “Readers have the right to know what they are reading: a book or content generated by a machine,” they argue."
+        },
+        {
+          "t": "p",
+          "x": "Labels already exist, such as Human Authored, Books by People, or in France Livre sanctuaire and Fabrication humaine. But the signatories refuse to let writers be the only ones who must prove that they are indeed the authors of their own texts: publishers, distributors and platforms must also be transparent, and AI-generated texts must be removed from book categories on retail sites."
+        },
+        {
+          "t": "p",
+          "x": "They cite the methods of Anthropic, the company behind Claude: millions of books were destroyed during a digitization operation intended to train its AI. “So we are asking for something very simple: that content that is not books stop being presented as such,” they sum up."
+        }
+      ]
     }
   }
 }

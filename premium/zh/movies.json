@@ -14306,6 +14306,129 @@
           "x": "泰国电影资料馆（TFA）副馆长桑柴·乔蒂罗塞拉尼（Sanchai Chotirosseranee）表示，许多泰国影迷尝试用AI进行“完整修复”，在此过程中“AI最终会生成新的画面并捏造细节，而这些细节可能与原始历史记录相矛盾”。他说，资料馆有“责任告知公众，这些是 AI-generated（AI生成）的图像，而非真正的修复”，并表示愿意与CFA开展合作。"
         }
       ]
+    },
+    "movies/movies-kocca-genai-adoption-survey": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
+          "cap": "《内容产业 2026 总结·2027 展望》资料集［韩国内容振兴院提供］"
+        },
+        {
+          "t": "p",
+          "x": "韩国文化体育观光部与韩国内容振兴院在近日发布的《内容产业 2026 总结 2027 展望》资料集中表示，内容产业企业的生成式AI引入率从2024年第2季度的13.2%骤增至今年第2季度的45.6%。两机构分析认为，随着AI的出现，运用新语法和新技术创作内容的“新创作者”应运而生，内容生态也随之重塑。"
+        },
+        {
+          "t": "p",
+          "x": "韩国内容振兴院提出了“特工金部长”“可能的爱”等6个明年展望关键词。“特工金部长”预测，就像使用AI制作影像的电视剧《金部长》一样，由人类与AI结合创作的内容将会增加。振兴院预计：“AI内容越能逼真地再现人类，人类在表达与视角等方面的选择和接受中所扮演的角色就越重要。”"
+        },
+        {
+          "t": "p",
+          "x": "“可能的爱”则预测基于关系互动的新型AI内容将会兴起，振兴院展望称：“角色将从供人观看转变为与人建立关系。”今年内容产业销售额估计为174조4천억원，出口额估计为155억5천만 달러（约20조5천억원）。"
+        }
+      ]
+    },
+    "movies/vizrt-agentic-graphics-pilot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
+          "cap": "（左起）Vizrt首席产品经理Niki Whittle、产品管理VP Caroline Cardozo、产品运营总监Michelle Fernandes"
+        },
+        {
+          "t": "p",
+          "x": "Vizrt启动了一项试点计划，测试在广播图形中使用AI智能体。Sky Germany和AE Live等公司参与试点，两款智能体AI工具在non-production环境中使用。试点于10月开始，持续到mid-January（1月中旬）。"
+        },
+        {
+          "t": "p",
+          "x": "这两个智能体是Knowledge Base Agent和Design Agent。Knowledge Base Agent让用户用自然语言从经批准的Vizrt知识来源中检索信息，这些来源包括500多个插件和近2,000节培训课程，并在回答时附上依据来源。"
+        },
+        {
+          "t": "p",
+          "x": "使用Design Agent时，用户同样以自然语言描述想要创作的内容，或提供经批准的视觉参考。智能体随后可加速Viz Artist和Viz Engine中的部分设计流程。它在经批准的Graphic Hub和本地文件夹范围内工作，可支持场景创建、reference-based图形、动画、控件、脚本编写和着色器探索。所有输出均保持可编辑。"
+        },
+        {
+          "t": "p",
+          "x": "此次试点及Vizrt更广泛的AI-powered解决方案均依照OECD AI Principles和EU AI Act的相关要求开发。试点中的用户数据不会用于训练底层LLMs。"
+        },
+        {
+          "t": "p",
+          "x": "Cardozo表示：“直播制作中的AI不可能one-size-fits-all。广播机构和制作团队需要有灵活性，自行决定AI在哪些环节创造价值、如何融入现有工作流程。”"
+        }
+      ]
+    },
+    "movies/sensetime-realita-avatar-model": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+        },
+        {
+          "t": "p",
+          "x": "SenseTime发布了数字人模型SenseNova Realita，可根据一张参考图像生成同步的视频和音频，并在生成过程中接受新的动作指令。该模型基于MiniMax H3构建，以小片段形式持续输出视频流，无需重新开始视频即可改变虚拟形象的动作。"
+        },
+        {
+          "t": "p",
+          "x": "全局提示词负责保持角色和场景，单独的指令则在连续的17帧片段中引导动作，按每秒24帧计算约为0.71秒。该项目支持音频驱动的动画，也支持根据文本和参考声音生成语音与视频。SenseTime展示了连续24小时生成过程中的样例。"
+        },
+        {
+          "t": "p",
+          "x": "推理代码于12月10日公开，12月11日又发布了预设，可在单张32GB 显存的RTX 5090上运行两种工作模式。项目公布的实时基准测试中，较低分辨率视频使用四块GPUs，768p 输出则使用八块。"
+        }
+      ]
+    },
+    "movies/pentera-big-game-ai-ad-challenge": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "网络安全公司Pentera把自家的Big Game广告交给AI电影人来做。Pentera Big Game Ad Challenge为Pentera Apps征集30秒的AI-generated广告，获胜作品计划于2027年2月14日Big Game Sunday播出。"
+        },
+        {
+          "t": "p",
+          "x": "此次创意简报把一位意想不到的主角放在中心：AppSec工程师。在开发者以前所未有的速度交付代码时，正是这些默默无闻的人守护着网络应用的安全。Pentera希望作品诙谐、温暖、有人情味，不要戴兜帽的黑客，不要代码雨，也不要末日氛围。"
+        },
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "参赛作品时长30秒，须包含Pentera Apps片尾卡，画幅16:9，分辨率1920×1080 或更高，配英语旁白或对白。创作者需将作品发布到LinkedIn，标记Pentera，并加上#PenteraBigGameAd和#PenteraApps。评委包括Pentera的CMO和Creative Director、Google的Video Partnership Manager，以及Artlist的Director of Creative AI。"
+        },
+        {
+          "t": "p",
+          "x": "第一名将获得Big Game前的播出时段、$3,000 奖金和创作者署名。第二名可获16英寸MacBook Pro，第三名可获价值最高$3,000 的一年AI视频订阅。投稿截止日期为12月31日。"
+        }
+      ]
+    },
+    "movies/movies-carnahan-badboys5-claude": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg?w=1024",
+          "cap": "《Bad Boys: Ride or Die》（2024）中的Will Smith与Martin Lawrence"
+        },
+        {
+          "t": "p",
+          "x": "曾联合编剧2020年系列第三部Bad Boys for Life的Joe Carnahan在播客The Bulwark Goes to Hollywood中透露，他正在创作Bad Boys 5，AI在剧本写作中“极其宝贵”，他把Claude当作虚拟的“写作助手”。"
+        },
+        {
+          "t": "p",
+          "x": "“我刚写完一版Bad Boys 5，只用了三周半，很大程度上是因为我可以转头问Claude：‘给我一把讨人厌的亿万富翁混蛋可能拥有的枪。’……作为研究助理，老兄，它太出色了。我的规矩是：你什么都别写，我不问你就别评论。”他说。"
+        },
+        {
+          "t": "p",
+          "x": "他承认AI已让片场的许多工作“过时”：“我看着VFX那边的人把原本要花三个月的活儿三周就做完……但与此同时，我认为它肯定在制片厂体系内部造成这种压缩和崩塌……这就是危险所在。”"
+        },
+        {
+          "t": "p",
+          "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
+        }
+      ]
     }
   }
 }

@@ -8658,6 +8658,134 @@
           "x": "American Express表示：“Card Members（持卡会员）喜爱Amex Offers，因为他们能从熟悉和喜爱的品牌那里获得个性化价值。”公告未说明哪些卡符合条件、OpenAI是否获得报酬、插件共享哪些数据，以及未经请求的优惠如何标注。"
         }
       ]
+    },
+    "marketing/muse-art-of-tea-conversions": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
+          "cap": "图片来源：Smith Collection/Gado / Contributor"
+        },
+        {
+          "t": "p",
+          "x": "9月，ChatGPT是Art of Tea来自AI平台的最大转化来源，为这家茶品牌的网站带来约3,000次自然转化。到11月，这一数字降至仅267次。与此同时，9月8日上线的Meta旗下Muse在11月带来了近2,500次自然转化。"
+        },
+        {
+          "t": "p",
+          "x": "Art of Tea增长总监Lisa Burton说：“几乎像是转眼之间就发生了这种转变。”Muse上另有约1,000次转化来自该品牌的某条Instagram付费广告；本月迄今，通过Shopify的代理式订单标签页，已记录15笔Muse交易。"
+        },
+        {
+          "t": "p",
+          "x": "这些数据来自单个品牌在Cyber Week前后的短时间段。OpenAI发言人表示这些数据不具可比性，并指出ChatGPT每周用户超过12亿（1.2 billion）。"
+        },
+        {
+          "t": "p",
+          "x": "Profound研究员Allison Huang分析了超过83,000次用户对话，发现Muse上28%的对话带有商业意图，而ChatGPT为17%。至少三位广告采购方表示，由于Meta平台内尚无法进行效果衡量，他们无法将ROI归因于Muse。"
+        }
+      ]
+    },
+    "marketing/google-search-shrinkflation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+        },
+        {
+          "t": "p",
+          "x": "搜索开始出现“缩水式通胀”的迹象。Alphabet称，Google搜索量正以五年来最快的速度增长，但付费点击增速在第三季度放缓至8%，而此前两个季度均为13%；与此同时，每次点击的价格持续攀升。Alphabet的财报文件显示，CPC在第二季度上涨3%，第三季度上涨4%。"
+        },
+        {
+          "t": "p",
+          "x": "AccuraCast的Farhad Divecha说：“看看AI Overviews里的广告展示，广告主可竞争的空间少了很多，这意味着为数不多的优质曝光位置会贵得多。”"
+        },
+        {
+          "t": "p",
+          "x": "在Digiday的一场座谈会上，代理商高管们表示，客户并没有削减搜索预算，但许多消费者“不点广告”，而是从AI Overviews和自然搜索结果中获取所需信息。某家代理商正考虑明年将一位客户约15%的搜索预算转投他处。"
+        },
+        {
+          "t": "p",
+          "x": "借助Performance Max，从搜索中撤出的预算可以流向Google的其他产品。WPP Media预计，生成式搜索广告收入明年将翻倍有余，达到约$23 billion ——用Kate Scott-Dawkins的话说，这是“可控的自我蚕食”（managed cannibalization）。"
+        }
+      ]
+    },
+    "marketing/dingell-medical-deepfakes-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
+          "cap": "Dingell的法案将禁止在健康广告中使用真实医生的AI深度伪造，并允许民众起诉平台"
+        },
+        {
+          "t": "p",
+          "x": "众议员Debbie Dingell（D-Mich.）于2026年12月10日提出Stop Medical Deepfakes Act（H.R. 11337）。该法案将禁止用于销售医疗产品或提供健康信息的、有执照的真实医生的AI生成（AI-generated）复制品。"
+        },
+        {
+          "t": "p",
+          "x": "法案涵盖虚假呈现执业医生为产品背书或提供医疗建议的音频、视频或视听内容，但不包括虚构的医生或纯文本聊天机器人。责任适用于明知、鲁莽或过失行为。"
+        },
+        {
+          "t": "p",
+          "x": "平台须将此类内容标注为AI生成（AI-generated），并在知道或理应知道其违法后将其删除；法案未设定删除期限。该法由FTC执行，受害个人可在联邦法院起诉平台，争议前仲裁条款不能阻止此类诉讼。"
+        },
+        {
+          "t": "p",
+          "x": "明确标注的讽刺或戏仿作品、已披露为合成内容的真实新闻或研究，以及经医生书面授权的内容不受限制。该法案目前没有列出联署人，第119届国会将于2027年1月3日结束，American Medical Association（美国医学会）对法案表示支持。"
+        }
+      ]
+    },
+    "marketing/john-lewis-chatgpt-agent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
+          "cap": "John Lewis"
+        },
+        {
+          "t": "p",
+          "x": "John Lewis不仅在自家网站推出了AI助手，还将与OpenAI合作，在ChatGPT中推出赞助智能体。"
+        },
+        {
+          "t": "p",
+          "x": "John Lewis成为UK（英国）首家与OpenAI合作、在ChatGPT中推出赞助智能体的零售商。该功能作为初期测试的一部分上线，在ChatGPT内充当AI驱动（AI-powered）的圣诞送礼助手。"
+        },
+        {
+          "t": "p",
+          "x": "购物者看到John Lewis广告时，可选择“start chat”，直接与该零售商的AI代表对话，提供兴趣、年龄和预算等信息，浏览精选推荐，再点击进入johnlewis.com完成购买。"
+        },
+        {
+          "t": "p",
+          "x": "John Lewis还开始在官网上面向少量顾客测试自有的对话式AI Assistant，并将在圣诞节前扩展到应用程序。它可从超过300,000件商品中给出个性化推荐。"
+        },
+        {
+          "t": "p",
+          "x": "John Lewis首席数字与全渠道官Dom McBrien表示，这“标志着我们更宏观战略中令人兴奋的一步，旨在让人们在网上发现我们商品的方式更加现代化”。"
+        }
+      ]
+    },
+    "marketing/amazon-ads-mcp-audiences-delete": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-api-mcp-audiences-ai-agents-delete-forever-shredder-button.jpg",
+          "cap": "Amazon让AI代理创建和删除广告受众，受众一经删除便永久消失"
+        },
+        {
+          "t": "p",
+          "x": "2026年12月10日，Amazon将六项Amazon Ads API v1受众操作开放给“所有Amazon Ads API开发者”：QueryAudienceCategory、QueryAudience、RetrieveAudience、CreateAudience、UpdateAudience和DeleteAudience。Amazon Ads MCP服务器新增三个工具：create_audience、update_audience和delete_audience，AI助手现在不仅能读取受众，也能修改受众。"
+        },
+        {
+          "t": "p",
+          "x": "创建操作每批支持1至10个，检索、更新和删除每批支持1至100个。Query受众和相似（lookalike）受众适用于Sponsored Products、Sponsored Brands、Sponsored Display、Sponsored Television和Amazon DSP；数据集、行为、组合和基于事件的受众仅限Amazon DSP。"
+        },
+        {
+          "t": "p",
+          "x": "发布说明称CreateAudience面向“Sponsored Ads和Amazon DSP广告主”，而Get started指南则把创建权限限定为拥有编辑权限的Amazon DSP广告主。"
+        },
+        {
+          "t": "p",
+          "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
+        }
+      ]
     }
   }
 }

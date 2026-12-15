@@ -7780,6 +7780,167 @@
           "x": "Jared Seehafer, de la FDA, afirma que la vigilancia posventa reforzada será clave para los dispositivos médicos con AI generativa, y se espera una guía formal para el año fiscal 2027."
         }
       ]
+    },
+    "medicine/parkland-ai-drift-fingerprint": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+          "cap": "Parkland Memorial Hospital, en Dallas"
+        },
+        {
+          "t": "p",
+          "x": "Hace unos dos años, Parkland Health, el gran sistema de salud público de red de seguridad de Dallas, empezó a rastrear sus herramientas clínicas de AI generativa por volumen de mensajes, número de caracteres y longitud media de caracteres. \"Empezamos a entender una especie de huella de cómo son estas cosas\", dijo Brett Moran, director de salud de Parkland."
+        },
+        {
+          "t": "p",
+          "x": "Tras una actualización del modelo, la salida de un algoritmo predictivo cambió; Parkland suspendió temporalmente la herramienta, consultó al desarrollador y la corrigió. La monitorización también detectó que una herramienta de deterioro validada en adultos se estaba usando en un paciente pediátrico; se volvió a validar para esa población."
+        },
+        {
+          "t": "img",
+          "src": "https://www.statnews.com/wp-content/uploads/2026/12/Brett-Moran-headshot-5-1024x767.jpg",
+          "cap": "Brett Moran, director de salud de Parkland"
+        },
+        {
+          "t": "p",
+          "x": "Moran advierte que la mayoría de los hospitales de red de seguridad carecen de recursos para este tipo de monitorización, con el riesgo de un \"ecosistema de AI de dos niveles en la atención sanitaria\". Defiende subsidios o incentivos para que los desarrolladores validen las herramientas, y Parkland pide ahora control de versiones a socios de confianza. Su AI generativa también lee notas clínicas para señalar hallazgos incidentales que requieren seguimiento."
+        }
+      ]
+    },
+    "medicine/coreline-neurocad-billing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://vodcdn.dailypharm.com/new_dailypharm/editor/content/2026/12/14/733e3886-e80b-4fbe-a6ff-c1781f070b3d.png"
+        },
+        {
+          "t": "p",
+          "x": "[Dailypharm, periodista Hwang Byung-woo] Coreline Soft informó que el periodo de uso sin cobertura del seguro de su software de apoyo a la lectura de hemorragias cerebrales 'AVIEW NeuroCAD' se ha ampliado 1 año."
+        },
+        {
+          "t": "p",
+          "x": "El periodo de uso, que debía terminar a finales de este año, se ha prolongado, por lo que los centros médicos que lo han adoptado podrán facturarlo fuera de cobertura también en 2027."
+        },
+        {
+          "t": "p",
+          "x": "AVIEW NeuroCAD analiza imágenes de tomografía computarizada (CT) cerebral sin contraste para detectar la presencia de hemorragia cerebral y su volumen, y sugiere la prioridad de lectura. En 2023 fue seleccionado como tecnología médica innovadora tras la revisión y evaluación integrada de dispositivos médicos innovadores. Después de recibir en abril de 2024 la notificación del resultado de la declaración de uso de tecnología médica innovadora del instituto coreano de evaluación sanitaria (NECA), los centros que lo adoptaron pudieron facturarlo fuera de cobertura."
+        },
+        {
+          "t": "p",
+          "x": "Según la empresa, el uso acumulado en los primeros 9 meses tras el inicio del cobro en mayo de 2024 fue de 10,000 casos. El uso anual reciente ronda los 60,000 casos, lo que, en promedio mensual, equivale a unas 4.5 veces el nivel de la fase inicial de pago. Lo han adoptado, entre otros, el Inje University Ilsan Paik Hospital, el Gumi Cha Hospital, el Sejong Chungnam National University Hospital y el Sahmyook Busan Hospital. La empresa prevé que la prórroga le permitirá mantener su base de ingresos actual y seguir acumulando evidencia de uso real para lograr la inclusión formal en el seguro de salud."
+        },
+        {
+          "t": "p",
+          "x": "Según el NECA, a septiembre de este año 47 tecnologías médicas innovadoras se utilizaban en 2586 centros médicos, y en 22 de ellas había estudios clínicos en curso."
+        },
+        {
+          "t": "p",
+          "x": "En una mesa redonda celebrada en noviembre, el instituto propuso crear un sistema de registro con la participación de varios centros médicos y usar la evidencia obtenida en la práctica clínica real para reevaluar tecnologías y decidir su cobertura. Con la entrada en vigor en enero de este año del 'sistema de tecnologías médicas de acceso inmediato al mercado', que simplificó los trámites de entrada, demostrar el valor clínico y económico tras la entrada se ha convertido en un reto."
+        },
+        {
+          "t": "p",
+          "x": "En el ámbito de la medicina de urgencias también se ha planteado una compensación específica para la AI de apoyo a la lectura. Un estudio encargado por el Servicio de Revisión y Evaluación del Seguro de Salud, publicado en julio, propuso aplicar la cobertura del seguro, si se cumplen ciertas condiciones, a la AI de apoyo a la lectura usada en centros de urgencias sin especialistas en lectura a tiempo completo y en zonas con escaso acceso a la atención médica."
+        },
+        {
+          "t": "p",
+          "x": "Coreline Soft está ampliando su negocio de AI para medicina de urgencias a partir de la red de centros médicos que obtuvo al suministrar AVIEW NeuroCAD. Tras la hemorragia cerebral, planea ampliar su gama con 'AVIEW Aorta' para enfermedades de la aorta, 'AVIEW PE' para la embolia pulmonar y 'AVIEW BoneFX' para fracturas. Su estrategia es aumentar los ingresos por centro suministrando productos a nuevos centros médicos y, al mismo tiempo, ofrecer productos adicionales a los centros que ya los han adoptado."
+        },
+        {
+          "t": "p",
+          "x": "Los ingresos nacionales acumulados hasta el Q3 de este año crecieron un 30.9% interanual. Los ingresos nacionales de pago por uso (PPU), que se cobran según el uso real, aumentaron un 61% en el mismo periodo. La empresa indicó que en el extranjero ampliará los ingresos basados en el uso en grandes programas de cribado de cáncer de pulmón, como el de Alemania, y que en el mercado nacional buscará asegurar una demanda de uso recurrente centrada en la medicina de urgencias y los chequeos generales."
+        }
+      ]
+    },
+    "medicine/pacs-ai-six-sites": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Describimos el despliegue de AI de imagen (imaging-AI) en seis instituciones mediante PACS-AI, una plataforma abierta y autoalojada. La integración, la planificación de recursos y la captura de retroalimentación siguen siendo limitaciones, junto con la validación de modelos. En un centro, nueve modelos de angiografía se ejecutaron en segundo plano, con las salidas cuantitativas finitas esperadas presentes en 7360 de 7875 trabajos de modelo (93.5%) a lo largo de 2743 estudios. Publicar la preparación de cada modelo y distinguir la viabilidad operativa de la autorización clínica son prácticas de gobernanza; los efectos sobre los resultados de los pacientes siguen sin establecerse."
+        }
+      ]
+    },
+    "medicine/breast-pathology-genai-variance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La inteligencia artificial (AI) generativa comercial mostró patrones de lectura distintos según el modelo al analizar imágenes de patología de cáncer de mama. Incluso los modelos más precisos pasaron por alto ciertos tipos de cáncer o presentaron hallazgos patológicos que en realidad no existían, por lo que, según el estudio, en la fase actual es difícil usarlos como herramientas de diagnóstico independientes."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.kmedinfo.co.kr/news/photo/202612/99517_63767_2928.jpg",
+          "cap": "Kang Young-jun, profesor de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea"
+        },
+        {
+          "t": "p",
+          "x": "El equipo del profesor Kang Young-jun, de cirugía de mama y tiroides del Incheon St. Mary's Hospital de la Universidad Católica de Corea, publicó el día 14 los resultados de un análisis comparativo del rendimiento de grandes modelos de lenguaje (LLM) multimodales comerciales, como Claude Sonnet 4.6, Gemini 2.5 Pro y GPT-5.5, en la lectura de imágenes de patología de cáncer de mama."
+        },
+        {
+          "t": "p",
+          "x": "El estudio se basó en las preparaciones histológicas de 427 pacientes diagnosticadas de cáncer de mama invasivo en el Incheon St. Mary's Hospital en 2019-2020. Los investigadores reunieron unas 7000 imágenes de patología, incluidas imágenes de tejido completo y ampliadas, pidieron a cada uno de los tres modelos que realizara lecturas por paciente y compararon un total de 1281 resultados con las lecturas de patólogos."
+        },
+        {
+          "t": "p",
+          "x": "El análisis mostró que la AI se diferenciaba más en la dirección de sus errores que en la precisión simple."
+        },
+        {
+          "t": "p",
+          "x": "Claude tuvo la mayor precisión al distinguir tipos de cáncer, con un 87.4%, pero clasificó como otros tipos los 39 casos de cáncer de mama relativamente raros. También se detectaron sesgos propios de cada modelo al evaluar el grado histológico. Claude tendía a asignar el grado 2, Gemini el grado 3 y GPT-5.5 el grado 1, lo que indica que una misma lesión puede recibir resultados distintos según el modelo."
+        },
+        {
+          "t": "p",
+          "x": "También se identificaron casos en los que se generaron hallazgos inexistentes en las imágenes. En imágenes sin invasión linfovascular, Gemini interpretó 26 casos como invasión, e incluso en imágenes que no contenían tejido tumoral, la AI asignó un grado de cáncer en 14 de 15 casos. Los investigadores explicaron que estos resultados muestran la necesidad de verificar la tendencia de la AI generativa a producir información que no se ajusta a los hechos."
+        },
+        {
+          "t": "p",
+          "x": "El equipo consideró que el análisis es relevante porque, más allá de comparar la precisión de los modelos de AI, confirmó que cada modelo puede cometer errores de formas distintas. Por ello, subrayó que, aunque se use la AI en el diagnóstico patológico, sus resultados no deben aceptarse tal cual y siempre deben ir acompañados de la verificación de un patólogo."
+        },
+        {
+          "t": "p",
+          "x": "\"La AI comercial mostró patrones de error distintos según el modelo en la lectura de patología de cáncer de mama, y también se detectaron casos en los que presentó hallazgos patológicos que en realidad no existían\", dijo el profesor Kang. \"Para usar la AI en la práctica clínica debe realizarse antes una validación suficiente, y el diagnóstico final debe basarse en el criterio del patólogo\"."
+        },
+        {
+          "t": "p",
+          "x": "Los resultados se publicaron en la revista internacional de cáncer de mama 'Breast Cancer Research (IF 6.2)'."
+        }
+      ]
+    },
+    "medicine/google-retinopathy-million": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+          "cap": "Una paciente con mascarilla apoya la barbilla en una cámara de fondo de ojo durante un cribado de retinopatía diabética."
+        },
+        {
+          "t": "p",
+          "x": "Diez años después de su artículo de 2016 en JAMA sobre el uso del aprendizaje automático para detectar la retinopatía diabética, Google Research afirma que su modelo de investigación de AI ha permitido a sus socios realizar más de un millón de cribados AI-powered en cientos de clínicas de India, Tailandia y Australia."
+        },
+        {
+          "t": "p",
+          "x": "El modelo de 2016 se entrenó con más de 128,000 imágenes de retina calificadas por un panel de 54 oftalmólogos, con una precisión equiparable a la de los oftalmólogos. Hoy, una enfermera fotografía el fondo del ojo y el software de un socio que usa el modelo puede señalar signos de enfermedad durante la consulta."
+        },
+        {
+          "t": "video",
+          "yt": "UwyRYSQ5CGU"
+        },
+        {
+          "t": "p",
+          "x": "Google otorgó licencias del modelo a socios locales: Forus Health y Aurolab en India y Perceptra en Tailandia han obtenido aprobaciones regulatorias locales, mientras que Lions Eye Institute lo utiliza en Australia. Los socios aspiran a ofrecer más de 6 millones de cribados en 10 años sin coste para los pacientes."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.googleapis.com/gweb-research2023-media/images/AIEyeScreeningsFigure2-ThailandClinicScreening.width-800.jpg",
+          "cap": "Con el Dr. Paisan Ruamviboonsuk, enfermeras y pacientes realizan cribados de retinopatía diabética en el Rajavithi Hospital de Bangkok."
+        },
+        {
+          "t": "p",
+          "x": "En Tailandia, el modelo se integró en el programa nacional de cribado en más de 140 hospitales; en India, la red de Aravind llegó a unos 1,000 cribados al día en más de 100 hospitales y centros rurales de visión."
+        },
+        {
+          "t": "p",
+          "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
+        }
+      ]
     }
   }
 }

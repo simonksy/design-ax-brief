@@ -16355,6 +16355,134 @@
           "x": "Google also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”"
         }
       ]
+    },
+    "design/figma-community-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "You can now browse and search for featured connectors in the Figma Community. Connectors let you bring context from the tools you already use into your work with the agent across Figma Design, FigJam, Slides, Specs, and Make. Pull in customer research, product data, team discussions, project tickets and PRs to shape your work, and send updates back to your tools directly from Figma."
+        },
+        {
+          "t": "p",
+          "x": "To try a connector from the Community, select Try in on the connector’s page, and choose a Figma file where you want to use it. If you’re using the connector for the first time, sign in to the service to connect your account."
+        },
+        {
+          "t": "p",
+          "x": "You can also browse and add connectors from the agent chat in a Figma file. Click + button, select Connectors, then click Manage."
+        }
+      ]
+    },
+    "design/seed3d-3-bytedance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance says Seed3D 3.0 generates 3D objects with up to 4K geometry and 8K textures for production workflows such as industrial design and physics simulations. Users can choose from five levels of detail, from an initial design to a model for 3D printing, and use one to six reference images to control an object's shape, colors, and patterns. The model also generates materials that respond realistically to light. In internal tests with 120 professionals, ByteDance found that Seed3D 3.0 outperformed the other models it tested on both geometry and textures."
+        },
+        {
+          "t": "video",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
+        },
+        {
+          "t": "p",
+          "x": "According to ByteDance, Seed3D 3.0 breaks complex objects into parts, each with a watertight surface. You can edit each part separately and fit it precisely back into place. That lets the system use AI agents to add mass, friction, and joints and produce simulation models ready for robot testing. ByteDance says Seed3D 3.0 still struggles with faces, very small text, and models with low polygon counts. The company is working on a feature for generating simple models."
+        },
+        {
+          "t": "p",
+          "x": "You can try Seed3D 3.0 on Jimeng. ByteDance announced an API through Volcengine, though it didn't share a launch date or pricing. Third-party providers such as Scenario already list the model for API access."
+        }
+      ]
+    },
+    "design/claude-phone-widgets": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. Widgets are available in beta on Pro, Max, and Ultra plans."
+        },
+        {
+          "t": "video",
+          "yt": "Vyf_xvsn4Os"
+        },
+        {
+          "t": "p",
+          "x": "Meeting prep. “Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+          "cap": "Next meeting widget with a Join button"
+        },
+        {
+          "t": "p",
+          "x": "Launch countdown. “Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+          "cap": "Launch countdown widget showing 31 days left and three remaining tasks"
+        },
+        {
+          "t": "p",
+          "x": "Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper. Widgets require iOS 26.4 or later, or Android 12 or later."
+        }
+      ]
+    },
+    "design/supernova-figma-to-code-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+        },
+        {
+          "t": "p",
+          "x": "In Supernova's own controlled screen audit, raw Figma context over Figma MCP resolved 0 of 16 design-system contracts, emitting 16 hardcoded hex and pixel literals while rebuilding every component from scratch. Adding partial Figma Code Connect templates raised resolution to 4 of 16 contracts, yet still left 10 raw literals and 2 missing @acme/ui components. Pairing frame context with Supernova MCP resolved all 16 of 16 contracts, according to Supernova."
+        },
+        {
+          "t": "p",
+          "x": "Supernova built a TypeScript and React fixture (a Team Access & Billing Settings Drawer) with four canonical components, one deprecated component and eight semantic CSS custom properties, and audited three setups against documented server payloads. Supernova notes the audit tests one 4-component fixture rather than live multi-run LLM sampling, and that different models or full Code Connect coverage change the counts."
+        },
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+          "cap": "Supernova's comparison of Figma MCP, Code Connect plus Figma MCP, and Supernova MCP across 16 contracts"
+        },
+        {
+          "t": "p",
+          "x": "Every implementation compiled with zero TypeScript errors under tsc --noEmit, which Supernova says shows standard CI type checks catch none of the hardcoded styling drift. Supernova recommends pairing Figma MCP, for what the designer drew, with Supernova MCP, for what the codebase permits."
+        }
+      ]
+    },
+    "design/chaos-finch-enscape": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Chaos has acquired ArchFinch AB, maker of Finch, an AI-powered building design software, for undisclosed terms. Earlier this fall Chaos also acquired Vyssuals, a real-time BIM data-visualization and QA platform."
+        },
+        {
+          "t": "p",
+          "x": "The current version of Finch turns a client’s brief and a firm’s own plans and standards into building design options, compared in real time against the brief’s room data sheets, unit mix and pro forma targets."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“With Finch, we extend these possibilities to the earliest stages of architectural design,” said Chaos CEO Iveta Cabajova. Finch adds the first step—shaping the building—to the testing, visualization and delivery tools Chaos has built around Enscape."
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+          "cap": "A view of Finch showing a unit-mix 3D model for a tower project."
+        },
+        {
+          "t": "p",
+          "x": "Users work alongside Archie, Finch’s AI agent, which handles precision work such as door placements and compliance checks. Finch works with Rhino, Grasshopper, Revit, Autodesk Forma and Archicad. Chaos and Finch will hold live webinars on 17 December 2026 and 14 January 2027."
+        }
+      ]
     }
   }
 }

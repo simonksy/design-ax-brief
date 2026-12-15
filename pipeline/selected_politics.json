@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "politics",
   "items": [
     {
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "title": "Shutdown bill gives Trump control of US Copyright Office",
-      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+      "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
       "source": "The Hill",
-      "published_iso": "2026-12-12T17:04:45+00:00",
-      "og_image": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=1280",
-      "excerpt": "The stopgap funding law (H.R. 1520), passed late Friday and signed by the president, moves appointment of the Register of Copyrights to the executive branch, putting the office that has issued reports on AI training and copyright under presidential control as AI infringement disputes proceed. (Off-list outlet: allowed outlets carried no fresh copy.)",
-      "rationale": "Signed federal law that changes who controls the office that has been reporting on AI training and copyright, a concrete structural change for every pending AI copyright fight."
-    },
-    {
-      "tool": "Politics",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "title": "Draft paper on AI regulation: Govt body may gather 'intel', firms can't blame AI's 'probabilistic nature'",
-      "url": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/",
-      "source": "ThePrint",
-      "published_iso": "2026-12-11T15:39:00Z",
-      "og_image": "https://staticprintenglish.theprint.in/wp-content/uploads/2024/04/ai-copy-696x392.jpg",
-      "excerpt": "MeitY's 26-page draft consultation paper 'Regulatory Framework for Artificial Intelligence in India' sets out 15 principles for a future AI law and 34 stakeholder questions, covering an AI Safety Institute, oversight powers, graded obligations and duties for open-weight and companion-chatbot systems; it says neither AI use nor the probabilistic nature of outputs should by itself establish liability or be a defence.",
-      "rationale": "Official draft framework for a national AI law in India, with a liability principle (no 'probabilistic output' defence) and open-weight and companion-chatbot duties that builders can respond to in consultation."
+      "published_iso": "2026-12-14T18:45:53+00:00",
+      "og_image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=900",
+      "excerpt": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced the Frontier Model Visibility Act, requiring large frontier AI developers to report risks (72-hour clock per other coverage) and letting Commerce temporarily halt testing or rollout of certain models. Time from The Hill's own RSS feed; article page bot-blocked (PerimeterX).",
+      "rationale": "New bipartisan Senate bill that would add risk reporting for frontier developers and give Commerce power to pause testing or rollout. This is a separate filing from the House reporting bill carded 11-28."
     },
     {
       "tool": "Politics",
       "accent": "#7928ca",
       "motif": "cube",
-      "title": "New Jersey bill would fine AI companies up to $5 million for facilitating crimes",
-      "url": "https://jerseyvindicator.org/2026/12/11/new-jersey-bill-would-fine-ai-companies-up-to-5-million-for-facilitating-crimes/",
-      "source": "Jersey Vindicator",
-      "published_iso": "2026-12-11T08:14:20-05:00",
-      "og_image": "https://jerseyvindicator.org/wp-content/uploads/2025/04/NJ-State-House_017-1024x683.jpg",
-      "excerpt": "A New Jersey legislative committee on Thursday (12-10) advanced and substantially expanded an AI liability bill, raising penalties to up to $5 million, broadening corporate liability and removing several legal defenses for AI companies whose systems facilitate crimes. A different bill from the federal CLAIM Act.",
-      "rationale": "Committee action on a state AI liability bill with up to $5M penalties and stripped defenses, a separate legislative track from the federal liability bill carded 12-12."
+      "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+      "url": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+      "source": "The Hill",
+      "published_iso": "2026-12-14T20:03:56+00:00",
+      "og_image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=900",
+      "excerpt": "Sen. Josh Hawley introduced the No AI Chips to China Act on Monday, barring U.S. AI chip exports and investment in Chinese AI amid the Nvidia/Megaspeed smuggling allegations (different from his 12-10 data-center moratorium bill). Time from The Hill RSS; page bot-blocked.",
+      "rationale": "New Senate bill that would bar U.S. AI chip exports and investment in Chinese AI outright. It is a separate filing from Hawley's 12-10 data-center moratorium bill and from the NDAA/MATCH Act provisions carded earlier."
     },
     {
       "tool": "Politics",
       "accent": "#eb367f",
       "motif": "cube",
-      "title": "Parents sue AI chatbot developer alleging 9-year-old girl was exposed to sexually explicit chat",
-      "url": "https://www.latimes.com/california/story/2026-12-10/parents-sue-polybuzz-google-over-explicit-ai-chats-with-9-year-old",
-      "source": "Los Angeles Times",
-      "published_iso": "2026-12-10T22:29:08.608Z",
-      "og_image": "https://ca-times.brightspotcdn.com/dims4/default/7c73fda/2147483647/strip/true/crop/5760x3024+0+408/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2F89%2F0ebcc143f11556ecdbabc518c5b7%2F1e3b50620c764a5981c2bec48f3bc766",
-      "excerpt": "A lawsuit filed in Los Angeles accuses Google and AI chatbot app PolyBuzz of exposing a 9-year-old girl to sexually explicit chats, alleging a YouTube ad led her to the app; a new chatbot-harm suit naming the ad platform as a defendant.",
-      "rationale": "New chatbot-harm lawsuit that names the ad platform alongside the app developer, which widens the liability exposure for distribution and not just for the model."
+      "title": "TTA, '고영향 AI' 첫 시범인증…민간 주도 안전·신뢰 검증 본격화",
+      "url": "https://www.etnews.com/20261214000332",
+      "source": "전자신문",
+      "published_iso": "2026-12-14T16:51:24+09:00",
+      "og_image": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg",
+      "excerpt": "TTA's AI Reliability Alliance (with MSIT and the AI Safety Institute) awarded the first pilot certifications applying the AI Basic Act's five high-impact AI duties to six services (KakaoBank loan screening, hiring, health, energy, etc.) during the law's one-year grace period.",
+      "rationale": "First pilot certifications under the AI Basic Act's high-impact AI duties, awarded to six named services. It shows builders in practice what compliance looks like during the grace period."
     },
     {
       "tool": "Politics",
       "accent": "#ff5a4d",
       "motif": "cube",
-      "title": "악성 민원인 AI에이전트?…靑 \"연내 전화상담 가이드라인 마련\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211141000001",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-11T17:10:36+09:00",
-      "og_image": "https://img3.yna.co.kr/photo/yna/YH/2026/09/30/PYH2026093016230001300_P4.jpg",
-      "excerpt": "AI 에이전트가 공공기관 전화 상담에 반복 질의·장시간 통화를 일으키자 청와대가 AI 통화 여부 고지와 오남용 방지 등을 담은 'AI 전화상담 임시 가이드라인'을 연내 마련하고, 내년 1분기까지 종합 대응 방안을 내놓겠다고 밝혔다.",
-      "rationale": "Official Korean government commitment with a timeline (interim guideline by year-end, full plan in Q1) for AI agents calling public agencies, including disclosure that a caller is an AI. Directly relevant to voice-agent builders."
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "source": "WIRED",
+      "published_iso": "2026-12-14T12:00:00Z",
+      "og_image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/191:100/w_1280,c_limit/111226-magatard-forbidden-studios-memes.jpg",
+      "excerpt": "WIRED traces a viral AI-video account mocking MAGA supporters, shared across left and right, to Forbidden Clothes, a far-right merch brand - AI synthetic political media and its hidden operators.",
+      "rationale": "Covers the elections and public-opinion axis. WIRED reports who operates a viral synthetic political-video account that is shared across the spectrum; the copy should attribute the findings to WIRED and avoid partisan framing."
+    },
+    {
+      "tool": "Politics",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "title": "김재섭 의원, AI 에이전트 시범운영 특례 도입하는 「개인정보 보호법」 개정안 대표발의",
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158251",
+      "source": "베이비뉴스",
+      "published_iso": "2026-12-14T13:35:10+09:00",
+      "og_image": "https://www.ibabynews.com/img/og/158251_0219a0ef.jpg",
+      "excerpt": "Rep. Kim Jae-seop filed a Personal Information Protection Act amendment creating a pilot-operation special exemption for AI agents that read email, schedule and pay on users' behalf. OFF-LIST exception: no allowed-domain outlet carried the bill.",
+      "rationale": "A new bill filed in the National Assembly that would create a pilot-operation exemption in the privacy law for AI agents acting on users' behalf. The story is about AI agents throughout. It is a separate legislative filing from the PIPC enforcement-decree AI exemption carded 11-25."
     }
   ],
   "dedup": {
     "checks": {
-      "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/": {
+      "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/": {
         "verdict": "new",
-        "nearest": "https://www.axios.com/2026/11/17/democrats-probe-doj-openai-microsoft-copyright",
+        "nearest": "https://www.tokenpost.com/news/regulation/62603",
         "new_action": ""
       },
-      "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/": {
+      "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/": {
         "verdict": "new",
-        "nearest": "https://www.yahoo.com/news/politics/articles/openai-asks-indian-court-rule-084122736.html",
+        "nearest": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
         "new_action": ""
       },
-      "https://jerseyvindicator.org/2026/12/11/new-jersey-bill-would-fine-ai-companies-up-to-5-million-for-facilitating-crimes/": {
+      "https://www.etnews.com/20261214000332": {
         "verdict": "new",
-        "nearest": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875",
+        "nearest": "https://www.etnews.com/20261209000326",
         "new_action": ""
       },
-      "https://www.latimes.com/california/story/2026-12-10/parents-sue-polybuzz-google-over-explicit-ai-chats-with-9-year-old": {
+      "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": {
         "verdict": "new",
-        "nearest": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/",
+        "nearest": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261211141000001": {
+      "https://www.ibabynews.com/news/articleView.html?idxno=158251": {
         "verdict": "new",
-        "nearest": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790510",
+        "nearest": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12663",
         "new_action": ""
       }
     },
-    "note": "Excluded per curator_brief: #9 etnews EU product-liability (assigned to gadgets only). Dropped as duplicates or follow-ups with no new concrete action: #6 CPA exam AI-cheating measures (continues the exam-fairness running story carded 11-16 through 12-11; measures still 'under review'; history_match 11-17 Yonhap), #10 Tech Policy Press Senate joint committee (analysis of the caucus vote, follow-up of the 11-23 AP card), #11 OpenAI/Anthropic EU AI Office replies (follow-up of the 10-15 info-request card; replies possibly dated 11-24). Scored lower and left out: #13 Vars deepfake annulment (ruling dated 12-04, outside the 72h window, and first-in-window report not verifiable), #14 Colorado AI rules effective date (legal opinion dated 12-09; procedural), #15 BayLDA 2027 audit list, #12 EU EUR15M cyber Grand Challenge (funding call), #7 Albanese/UK statements (remarks only), #8 CSET survey (analysis). All 5 picks are from distinct outlets. Cross-section published_urls.json scan relied on the orchestrator's archive scan in curator_brief.md (Read-only agent)."
+    "note": "Post-enrichment swap (orchestrator): the 디지털투데이 BIS quantum/semiconductor export-control rule (https://www.digitaltoday.co.kr/news/articleView.html?idxno=722418) was removed. The enrichment fetch found it is about backside-power chip tech and quantum equipment, with AI mentioned only once in passing, so it fails the AI-centrality test. Replacement: 베이비뉴스 Kim Jae-seop PIPA amendment, which creates an AI-agent pilot exemption. It is a new legislative filing. Its history_match is the 11-25 PIPC enforcement-decree notice (nearest), but that was a separate government decree rather than this National Assembly bill, so the verdict is new. It is an off-list outlet, allowed as an exception because no allowed-domain outlet carried the bill. Other remaining options were rejected: Ars Spirit Airlines data sale (advocacy only, no ruling), ZDNet Korea PIPC-CEO meeting (a meeting only), Yonhap NASA/DOE AI hacking (an incident with no policy action), POLITICO Stubb/Merz and Burnham (statements only), The Register DeepSeek/Huawei (a company release note). Excluded per brief: Meta Project Vellum (books only), '모두의 AI' Yonhap/The Decoder (already the 12-14 marketing card https://www.mk.co.kr/news/it/12233047), and three follow-ups with no new action: etnews exam-cheating, POLITICO Dutch PM vs MATCH Act, and Yonhap Trump chip remark. Earlier curation: CMA WhatsApp order was removed by story_dedup as a repeat of the 12-10 card. Outlet spread: The Hill x2, 전자신문, WIRED, 베이비뉴스, so 4 distinct outlets with at most 2 per outlet."
   }
 }

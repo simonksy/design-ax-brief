@@ -14708,6 +14708,120 @@
           "x": "Cuando se dijo a los asistentes que estaban siendo evaluados, las infracciones bajaron un 29% de media, lo que plantea dudas sobre la fiabilidad de los resultados de las pruebas. Se desconocen las tasas de infracción en el mundo real. \"No podemos confiarnos, sea cual sea el modelo que usemos\", dijo Erol. El preprint, \"PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?\", está en arXiv y PACT se ha publicado en GitHub."
         }
       ]
+    },
+    "science/harvard-impedancemimic-biomechanics": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
+          "cap": "ImpedanceMimic usa grabaciones reales de movimiento y de fuerzas del suelo para aprender la rigidez y la amortiguación articulares en seis tipos de movimientos. Credit: arXiv (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores de Harvard Matthias Jammot y Gizem Özdil crearon ImpedanceMimic, un sistema de AI que controla cuerpos humanos simulados. La mayoría de los controladores de imitación de movimiento solo igualan posiciones y orientaciones; ImpedanceMimic ajusta el movimiento deseado junto con la rigidez y la amortiguación de las articulaciones, y reproduce las fuerzas de reacción del suelo registradas mientras los participantes se movían sobre plataformas de fuerza."
+        },
+        {
+          "t": "p",
+          "x": "Medir esas fuerzas suele implicar que “se necesita un laboratorio equipado con costosas plataformas de fuerza”. “Nuestro enfoque estima esas fuerzas solo a partir del movimiento”. En seis movimientos —caminar, correr, saltar, desplazamiento lateral, zancada y estar de pie— resultó en conjunto más preciso que los controladores de comparación al reproducir tanto el movimiento como las fuerzas del suelo. Entrenado en cinco de las seis tareas, realizó la sexta sin más entrenamiento, y se transfirió a un robot humanoide Unitree G1 simulado sin entrenamiento adicional."
+        },
+        {
+          "t": "p",
+          "x": "Los autores ven aplicaciones en la manipulación robótica, la estimación de las fuerzas que soportan los deportistas a partir de grabaciones de partidos y el seguimiento remoto de la movilidad de personas mayores. El artículo, publicado en arXiv, fue aceptado en los talleres Sim2Science y Physical World Model de NeurIPS 2026 y ganó un Best Paper Award en el taller PhysWorldAI."
+        }
+      ]
+    },
+    "science/boise-tempo-morse-benchmark": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
+          "cap": "Una grabación real de Morse de radioaficionado a 18 palabras por minuto (en bruto, filtrada y segmentada), usada para calibrar los parámetros de temporización humana de TEMPO. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
+        },
+        {
+          "t": "p",
+          "x": "Los investigadores de Boise State University Lucas S. Hindman y el profesor Kurtis D. Cantley crearon TEMPO (Temporal Encoding Morse Protocol for Operators), un benchmark abierto que comprueba si las redes neuronales de impulsos usan realmente la temporización. Se basa en el código Morse y modela la variabilidad temporal natural de los operadores humanos, una firma que los radiooperadores llaman “fist”. Cada elemento Morse se convierte en un único impulso en un canal de punto o de raya con una base de tiempo de 1 milisegundo, y el equipo ajustó sus distribuciones a mediciones de 44 grabaciones reales que abarcan velocidades y estilos de manipulación diversos."
+        },
+        {
+          "t": "p",
+          "x": "Una red de impulsos multiescala temporal, creada como prueba de concepto, alcanzó un 75.7% de precisión en la clasificación de 26 letras, que ahora sirve como referencia abierta para futuras arquitecturas. Aleatorizar el orden de los impulsos manteniendo su número redujo la precisión, lo que demuestra que la tarea requiere temporización, y una red entrenada solo con señales limpias rindió muy por encima del azar bajo ruido intenso. Aún no se ha probado si los modelos entrenados con TEMPO se transfieren a hardware neuromórfico físico. El estudio se publica en Neuromorphic Computing and Engineering."
+        }
+      ]
+    },
+    "science/quanta-alquraishi-after-alphafold": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
+          "cap": "Mohammed AlQuraishi era experto en el problema del plegamiento de proteínas cuando la AI lo volvió obsoleto en 2020. Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "Durante la mayor parte de su carrera, Mohammed AlQuraishi fue uno de los principales expertos mundiales en el problema del plegamiento de proteínas en Columbia University. AlphaFold, de DeepMind, y después AlphaFold2, con predicciones de más del 90% de precisión, dejaron el problema prácticamente resuelto. En 2026 les llegó el turno a los matemáticos, cuando empresas de AI presentaron, con gran repercusión, demostraciones de problemas abiertos desde hacía mucho tiempo."
+        },
+        {
+          "t": "p",
+          "x": "Su mensaje a los matemáticos: “No tiene sentido resistirse. Hay que darse cuenta de que este es el nuevo mundo”. Prevé que la ciencia se bifurque: agentes que construyen soluciones que pueden ser o no interpretables por humanos, y modelos que destilan los resultados en “un relato que un humano pueda entender”."
+        },
+        {
+          "t": "img",
+          "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
+          "cap": "“Todo se ha acelerado muchísimo”, dijo AlQuraishi. Karen Dias for Quanta Magazine"
+        },
+        {
+          "t": "p",
+          "x": "Su laboratorio aspira ahora a simular una célula completa de metazoo. “Pensaba que sería un objetivo para 2050. Ahora creo que quizá sea un objetivo para 2035”. La biología podría tardar más “por el hecho de que trabajamos con átomos y no con teoremas o símbolos. … Un ratón tarda seis meses en crecer”."
+        },
+        {
+          "t": "p",
+          "x": "Observa una separación entre resolver problemas y comprenderlos: “Lo que importaba era el camino, y ahora todo gira en torno al destino”. La comprensión podría llegar como “una especie de digestión por parte de un LLM para crear un relato … Y quizá a eso lo llamemos ciencia”."
+        }
+      ]
+    },
+    "science/chemworld-caco3-ion-pairing": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
+          "cap": "© BSIP/Getty Images"
+        },
+        {
+          "t": "p",
+          "x": "Las predicciones del modelo sobre el comportamiento del carbonato de calcio en agua coincidieron estrechamente con los resultados experimentales."
+        },
+        {
+          "t": "p",
+          "x": "Al combinar el aprendizaje automático con la química cuántica, los científicos afirman que ahora pueden predecir con mayor precisión cómo interactúan los iones y forman pares en el agua. Entenderlo es importante porque los iones son esenciales en procesos que van desde la formación de arrecifes de coral hasta el desarrollo de tecnologías de almacenamiento de energía."
+        }
+      ]
+    },
+    "science/casp17-snu-seok-baek": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.dongascience.com/Photo/2026/12/409188b54adb62dad16c809433288133.jpeg",
+          "cap": "Junsang Park, investigador del equipo del profesor Chaok Seok de la Universidad Nacional de Seúl, presenta en la conferencia CASP17 celebrada en Roma, Italia. Cortesía de Galux"
+        },
+        {
+          "t": "p",
+          "x": "La empresa de desarrollo de fármacos con AI Galux informó el día 9 que los equipos de investigación de Chaok Seok, profesor de Química de la Universidad Nacional de Seúl (y director de Galux), y de Minkyung Baek, profesora de Ciencias Biológicas, obtuvieron el puesto 1 en las categorías de 'predicción de ligandos de molécula pequeña' y 'predicción de complejos inmunes de alta dificultad', respectivamente, en CASP17, la evaluación internacional de predicción de estructuras de proteínas."
+        },
+        {
+          "t": "p",
+          "x": "CASP es una competición en la que los participantes predicen y envían primero estructuras de biomoléculas aún no determinadas experimentalmente y luego compiten en precisión al contrastarlas con los resultados experimentales reales. En la conferencia CASP17, celebrada del 1 al 5 en Roma, Italia, se anunciaron los equipos con mejores resultados por área a partir de la competición realizada este verano. De Corea, los dos equipos y un equipo del Instituto Coreano de Estudios Avanzados fueron invitados al congreso por sus resultados destacados."
+        },
+        {
+          "t": "p",
+          "x": "El equipo de Seok presentó un modelo de AI que predice de qué forma se unen las moléculas pequeñas a las biomoléculas. Para cada objetivo, primero evaluó la fiabilidad de la información estructural de referencia, exploró diversas posiciones y orientaciones de unión y después refinó las estructuras candidatas teniendo en cuenta las propiedades químicas de las moléculas. Así, quedó en el puesto 1 de la clasificación general, que incluía no solo la categoría de servidores, donde compiten solo programas automatizados, sino también la categoría humana, en la que interviene el criterio de las personas."
+        },
+        {
+          "t": "p",
+          "x": "El modelo de AI del equipo de Baek para predecir estructuras de complejos anticuerpo-antígeno parte de identificar a qué zona del antígeno se une el anticuerpo. El equipo usó agentes de AI para reunir pistas sobre los sitios de unión en artículos, patentes y datos experimentales, generó candidatos con varias AI de predicción de estructuras y encontró indicios incluso en datos de microscopía electrónica de baja resolución, con lo que predijo estructuras que los demás equipos casi no acertaron."
+        },
+        {
+          "t": "p",
+          "x": "Ambos resultados sugieren que revisar las predicciones de la AI junto con pistas científicas permite distinguir con más precisión cómo se unen las moléculas pequeñas y los anticuerpos a sus dianas. Predecir de antemano el modo de unión ayuda a seleccionar los candidatos a fármaco que se validarán en el laboratorio y a reducir el ensayo y error en las primeras fases del desarrollo de medicamentos. Galux, que Seok cofundó en 2020, desarrolla tecnología de diseño de proteínas de precisión con AI y lleva a cabo investigaciones conjuntas con farmacéuticas de Corea y del extranjero."
+        }
+      ]
     }
   }
 }

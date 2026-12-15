@@ -833,6 +833,136 @@
           "x": "Los modelos de decisión están disponibles en vista previa pública en todos los planes de GitHub Copilot para uso programático y sin interfaz. No aparecen en los selectores interactivos de modelos."
         }
       ]
+    },
+    "develop/xcode-273-copilot-assistant": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "t": "p",
+          "x": "Apple lanzó hoy Xcode 27.3 con varias novedades; la principal es que su asistente de código integrado ahora admite GitHub Copilot, junto con nuevas capacidades para agentes de programación con AI."
+        },
+        {
+          "t": "p",
+          "x": "Apple introdujo primero la integración con ChatGPT en Xcode 26 y después añadió Claude, de Anthropic. En Xcode 26.3 incorporó la programación agéntica mediante Codex, de OpenAI, y Claude Agent, de Anthropic, y Xcode 27 sumó Google Gemini, una interfaz rediseñada, planificación interactiva y conversaciones de varios turnos."
+        },
+        {
+          "t": "p",
+          "x": "La compatibilidad con Copilot es una noticia especialmente buena para los desarrolladores cuyas empresas han estandarizado GitHub Copilot, ya que ahora pueden usar la herramienta de programación con AI preferida por su empresa directamente en Xcode."
+        },
+        {
+          "t": "p",
+          "x": "Entre las nuevas habilidades figuran Touch gestures, Localization, Siri Evaluations y Foundation Models (creación de funciones AI-powered con el framework Foundation Models de Apple, incluidas llamadas a herramientas, generación guiada, flujos de trabajo agénticos e integración de modelos personalizados)."
+        },
+        {
+          "t": "p",
+          "x": "Los agentes de programación también obtienen nuevas herramientas para trabajar directamente con String Catalogs, y traducir proyectos con ellos ahora consume menos tokens. Xcode 27.3 será la última versión compatible con el formato .xip, ya que Apple pasa al formato Apple Encrypted Archive (.aea)."
+        }
+      ]
+    },
+    "develop/vite-cve-agent-backdoor": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1700-nu-rw-lo-l85-e365/claude-codex.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Actores maliciosos están explotando un fallo de Vite parcheado recientemente, CVE-2026-140097 (puntuación CVSS: 9.1), para instalar un nuevo implante diseñado para robar credenciales y tokens asociados a herramientas de programación con AI como Anthropic Claude Code, OpenAI Codex, Google Antigravity y Gemini CLI. La explotación requiere servidores de desarrollo de Vite accesibles desde la red mediante la opción --host o server.host."
+        },
+        {
+          "t": "p",
+          "x": "Según Lupovis, el implante escucha en una ruta oculta, /_sw_rpc, dentro del propio servidor de desarrollo del desarrollador, ejecuta el JavaScript que le envía el atacante y además apunta a archivos .env y a configuraciones de AWS, Kubernetes, Supabase, Firebase y Cloudflare Workers."
+        },
+        {
+          "t": "img",
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPA0jPS_lcC9Vi2I9hxYjaTMeM6Qzm70T0VetwyoK43vORvg5oa0IInGY7AlDbC1eGugGaFfwSOHYgmVEqJkeDaYEXc3N-vQrDK_VCnEbEb_0RP5MV5x-5C9qS4mbNs7MAslgp2EMXEKlShwbQalbypQFaiYGhlZOhNWcL-lz6tpxE0hALM_t2iaeQFEBn/s1700-nu-rw-lo-l85-e365/payload.png"
+        },
+        {
+          "t": "p",
+          "x": "\"Oculta un endpoint /_sw_rpc dentro del servidor de desarrollo, escala a root a través del socket de Docker, instala una clave SSH y se lleva la clave privada de la propia víctima\", dijo Xavier Bellekens, CEO de Lupovis. \"No hay C2: los resultados vuelven dentro de las propias solicitudes del atacante\"."
+        },
+        {
+          "t": "p",
+          "x": "Lupovis encontró tres versiones del implante usadas en siete horas el 12 de diciembre de 2026, distribuidas por 48 direcciones de 39 redes en 20 países. CISA añadió el fallo a su catálogo KEV; los usuarios expuestos deben revocar las sesiones de herramientas de AI y rotar todos los secretos."
+        }
+      ]
+    },
+    "develop/vercel-agent-flags-cleanup": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vercel Agent ya puede limpiar los flags desplegados abriendo un pull request que elimina el flag del código."
+        },
+        {
+          "t": "p",
+          "x": "Ejecuta vercel flags stale para listar los flags obsoletos con el motivo de cada uno. Después ejecuta vercel flags cleanup para comprobar si un flag está listo para eliminarse, y añade --vercel-agent para que Vercel Agent abra el pull request que tú revisas y fusionas."
+        },
+        {
+          "t": "p",
+          "x": "También puedes iniciar una limpieza desde la página del flag en el panel cuando el flag haya servido un único valor en producción durante 3 días."
+        },
+        {
+          "t": "img",
+          "src": "https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7uJUugCOM3IIbrvj72MXyA%2F98e191a48ee9b53c0c92dc4531bdb67d%2Fflag-cleanup-light-01-sanitized.png&w=1920&q=95",
+          "cap": "El panel muestra las comprobaciones que un flag debe superar antes de iniciar Vercel Agent."
+        },
+        {
+          "t": "p",
+          "x": "Vercel Agent nunca fusiona el pull request, ni despliega, ni cambia el flag en Vercel. Cuando no puede eliminar un flag de forma segura, explica el motivo."
+        },
+        {
+          "t": "p",
+          "x": "Flags Cleanup Automation está en beta pública en los planes Pro y Enterprise y requiere un repositorio de GitHub conectado y Vercel Agent. Las ejecuciones de limpieza se facturan como uso de Vercel Agent a tarifas estándar, sin cuota gratuita."
+        }
+      ]
+    },
+    "develop/gzdoom-archived-ai-split": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Christoph \"Graf Zahl\" Oelckers, creador de GZDoom, ha archivado el repositorio del proyecto en GitHub, lo que pone fin a uno de los proyectos de adaptación más populares del código fuente original de Doom. El código archivado es de solo lectura y el propietario puede revertirlo."
+        },
+        {
+          "t": "p",
+          "x": "El choque final comenzó hace un año, cuando Oelckers volvió al proyecto con nuevas contribuciones vibe-coded. Buena parte de la comunidad rechazó los commits AI-generated, y él dijo a los programadores descontentos que tenían la opción de crear un nuevo fork."
+        },
+        {
+          "t": "p",
+          "x": "Muchos colaboradores crearon UZDoom, un fork del 28 de noviembre de 2025. Sus desarrolladores dijeron que el \"cisma\" se venía gestando desde hacía tiempo; los commits vibe-coded fueron la gota que colmó el vaso. Su gestión también recibió críticas por la problemática situación legal del código AI-generated."
+        },
+        {
+          "t": "p",
+          "x": "UZDoom es ahora el sucesor natural; su reciente versión 5.0 corrige varios fallos de seguridad críticos, mejora la compatibilidad con mandos y renueva el código multijugador."
+        }
+      ]
+    },
+    "develop/nvidia-nanolize-rewrite": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "cap": "Nano Banana Pro prompted by THE DECODER"
+        },
+        {
+          "t": "p",
+          "x": "Nvidia quiere que los agentes de programación reescriban desde cero el software inflado y reduzcan la cantidad de código en un promedio del 45 al 59 por ciento. Para ello, mantiene estrictamente separado el agente que escribe el código del que diseña las pruebas."
+        },
+        {
+          "t": "p",
+          "x": "Muchos proyectos de software han crecido con los años y han acumulado funciones opcionales, capas de compatibilidad y funciones auxiliares dispersas por todo el código base. El código AI-generated está acelerando ese crecimiento, escribe un equipo de Nvidia Research."
+        },
+        {
+          "t": "p",
+          "x": "El método de Nvidia Research, Nanolize, usa agentes de AI para reconstruir proyectos de código abierto con entre un 45 y un 59 por ciento menos de código de media, sin perder funcionalidad. Un cortafuegos separa al agente que escribe el código del que diseña las pruebas, para que la AI no pueda hacer trampa con ellas. El código está disponible en GitHub."
+        }
+      ]
     }
   }
 }

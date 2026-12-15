@@ -15427,6 +15427,177 @@
           "x": "El modo Persistent permite que los agentes de AI trabajen de forma independiente durante periodos prolongados, probando y refinando sus resultados. Aun así, una demo técnica está muy lejos de un juego AAA completo, y no está claro cuánto intervino la mano humana."
         }
       ]
+    },
+    "games/nexon-maplestory-hwick-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nexon (codirectores ejecutivos Kang Dae-hyun y Kim Jung-wook) anunció el día 11 que abrió en Corea el servicio de prueba de HWICK (휙), una nueva función de creación con AI de MapleStory Worlds."
+        },
+        {
+          "t": "p",
+          "x": "HWICK es una nueva función que permite a cualquier persona crear y compartir su propio contenido, como juegos (Hwickple) y webtoons (Hwicktoon), con AI generativa y los amplios recursos de MapleStory Worlds, sin conocimientos de programación ni de desarrollo. Se presentó por primera vez esa tarde en el «MapleStory Worlds Creators Networking Day 2026», celebrado en Yeoksam-dong, Seúl."
+        },
+        {
+          "t": "img",
+          "src": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
+          "cap": "[Foto=Nexon]"
+        },
+        {
+          "t": "p",
+          "x": "HWICK incorpora un sistema de colaboración conversacional con AI similar a un proceso real de desarrollo de juegos, para que los creadores sientan el placer y la satisfacción propios de crear. Más allá de revisar lo que genera la AI, el creador actúa como director responsable de la diversión y las ideas, y produce contenido dando instrucciones por mensajería a 4 jefes de equipo de AI encargados de planificación, desarrollo, recursos y pruebas."
+        },
+        {
+          "t": "p",
+          "x": "Nexon mantendrá la prueba en Corea durante unos 4 meses, con el objetivo de lanzar el servicio oficial global en abril del próximo año. Durante la prueba, la función de creación de HWICK estará disponible para los creadores Partners y Next de MapleStory Worlds y para embajadores de HWICK seleccionados previamente, mientras que los usuarios podrán jugar y ver el contenido de HWICK en el sitio oficial de MapleStory Worlds y en la app exclusiva de HWICK. La app comparte cuenta y World Coins con MapleStory Worlds."
+        },
+        {
+          "t": "p",
+          "x": "Entre los embajadores de HWICK figuran influencers especializados en MapleStory como '명예훈장', '팡이요', '세글자' e '이라333', y creadores generalistas de videojuegos como '테스터훈', '문호준', '똘킹' y '소니쇼'. También participan influencers conocidos de otros ámbitos, como '하이픽션', '웃기시네', '쏘대장' y '김동희 세계관'."
+        },
+        {
+          "t": "p",
+          "x": "Para celebrar el inicio de la prueba, Nexon organiza un concurso para elegir a los mejores embajadores con un premio total de 1억5000만원. De enero a marzo del próximo año seleccionará cada mes a 10 embajadores destacados (5 de Hwickple y 5 de Hwicktoon) según métricas combinadas como visualizaciones, comentarios, suscriptores y «me gusta», y en abril elegirá a los 10 ganadores finales (5 de Hwickple y 5 de Hwicktoon) en una gran final. También habrá un evento en el que cada embajador regalará a los usuarios vales de comida y bebida."
+        },
+        {
+          "t": "p",
+          "x": "Nexon también presentó ese día la hoja de ruta de MapleStory Worlds para 2027. En abril lanzará el servicio oficial global de HWICK, abrirá las funciones de creación con AI a todos los usuarios y añadirá funciones de creación de contenido 3D en todo MapleStory Worlds. Además, incorporará 'MapleStory2' como nueva IP para que los creadores puedan hacer contenido 3D con recursos de MapleStory2 tanto en HWICK como en las herramientas existentes."
+        },
+        {
+          "t": "p",
+          "x": "Shin Min-seok, director general de MapleStory Worlds, afirmó: «Desde que planificamos la plataforma teníamos el objetivo de 'crear contenido con AI', y me alegra poder hacerlo realidad con HWICK». Y añadió: «Seguiremos desarrollando MapleStory Worlds para que sea una plataforma que recoja plenamente las ideas de los creadores»."
+        }
+      ]
+    },
+    "games/immens-ai-engine-trailer": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "cap": "Crédito de imagen: Immens"
+        },
+        {
+          "t": "p",
+          "x": "Immens, un motor de juegos 3D impulsado por AI (AI-powered) desarrollado por un equipo veterano de Epic Games que incluye al antiguo evangelista principal de Unreal Engine, ha presentado su primer tráiler y ha anunciado una inversión de cuantía no revelada de «socios de juegos y tecnología»."
+        },
+        {
+          "t": "video",
+          "yt": "CaLWaVgZAVc"
+        },
+        {
+          "t": "p",
+          "x": "Tras un primer anuncio en mayo, la plataforma cuenta ya con un «motor central, renderizador y conjunto de herramientas», según una publicación en LinkedIn, que incluye «geometría virtualizada, iluminación global en tiempo real, generación de mundos, el editor y decenas de herramientas como editores de materiales y de partículas». El director de producto (Chief Product Officer), Sjoerd De Jong, dijo que la empresa está contratando desarrolladores de motores."
+        },
+        {
+          "t": "p",
+          "x": "La empresa fue fundada por De Jong, Arjan Brussee y Michal Valient. Brussee presentó Immens como un nuevo comienzo frente a las actuales presiones de costes: «¿Podemos encontrar formas de trabajar más eficientes que ayuden a reducir el coste y a hacer juegos con menos personas, en menos tiempo y con presupuestos más pequeños?»."
+        },
+        {
+          "t": "p",
+          "x": "Valient explicó que Immens no pretende generar juegos a partir de instrucciones, sino facilitar que los desarrolladores amplíen sus proyectos con mayor rapidez. «La AI en Immens consiste en construir el motor de una forma realmente extensible», dijo. «Si diseñamos la base de código con esto en mente, incluso equipos más pequeños o personas individuales pueden ampliar el motor... Queremos que la gente pueda usar la AI para ampliarlo más rápido»."
+        },
+        {
+          "t": "p",
+          "x": "La empresa indicó que el acceso anticipado al motor Immens está previsto para 2027."
+        }
+      ]
+    },
+    "games/games-claudecode-gamey-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177054_3819.jpg",
+          "cap": "Repositorio de GitHub de Claude Code Game Studios, que registraba 43100 estrellas el día 13 /GitHub"
+        },
+        {
+          "t": "p",
+          "x": "En Instagram Reels se difunden uno tras otro vídeos cortos que presentan herramientas gratuitas de código abierto para crear juegos con Claude Code. Tras revisar los repositorios de GitHub y la documentación oficial de 6 herramientas, Gamey comprobó que los requisitos de instalación variaban mucho de una a otra."
+        },
+        {
+          "t": "p",
+          "x": "Claude Code Game Studios, con 43100 estrellas el día 13, es una plantilla de proyecto para Claude Code que incluye 49 agentes con roles definidos, 75 skills y 15 hooks de revisión automática. En la comparación propia del README, la compilación standard quedó en último lugar, y el valor predeterminado actual es minimal, que reduce al mínimo la redacción de documentos y las revisiones."
+        },
+        {
+          "t": "p",
+          "x": "Godot MCP permite que la AI abra el editor de Godot y reciba los resultados de la ejecución de depuración, pero exige instalar antes el motor Godot y Node.js 18 o superior. UnrealClaude es un plugin que integra la CLI de Claude Code en el editor de Unreal Engine 5.7 y debe compilarse a partir del código fuente."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177055_4027.jpg",
+          "cap": "README de ACE-Step 1.5 en GitHub, que indica que genera una canción en 2 segundos en una A100 y en menos de 10 segundos en una RTX 3090 /ACE-Step"
+        },
+        {
+          "t": "p",
+          "x": "ACE-Step 1.5 es un modelo de código abierto de generación musical que crea una canción en 2 segundos en una A100 y en 10 segundos en una RTX 3090, y funciona en local incluso con menos de 4GB de VRAM. MotionBricks de NVIDIA es una tecnología de generación de movimiento en tiempo real que entrenó una sola red neuronal con más de 350000 clips de movimiento; para ejecutar la demo de TensorRT se necesita una tarjeta gráfica de NVIDIA."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.gamey.kr/news/photo/202612/3020362_177057_420.jpg",
+          "cap": "Demo web de LangCore Live2D Studio, donde se pueden ajustar al instante en el navegador la expresión, la forma de la boca y el ángulo de la cabeza /Misakago"
+        },
+        {
+          "t": "p",
+          "x": "LangCore Live2D Studio usa Nano Banana 3 para dividir la ilustración de un personaje en 47 partes y animarla, y se ejecuta directamente en el navegador, aunque su página de GitHub no indica licencia."
+        },
+        {
+          "t": "p",
+          "x": "De las 6 herramientas, Godot MCP, UnrealClaude y MotionBricks requieren un motor concreto o una tarjeta gráfica de NVIDIA. Las que pueden usarse directamente en juegos web HTML sin un motor aparte son, en la práctica, Claude Code Game Studios y LangCore."
+        }
+      ]
+    },
+    "games/cdprojekt-people-made-ai-tools": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+          "cap": "Maman Brigitte en el ciberespacio en Cyberpunk 2077"
+        },
+        {
+          "t": "p",
+          "x": "En una entrevista reciente con Reuters (vía GamesIndustry.biz), el director financiero de CD Projekt Red, Piotr Nielubowicz, compartió algunos detalles de los planes inmediatos del estudio: prevé aumentar su plantilla de unas 1500 personas a más de 1800 a finales de 2027. También sopesa sus opciones de futuro, mientras trabaja en herramientas de desarrollo de juegos basadas en AI (AI-based) y estudia nuevas propiedades intelectuales que podría adquirir para futuros juegos."
+        },
+        {
+          "t": "p",
+          "x": "Las herramientas de AI siguen siendo polémicas: según estimaciones, alrededor del 40% de los desarrolladores las usa y más de la mitad no cree que su impacto sea positivo. Nielubowicz aseguró que la parte creativa de los juegos de CDPR no se verá comprometida: «Básicamente, todo lo que el jugador ve y experimenta, es decir, la historia, los gráficos, las animaciones y la música, lo crean personas para personas»."
+        },
+        {
+          "t": "p",
+          "x": "Para la versión polaca de la expansión de Witcher 3 Songs of the Past, el estudio colaboró con la empresa de AI Respeecher para modificar la voz de Geralt después de que el actor de doblaje Jacek Rozenek sufriera un ictus; el productor de localización Mikołaj Szwed lo calificó de «un caso especial»."
+        },
+        {
+          "t": "p",
+          "x": "Sobre las adquisiciones, Nielubowicz dijo que «cuando surgen esas oportunidades, las consideramos», y añadió: «desde luego, no queremos convertirnos nosotros mismos en objetivo de una adquisición»."
+        }
+      ]
+    },
+    "games/games-kyiv2027-claudecode": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8.jpg",
+          "cap": "Kyiv 2027 ya está en Steam (Image credit: Kyiv 2027 on Steam)"
+        },
+        {
+          "t": "p",
+          "x": "El juego de defensa urbana Kyiv 2027 gira en torno a la compleja y frenética tarea de defender el espacio aéreo de la capital ucraniana frente a oleadas incesantes de drones Shahed y misiles de crucero rusos. El desarrollador ucraniano Oleksandr Berdyshev dijo a Reuters que jugarlo puede dar a la gente \"una ilusión de control\" y hacer \"más fácil sobrellevar los ataques y las sirenas antiaéreas\" en su vida real como residente de Kyiv."
+        },
+        {
+          "t": "p",
+          "x": "El juego usa un enorme mapa 1:1 (datos de OpenStreetMap y relieve de Copernicus DEM), con ciclo de día y noche, clima, incendios descontrolados y servicios de emergencia. Los jugadores controlan 35 tipos y unidades de defensa aérea, y los recursos son limitados."
+        },
+        {
+          "t": "video",
+          "yt": "v67M0BiyMd0"
+        },
+        {
+          "t": "p",
+          "x": "La página de Steam reconoce que en el desarrollo se usó contenido generado por AI (AI-generated). Según Reuters, Berdyshev recurrió a Claude Code para crear el juego en menos de 25 días; de otro modo, afirma, escribir las 200,000 líneas de código le habría llevado ocho años. Ahora colaboran hasta 30 personas más, entre ellas un equipo de probadores."
+        },
+        {
+          "t": "p",
+          "x": "Kyiv 2027 llegará a Steam a partir del 31 de diciembre. No está previsto que los jugadores asuman el papel del agresor, y no hay escenas de sangre ni violencia gráfica."
+        }
+      ]
     }
   }
 }

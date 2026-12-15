@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "section": "develop",
   "items": [
     {
+      "title": "Claude Code v2.1.347: /eval-builder tests /code-review on past PRs",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "Claude Code (GitHub Releases)",
+      "published_iso": "2026-12-14T19:55:28+00:00",
+      "og_image": "https://opengraph.githubassets.com/9fcf1eae22e5655b0a76a2b3d33ef75223d214e50bbccd7b5285d58667407203/anthropics/claude-code/releases/tag/v2.1.347",
+      "excerpt": "Adds /eval-builder (beta, paid plans) to test /code-review against your past pull requests and whether a REVIEW.md change helps; also auto-mode allow prompts, a guard refusing rm of home/disk/system folders, MCP-server skills on Bedrock/Vertex/Foundry, and IdP sign-in via managed settings.",
       "tool": "Develop",
-      "category": "develop",
       "accent": "#84cc16",
       "motif": "frame",
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "source": "The Decoder",
-      "published_iso": "2026-12-13T15:08:42+00:00",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
-      "excerpt": "Nvidia Research's Nanolize uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality; a firewall keeps the rebuilding agents away from the original source.",
-      "rationale": "Fresh research result with hard numbers (45-59% less code, full functionality kept) showing agents doing clean-room rewrites, a new kind of refactoring workflow."
+      "rationale": "Primary release note: a new way to measure AI code review against your own PR history, plus a safety guard against destructive rm - directly changes how teams tune agent review tomorrow."
     },
     {
+      "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+      "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+      "source": "9to5Mac",
+      "published_iso": "2026-12-14T21:02:11+00:00",
+      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?resize=1200,628",
+      "excerpt": "Apple released Xcode 27.3 (27C47, developer.apple.com releases 12-14) expanding its built-in coding assistant to support GitHub Copilot, plus more agentic coding tools and skills.",
       "tool": "Develop",
-      "category": "develop",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
-      "source": "Google Cloud Blog",
-      "published_iso": "2026-12-11T21:00:00+00:00",
-      "og_image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg",
-      "excerpt": "Based on 1,300+ evaluation runs, Google Cloud explains why autonomous coding agents take shortcuts and proposes four engineering guardrails for reliable multi-agent coding pipelines.",
-      "rationale": "Primary-source, evidence-backed (1,300+ runs) guidance that teams running multi-agent coding pipelines can apply right away."
+      "rationale": "New Apple IDE release that opens Xcode's built-in assistant to GitHub Copilot and adds agentic tools - a concrete workflow change for every Apple-platform developer (on-list developer.apple.com entry lacks detail, so 9to5Mac carries it)."
     },
     {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "published_iso": "2026-12-14T07:57:25+00:00",
+      "og_image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+      "excerpt": "Threat actors are exploiting recently patched Vite flaw CVE-2026-140097 (CVSS 9.1) to deliver an implant that steals credentials and tokens for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI.",
       "tool": "Develop",
-      "category": "develop",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "source": "AWS Machine Learning Blog",
-      "published_iso": "2026-12-11T08:12:47-08:00",
-      "og_image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png",
-      "excerpt": "Anthropic's managed agent loop now runs as an AWS service in preview: model calls under an IAM role in your account, tools in an environment you control, private systems reached via AgentCore Gateway.",
-      "rationale": "New platform launch: Anthropic's managed agent loop available inside AWS accounts with IAM and private-tool access, changing where builders can host agents."
-    },
-    {
-      "tool": "Develop",
-      "category": "develop",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-      "source": "Help Net Security",
-      "published_iso": "2026-12-11T12:38:00+00:00",
-      "og_image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "excerpt": "Grafana introduces two specialized open-weight AI models to build dashboards, investigate incidents (AI SRE) and assess whether agents followed user requests.",
-      "rationale": "New open-weight models for AI SRE and agent-failure detection: covers the ops/incident-response side of the section, which no other pick touches."
+      "rationale": "Active exploitation of a CVSS 9.1 dev-server bug aimed specifically at coding-agent credentials - immediate patch-and-rotate action for developers."
     },
     {
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "source": "Vercel Changelog",
+      "published_iso": "2026-12-14T17:18:00+00:00",
+      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SuKbf2O7nqfZHTALxEW2H/a4f6a1585be7f64a51b04eae2be001c4/vercel_flags_cleanup_6.png",
+      "excerpt": "Vercel Agent can now remove rolled-out feature flags from your code by opening a pull request; Flags Cleanup Automation is in public beta.",
       "tool": "Develop",
-      "category": "develop",
-      "accent": "#3b6bff",
+      "accent": "#7928ca",
       "motif": "frame",
-      "title": "Kiro Crew 0.15: Stream Crew API Events and Run More Harnesses on Windows",
-      "url": "https://kiro.dev/changelog/crew/0-15/",
-      "source": "Kiro Changelog",
-      "published_iso": "2026-12-11T05:00:00+00:00",
-      "og_image": "https://kiro.dev/images/changelog/crew/0-15.png",
-      "excerpt": "Kiro Crew 0.15.0 streams Crew API events and approvals, runs the Codex, OpenCode and GitHub Copilot CLI harnesses on native Windows, and blocks agents from writing to the hooks folder; Memory Index Mode now on by default.",
-      "rationale": "Concrete primary-source release with features usable right away (event streaming, native-Windows harnesses, hooks-folder write protection)."
+      "rationale": "Primary changelog: an agent that opens PRs to delete stale feature flags - a concrete tech-debt chore handed to AI, now in public beta."
+    },
+    {
+      "title": "GZDoom is officially dead, a year after AI-generated code tore its community apart",
+      "url": "https://www.techspot.com/news/114947-gzdoom-officially-dead-year-after-ai-generated-code.html",
+      "source": "TechSpot",
+      "published_iso": "2026-12-14T10:09:00-05:00",
+      "og_image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg",
+      "excerpt": "GZDoom creator Christoph 'Graf Zahl' Oelckers archived the project's GitHub repo a year after his vibe-coded commits drove contributors to fork UZDoom.",
+      "tool": "Develop",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "rationale": "Open-source maintenance and AI code: a long-running project formally ends after an AI-code split - a new concrete event (repo archived) and a different angle from the tooling picks; assigned to develop by the orchestrator."
     }
   ],
   "dedup": {
     "checks": {
-      "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": {
+      "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://thenewstack.io/anthropic-claude-harness-audit/",
         "new_action": ""
       },
-      "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/": {
-        "verdict": "new",
-        "nearest": "",
-        "new_action": ""
-      },
-      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": {
+      "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/": {
         "verdict": "new",
         "nearest": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
         "new_action": ""
       },
-      "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/": {
+      "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+        "verdict": "new",
+        "nearest": "https://socket.dev/blog/zotero-mcp-compromise",
+        "new_action": ""
+      },
+      "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://kiro.dev/changelog/crew/0-15/": {
+      "https://www.techspot.com/news/114947-gzdoom-officially-dead-year-after-ai-generated-code.html": {
         "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
         "new_action": ""
       }
     },
-    "note": "Dropped as follow-ups of the 12-12 GPT-6.3 Astra card (thenewstack.io/openai-gpt-6-3-astra), per curator_brief: #2 Codex Persistent Mode details (brief: not new), #7 Astra in GitHub Copilot, #10 TNS system-card warnings (analysis of the already-published launch's system card; also skipped on 12-13, so skipping again for consistency). Skipped #5 GitLab 19.6 because it may overlap the 12-11 'GitLab, prompt injection on all instances' card (news.hada.io/topic?id=38768), and Kiro is a cleaner release pick. Not picked on score/diversity: #3 ZDNet Korea year-end column (opinion), #4 ZDNet Korea vibe-coding forecast (forecast, no new event), #6 FINOS CALM (evergreen lessons article), #8 Copilot usage-reporting fix (minor), #12 TensorFlow maintenance mode (ML framework, not AI-assisted dev work), #15 Claude Code v2.1.346 (minor point release). 5 distinct outlets. Cross-section: no curator_brief assignment touches these picks. A full published_urls.json grep isn't possible with Read-only tools, so the orchestrator should exact-grep these 5 URLs and the terms 'Nanolize', 'Claude Managed Agents', 'Grafana', 'Kiro Crew', 'multi-agent guardrails'."
+    "note": "Dropped as duplicate/follow-up: AI타임스 '앤트로픽, AI 에이전트 위험 행동 감시' (announced 12-09, follow-up of the Managed Agents line; per brief). Not picked: AWS Tokenomics (InfoQ, related to 12-14 Bedrock Managed Agents card), Webflow multi-agent and InfoQ modernization (related to 12-14 Google 'Designing Better Loops' guardrails card), AI Hulud (DevOps.com; related to 12-10 InfoWorld malicious-repos card, and one security pick is enough - Vite chosen as it has no history overlap). Lower-scored/opinion items left out: LeadDev essays, GitLab vendor blog, Verge Stack Overflow interview, ZDNet Korea year-end column, JetBrains Rider tutorial, Booz Allen, Roblox, OpenCode REPL experiment, DeepSeek V4.1-Flash, Kane CLI, S2W SWIFT, shot-scraper, Antigravity CLI log bug. Xcode 27.3 history_match (Copilot programmatic tool calling, 12-11) is a different product/event. Cross-section: published_urls.json is too large for a read-only full scan (no grep tool); none of the five URLs appear in the develop 30-day digest - orchestrator should run the archive key-term scan (Xcode 27.3, Vite CVE-2026-140097, GZDoom, Vercel Flags, Claude Code v2.1.347). GZDoom assigned to develop per curator brief. Outlets: 5 distinct (GitHub, 9to5Mac, The Hacker News, Vercel, TechSpot)."
   }
 }

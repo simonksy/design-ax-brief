@@ -16096,6 +16096,134 @@
           "x": "Google还在博客文章中表示，AI视频与虚拟形象平台HeyGen将开始使用SynthID。此外，Google Cloud将从周四起面向图像全面推出Verify AI API。Verify AI会检查图像像素中的生成式AI特征，并检查C2PA元数据，包括“加密数字签名、认证签名实体、模型名称和记录的编辑历史”。"
         }
       ]
+    },
+    "design/figma-community-connectors": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+        },
+        {
+          "t": "p",
+          "x": "现在可以在Figma Community中浏览和搜索精选连接器。借助连接器，你可以把常用工具中的上下文带入Figma Design、FigJam、Slides、Specs和Make中与智能体协作的工作。导入客户调研、产品数据、团队讨论、项目工单和PRs来推进工作，并直接从Figma把更新发回各个工具。"
+        },
+        {
+          "t": "p",
+          "x": "要试用Community中的连接器，请在连接器页面选择Try in，然后选择要使用它的Figma文件。首次使用该连接器时，需登录相应服务以关联账号。"
+        },
+        {
+          "t": "p",
+          "x": "也可以在Figma文件的智能体聊天中浏览并添加连接器。点击+按钮，选择Connectors，然后点击Manage。"
+        }
+      ]
+    },
+    "design/seed3d-3-bytedance": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ByteDance表示，Seed3D 3.0可生成几何精度最高4K 、纹理最高8K 的3D物体，面向工业设计和物理仿真等生产工作流。用户可在从初始设计到3D打印模型的五个细节级别中选择，并用一至六张参考图像控制物体的形状、颜色和图案。该模型还能生成对光线作出真实反应的材质。ByteDance称，在有120名专业人士参与的内部测试中，Seed3D 3.0在几何和纹理两方面均优于其测试的其他模型。"
+        },
+        {
+          "t": "video",
+          "src": "https://the-decoder.com/wp-content/uploads/2026/12/4k_8k_textures.mp4"
+        },
+        {
+          "t": "p",
+          "x": "据ByteDance介绍，Seed3D 3.0会把复杂物体拆分为多个部件，每个部件都有严密封闭的表面。每个部件可单独编辑，再精确装回原位。这样系统便能借助AI智能体添加质量、摩擦和关节，生成可直接用于机器人测试的仿真模型。ByteDance表示，Seed3D 3.0在处理人脸、极小的文字以及低多边形数量的模型时仍有困难。该公司正在开发生成简单模型的功能。"
+        },
+        {
+          "t": "p",
+          "x": "用户可在Jimeng上试用Seed3D 3.0。ByteDance宣布将通过Volcengine提供API，但未公布上线日期和价格。Scenario等第三方服务商已将该模型列入API服务。"
+        }
+      ]
+    },
+    "design/claude-phone-widgets": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "现在，你可以为想在手机上快速查看的内容制作个人小组件，比如下一场会议的笔记或上线前剩下的任务。告诉Claude你想看什么、希望它是什么样子即可。Claude可以从你连接的应用中提取细节；想改动什么，直接提出即可。小组件以测试版形式向Pro、Max和Ultra方案开放。"
+        },
+        {
+          "t": "video",
+          "yt": "Vyf_xvsn4Os"
+        },
+        {
+          "t": "p",
+          "x": "会议准备。“帮我做一个Home Screen小组件，显示我的下一场会议、需要了解的信息，以及一个加入按钮。”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
+          "cap": "带有Join按钮的下一场会议小组件"
+        },
+        {
+          "t": "p",
+          "x": "上线倒计时。“帮我做一个Home Screen小组件，倒数到我们1月14日上线，并列出剩余事项：QA、定价页面和新闻资料包。”"
+        },
+        {
+          "t": "img",
+          "src": "https://assets.claude.com/d59303d32b068d976bb3d9bd6a467a9c04f0181f.png",
+          "cap": "显示还剩31天及三项待办任务的上线倒计时小组件"
+        },
+        {
+          "t": "p",
+          "x": "每个小组件可以使用一个已连接到Claude的应用，或你批准的网站。即使关闭Claude应用，小组件也会继续更新，通常每15到60分钟刷新一次。在Android上，你还可以滚动列表、直接在小组件中输入，并让它与壁纸相配。小组件需要iOS 26.4或更高版本，或Android 12或更高版本。"
+        }
+      ]
+    },
+    "design/supernova-figma-to-code-audit": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+        },
+        {
+          "t": "p",
+          "x": "在Supernova自行开展的受控界面审计中，通过Figma MCP获取的原始Figma上下文在16项design-system契约中解决了0项，在从头重建所有组件的同时输出了16个硬编码的hex和像素字面量。加入部分Figma Code Connect模板后，解决数提升到16项中的4项，但仍留下10个原始字面量，并缺失2个@acme/ui组件。据Supernova称，将框架上下文与Supernova MCP搭配使用后，16项契约中的16项全部得到解决。"
+        },
+        {
+          "t": "p",
+          "x": "Supernova构建了一个TypeScript和React测试夹具（Team Access & Billing Settings Drawer），包含四个规范组件、一个已弃用组件和八个语义化CSS自定义属性，并对照有文档记录的服务器载荷审计了三种配置。Supernova指出，此次审计测试的是单个4-component夹具，而非实时multi-run LLM采样；换用其他模型或完整覆盖Code Connect都会改变计数结果。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/contracts-comparison.png",
+          "cap": "Supernova针对16项契约，对比Figma MCP、Code Connect加Figma MCP以及Supernova MCP"
+        },
+        {
+          "t": "p",
+          "x": "所有实现在tsc --noEmit下均以零个TypeScript错误通过编译。Supernova认为，这说明标准CI类型检查完全捕捉不到硬编码样式造成的偏移。Supernova建议将Figma MCP（对应设计师画了什么）与Supernova MCP（对应代码库允许什么）搭配使用。"
+        }
+      ]
+    },
+    "design/chaos-finch-enscape": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Chaos已收购AI-powered（AI驱动）建筑设计软件Finch的开发商ArchFinch AB，交易条款未披露。今年秋天早些时候，Chaos还收购了实时BIM数据可视化与QA平台Vyssuals。"
+        },
+        {
+          "t": "p",
+          "x": "当前版本的Finch可将客户的设计任务书以及事务所自身的图纸和标准转化为建筑设计方案，并实时对照任务书中的房间数据表、户型配比和财务测算（pro forma）目标进行比较。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/Finch-–-Brand-Image-1-1920x1080-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "“借助Finch，我们将这些可能性延伸到建筑设计的最早阶段。”Chaos首席执行官（CEO）Iveta Cabajova表示。Chaos围绕Enscape打造了测试、可视化和交付工具，Finch为其补上了第一步——塑造建筑形体。"
+        },
+        {
+          "t": "img",
+          "src": "https://architosh.com/wp-content/uploads/2026/12/3d-unit-mix-610x381.jpg",
+          "cap": "Finch界面，展示某塔楼项目的户型配比3D模型。"
+        },
+        {
+          "t": "p",
+          "x": "用户与Finch的AI智能体Archie协同工作，Archie负责门的布置和合规检查等精细工作。Finch可与Rhino、Grasshopper、Revit、Autodesk Forma和Archicad配合使用。Chaos与Finch将于2026年12月17日和2027年1月14日举办线上直播研讨会。"
+        }
+      ]
     }
   }
 }
