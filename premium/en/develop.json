@@ -963,6 +963,139 @@
           "x": "Nvidia Research's method, Nanolize, uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub."
         }
       ]
+    },
+    "develop/ai-hulud-agent-config-attack": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?w=1024",
+          "cap": "Image Credits: Robert van der Steeg / Flickr under a CC BY-SA 2.0 license."
+        },
+        {
+          "t": "p",
+          "x": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’s reach is limited to 385 repositories across 50 accounts."
+        },
+        {
+          "t": "p",
+          "x": "The virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session. Once infected, a file includes a poisoned command to load the virus, and because configuration files are often loaded from shared repositories, it can spread quickly."
+        },
+        {
+          "t": "p",
+          "x": "“The moment an agent for some reason is using that repository, it will be infected, and then we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm,” Air CTO Niv Hoffman told TechCrunch."
+        },
+        {
+          "t": "p",
+          "x": "Unlike 2025’s “Shai-Hulud,” which relied on developers installing malicious packages, AI configuration files are typically loaded automatically, little infrastructure exists to scan them, and they typically operate without version control. “The same choke points need to be built now also for the agent files,” Hoffman says."
+        }
+      ]
+    },
+    "develop/codex-cli-0178-goal-mode": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured."
+        },
+        {
+          "t": "p",
+          "x": "In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps."
+        },
+        {
+          "t": "p",
+          "x": "Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins."
+        },
+        {
+          "t": "p",
+          "x": "/status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. codex exec --json reports previously missing tool calls, hook prompts, and subagent activity."
+        },
+        {
+          "t": "p",
+          "x": "Bug fixes: switching, resuming, or forking chats preserves each chat’s permissions and workspace folders; codex exec waits for an active goal’s follow-up turns before returning the final answer; reconnecting to Cloud recovers missed replies."
+        }
+      ]
+    },
+    "develop/android-cli-agent-skills": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Today, we're sharing the latest updates to Android CLI, including Compose Preview rendering, production crash and heap dump analysis with Firebase Crashlytics, live device mirroring with Android Device Hub, system tracing and heap dump capture, APK and R8 analysis, and official agent plugins for Google Antigravity, Claude Code, and OpenAI's Codex. We've also expanded our Android skills repository to over 40 skills."
+        },
+        {
+          "t": "video",
+          "yt": "8KVg1wWfTVE"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_preview_1_a4e6c57f0a_ZaQ65m.webp"
+        },
+        {
+          "t": "p",
+          "x": "With the new android preview command, agents can discover and render Jetpack Compose Previews directly to PNG images, with no emulator or IDE required. In our internal testing, agents using android preview completed UI tasks up to 77% faster."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_signal_0bcaf37b01_Z20ptab.webp"
+        },
+        {
+          "t": "p",
+          "x": "The new android signals command brings Firebase Crashlytics data into your agent's context: top crashes, ANRs, stack traces, and OOM heap dumps as Perfetto traces. android input lets agents tap, scroll, and type via semantic accessibility selectors — 25% faster overall task execution."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_profiler_7c8e23f0a6_uH2QW.webp"
+        },
+        {
+          "t": "p",
+          "x": "android profiler records Perfetto system traces and JVM heap dumps, and android analyze inspects .apk, .aab, .aar, and .jar artifacts in a single call with 5.5x fewer output tokens. With over 40 skills across 20 Android domains, new spotlights include Compose Performance and Play Policy Insights."
+        }
+      ]
+    },
+    "develop/go-contributor-llm-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Go project announced a policy under which contributors may request review only for code and bug reports they have reviewed themselves and fully understand, regardless of whether they used AI."
+        },
+        {
+          "t": "p",
+          "x": "Over the last 3 months, CL (Change List) submissions rose more than 2x year over year and occasional contributions grew 3x, but the share actually merged into the codebase fell to 30%, half the rate of the same period a year earlier. As the cost of generating code falls sharply, the value of a contribution has shifted to the ability to judge why a change is needed."
+        },
+        {
+          "t": "p",
+          "x": "Security, finance, medical and industrial control software, along with the operating systems, libraries, compilers and databases beneath them, need far stricter quality standards, and simplicity, readability and long-term maintainability are core values of Go. Handing maintainers AI output that not even the contributor has reviewed erodes the mutual respect open source depends on."
+        },
+        {
+          "t": "p",
+          "x": "6 principles: review your own work before submitting, follow project standards, understand the change (be able to explain every line), no AI co-author credits, state why a bug matters, and keep change descriptions concise."
+        },
+        {
+          "t": "p",
+          "x": "Maintainers may close contributions that miss the bar without review and may ban contributions from users who repeatedly violate it. The project is also considering passing contribution standards directly to LLM tools through AGENTS.md."
+        }
+      ]
+    },
+    "develop/claude-code-eval-builder": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Claude Code v2.1.347 added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps."
+        },
+        {
+          "t": "p",
+          "x": "Also new: a prompt to allow an action that auto mode blocked (ctrl+x y to always allow, ctrl+x o to allow once); a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script; company sign-in through device management via inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings; and skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds."
+        },
+        {
+          "t": "p",
+          "x": "/code-review with no target now reviews only the current branch of a Graphite or git-town stack, and its findings label ones about security or your REVIEW.md; \"Important\" is gone, because any finding with no label is important."
+        },
+        {
+          "t": "p",
+          "x": "Breaking changes include CLAUDE_CONFIG_DIR no longer loading ~/.claude instructions, stricter TLS certificate checks, and Bash allow rules such as Bash(rm *) no longer covering those commands when xargs runs them."
+        },
+        {
+          "t": "p",
+          "x": "The release also fixes dozens of issues across auto mode, subagents, MCP, hooks, VS Code and Claude Code on the web."
+        }
+      ]
     }
   }
 }

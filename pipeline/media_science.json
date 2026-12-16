@@ -1,32 +1,31 @@
 {
-  "date": "2026-12-15",
-  "section": "science",
-  "media": [
-    {
-      "id": "anthropic-alpoge-math-verified",
-      "type": "image",
-      "src": "pipeline/media/anthropic-alpoge-math-verified.jpg"
-    },
-    {
-      "id": "harvard-impedancemimic-biomechanics",
-      "type": "video",
-      "src": "pipeline/media/harvard-impedancemimic-biomechanics.mp4",
-      "poster": "pipeline/media/harvard-impedancemimic-biomechanics.jpg"
-    },
-    {
-      "id": "boise-tempo-morse-benchmark",
-      "type": "image",
-      "src": "pipeline/media/boise-tempo-morse-benchmark.jpg"
-    },
-    {
-      "id": "quanta-alquraishi-after-alphafold",
-      "type": "image",
-      "src": "pipeline/media/quanta-alquraishi-after-alphafold.jpg"
-    },
-    {
-      "id": "chemworld-caco3-ion-pairing",
-      "type": "image",
-      "src": "pipeline/media/chemworld-caco3-ion-pairing.jpg"
-    }
-  ]
+ "date": "2026-12-16",
+ "section": "science",
+ "media": [
+  {
+   "id": "polymathic-fake-universes",
+   "type": "image",
+   "src": "pipeline/media/polymathic-fake-universes.jpg"
+  },
+  {
+   "id": "denario-cosmology-agents",
+   "type": "image",
+   "src": "pipeline/media/denario-cosmology-agents.jpg"
+  },
+  {
+   "id": "cornell-ai-writing-networks",
+   "type": "image",
+   "src": "pipeline/media/cornell-ai-writing-networks.jpg"
+  },
+  {
+   "id": "spring8-accelerator-preference",
+   "type": "image",
+   "src": "pipeline/media/spring8-accelerator-preference.jpg"
+  },
+  {
+   "id": "hku-idid-dyslexia",
+   "type": "image",
+   "src": "pipeline/media/hku-idid-dyslexia.jpg"
+  }
+ ]
 }

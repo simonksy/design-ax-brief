@@ -14926,6 +14926,128 @@
           "x": "Processing runs locally on the user’s computer rather than through a cloud rendering service. VAELIS is available for $99 through December 20, then $149 through December 31 and $199 from January 1, 2027. A 14-day free trial is also available."
         }
       ]
+    },
+    "music/elevenlabs-dubbing-v25-sing": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Today, ElevenLabs is launching Eleven Dubbing v2.5, a model that keeps the emotion and performance of the original speaker, so dubbed voices sound natural and true to the source. It's also, as far as we know, the first dubbing model that can sing. Dubbing v2.5 keeps the speaker recognizable across more than 90 languages; Vimeo, monday.com, and eToro are using it at launch."
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+          "cap": "Dubbing v2.5 evals"
+        },
+        {
+          "t": "p",
+          "x": "Versus Eleven Dubbing v2, internal evaluations found word error rate falls by 60%, undubbed segments by 64%, duplicated voiceover by 96%, and source accent leakage by 51%."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5 handles music directly. Pass in a full-mix audio or video file and the model returns a full mix with localized vocals, with no stem separation or vocal isolation required. It preserves delivery across pop, hip hop, rock, country and R&B, and keeps rhythm and pitch so dubbed vocals stay aligned with the music. \"Dubbing v2.5 stays perfectly in tune during songs,\" said Alessandro Pedrani, AI lead at Vimeo."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5 is available today in ElevenCreative, ElevenAPI and ElevenMusic."
+        }
+      ]
+    },
+    "music/pnk-audio-korean-instruments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+          "cap": "South Korea flag"
+        },
+        {
+          "t": "p",
+          "x": "South Korean startup PNK Audio is putting AI to an interesting use: creating virtual versions of traditional Korean instruments that can be used by producers around the world."
+        },
+        {
+          "t": "p",
+          "x": "Chosun Biz reported on the company, which is recording musicians playing instruments including the gayageum, haegeum and janggu, and using those recordings to build virtual versions."
+        }
+      ]
+    },
+    "music/abramus-brazil-ai-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+          "cap": "An open letter from creative-sector organizations addresses copyright protections in Brazil's AI bill."
+        },
+        {
+          "t": "p",
+          "x": "Abramus, Autvis and 37 other creative-sector organizations have called on Brazilian lawmakers to protect copyright and related rights in PL nº 2338/2023, the bill establishing a regulatory framework for artificial intelligence in Brazil. Their open letter seeks rules for the use of protected works in the training and application of generative AI systems."
+        },
+        {
+          "t": "p",
+          "x": "Addressed to federal deputies, the letter calls for three protections: prior licensing for the use of protected works; effective transparency about the content used in each AI product or service; and fair payment to rights holders, through either direct negotiation or collective management."
+        },
+        {
+          "t": "p",
+          "x": "The signatories say rights holders need to know which of their works developers and users of generative AI systems have used, and want to be able to restrict use of their works, with any opt-out mechanism specifying the content and types of use it covers. The letter cites article 5, XXVII of Brazil's Federal Constitution and the Berne Convention, and argues clearer protections could reduce copyright litigation. The groups say the creative industry accounts for approximately 3% of Brazil's GDP."
+        }
+      ]
+    },
+    "music/billboard-artist-identity-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+          "cap": "Market Opener"
+        },
+        {
+          "t": "p",
+          "x": "In the AI age, artists' name, image, likeness and voice rights have never been more valuable. Who gets that money? Earlier this year, Taylor Swift, Lionel Richie and Matthew McConaughey began applying to trademark their voices."
+        },
+        {
+          "t": "p",
+          "x": "According to experts, the market for name, image, likeness and voice (NILV) rights is ballooning into a multibillion-dollar industry, thanks to AI licensing deals and voice companies like Eleven Labs. Vermillio founder/CEO Dan Neely argues likeness usage will amount to a \"$100 billion\" business by 2028."
+        },
+        {
+          "t": "p",
+          "x": "Spotify, Udio, KLAY, Suno and more plan AI products that use an artist's name and voice, but artists often retain control over this right even when they sign away masters and publishing — putting the power to opt in or out in their hands. NILV rights are now being included in some catalog deals, driving up prices."
+        },
+        {
+          "t": "p",
+          "x": "The catch: AI deepfakes are much more rampant than licensed voice deals, and NILV rights are protected only at the state level. RIAA chairman/CEO Mitch Glazier is pushing for the federal NO FAKES Act, which still hasn't passed three years after it was first introduced."
+        }
+      ]
+    },
+    "music/suno-v61-wild": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1 is rolling out to subscribers today with specific improvements stemming from community feedback. It builds on v6, a generation of models Suno is developing with industry partners WMG, BMG and Believe."
+        },
+        {
+          "t": "p",
+          "x": "Muffled audio and fidelity degradation in longer songs were some of the most common pieces of feedback about v6. The model is tuned to emphasize consistent fidelity: cleaner vocals pronounced more accurately across languages, clearer and stronger instruments, quality that holds from the first second to the last, and less stem bleed between vocals and instruments."
+        },
+        {
+          "t": "p",
+          "x": "v6.1 listens better to longer, more detailed prompts, and improved MIDI conditioning means it more closely follows a prompted melody or score. It also responds better to instructions in brackets – production cues – which helps support better duets."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1-wild trades a bit of predictability for range: beyond v6-wild's variety in instrumentation, tone and timbre, it brings more varied melodies every time you create, and is better for fringe genres – your punk song will have gritty vocals and your minimal experimental track will keep the space in between instruments."
+        }
+      ]
     }
   }
 }

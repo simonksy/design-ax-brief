@@ -14075,6 +14075,128 @@
           "x": "所有处理都在用户的电脑本地运行，而非通过云端渲染服务完成。VAELIS在12月20日前售价$99，12月31日前为$149，2027年1月1日起为$199，另提供14天免费试用。"
         }
       ]
+    },
+    "music/elevenlabs-dubbing-v25-sing": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ElevenLabs今天推出Eleven Dubbing v2.5。该模型保留原说话者的情感与表演，让配音听起来自然且忠于原声。据该公司所知，这也是首个会唱歌的配音模型。Dubbing v2.5可在超过90种语言中保持说话者的辨识度，Vimeo、monday.com和eToro在发布时即已采用。"
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+          "cap": "Dubbing v2.5评测"
+        },
+        {
+          "t": "p",
+          "x": "内部评测显示，与Eleven Dubbing v2相比，词错误率下降60%，未配音片段减少64%，重复旁白减少96%，源语言口音泄漏减少51%。"
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5可直接处理音乐。输入full-mix音频或视频文件，模型即可返回带有本地化人声的完整混音，无需分轨或人声分离。它在流行、嘻哈、摇滚、乡村和R&B等风格中都能保留演唱表现，并保持节奏与音高，使配音人声与音乐保持同步。Vimeo的AI负责人Alessandro Pedrani表示：“Dubbing v2.5在歌曲中始终完美保持音准。”"
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5即日起在ElevenCreative、ElevenAPI和ElevenMusic中上线。"
+        }
+      ]
+    },
+    "music/pnk-audio-korean-instruments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+          "cap": "韩国国旗"
+        },
+        {
+          "t": "p",
+          "x": "韩国初创公司PNK Audio正以一种有趣的方式运用AI：打造可供全球制作人使用的韩国传统乐器虚拟版本。"
+        },
+        {
+          "t": "p",
+          "x": "据Chosun Biz报道，该公司正在录制音乐人演奏伽倻琴（gayageum）、奚琴（haegeum）和杖鼓（janggu）等乐器，并利用这些录音构建虚拟版本。"
+        }
+      ]
+    },
+    "music/abramus-brazil-ai-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+          "cap": "creative-sector（创意领域）组织发布的公开信聚焦巴西AI法案中的版权保护。"
+        },
+        {
+          "t": "p",
+          "x": "Abramus、Autvis及另外37家创意领域组织呼吁巴西立法者在PL nº 2338/2023中保护版权及相关权利，该法案旨在为巴西人工智能建立监管框架。他们在公开信中要求为生成式AI系统训练和应用中使用受保护作品制定规则。"
+        },
+        {
+          "t": "p",
+          "x": "这封致联邦众议员的信提出三项保护措施：使用受保护作品须事先获得许可；每项AI产品或服务所用内容须切实透明；以及通过直接谈判或集体管理向权利人支付公平报酬。"
+        },
+        {
+          "t": "p",
+          "x": "签署方表示，权利人需要知道生成式AI系统的开发者和用户使用了自己的哪些作品，并希望能够限制作品的使用；任何opt-out机制都应明确其涵盖的内容和使用类型。信中援引巴西联邦宪法第5条第XXVII款及《伯尔尼公约》，认为更明确的保护可以减少版权诉讼。这些组织称，创意产业约占巴西GDP的3%。"
+        }
+      ]
+    },
+    "music/billboard-artist-identity-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+          "cap": "Market Opener"
+        },
+        {
+          "t": "p",
+          "x": "在AI时代，艺人的姓名、形象、肖像和声音权利从未如此值钱。这笔钱归谁？今年早些时候，Taylor Swift、Lionel Richie和Matthew McConaughey开始为自己的声音申请商标。"
+        },
+        {
+          "t": "p",
+          "x": "专家表示，得益于AI授权协议以及Eleven Labs等语音公司，姓名、形象、肖像与声音（NILV）权利市场正膨胀为数十亿美元（multibillion-dollar）级别的产业。Vermillio创始人/CEO Dan Neely认为，到2028年，肖像使用将成为一门\"$100 billion\" 规模的生意。"
+        },
+        {
+          "t": "p",
+          "x": "Spotify、Udio、KLAY、Suno等公司都在规划使用艺人姓名和声音的AI产品，但艺人即便签出了母带和版权，往往仍保留对这项权利的控制，选择加入或退出的权力掌握在他们手中。如今，部分曲库交易已纳入NILV权利，推高了价格。"
+        },
+        {
+          "t": "p",
+          "x": "问题在于，AI深度伪造远比获得授权的声音交易猖獗，而NILV权利只在州一级受到保护。RIAA董事长/CEO Mitch Glazier正推动联邦层面的NO FAKES Act，但该法案首次提出三年后仍未通过。"
+        }
+      ]
+    },
+    "music/suno-v61-wild": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1今天起向订阅用户推送，其中的具体改进源自社区反馈。它以v6为基础；v6是Suno与行业伙伴WMG、BMG和Believe共同开发的一代模型。"
+        },
+        {
+          "t": "p",
+          "x": "声音发闷、长歌曲中音质下降，是用户对v6最常见的反馈之一。新模型的调校着重于音质的一致性：人声更干净，在各种语言中发音更准确；乐器更清晰有力；音质从头到尾保持如一；人声与乐器之间的分轨串音也更少。"
+        },
+        {
+          "t": "p",
+          "x": "v6.1能更好地理解更长、更详细的提示词，改进后的MIDI条件控制也让它更贴近提示中给出的旋律或乐谱。它对方括号中的指令（即制作提示）反应也更好，有助于生成更好的二重唱。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1-wild以少许可预测性换取更大的表现幅度：除了v6-wild在配器、音调与音色上的多样性，它每次生成的旋律也更多变，更适合小众曲风——朋克歌曲会有粗粝的人声，极简实验音轨则会保留乐器之间的空间。"
+        }
+      ]
     }
   }
 }

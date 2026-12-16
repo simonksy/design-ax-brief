@@ -16634,6 +16634,151 @@
           "x": "Un responsable de Samsung Electronics explicó: “Más que con fines de monetización, se trata de responder al uso comercial de la API por parte de terceros y al endurecimiento de la regulación”."
         }
       ]
+    },
+    "gadgets/fujifilm-vibecoded-firmware-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0%2C0.18679950186799%2C100%2C99.626400996264&w=2400",
+          "cap": "Fujifilm GFX100RF"
+        },
+        {
+          "t": "p",
+          "x": "El firmware personalizado para cámaras se ha vuelto muy popular con la llegada de herramientas de programación con IA accesibles, pero Fujifilm intenta disuadir a los fotógrafos de sumarse a la tendencia. En un comunicado publicado el lunes, Fujifilm advierte que quienes modifiquen especificaciones o instalen en sus cámaras digitales algo distinto del “Genuine Software” (software original) pueden “causar daños” al dispositivo o anular su garantía."
+        },
+        {
+          "t": "p",
+          "x": "“Tenga en cuenta que no hemos verificado, ni verificaremos, el contenido, el funcionamiento ni la seguridad de ningún software o herramienta de terceros, salvo el software proporcionado oficialmente por Fujifilm Corporation”, señaló Fujifilm en su aviso. Según la empresa, el firmware no autorizado puede dañar o hacer perder datos de fotos y video, bloquear las actualizaciones oficiales, impedir que las cámaras se enciendan o funcionen con normalidad y causar “daños permanentes” no especificados."
+        },
+        {
+          "t": "p",
+          "x": "DPReview informó en noviembre que el firmware de “muchas de las cámaras más recientes” había sido hackeado “en el último mes o dos”, y lo atribuyó al rápido crecimiento de las capacidades y la disponibilidad de las herramientas de IA. El aviso de Fujifilm llega tras un comunicado similar de Ricoh a principios de este mes. Aunque los fabricantes de cámaras no mencionan el vibe-coding de forma específica, dejan claro que no aprueban las modificaciones no autorizadas."
+        }
+      ]
+    },
+    "gadgets/tuesday-labs-cute-home-robot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated-e1797361289837.jpg?w=1024",
+          "cap": "El robot Voxel de Tuesday Labs."
+        },
+        {
+          "t": "p",
+          "x": "Tuesday Labs ha creado un pequeño humanoide llamado Voxel, que presenta como asistente doméstico. Su primera tarea será ordenar la casa, aunque todavía no está preparado para ese trabajo. Lo que Voxel sí puede hacer, y lo que la CEO Ros Shinkle ha priorizado, es encantar a la gente: bailar, chocar los puños y poner cara de auténtica curiosidad. Tuesday contrató a un animador de Pixar para desarrollar los movimientos del robot."
+        },
+        {
+          "t": "p",
+          "x": "Shinkle aprendió como ingeniera en Boston Dynamics que era inevitable que las personas se identificaran con los robots, “una decisión que tomó la evolución mucho antes de que existiéramos”. En Tuesday Labs decidió apoyarse en esa realidad."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2429-rotated-e1797361385625.jpg?w=668",
+          "cap": "La CEO de Tuesday Labs, Ros Shinkle, con su robot, Voxel."
+        },
+        {
+          "t": "p",
+          "x": "Los robots domésticos todavía no son muy capaces: la mejor tarea en el hogar de Figure AI, hacer la cama, se completó solo el 67% de las veces. Shinkle confía en que la inversión en modelos de los laboratorios de frontera aportará el software, y cita a Generalist AI, los últimos modelos GR00T de Nvidia y los modelos Astra de OpenAI. Tuesday quiere crear las evaluaciones adecuadas para que ese software funcione en condiciones reales; las pruebas beta comenzarán en casas de empleados a mediados del próximo año."
+        },
+        {
+          "t": "p",
+          "x": "Por ahora, eso significa pagar $20,000 por un robot Voxel que se entregará en 2028."
+        }
+      ]
+    },
+    "gadgets/superheat-gpu-water-heater": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6.png",
+          "cap": "El servidor AI personal Superheat I2C"
+        },
+        {
+          "t": "p",
+          "x": "Superheat, una empresa que antes prometía calentar el agua de los usuarios con el calor generado al minar Bitcoin, ahora quiere instalar servidores de IA en los hogares y usar el calor de la inferencia para suministrar agua caliente. Su prototipo de calentador I2C incluirá dos GPUs RTX 4090 y un tanque de 50 galones que mantendrá el agua a temperaturas de hasta 60 °C."
+        },
+        {
+          "t": "p",
+          "x": "El I2C puede funcionar como servidor AI personal para ejecutar modelos de IA locales propios, o alquilarse a clientes de inferencia en la nube a través de un mercado de Superheat que conecta capacidad de cómputo con compradores."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/8msbNCb4nQvkcKBBjULmqG.png",
+          "cap": "Cómo funciona el Superheat I2C"
+        },
+        {
+          "t": "p",
+          "x": "Superheat calcula un alquiler mensual de $799, además de un depósito reembolsable de $4000. Se prevé que los usuarios ganen hasta $600 al mes alquilando el servidor, pero la empresa advierte que los ingresos son variables y que \"los costos netos pueden ser mayores\". Las especificaciones incluyen una CPU Ryzen 9 9950X3D, 128GB de RAM y 6.5 TB de almacenamiento NVMe. La gran pregunta es si habrá suficiente demanda de inferencia en la nube para alcanzar esos ingresos. Los interesados podrán conocer más sobre el I2C en CES 2027."
+        }
+      ]
+    },
+    "gadgets/kandao-focus-gimbal-webcam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1-1280x720.jpg",
+          "cap": "La webcam Kandao Focus 4K AI sobre su gimbal de dos ejes"
+        },
+        {
+          "t": "p",
+          "x": "KanDao lanzó hoy la Focus y la Focus SE, dos webcams 4K montadas sobre un gimbal de dos ejes en lugar de una pinza fija. La Focus cuesta $139 en Amazon y añade seguimiento AI motorizado, mientras que la Focus SE se vende por $119 y mantiene la misma cámara sobre un gimbal sin motor."
+        },
+        {
+          "t": "p",
+          "x": "Ambos modelos usan el mismo sensor CMOS de 1/1.5 pulgadas detrás de una lente F/1.6. El video llega a un máximo de 4K a 30 fotogramas por segundo, mientras que los modos 1080p y 720p funcionan hasta a 60 fotogramas por segundo, con enfoque automático por detección de fase."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-ai-tracking-presenter.jpg",
+          "cap": "Un presentador camina frente a una pizarra mientras la Kandao Focus lo sigue"
+        },
+        {
+          "t": "p",
+          "x": "El seguimiento AI es la función que distingue a los dos modelos, y solo la Focus de $139 lo incluye. Su gimbal motorizado de dos ejes sigue al presentador en tiempo real. Tres gestos con la mano controlan la cámara: la palma abierta activa o desactiva el seguimiento, una forma de L acerca o aleja la imagen y una forma de V localiza una pizarra. Whiteboard Mode detecta la pizarra por sí solo, se fija en lo escrito y amplía la imagen."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-deskview-mode.jpg",
+          "cap": "La Kandao Focus inclinada hacia abajo en Deskview Mode"
+        },
+        {
+          "t": "p",
+          "x": "Deskview Mode inclina la cámara hacia el escritorio, y al girar cualquiera de las dos cámaras 90 grados se graba video vertical en 4K sin recortes. Privacy Mode pone la webcam en reposo, silencia el micrófono e inclina la lente 90 grados hacia el escritorio."
+        }
+      ]
+    },
+    "gadgets/homepod-mini2-siri-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Junto con iOS 27.3, iPadOS 27.3 y macOS 27.3, Apple lanzó hoy HomePod Software 27.3 para el HomePod y el HomePod mini."
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+          "cap": "HomePod mini 2"
+        },
+        {
+          "t": "p",
+          "x": "HomePod Software 27.3 añade Siri AI al HomePod mini 2. Cuando el altavoz se configura con un iPhone o iPad compatible, Siri AI en el HomePod mini 2 puede usar un amplio conocimiento del mundo y el contexto personal para ayudar a los usuarios a \"hacer más cada día\"."
+        },
+        {
+          "t": "p",
+          "x": "Siri AI en el HomePod mini 2 admite conversaciones naturales, respuestas detalladas y un control mejorado del hogar inteligente."
+        },
+        {
+          "t": "p",
+          "x": "Como el HomePod mini 2 solo tiene 2GB de RAM, depende de un dispositivo iOS vinculado compatible con Apple Intelligence para procesar las peticiones personales de Siri AI. Siri AI se limita al HomePod mini 2 y no llegará a dispositivos anteriores."
+        },
+        {
+          "t": "p",
+          "x": "Las notas de la versión de Apple describen la comprensión del contexto personal obtenido de un iPhone con Apple Intelligence activado, un amplio conocimiento del mundo, la búsqueda de música y podcasts en lenguaje natural y el control de varios accesorios y escenas del hogar inteligente en una sola petición. Siri AI en el HomePod mini 2 está disponible en inglés, francés, japonés, coreano, portugués y español. Algunas funciones de Apple Intelligence y Siri AI tienen límites de uso diario."
+        },
+        {
+          "t": "p",
+          "x": "El software del HomePod se puede instalar desde la app Home en el iPhone, iPad o Mac, en Ajustes de la casa > Actualización de software, o de forma automática si las actualizaciones automáticas están activadas."
+        }
+      ]
     }
   }
 }

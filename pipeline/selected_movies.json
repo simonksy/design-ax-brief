@@ -1,106 +1,101 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "movies",
   "items": [
     {
-      "rank": 1,
-      "title": "HBO Max Turkey Picks Up Three AI-Generated Films From Pioneering Studio Spongeworthy (EXCLUSIVE)",
-      "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/",
-      "source": "Variety",
-      "published_iso": "2026-12-14T11:40:53+00:00",
-      "og_image": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=563&crop=1",
-      "excerpt": "HBO Max has picked up Turkish streaming rights to three fully AI-generated films from Turkish studio Spongeworthy, including its latest feature 'A Woman Asleep'.",
       "tool": "Movies",
       "category": "movies",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "A major global streamer licenses fully AI-generated features for the first time. It's a concrete distribution deal, not commentary, and it hasn't been carded before."
+      "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+      "source": "TechNode",
+      "published_iso": "2026-12-15T03:52:46+00:00",
+      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2560%2C1355&ssl=1",
+      "excerpt": "Kuaishou's Kling AI launched Kling 4.5 Preview for subscribers worldwide, generating up to 45 seconds of video in a single pass with improved cross-scene consistency, plus a cheaper Draft Mode for iteration.",
+      "rationale": "New model release available now: 45-second single-pass shots and a cheap Draft Mode change how AI filmmakers block and iterate scenes."
     },
     {
-      "rank": 2,
-      "title": "콘텐츠산업 파고든 AI…\"'김부장'처럼 AI 협업 늘어날 것\"",
-      "url": "https://www.yna.co.kr/view/AKR20261214115700005",
-      "source": "연합뉴스",
-      "published_iso": "2026-12-14T15:18:16+09:00",
-      "og_image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-      "excerpt": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다; 콘진원은 AI 고도화 속에서 기술의 디테일을 살리는 인간 역할이 더 중요해질 것이라고 봤다.",
-      "tool": "Movies",
-      "category": "movies",
-      "accent": "#7928ca",
-      "motif": "frame",
-      "rationale": "New KOCCA survey data: 45.6% of the Korean content industry has adopted generative AI. It's a hard number on adoption from an official agency, not the same story as the earlier KOCCA showcase card (11-18)."
-    },
-    {
-      "rank": 3,
-      "title": "Vizrt reveals agentic AI graphics pilot",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/vizrt-reveals-agentic-ai-graphics-pilot/5223355.article",
-      "source": "Broadcast",
-      "published_iso": "2026-12-14T16:16:00+00:00",
-      "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-      "excerpt": "Vizrt is piloting two AI agents for broadcast graphics, a Knowledge Base Agent and a Design Agent, with Sky Germany and AE Live in non-production environments from October to mid-January.",
       "tool": "Movies",
       "category": "movies",
       "accent": "#f5a623",
       "motif": "frame",
-      "rationale": "Agentic AI moves into broadcast graphics workflows, with named pilot partners (Sky Germany, AE Live). It's a different Vizrt product from the 12-01 Gaussian-splatting card."
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google Blog",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+      "excerpt": "Google Flow's agent enters experimental preview for AI Ultra subscribers, turning briefs into finished multi-shot videos (up to about 60 seconds) inside one Flow workspace.",
+      "rationale": "Primary-source launch: Flow's agent turns a brief into a finished ~60-second multi-shot video, a new brief-to-edit workflow for filmmakers."
     },
     {
-      "rank": 4,
-      "title": "SenseTime releases Realita avatar model with live motion control",
-      "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
-      "source": "TechNode",
-      "published_iso": "2026-12-14T07:03:20+00:00",
-      "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-      "excerpt": "SenseNova Realita generates synchronized video and audio of a digital human from one reference image and accepts new motion instructions mid-generation, streaming 17-frame segments so an avatar's actions change without restarting the clip.",
+      "tool": "Movies",
+      "category": "movies",
+      "accent": "#7928ca",
+      "motif": "frame",
+      "title": "AI-Realized Faith-Based Film Heading to Theaters in Industry First as 'Mr. Unknown' Lands Distribution (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+      "source": "The Hollywood Reporter",
+      "published_iso": "2026-12-15T18:41:10+00:00",
+      "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "excerpt": "Lion Heart Distribution has acquired TGA Productions' 'Mr. Unknown', a faith-based film that features AI performers and environments, while direction, writing and score were done by humans; it is set for a theatrical release.",
+      "rationale": "New distribution deal for a theatrical film with AI performers and human direction/writing/score, a concrete hybrid-production model reaching cinemas."
+    },
+    {
       "tool": "Movies",
       "category": "movies",
       "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "A new model release: it lets you direct an avatar's motion while the clip is still generating, so you don't have to regenerate the whole clip. It matters for digital-human and performance work. TechNode's og_image is a generic banner, so ax-media should source an in-article image."
+      "title": "uRun lets developers steer LTX's AI video while it is still generating",
+      "url": "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview",
+      "source": "The Next Web",
+      "published_iso": "2026-12-15T17:47:22+00:00",
+      "og_image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
+      "excerpt": "Startup uRun streams Lightricks' open video model LTX-2.5 in five-second chunks that a new prompt can redirect mid-generation; access is a waitlisted preview.",
+      "rationale": "Novel interaction model: redirecting an open video model mid-generation in 5-second chunks, closer to directing than re-rolling."
     },
     {
-      "rank": 5,
-      "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
-      "source": "Motionographer",
-      "published_iso": "2026-12-14T13:29:46+00:00",
-      "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?fit=1200%2C627&quality=89&ssl=1",
-      "excerpt": "Cybersecurity firm Pentera will air a winning 30-second AI-generated ad on Big Game Sunday (Feb 14, 2027); entries close Dec 31, judged by Pentera, Google and Artlist's creative-AI director.",
       "tool": "Movies",
       "category": "movies",
       "accent": "#eb367f",
       "motif": "frame",
-      "rationale": "AI filmmakers can act on this now: entries close Dec 31, and the winning spot airs on Big Game Sunday. It's a fresh story and adds a fifth outlet."
+      "title": "Inaugural M.AI Festival Brings 100 AI-Made Shorts to Sardinia",
+      "url": "https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia",
+      "source": "AWN",
+      "published_iso": "2026-12-15T17:04:15+00:00",
+      "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082055-og-mai-2026.jpg?itok=UKQq_MwO",
+      "excerpt": "Artistic director Carolina Melis selected 100 AI-made shorts from 2,896 entries across 104 countries for the first M.AI Festival, free to attend December 18-20 in Cagliari.",
+      "rationale": "Timely new festival (Dec 18-20) with hard numbers: 100 shorts picked from 2,896 entries across 104 countries; a showcase for AI filmmakers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/": {
+      "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": {
+        "verdict": "new",
+        "nearest": "https://technode.com/2026/11/18/kuaishou-launches-kling-image-4-0-with-native-8k-generation/",
+        "new_action": ""
+      },
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+        "verdict": "new",
+        "nearest": "https://www.digitaltrends.com/computing/google-brings-15-second-clips-and-scene-extension-to-flow-with-omni-1-2/",
+        "new_action": ""
+      },
+      "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/": {
+        "verdict": "new",
+        "nearest": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+        "new_action": ""
+      },
+      "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.yna.co.kr/view/AKR20261214115700005": {
+      "https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia": {
         "verdict": "new",
-        "nearest": "https://www.aitimes.kr/news/articleView.html?idxno=42753",
-        "new_action": ""
-      },
-      "https://www.broadcastnow.co.uk/tech-innovation/vizrt-reveals-agentic-ai-graphics-pilot/5223355.article": {
-        "verdict": "new",
-        "nearest": "https://postperspective.com/vizrt-adds-gaussian-splatting-speeding-up-virtual-environment-creation/",
-        "new_action": ""
-      },
-      "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/": {
-        "verdict": "new",
-        "nearest": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
-        "new_action": ""
-      },
-      "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/": {
-        "verdict": "new",
-        "nearest": "",
+        "nearest": "https://www.yna.co.kr/view/AKR20261204066600051",
         "new_action": ""
       }
     },
-    "note": "Dropped because of the curator brief: ProVideo Coalition GPT-6.3 Astra (already carded 12-12 develop and 12-13 games); Animation Magazine Tech Reviews 3ds Max '27 (assigned to design). Dropped as a duplicate: World Labs Atlas technical report (12-08). Atlas was already covered by The Verge on 12-06 (https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat), and a paper write-up is not a new release. Dropped on quality/priority: Kling 4.5 on Higgsfield (the brief marks it low; it's a vendor 'exclusive' preview blog that follows the 11-19 and 12-02 Kling cards, and the pool had enough fresh items without it); TechNode Seedance 2.6 (an unconfirmed 'reportedly' rumor with no date or specs, and it follows the 12-08 Wan 4.0 45-second card); No Film School Fujifilm firmware notice (AI only incidental); Tripo H3.5 (3D-printing and asset focus, closer to design/games; held as the first backfill). Outlets: Variety, 연합뉴스, Broadcast, TechNode, Motionographer (5 distinct). Orchestrator: please run the cross-section scan of archive/published_urls for 'Pentera' (could overlap with marketing) and 'Realita'/'SenseTime' (could overlap with develop/science); this curator could not grep across sections."
+    "note": "Dropped as duplicate: aitimes.com idxno=218475 (Kling 4.5 Preview, same release as the TechNode pick; kept TechNode). Kling 4.5 is a new video-model version, distinct from published Kling Image 4.0 (11-19) and Kling 4.0 4K HDR (12-02, awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr). Flow agent is a new feature, distinct from Flow Omni 1.2 (11-29). Mr. Unknown is a different film from Gods Don't Give Gifts. Not picked (not duplicates, lower score): Seedance 2.6 (unconfirmed report, not launched), IndieWire James Dean investigation (retrospective on a stalled project), Vice/Wonder 'Best Budz' (deal; Wonder Studios ran 12-05), Vigloo Showcase, VFX Voice industry survey, Animation Magazine tech reviews (roundup). Cross-section: orchestrator confirmed design did not pick Kling 4.5 or Google Flow; curator could not grep published_urls.json for other sections, so orchestrator should scan for 'Mr. Unknown', 'uRun', 'M.AI Festival'."
   }
 }

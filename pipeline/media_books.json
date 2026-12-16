@@ -1,31 +1,5 @@
-{
-  "date": "2026-12-15",
-  "section": "books",
-  "media": [
-    {
-      "id": "books-meta-vellum-scan",
-      "type": "image",
-      "src": "pipeline/media/books-meta-vellum-scan.png"
-    },
-    {
-      "id": "books-kpub-data-license",
-      "type": "image",
-      "src": "pipeline/media/books-kpub-data-license.jpg"
-    },
-    {
-      "id": "books-motive-fake-authors",
-      "type": "image",
-      "src": "pipeline/media/books-motive-fake-authors.jpg"
-    },
-    {
-      "id": "books-chennai-fair-screen",
-      "type": "image",
-      "src": "pipeline/media/books-chennai-fair-screen.jpg"
-    },
-    {
-      "id": "books-seoul-ai-encyclopedia",
-      "type": "image",
-      "src": "pipeline/media/books-seoul-ai-encyclopedia.jpg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"books","media":[
+ {"id":"bookseller-ai-trade-survey","type":"image","src":"pipeline/media/bookseller-ai-trade-survey.jpg"},
+ {"id":"donga-ai-story-endings","type":"image","src":"pipeline/media/donga-ai-story-endings.png"},
+ {"id":"scholarlykitchen-ai-assessment","type":"image","src":"pipeline/media/scholarlykitchen-ai-assessment.jpg"}
+]}

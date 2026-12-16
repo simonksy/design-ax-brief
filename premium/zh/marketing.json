@@ -8786,6 +8786,127 @@
           "x": "这些操作标注为测试版。新受众从PROCESSING状态开始，变为ACTIVE之前无法用于定向；每个受众只能设定一个国家代码，创建后不可更改。删除不可恢复：“并非所有受众类型都可删除，请先检查deletable字段。”Amazon尚未公布速率限制、最低受众规模或正式发布日期。"
         }
       ]
+    },
+    "marketing/merchant-center-image-autofix": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
+        },
+        {
+          "t": "p",
+          "x": "自1月14日起,Google将为收到电子邮件通知的Merchant Center账户开启自动图片改进。在500 x 500像素的最低图片尺寸要求于1月31日生效之前,它会尝试改进符合条件的低分辨率图片,这些改动“不会改变产品的外观”。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+          "cap": "Menachem Ani的帖子,展示了Google关于自1月14日起自动改进图片以及2027年1月31日图片尺寸截止日期的邮件。"
+        },
+        {
+          "t": "p",
+          "x": "启用该设置后,Merchant Center会去除文字、水印或标志等任何促销叠加层,并在图片小于最低尺寸要求时将其放大。该过程“不会生成新的场景或创意元素”。放大功能正在“逐步推出”。"
+        },
+        {
+          "t": "p",
+          "x": "部分图片无法自动增强,因此商家“必须在2027年1月31日前手动更新其余不符合尺寸要求的图片”。该设置位于Products下的Automations标签页中。对于账户收到邮件的商家来说,现在的问题变成了是否选择退出,而不是选择加入。"
+        }
+      ]
+    },
+    "marketing/kochava-mcp-tiktok-agentic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+          "cap": "TikTok Agentic Hub中的Kochava MCP为AI提供19个工具,可编辑回传和归因窗口"
+        },
+        {
+          "t": "p",
+          "x": "Kochava已将其于2026年12月11日发布的“Kochava for Advertisers” MCP服务器上架TikTok Agentic Hub,这是TikTok for Business面向广告主的AI工具市场。Claude、Cursor和GitHub Copilot等AI助手可以读取归因和用户终身价值数据,并在团队允许后更改广告系列、追踪器、回传、归因窗口和SmartLinks。"
+        },
+        {
+          "t": "p",
+          "x": "Kochava的GitHub README列出了50个工具:31个为只读,19个可写入或删除数据。平台上的列表显示有44个工具。免费的App Analytics包含30天的数据保留期,可直接在聊天中设置,API密钥会在对话中返回。"
+        },
+        {
+          "t": "p",
+          "x": "Kochava建议先从分析入手,再加入“设置在任何你想要位置的human-in-the-loop审批关卡”。其文档未描述Kochava一方的任何审批步骤,两份文档也都没有提到代理更改日志。Advertiser Solutions总经理(GM)Jason Hicks表示:“广告主不应被迫在使用AI和保障数据安全之间二选一。”"
+        }
+      ]
+    },
+    "marketing/salesforce-in-claude-ga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+          "cap": "浅蓝色背景上的Anthropic和Salesforce标志。"
+        },
+        {
+          "t": "p",
+          "x": "今天,Salesforce in Claude正式全面上线,并通过面向营销、商务和收入团队的新预置技能,从销售扩展到更多领域。在BACA Systems,已有超过一半的员工在使用Salesforce in Claude;在Legora,超过50%的销售机会是在连接Salesforce的Claude中创建和更新的。"
+        },
+        {
+          "t": "p",
+          "x": "借助Marketing技能,营销人员可以基于Salesforce客户数据,在Claude中完成从策划到上线的整个活动流程——构建受众、创建并个性化待审内容、追踪效果。Revenue技能用自然语言管理报价、订单和审批;Commerce技能为B2B买家提供支持,从买家专属定价到使用采购订单号结账。"
+        },
+        {
+          "t": "p",
+          "x": "借助Agent Identity,每个注册的代理都有自己的身份、负责的所有者和限定范围的访问权限;Agent Tracing(Beta)会显示代理进行的每一次工具调用。AgentExchange上的预置artifact模板可将实时CRM数据转换为仪表板和高管报告。"
+        },
+        {
+          "t": "p",
+          "x": "目前已面向Claude Team和Enterprise计划全面开放。每套技能都需要Salesforce产品许可证,并在现有Salesforce权限范围内运行。"
+        }
+      ]
+    },
+    "marketing/kakaopay-meta-muse-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+          "cap": "图片=生成式AI"
+        },
+        {
+          "t": "p",
+          "x": "KakaoPay将把支付服务接入Meta的个人人工智能(AI)代理“Muse”,将支付触点从线上购物商城和线下门店扩展到AI代理。在韩国国内支付服务中,KakaoPay是唯一作为官方支付方式接入Muse的。"
+        },
+        {
+          "t": "p",
+          "x": "Muse是于10日在韩国国内上线的AI代理。它不止于简单问答,还能代替用户完成网页搜索、预订、购物等日常事务。用户可在Muse应用中以对话方式浏览并下单商品,随后无需跳转外部支付应用,直接用KakaoPay付款。"
+        },
+        {
+          "t": "p",
+          "x": "在AI代理代替消费者搜索、比较商品并下单的环境中,消费者无需直接访问购物商城即可完成购买。对支付企业而言,除了拓展现有商户,与AI平台的对接也变得越来越重要。预计今后随着通过AI代理购买商品和预约服务日益普及,将能获得新的支付交易额。"
+        }
+      ]
+    },
+    "marketing/gemini-shopping-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+          "cap": "图片来源：Google"
+        },
+        {
+          "t": "p",
+          "x": "Google又推出一款AI智能体，名为Gemini agent，这次意在与Instinct和Muse竞争。其思路是提供统一的对话线程，可承接此前消息中的上下文。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent将位于新的“Agent”标签页，并连接Calendar、Gmail和Drive等Google应用。借助这些连接及其他个人背景信息，它可以调研商品、追踪商品、通过Universal Commerce Protocol（UCP）下单，并查阅电子邮件。"
+        },
+        {
+          "t": "p",
+          "x": "它还能代表用户致电商家，查询商品的门店库存、了解服务价格、预约，并汇总所完成的任务——这些能力来自Google新发布的语音模型。U.S.（美国）Android上新增的Google Messages连接器，让它能从短信中提取信息并起草回复。"
+        },
+        {
+          "t": "p",
+          "x": "Google还在70多种语言中为Gemini Live增加功能；用户可以向它展示视频画面，询问其中的物品，或建立购物清单。用户锁屏后，智能体仍会继续工作。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent正面向U.S.（美国）、加拿大、澳大利亚和韩国的所有用户推出，覆盖Android、iOS、网页、macOS和Windows，明年计划扩展到更多国家。"
+        }
+      ]
     }
   }
 }

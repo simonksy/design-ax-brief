@@ -8786,6 +8786,127 @@
           "x": "Las operaciones están etiquetadas como beta. Una audiencia nueva empieza en PROCESSING y no puede segmentarse hasta que está ACTIVE; cada audiencia lleva un código de país que no puede cambiarse después de crearla. La eliminación es permanente: \"No todos los tipos de audiencia pueden eliminarse, así que compruebe primero el campo deletable\". Amazon no ha publicado límites de tasa, tamaños mínimos de audiencia ni una fecha de disponibilidad general."
         }
       ]
+    },
+    "marketing/merchant-center-image-autofix": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A partir del 14 de enero, Google activará mejoras automáticas de imagen en las cuentas de Merchant Center a las que avisó por correo electrónico. Intentará mejorar las imágenes de baja resolución que cumplan los requisitos antes de que entre en vigor, el 31 de enero, el requisito de tamaño mínimo de imagen de 500 x 500 píxeles, con cambios hechos \"sin alterar la apariencia de tus productos\"."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+          "cap": "Publicación de Menachem Ani con el correo de Google sobre las mejoras automáticas de imagen a partir del 14 de enero y el plazo de tamaño de imagen del 31 de enero de 2027."
+        },
+        {
+          "t": "p",
+          "x": "Con el ajuste activado, Merchant Center eliminará cualquier superposición promocional, como texto, una marca de agua o un logotipo, y ampliará la imagen si es más pequeña que las dimensiones mínimas exigidas. El proceso \"no genera escenas nuevas ni elementos creativos\". La ampliación \"se está desplegando gradualmente\"."
+        },
+        {
+          "t": "p",
+          "x": "Algunas imágenes no se pueden mejorar automáticamente, por lo que los comerciantes \"deben actualizar manualmente antes del 31 de enero de 2027 las imágenes restantes que no cumplan los requisitos de tamaño\". El ajuste está en la pestaña Automations, dentro de Products. Para los comerciantes cuyas cuentas recibieron el correo, ahora la cuestión es desactivarlo, no activarlo."
+        }
+      ]
+    },
+    "marketing/kochava-mcp-tiktok-agentic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+          "cap": "El MCP de Kochava en el Agentic Hub de TikTok da a la AI 19 herramientas para editar postbacks y ventanas de atribución"
+        },
+        {
+          "t": "p",
+          "x": "Kochava ha incluido su servidor MCP \"Kochava for Advertisers\", anunciado el 11 de diciembre de 2026, en el Agentic Hub de TikTok, un mercado de TikTok for Business con herramientas de AI para anunciantes. Asistentes de AI como Claude, Cursor y GitHub Copilot pueden leer datos de atribución y de valor del ciclo de vida y, si un equipo lo permite, cambiar campañas, trackers, postbacks, ventanas de atribución y SmartLinks."
+        },
+        {
+          "t": "p",
+          "x": "El README de Kochava en GitHub enumera 50 herramientas: 31 de solo lectura y 19 que escriben o borran datos. La ficha del hub muestra 44 herramientas. App Analytics, gratuito, incluye 30 días de retención de datos y se puede configurar desde un chat, con una clave de API que se devuelve en la conversación."
+        },
+        {
+          "t": "p",
+          "x": "Kochava recomienda empezar por el análisis y luego añadir \"puntos de aprobación human-in-the-loop colocados donde quieras\". Su documentación no describe ningún paso de aprobación por parte de Kochava, y ninguno de los dos documentos menciona un registro de los cambios de los agentes. \"Los anunciantes no deberían tener que elegir entre usar AI y mantener sus datos seguros\", dijo Jason Hicks, GM de Advertiser Solutions."
+        }
+      ]
+    },
+    "marketing/salesforce-in-claude-ga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+          "cap": "Logotipos de Anthropic y Salesforce sobre un fondo azul claro."
+        },
+        {
+          "t": "p",
+          "x": "Desde hoy, Salesforce in Claude está disponible de forma general y se amplía más allá de las ventas con nuevas habilidades predefinidas para equipos de marketing, comercio e ingresos. En BACA Systems, más de la mitad de los empleados ya usa Salesforce in Claude, y en Legora más del 50% de las oportunidades de venta se crean y actualizan en Claude con Salesforce."
+        },
+        {
+          "t": "p",
+          "x": "Las habilidades de Marketing permiten llevar campañas desde la planificación hasta el lanzamiento en Claude: crear audiencias, generar y personalizar contenido para revisión y seguir el rendimiento, con base en los datos de clientes de Salesforce. Las habilidades de Revenue gestionan presupuestos, pedidos y aprobaciones en lenguaje natural; las de Commerce atienden a compradores B2B, desde precios específicos por comprador hasta el pago con números de orden de compra."
+        },
+        {
+          "t": "p",
+          "x": "Con Agent Identity, cada agente registrado tiene su propia identidad, un responsable y un acceso acotado; Agent Tracing (Beta) muestra cada llamada a herramientas que hace un agente. Las plantillas de artefactos predefinidas de AgentExchange convierten datos de CRM en vivo en paneles e informes para directivos."
+        },
+        {
+          "t": "p",
+          "x": "Ya está disponible de forma general para los planes Claude Team y Enterprise. Cada conjunto de habilidades requiere una licencia de producto de Salesforce y funciona dentro de los permisos existentes de Salesforce."
+        }
+      ]
+    },
+    "marketing/kakaopay-meta-muse-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+          "cap": "Imagen = AI generativa"
+        },
+        {
+          "t": "p",
+          "x": "KakaoPay integrará su servicio de pagos en Muse, el agente personal de inteligencia artificial (AI) de Meta. Así amplía sus puntos de contacto de pago más allá de las tiendas online y los comercios físicos, hasta los agentes de AI. Entre los servicios de pago nacionales, KakaoPay es el único integrado en Muse como medio de pago oficial."
+        },
+        {
+          "t": "p",
+          "x": "Muse es un agente de AI que empezó a ofrecer su servicio en el país el día 10. Va más allá de las simples preguntas y respuestas y realiza en nombre del usuario tareas cotidianas como búsquedas web, reservas y compras. En la app de Muse, los usuarios pueden buscar y pedir productos de forma conversacional y luego pagar con KakaoPay sin pasar a una app de pago externa."
+        },
+        {
+          "t": "p",
+          "x": "En un entorno en el que los agentes de AI se encargan de buscar, comparar y pedir productos, los consumidores pueden completar la compra sin entrar directamente en una tienda online. Para los proveedores de pago, la integración con plataformas de AI gana importancia además de la captación de comercios. Se prevé que, si se generalizan las compras de productos y las reservas de servicios a través de agentes de AI, podrán captar un nuevo volumen de transacciones de pago."
+        }
+      ]
+    },
+    "marketing/gemini-shopping-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+          "cap": "Créditos de imagen: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google lanza otro agente de AI, llamado Gemini agent, y esta vez busca competir con Instinct y Muse. La idea es ofrecer un único hilo de conversación capaz de trasladar el contexto de mensajes anteriores."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent estará en una nueva pestaña “Agent” y se conectará con aplicaciones de Google como Calendar, Gmail y Drive. A través de estas conexiones y de otro contexto personal, el agente puede investigar productos, hacer seguimiento de ellos, realizar pedidos mediante Universal Commerce Protocol (UCP) y revisar el correo electrónico."
+        },
+        {
+          "t": "p",
+          "x": "También podrá llamar a negocios en nombre del usuario para comprobar la disponibilidad de un artículo en tienda, consultar precios de servicios, reservar una cita y ofrecer un resumen de sus tareas, capacidades que proceden de nuevos modelos de voz publicados por Google. Un nuevo conector para Google Messages en Android en U.S. (Estados Unidos) le permite extraer datos de los mensajes de texto y redactar respuestas."
+        },
+        {
+          "t": "p",
+          "x": "Google también añade funciones a Gemini Live en más de 70 idiomas; los usuarios pueden mostrarle una imagen de video y preguntar por los objetos que aparecen o crear una lista de compras. El agente sigue trabajando cuando el usuario bloquea el teléfono."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent llega a todos los usuarios de U.S., Canadá, Australia y Corea del Sur en Android, iOS, web, macOS y Windows, y está previsto ampliarlo a más países el próximo año."
+        }
+      ]
     }
   }
 }

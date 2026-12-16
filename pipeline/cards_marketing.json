@@ -1,221 +1,197 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "marketing",
   "cards": [
     {
-      "id": "gemini-shopping-agent-launch",
+      "id": "googleads-aimax-four-updates",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Google Gemini\nagent가 쇼핑·전화",
-      "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
-      "mini_headline": "Gemini agent, 쇼핑 시작",
+      "headline": "Google Ads\nAI Max 네 가지 개선",
+      "body": "Google Ads가 AI Max 필터·Final URL 배너 등 네 기능을 낸다.",
+      "mini_headline": "AI Max 네 가지 업데이트",
       "tool": "Marketing",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
       "accent": "#ff8a3d",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
+            "t": "p",
+            "x": "Google Ads Liaison Ginny Marvin이 \"AI Max 캠페인 관리를 더 쉽게 하기 위한\" AI Max 새 기능 네 가지를 발표했다. 배포는 이번 주다. Ginny Marvin은 X와 LinkedIn에 소식을 올리며 이렇게 썼다."
+          },
+          {
+            "t": "p",
+            "x": "새 필터를 쓰면 AI Max나 텍스트 맞춤설정을 켠 캠페인이 바로 걸러진다. 이름을 붙이거나 라벨을 다는 식의 우회는 이제 필요 없다. Final URL expansion이나 Page feeds가 켜져 있으면 추적 템플릿 대신 Final URL suffix를 쓰라는 배너가 미리 떠서 추적 충돌을 막는다."
+          },
+          {
+            "t": "p",
+            "x": "Search terms 보고서와 Asset 보고서의 링크는 이제 실제 랜딩 페이지로 바로 열린다. 확장된 Final URLs를 점검하기가 한결 쉬워졌다. 캠페인 필터도 일관되게 유지되는데, 덤으로 얻는 이점이다! 백엔드 업데이트 덕에 텍스트 가이드라인(텍스트 맞춤설정에 반영된다)이 더 빨리 적용되고 애셋 미리보기도 매끄러워졌다."
+          },
+          {
+            "t": "p",
+            "x": "Ginny는 \"이런 실용적인 업데이트는 눈에 잘 띄지 않고 지나가는 경우가 많아, 2027년에는 더 자세히 소개할 계획\"이라고 덧붙였다. 아직 더 있다며 \"Final URL expansion 필터가 곧 나온다!\"고도 했다."
+          },
+          {
             "t": "img",
-            "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-            "cap": "이미지 제공: Google"
-          },
-          {
-            "t": "p",
-            "x": "Google이 AI 에이전트를 하나 더 내놓는다. 이름은 Gemini agent, 이번에 맞서려는 상대는 Instinct와 Muse다. 이전 메시지의 맥락을 그대로 이어 가는 대화 스레드 하나를 제공하겠다는 구상이다."
-          },
-          {
-            "t": "p",
-            "x": "Gemini agent는 새로 생기는 “Agent” 탭에 들어가며 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 활용해 상품을 조사·추적하고, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일도 살펴본다."
-          },
-          {
-            "t": "p",
-            "x": "사용자 대신 업체에 전화를 걸어 매장 재고를 확인하고 서비스 가격을 묻고 예약까지 잡은 뒤, 처리한 내용을 요약해 준다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터도 새로 생겨 문자 메시지에서 정보를 끌어오고 답장 초안을 쓴다."
-          },
-          {
-            "t": "p",
-            "x": "Google은 Gemini Live에도 70개가 넘는 언어로 기능을 더한다. 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 휴대폰을 잠가도 에이전트는 작업을 이어 간다."
-          },
-          {
-            "t": "p",
-            "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포된다. 내년에는 더 많은 국가로 넓힐 계획이다."
+            "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+            "cap": "해당 게시물"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Google's Gemini agent shops\nand calls stores for you",
-          "body": "Google's Gemini agent researches products, places orders via Universal Commerce Protocol and phones businesses.",
-          "mini_headline": "Gemini agent starts shopping",
+          "headline": "Google Ads ships four\nAI Max updates this week",
+          "body": "Google Ads adds AI Max campaign filters and a Final URL suffix banner among four features rolling out this week.",
+          "mini_headline": "Four AI Max updates",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to \"make managing AI Max campaigns easier.\" These are rolling out this week and Ginny Marvin posted these updates across X and LinkedIn and wrote:"
+              },
+              {
+                "t": "p",
+                "x": "Use new filters to quickly find campaigns using AI Max or text customization. No more naming and labeling workarounds. To prevent tracking conflicts, a proactive banner will guide you to use the Final URL suffix instead of a tracking template when Final URL expansion or Page feeds are enabled."
+              },
+              {
+                "t": "p",
+                "x": "Audit expanded Final URLs more easily, as links in your Search terms and Asset reports now open directly to the live landing pages. Oh, and campaign filters now stay consistent – extra win! Backend updates mean your text guidelines (which inform text customization) now take effect faster, with smoother asset previews."
+              },
+              {
+                "t": "p",
+                "x": "Ginny added that \"Practical updates like these often fly under the radar, so we’re planning to shed more light on them in 2027.\" But there is more to come, she added, \"Final URL expansion filter is coming soon!\""
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "Image Credits: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google is launching yet another AI agent, called Gemini agent, and this time it is trying to take on Instinct and Muse. The idea is to provide a single conversation thread that can forward context from previous messages."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent will live in a new “Agent” tab and connect to Google apps like Calendar, Gmail, and Drive. Through these connections and other personal context, the agent can research products, monitor products, place an order through Universal Commerce Protocol (UCP), and go through email."
-              },
-              {
-                "t": "p",
-                "x": "It will also be able to call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks — capabilities pulled from new voice models released by Google. A new connector for Google Messages on Android in the U.S. lets it pull details from texts and draft replies."
-              },
-              {
-                "t": "p",
-                "x": "Google is also adding features to Gemini Live in more than 70 languages; users can show it a video feed and ask about items in it or build a shopping list. The agent keeps working when a user locks their phone."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with more countries planned next year."
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "Here is the post"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Google Gemini\nagent가 쇼핑·전화",
-          "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
-          "mini_headline": "Gemini agent, 쇼핑 시작",
+          "headline": "Google Ads\nAI Max 네 가지 개선",
+          "body": "Google Ads가 AI Max 필터·Final URL 배너 등 네 기능을 낸다.",
+          "mini_headline": "AI Max 네 가지 업데이트",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads Liaison Ginny Marvin이 \"AI Max 캠페인 관리를 더 쉽게 하기 위한\" AI Max 새 기능 네 가지를 발표했다. 배포는 이번 주다. Ginny Marvin은 X와 LinkedIn에 소식을 올리며 이렇게 썼다."
+              },
+              {
+                "t": "p",
+                "x": "새 필터를 쓰면 AI Max나 텍스트 맞춤설정을 켠 캠페인이 바로 걸러진다. 이름을 붙이거나 라벨을 다는 식의 우회는 이제 필요 없다. Final URL expansion이나 Page feeds가 켜져 있으면 추적 템플릿 대신 Final URL suffix를 쓰라는 배너가 미리 떠서 추적 충돌을 막는다."
+              },
+              {
+                "t": "p",
+                "x": "Search terms 보고서와 Asset 보고서의 링크는 이제 실제 랜딩 페이지로 바로 열린다. 확장된 Final URLs를 점검하기가 한결 쉬워졌다. 캠페인 필터도 일관되게 유지되는데, 덤으로 얻는 이점이다! 백엔드 업데이트 덕에 텍스트 가이드라인(텍스트 맞춤설정에 반영된다)이 더 빨리 적용되고 애셋 미리보기도 매끄러워졌다."
+              },
+              {
+                "t": "p",
+                "x": "Ginny는 \"이런 실용적인 업데이트는 눈에 잘 띄지 않고 지나가는 경우가 많아, 2027년에는 더 자세히 소개할 계획\"이라고 덧붙였다. 아직 더 있다며 \"Final URL expansion 필터가 곧 나온다!\"고도 했다."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "이미지 제공: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google이 AI 에이전트를 하나 더 내놓는다. 이름은 Gemini agent, 이번에 맞서려는 상대는 Instinct와 Muse다. 이전 메시지의 맥락을 그대로 이어 가는 대화 스레드 하나를 제공하겠다는 구상이다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent는 새로 생기는 “Agent” 탭에 들어가며 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 활용해 상품을 조사·추적하고, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일도 살펴본다."
-              },
-              {
-                "t": "p",
-                "x": "사용자 대신 업체에 전화를 걸어 매장 재고를 확인하고 서비스 가격을 묻고 예약까지 잡은 뒤, 처리한 내용을 요약해 준다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터도 새로 생겨 문자 메시지에서 정보를 끌어오고 답장 초안을 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 Gemini Live에도 70개가 넘는 언어로 기능을 더한다. 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 휴대폰을 잠가도 에이전트는 작업을 이어 간다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포된다. 내년에는 더 많은 국가로 넓힐 계획이다."
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "해당 게시물"
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleのGemini\nagentが買い物も電話も",
-          "body": "Google Gemini agentが商品を調べて注文し、店にも電話をかける。",
-          "mini_headline": "Gemini agentが買い物を開始",
+          "headline": "Google Ads、今週\nAI Maxに四つの更新",
+          "body": "Google AdsはAI Maxのキャンペーンフィルターなど四つの機能を今週展開する。",
+          "mini_headline": "AI Maxの四つの更新",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads LiaisonのGinny Marvinは、「AI Maxキャンペーンの管理をより簡単にする」ことを狙った四つの新しいAI Max機能を発表した。これらは今週展開されており、Ginny MarvinはXとLinkedInでこの更新を投稿し、次のように書いた。"
+              },
+              {
+                "t": "p",
+                "x": "新しいフィルターで、AI Maxやテキストカスタマイズを使うキャンペーンをすばやく見つけられる。命名やラベル付けによる回避策はもう要らない。トラッキングの競合を防ぐため、Final URL expansionやPage feedsが有効な場合は、トラッキングテンプレートではなくFinal URL suffixを使うよう、バナーが先回りして案内する。"
+              },
+              {
+                "t": "p",
+                "x": "Search termsレポートとAssetレポートのリンクが実際のランディングページを直接開くようになり、拡張されたFinal URLsを確認しやすくなった。さらにキャンペーンフィルターの設定も維持されるようになった。うれしいおまけだ。バックエンドの更新により、テキストガイドライン(テキストカスタマイズに反映される)がより速く適用され、アセットのプレビューも滑らかになった。"
+              },
+              {
+                "t": "p",
+                "x": "Ginnyは「こうした実用的な更新は見過ごされがちなので、2027年にはもっと光を当てる予定だ」と付け加えた。さらに続きもあるとして、「Final URL expansionフィルターがまもなく登場する!」と述べた。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "画像提供: Google"
-              },
-              {
-                "t": "p",
-                "x": "Googleがまた新たなAIエージェント「Gemini agent」を投入する。今回はInstinctとMuseに対抗する狙いだ。過去のメッセージの文脈を引き継げる単一の会話スレッドを提供するという構想である。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agentは新設の「Agent」タブに置かれ、Calendar、Gmail、DriveといったGoogleアプリと連携する。こうした連携やその他の個人的な文脈を通じて、商品の調査や監視、Universal Commerce Protocol(UCP)による注文、メールの確認ができる。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーに代わって店舗に電話をかけ、商品の在庫確認、サービス料金の問い合わせ、予約を行い、作業内容を要約することもできる。これらはGoogleが新たに公開した音声モデルに由来する機能だ。U.S.(米国)のAndroid向けGoogle Messagesの新しいコネクターにより、テキストメッセージから情報を拾い、返信の下書きも作れる。"
-              },
-              {
-                "t": "p",
-                "x": "GoogleはGemini Liveにも70を超える言語で機能を追加する。ユーザーは映像を見せて、映っている物について質問したり、買い物リストを作ったりできる。ユーザーがスマートフォンをロックしても、エージェントは作業を続ける。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agentはU.S.(米国)、カナダ、オーストラリア、韓国の全ユーザーに向け、Android、iOS、ウェブ、macOS、Windowsで順次提供される。来年にはさらに多くの国に広げる予定だ。"
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "こちらが投稿だ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google Gemini\nagent帮你购物、打电话",
-          "body": "Google的Gemini agent可调研商品、下单，还能替用户给商家打电话。",
-          "mini_headline": "Gemini agent开始购物",
+          "headline": "Google Ads本周\n推出四项AI Max更新",
+          "body": "Google Ads本周推出AI Max筛选器、Final URL后缀横幅等四项功能。",
+          "mini_headline": "四项AI Max更新",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads Liaison Ginny Marvin宣布推出四项新的AI Max功能,旨在“让AI Max广告系列的管理更轻松”。这些功能将于本周陆续上线,Ginny Marvin在X和LinkedIn上发布了这些更新,并写道:"
+              },
+              {
+                "t": "p",
+                "x": "使用新的筛选器,可以快速找到使用AI Max或文字自定义的广告系列,无需再靠命名和加标签来变通。为避免跟踪冲突,当启用Final URL expansion或Page feeds时,系统会主动显示横幅,引导你使用Final URL suffix而非跟踪模板。"
+              },
+              {
+                "t": "p",
+                "x": "Search terms报告和Asset报告中的链接现在会直接打开实时着陆页,审核扩展后的Final URLs更加方便。另外,广告系列筛选器现在也会保持一致——又一项好处!后端更新意味着你的文字指南(用于指导文字自定义)现在生效更快,素材预览也更流畅。"
+              },
+              {
+                "t": "p",
+                "x": "Ginny补充说:“像这样的实用更新常常不被注意,所以我们计划在2027年对它们做更多介绍。”她还表示后续还有更多:“Final URL expansion筛选器即将推出!”"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "图片来源：Google"
-              },
-              {
-                "t": "p",
-                "x": "Google又推出一款AI智能体，名为Gemini agent，这次意在与Instinct和Muse竞争。其思路是提供统一的对话线程，可承接此前消息中的上下文。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent将位于新的“Agent”标签页，并连接Calendar、Gmail和Drive等Google应用。借助这些连接及其他个人背景信息，它可以调研商品、追踪商品、通过Universal Commerce Protocol（UCP）下单，并查阅电子邮件。"
-              },
-              {
-                "t": "p",
-                "x": "它还能代表用户致电商家，查询商品的门店库存、了解服务价格、预约，并汇总所完成的任务——这些能力来自Google新发布的语音模型。U.S.（美国）Android上新增的Google Messages连接器，让它能从短信中提取信息并起草回复。"
-              },
-              {
-                "t": "p",
-                "x": "Google还在70多种语言中为Gemini Live增加功能；用户可以向它展示视频画面，询问其中的物品，或建立购物清单。用户锁屏后，智能体仍会继续工作。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent正面向U.S.（美国）、加拿大、澳大利亚和韩国的所有用户推出，覆盖Android、iOS、网页、macOS和Windows，明年计划扩展到更多国家。"
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "这是相关帖子"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Gemini agent de Google\ncompra y llama a tiendas por ti",
-          "body": "El Gemini agent de Google investiga productos, hace pedidos mediante Universal Commerce Protocol y llama a negocios.",
-          "mini_headline": "Gemini agent empieza a comprar",
+          "headline": "Google Ads lanza esta semana\ncuatro novedades de AI Max",
+          "body": "Google Ads añade filtros de AI Max y un banner del Final URL suffix, entre cuatro funciones de esta semana.",
+          "mini_headline": "Cuatro novedades de AI Max",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Ginny Marvin, Google Ads Liaison, anunció cuatro nuevas funciones de AI Max pensadas para \"facilitar la gestión de las campañas de AI Max\". Se despliegan esta semana, y Ginny Marvin publicó estas novedades en X y LinkedIn, donde escribió:"
+              },
+              {
+                "t": "p",
+                "x": "Usa los nuevos filtros para encontrar rápidamente campañas que usan AI Max o personalización de texto. Se acabaron los trucos con nombres y etiquetas. Para evitar conflictos de seguimiento, un banner proactivo te indicará que uses el Final URL suffix en lugar de una plantilla de seguimiento cuando Final URL expansion o Page feeds estén activados."
+              },
+              {
+                "t": "p",
+                "x": "Audita con más facilidad las Final URLs expandidas, ya que los enlaces de tus informes de Search terms y de Asset ahora abren directamente las páginas de destino en vivo. Y además, los filtros de campaña ahora se mantienen. ¡Una ventaja extra! Gracias a cambios en el backend, tus directrices de texto (que orientan la personalización de texto) se aplican más rápido, con vistas previas de recursos más fluidas."
+              },
+              {
+                "t": "p",
+                "x": "Ginny añadió que \"las actualizaciones prácticas como estas suelen pasar desapercibidas, así que planeamos darles más visibilidad en 2027\". Pero hay más en camino, añadió: \"¡El filtro de Final URL expansion llega pronto!\""
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "Créditos de imagen: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google lanza otro agente de AI, llamado Gemini agent, y esta vez busca competir con Instinct y Muse. La idea es ofrecer un único hilo de conversación capaz de trasladar el contexto de mensajes anteriores."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent estará en una nueva pestaña “Agent” y se conectará con aplicaciones de Google como Calendar, Gmail y Drive. A través de estas conexiones y de otro contexto personal, el agente puede investigar productos, hacer seguimiento de ellos, realizar pedidos mediante Universal Commerce Protocol (UCP) y revisar el correo electrónico."
-              },
-              {
-                "t": "p",
-                "x": "También podrá llamar a negocios en nombre del usuario para comprobar la disponibilidad de un artículo en tienda, consultar precios de servicios, reservar una cita y ofrecer un resumen de sus tareas, capacidades que proceden de nuevos modelos de voz publicados por Google. Un nuevo conector para Google Messages en Android en U.S. (Estados Unidos) le permite extraer datos de los mensajes de texto y redactar respuestas."
-              },
-              {
-                "t": "p",
-                "x": "Google también añade funciones a Gemini Live en más de 70 idiomas; los usuarios pueden mostrarle una imagen de video y preguntar por los objetos que aparecen o crear una lista de compras. El agente sigue trabajando cuando el usuario bloquea el teléfono."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent llega a todos los usuarios de U.S., Canadá, Australia y Corea del Sur en Android, iOS, web, macOS y Windows, y está previsto ampliarlo a más países el próximo año."
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "Esta es la publicación"
               }
             ]
           }
@@ -223,141 +199,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Google Gemini\nagent가 쇼핑·전화",
-          "body": "Google Gemini agent가 상품을 찾아 주문하고 매장에 전화한다.",
-          "mini_headline": "Gemini agent, 쇼핑 시작",
+          "headline": "Google Ads\nAI Max 네 가지 개선",
+          "body": "Google Ads가 AI Max 필터·Final URL 배너 등 네 기능을 낸다.",
+          "mini_headline": "AI Max 네 가지 업데이트",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads Liaison인 Ginny Marvin이 \"AI Max 캠페인 관리를 더 쉽게 하기 위한\" 새 AI Max 기능 네 가지를 발표했다. 이 기능들은 이번 주 배포되며, Ginny Marvin은 X와 LinkedIn에 이 소식을 올리며 이렇게 썼다."
+              },
+              {
+                "t": "p",
+                "x": "새 필터로 AI Max나 텍스트 맞춤설정을 쓰는 캠페인을 빠르게 찾을 수 있다. 이름 붙이기나 라벨링 같은 우회 방법은 더 이상 필요 없다. 추적 충돌을 막기 위해, Final URL expansion이나 Page feeds가 켜져 있으면 추적 템플릿 대신 Final URL suffix를 쓰도록 안내하는 배너가 미리 뜬다."
+              },
+              {
+                "t": "p",
+                "x": "Search terms 보고서와 Asset 보고서의 링크가 이제 실제 랜딩 페이지로 바로 열려, 확장된 Final URLs를 더 쉽게 점검할 수 있다. 캠페인 필터도 이제 일관되게 유지된다. 덤으로 얻는 이점이다! 백엔드 업데이트로 텍스트 가이드라인(텍스트 맞춤설정에 반영된다)이 더 빨리 적용되고, 애셋 미리보기도 매끄러워졌다."
+              },
+              {
+                "t": "p",
+                "x": "Ginny는 \"이런 실용적인 업데이트는 눈에 잘 띄지 않고 지나가는 경우가 많아, 2027년에는 더 자세히 소개할 계획\"이라고 덧붙였다. 그러면서 더 나올 것이 있다며 \"Final URL expansion 필터가 곧 나온다!\"고 말했다."
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "이미지 제공: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google이 또 하나의 AI 에이전트 Gemini agent를 내놓는다. 이번에는 Instinct와 Muse에 맞서려 한다. 이전 메시지의 맥락을 이어받는 하나의 대화 스레드를 제공하겠다는 구상이다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent는 새로 생기는 “Agent” 탭에 자리 잡고 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 바탕으로 상품을 조사하고 추적하며, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일을 살펴볼 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "사용자를 대신해 업체에 전화를 걸어 매장 재고를 확인하고, 서비스 가격을 알아보고, 예약을 잡은 뒤 처리한 일을 요약해 주는 기능도 갖춘다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터가 새로 생겨 문자 메시지에서 정보를 가져오고 답장 초안도 쓴다."
-              },
-              {
-                "t": "p",
-                "x": "Google은 70개가 넘는 언어로 Gemini Live에도 기능을 더한다. 사용자는 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 사용자가 휴대폰을 잠가도 에이전트는 계속 작업한다."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포되며, 내년에 더 많은 국가로 넓힐 계획이다."
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "해당 게시물"
               }
             ]
           }
         },
         "ja": {
-          "headline": "GoogleのGemini\nagentが買い物も電話も",
-          "body": "Google Gemini agentが商品を調べて注文し、店にも電話をかける。",
-          "mini_headline": "Gemini agentが買い物を開始",
+          "headline": "Google Ads、今週\nAI Maxに四つの更新",
+          "body": "Google AdsはAI Maxのキャンペーンフィルターなど四つの機能を今週展開する。",
+          "mini_headline": "AI Maxの四つの更新",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads LiaisonのGinny Marvinは、「AI Maxキャンペーンの管理をより簡単にする」ことを狙った四つの新しいAI Max機能を発表した。これらは今週展開されており、Ginny MarvinはXとLinkedInでこの更新を投稿し、次のように書いた。"
+              },
+              {
+                "t": "p",
+                "x": "新しいフィルターで、AI Maxやテキストカスタマイズを使うキャンペーンをすばやく見つけられる。命名やラベル付けによる回避策はもう要らない。トラッキングの競合を防ぐため、Final URL expansionやPage feedsが有効な場合は、トラッキングテンプレートではなくFinal URL suffixを使うよう、バナーが先回りして案内する。"
+              },
+              {
+                "t": "p",
+                "x": "Search termsレポートとAssetレポートのリンクが実際のランディングページを直接開くようになり、拡張されたFinal URLsを確認しやすくなった。さらにキャンペーンフィルターの設定も維持されるようになった。うれしいおまけだ。バックエンドの更新により、テキストガイドライン(テキストカスタマイズに反映される)がより速く適用され、アセットのプレビューも滑らかになった。"
+              },
+              {
+                "t": "p",
+                "x": "Ginnyは「こうした実用的な更新は見過ごされがちなので、2027年にはもっと光を当てる予定だ」と付け加えた。さらに続きもあるとして、「Final URL expansionフィルターがまもなく登場する!」と述べた。"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "画像提供: Google"
-              },
-              {
-                "t": "p",
-                "x": "Googleがまた新たなAIエージェント「Gemini agent」を投入する。今回はInstinctとMuseに対抗する狙いだ。過去のメッセージの文脈を引き継げる単一の会話スレッドを提供するという構想である。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agentは新設の「Agent」タブに置かれ、Calendar、Gmail、DriveといったGoogleアプリと連携する。こうした連携やその他の個人的な文脈を通じて、商品の調査や監視、Universal Commerce Protocol(UCP)による注文、メールの確認ができる。"
-              },
-              {
-                "t": "p",
-                "x": "ユーザーに代わって店舗に電話をかけ、商品の在庫確認、サービス料金の問い合わせ、予約を行い、作業内容を要約することもできる。これらはGoogleが新たに公開した音声モデルに由来する機能だ。U.S.(米国)のAndroid向けGoogle Messagesの新しいコネクターにより、テキストメッセージから情報を拾い、返信の下書きも作れる。"
-              },
-              {
-                "t": "p",
-                "x": "GoogleはGemini Liveにも70を超える言語で機能を追加する。ユーザーは映像を見せて、映っている物について質問したり、買い物リストを作ったりできる。ユーザーがスマートフォンをロックしても、エージェントは作業を続ける。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agentはU.S.(米国)、カナダ、オーストラリア、韓国の全ユーザーに向け、Android、iOS、ウェブ、macOS、Windowsで順次提供される。来年にはさらに多くの国に広げる予定だ。"
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "こちらが投稿だ"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Google Gemini\nagent帮你购物、打电话",
-          "body": "Google的Gemini agent可调研商品、下单，还能替用户给商家打电话。",
-          "mini_headline": "Gemini agent开始购物",
+          "headline": "Google Ads本周\n推出四项AI Max更新",
+          "body": "Google Ads本周推出AI Max筛选器、Final URL后缀横幅等四项功能。",
+          "mini_headline": "四项AI Max更新",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Google Ads Liaison Ginny Marvin宣布推出四项新的AI Max功能,旨在“让AI Max广告系列的管理更轻松”。这些功能将于本周陆续上线,Ginny Marvin在X和LinkedIn上发布了这些更新,并写道:"
+              },
+              {
+                "t": "p",
+                "x": "使用新的筛选器,可以快速找到使用AI Max或文字自定义的广告系列,无需再靠命名和加标签来变通。为避免跟踪冲突,当启用Final URL expansion或Page feeds时,系统会主动显示横幅,引导你使用Final URL suffix而非跟踪模板。"
+              },
+              {
+                "t": "p",
+                "x": "Search terms报告和Asset报告中的链接现在会直接打开实时着陆页,审核扩展后的Final URLs更加方便。另外,广告系列筛选器现在也会保持一致——又一项好处!后端更新意味着你的文字指南(用于指导文字自定义)现在生效更快,素材预览也更流畅。"
+              },
+              {
+                "t": "p",
+                "x": "Ginny补充说:“像这样的实用更新常常不被注意,所以我们计划在2027年对它们做更多介绍。”她还表示后续还有更多:“Final URL expansion筛选器即将推出!”"
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "图片来源：Google"
-              },
-              {
-                "t": "p",
-                "x": "Google又推出一款AI智能体，名为Gemini agent，这次意在与Instinct和Muse竞争。其思路是提供统一的对话线程，可承接此前消息中的上下文。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent将位于新的“Agent”标签页，并连接Calendar、Gmail和Drive等Google应用。借助这些连接及其他个人背景信息，它可以调研商品、追踪商品、通过Universal Commerce Protocol（UCP）下单，并查阅电子邮件。"
-              },
-              {
-                "t": "p",
-                "x": "它还能代表用户致电商家，查询商品的门店库存、了解服务价格、预约，并汇总所完成的任务——这些能力来自Google新发布的语音模型。U.S.（美国）Android上新增的Google Messages连接器，让它能从短信中提取信息并起草回复。"
-              },
-              {
-                "t": "p",
-                "x": "Google还在70多种语言中为Gemini Live增加功能；用户可以向它展示视频画面，询问其中的物品，或建立购物清单。用户锁屏后，智能体仍会继续工作。"
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent正面向U.S.（美国）、加拿大、澳大利亚和韩国的所有用户推出，覆盖Android、iOS、网页、macOS和Windows，明年计划扩展到更多国家。"
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "这是相关帖子"
               }
             ]
           }
         },
         "es": {
-          "headline": "El Gemini agent de Google\ncompra y llama a tiendas por ti",
-          "body": "El Gemini agent de Google investiga productos, hace pedidos mediante Universal Commerce Protocol y llama a negocios.",
-          "mini_headline": "Gemini agent empieza a comprar",
+          "headline": "Google Ads lanza esta semana\ncuatro novedades de AI Max",
+          "body": "Google Ads añade filtros de AI Max y un banner del Final URL suffix, entre cuatro funciones de esta semana.",
+          "mini_headline": "Cuatro novedades de AI Max",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
+                "t": "p",
+                "x": "Ginny Marvin, Google Ads Liaison, anunció cuatro nuevas funciones de AI Max pensadas para \"facilitar la gestión de las campañas de AI Max\". Se despliegan esta semana, y Ginny Marvin publicó estas novedades en X y LinkedIn, donde escribió:"
+              },
+              {
+                "t": "p",
+                "x": "Usa los nuevos filtros para encontrar rápidamente campañas que usan AI Max o personalización de texto. Se acabaron los trucos con nombres y etiquetas. Para evitar conflictos de seguimiento, un banner proactivo te indicará que uses el Final URL suffix en lugar de una plantilla de seguimiento cuando Final URL expansion o Page feeds estén activados."
+              },
+              {
+                "t": "p",
+                "x": "Audita con más facilidad las Final URLs expandidas, ya que los enlaces de tus informes de Search terms y de Asset ahora abren directamente las páginas de destino en vivo. Y además, los filtros de campaña ahora se mantienen. ¡Una ventaja extra! Gracias a cambios en el backend, tus directrices de texto (que orientan la personalización de texto) se aplican más rápido, con vistas previas de recursos más fluidas."
+              },
+              {
+                "t": "p",
+                "x": "Ginny añadió que \"las actualizaciones prácticas como estas suelen pasar desapercibidas, así que planeamos darles más visibilidad en 2027\". Pero hay más en camino, añadió: \"¡El filtro de Final URL expansion llega pronto!\""
+              },
+              {
                 "t": "img",
-                "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
-                "cap": "Créditos de imagen: Google"
-              },
-              {
-                "t": "p",
-                "x": "Google lanza otro agente de AI, llamado Gemini agent, y esta vez busca competir con Instinct y Muse. La idea es ofrecer un único hilo de conversación capaz de trasladar el contexto de mensajes anteriores."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent estará en una nueva pestaña “Agent” y se conectará con aplicaciones de Google como Calendar, Gmail y Drive. A través de estas conexiones y de otro contexto personal, el agente puede investigar productos, hacer seguimiento de ellos, realizar pedidos mediante Universal Commerce Protocol (UCP) y revisar el correo electrónico."
-              },
-              {
-                "t": "p",
-                "x": "También podrá llamar a negocios en nombre del usuario para comprobar la disponibilidad de un artículo en tienda, consultar precios de servicios, reservar una cita y ofrecer un resumen de sus tareas, capacidades que proceden de nuevos modelos de voz publicados por Google. Un nuevo conector para Google Messages en Android en U.S. (Estados Unidos) le permite extraer datos de los mensajes de texto y redactar respuestas."
-              },
-              {
-                "t": "p",
-                "x": "Google también añade funciones a Gemini Live en más de 70 idiomas; los usuarios pueden mostrarle una imagen de video y preguntar por los objetos que aparecen o crear una lista de compras. El agente sigue trabajando cuando el usuario bloquea el teléfono."
-              },
-              {
-                "t": "p",
-                "x": "Gemini agent llega a todos los usuarios de U.S., Canadá, Australia y Corea del Sur en Android, iOS, web, macOS y Windows, y está previsto ampliarlo a más países el próximo año."
+                "src": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+                "cap": "Esta es la publicación"
               }
             ]
           }
@@ -365,15 +325,15 @@
       }
     },
     {
-      "id": "muse-art-of-tea-conversions",
+      "id": "merchant-center-image-autofix",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Meta Muse가\nChatGPT 전환 추월",
-      "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
-      "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
+      "headline": "Google, 상품 이미지\n자동 보정 나선다",
+      "body": "Google이 1월 14일부터 통보한 계정의 상품 이미지를 자동 보정한다.",
+      "mini_headline": "Merchant Center 이미지 자동 보정",
       "tool": "Marketing",
-      "source": "ADWEEK",
-      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
@@ -381,495 +341,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-            "cap": "사진: Smith Collection/Gado / Contributor"
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
           },
           {
             "t": "p",
-            "x": "9월만 해도 Art of Tea의 전환을 가장 많이 이끈 AI 플랫폼은 ChatGPT였다. 이 차 브랜드 웹사이트로 보낸 오가닉 전환이 약 3,000건이었는데, 11월에는 267건으로 떨어졌다. 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
+            "x": "Google은 1월 14일부터 이메일로 통보받은 Merchant Center 계정에 자동 이미지 개선 기능을 켠다. 1월 31일부터 500 x 500 픽셀 최소 이미지 크기 요건이 시행되는데, 그 전에 조건에 맞는 저해상도 이미지를 손보려는 조치다. 변경은 \"상품의 외관을 바꾸지 않고\" 이뤄진다."
           },
-          {
-            "t": "p",
-            "x": "Art of Tea 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 나왔다. 이달 들어 지금까지 Shopify 에이전트 주문 탭에 기록된 Muse 거래는 15건이다."
-          },
-          {
-            "t": "p",
-            "x": "한 브랜드가 Cyber Week 전후 짧은 기간에 얻은 수치다. OpenAI 대변인은 두 수치를 비교할 수 없다면서 ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
-          },
-          {
-            "t": "p",
-            "x": "Profound 연구원 Allison Huang이 83,000건이 넘는 사용자 대화를 분석해 보니, 상업적 의도가 담긴 대화는 Muse가 28%, ChatGPT가 17%였다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 따지지 못한다고 했다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "Meta's Muse out-converts\nChatGPT for a tea brand",
-          "body": "In November, Art of Tea logged nearly 2,500 organic conversions from Meta's Muse agent, while ChatGPT drove just 267.",
-          "mini_headline": "Muse tops ChatGPT on sales",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "Credit: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "In September, ChatGPT was Art of Tea’s biggest driver of conversion from AI platforms, sending about 3,000 organic conversions to the tea brand’s website. By November, that number dropped to just 267. Meta’s Muse, which launched on Sept. 8, meanwhile, drove nearly 2,500 organic conversions in November."
-              },
-              {
-                "t": "p",
-                "x": "“It almost seems like overnight there was this swing,” said Lisa Burton, director of growth at Art of Tea. About 1,000 additional conversions on Muse came from one of the brand’s paid Instagram ads, and it has recorded 15 Muse transactions so far this month via Shopify’s agentic orders tab."
-              },
-              {
-                "t": "p",
-                "x": "The figures come from one brand over a short period around Cyber Week. An OpenAI spokesperson said the figures were not comparable and pointed to more than 1.2 billion weekly ChatGPT users."
-              },
-              {
-                "t": "p",
-                "x": "Profound researcher Allison Huang analyzed over 83,000 user exchanges and found that 28% of Muse conversations carry commercial intent, compared with 17% on ChatGPT. At least three ad buyers said they are unable to attribute ROI to Muse because measurement is not yet available within the Meta platform."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Meta Muse가\nChatGPT 전환 추월",
-          "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
-          "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "사진: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9월만 해도 Art of Tea의 전환을 가장 많이 이끈 AI 플랫폼은 ChatGPT였다. 이 차 브랜드 웹사이트로 보낸 오가닉 전환이 약 3,000건이었는데, 11월에는 267건으로 떨어졌다. 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
-              },
-              {
-                "t": "p",
-                "x": "Art of Tea 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 나왔다. 이달 들어 지금까지 Shopify 에이전트 주문 탭에 기록된 Muse 거래는 15건이다."
-              },
-              {
-                "t": "p",
-                "x": "한 브랜드가 Cyber Week 전후 짧은 기간에 얻은 수치다. OpenAI 대변인은 두 수치를 비교할 수 없다면서 ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
-              },
-              {
-                "t": "p",
-                "x": "Profound 연구원 Allison Huang이 83,000건이 넘는 사용자 대화를 분석해 보니, 상업적 의도가 담긴 대화는 Muse가 28%, ChatGPT가 17%였다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 따지지 못한다고 했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Meta Museが\n成果でChatGPT超え",
-          "body": "Art of Teaの11月の成果はMuse約2,500件、ChatGPT 267件だ。",
-          "mini_headline": "MuseがChatGPTを上回る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "写真: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9月、AIプラットフォームからArt of Teaへのコンバージョンを最も多くもたらしていたのはChatGPTで、同ブランドのウェブサイトに約3,000件のオーガニックコンバージョンを送っていた。11月にはその数が267件にまで落ち込んだ。一方、9月8日に公開されたMetaのMuseは、11月に約2,500件のオーガニックコンバージョンを生んだ。"
-              },
-              {
-                "t": "p",
-                "x": "Art of Teaのグロース担当ディレクター、Lisa Burtonは「ほとんど一夜にして流れが変わったようだ」と語る。Museでの追加のコンバージョン約1,000件は同ブランドの有料Instagram広告の一つから生まれたもので、今月はこれまでにShopifyのエージェント注文タブを通じてMuse経由の取引が15件記録されている。"
-              },
-              {
-                "t": "p",
-                "x": "これらの数字は一つのブランドの、Cyber Week前後の短い期間のものだ。OpenAIの広報担当者は数字は比較できないとし、ChatGPTの週間ユーザーが12億人(1.2 billion)を超える点を挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "Profoundの研究者Allison Huangは83,000件を超えるユーザーとのやり取りを分析し、Museの会話の28%に購買意図があるのに対し、ChatGPTでは17%だったと明らかにした。少なくとも三人の広告バイヤーは、Metaのプラットフォーム内でまだ効果測定ができないため、MuseのROIを把握できないと述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Meta Muse为茶品牌\n带来转化超ChatGPT",
-          "body": "11月，Art of Tea从Muse获得近2,500次转化，ChatGPT仅267次。",
-          "mini_headline": "Muse带货胜过ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "图片来源：Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9月，ChatGPT是Art of Tea来自AI平台的最大转化来源，为这家茶品牌的网站带来约3,000次自然转化。到11月，这一数字降至仅267次。与此同时，9月8日上线的Meta旗下Muse在11月带来了近2,500次自然转化。"
-              },
-              {
-                "t": "p",
-                "x": "Art of Tea增长总监Lisa Burton说：“几乎像是转眼之间就发生了这种转变。”Muse上另有约1,000次转化来自该品牌的某条Instagram付费广告；本月迄今，通过Shopify的代理式订单标签页，已记录15笔Muse交易。"
-              },
-              {
-                "t": "p",
-                "x": "这些数据来自单个品牌在Cyber Week前后的短时间段。OpenAI发言人表示这些数据不具可比性，并指出ChatGPT每周用户超过12亿（1.2 billion）。"
-              },
-              {
-                "t": "p",
-                "x": "Profound研究员Allison Huang分析了超过83,000次用户对话，发现Muse上28%的对话带有商业意图，而ChatGPT为17%。至少三位广告采购方表示，由于Meta平台内尚无法进行效果衡量，他们无法将ROI归因于Muse。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Muse de Meta convierte más\nque ChatGPT para una marca de té",
-          "body": "En noviembre, Art of Tea registró casi 2,500 conversiones orgánicas desde Muse, de Meta, frente a solo 267 de ChatGPT.",
-          "mini_headline": "Muse supera a ChatGPT en ventas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "Crédito: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "En septiembre, ChatGPT era la principal fuente de conversiones de Art of Tea entre las plataformas de AI, con unas 3,000 conversiones orgánicas hacia el sitio web de la marca de té. En noviembre, esa cifra cayó a solo 267. Mientras tanto, Muse, de Meta, lanzado el 8 de septiembre, generó casi 2,500 conversiones orgánicas en noviembre."
-              },
-              {
-                "t": "p",
-                "x": "“Casi parece que este giro ocurrió de la noche a la mañana”, dijo Lisa Burton, directora de crecimiento de Art of Tea. Unas 1,000 conversiones adicionales en Muse procedieron de uno de los anuncios pagados de la marca en Instagram, y en lo que va de mes ha registrado 15 transacciones de Muse a través de la pestaña de pedidos agénticos de Shopify."
-              },
-              {
-                "t": "p",
-                "x": "Las cifras corresponden a una sola marca durante un periodo breve en torno a la Cyber Week. Un portavoz de OpenAI afirmó que las cifras no son comparables y destacó que ChatGPT tiene más de 1.2 mil millones de usuarios semanales."
-              },
-              {
-                "t": "p",
-                "x": "Allison Huang, investigadora de Profound, analizó más de 83,000 interacciones de usuarios y halló que el 28% de las conversaciones en Muse tiene intención comercial, frente al 17% en ChatGPT. Al menos tres compradores de medios dijeron que no pueden atribuir ROI a Muse porque la medición aún no está disponible en la plataforma de Meta."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Meta Muse가\nChatGPT 전환 추월",
-          "body": "11월 Muse 전환은 약 2,500건, ChatGPT는 267건에 그쳤다.",
-          "mini_headline": "Muse, 판매 전환서 ChatGPT 앞서",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "사진: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9월에는 ChatGPT가 AI 플랫폼 가운데 Art of Tea의 전환을 가장 많이 이끌어, 이 차 브랜드 웹사이트로 약 3,000건의 오가닉 전환을 보냈다. 11월에는 이 수치가 267건으로 떨어졌다. 반면 9월 8일 출시된 Meta의 Muse는 11월 한 달 동안 약 2,500건의 오가닉 전환을 이끌었다."
-              },
-              {
-                "t": "p",
-                "x": "Art of Tea의 성장 담당 디렉터 Lisa Burton은 “거의 하룻밤 사이에 흐름이 뒤바뀐 것 같다”고 말했다. Muse에서 나온 추가 전환 약 1,000건은 브랜드의 유료 Instagram 광고 하나에서 비롯됐고, 이달 들어 지금까지 Shopify의 에이전트 주문 탭을 통해 Muse 거래 15건이 기록됐다."
-              },
-              {
-                "t": "p",
-                "x": "이 수치는 한 브랜드가 Cyber Week 전후의 짧은 기간에 얻은 것이다. OpenAI 대변인은 두 수치를 비교할 수 없다며, ChatGPT 주간 사용자가 12억 명(1.2 billion)을 넘는다고 짚었다."
-              },
-              {
-                "t": "p",
-                "x": "Profound 연구원 Allison Huang은 83,000건이 넘는 사용자 대화를 분석해 Muse 대화의 28%에 상업적 의도가 담겨 있으며 ChatGPT는 17%라는 결과를 얻었다. 광고 구매 담당자 최소 세 명은 Meta 플랫폼 안에서 아직 측정 기능을 쓸 수 없어 Muse의 ROI를 산정하지 못한다고 말했다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Meta Museが\n成果でChatGPT超え",
-          "body": "Art of Teaの11月の成果はMuse約2,500件、ChatGPT 267件だ。",
-          "mini_headline": "MuseがChatGPTを上回る",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "写真: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9月、AIプラットフォームからArt of Teaへのコンバージョンを最も多くもたらしていたのはChatGPTで、同ブランドのウェブサイトに約3,000件のオーガニックコンバージョンを送っていた。11月にはその数が267件にまで落ち込んだ。一方、9月8日に公開されたMetaのMuseは、11月に約2,500件のオーガニックコンバージョンを生んだ。"
-              },
-              {
-                "t": "p",
-                "x": "Art of Teaのグロース担当ディレクター、Lisa Burtonは「ほとんど一夜にして流れが変わったようだ」と語る。Museでの追加のコンバージョン約1,000件は同ブランドの有料Instagram広告の一つから生まれたもので、今月はこれまでにShopifyのエージェント注文タブを通じてMuse経由の取引が15件記録されている。"
-              },
-              {
-                "t": "p",
-                "x": "これらの数字は一つのブランドの、Cyber Week前後の短い期間のものだ。OpenAIの広報担当者は数字は比較できないとし、ChatGPTの週間ユーザーが12億人(1.2 billion)を超える点を挙げた。"
-              },
-              {
-                "t": "p",
-                "x": "Profoundの研究者Allison Huangは83,000件を超えるユーザーとのやり取りを分析し、Museの会話の28%に購買意図があるのに対し、ChatGPTでは17%だったと明らかにした。少なくとも三人の広告バイヤーは、Metaのプラットフォーム内でまだ効果測定ができないため、MuseのROIを把握できないと述べた。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Meta Muse为茶品牌\n带来转化超ChatGPT",
-          "body": "11月，Art of Tea从Muse获得近2,500次转化，ChatGPT仅267次。",
-          "mini_headline": "Muse带货胜过ChatGPT",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "图片来源：Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "9月，ChatGPT是Art of Tea来自AI平台的最大转化来源，为这家茶品牌的网站带来约3,000次自然转化。到11月，这一数字降至仅267次。与此同时，9月8日上线的Meta旗下Muse在11月带来了近2,500次自然转化。"
-              },
-              {
-                "t": "p",
-                "x": "Art of Tea增长总监Lisa Burton说：“几乎像是转眼之间就发生了这种转变。”Muse上另有约1,000次转化来自该品牌的某条Instagram付费广告；本月迄今，通过Shopify的代理式订单标签页，已记录15笔Muse交易。"
-              },
-              {
-                "t": "p",
-                "x": "这些数据来自单个品牌在Cyber Week前后的短时间段。OpenAI发言人表示这些数据不具可比性，并指出ChatGPT每周用户超过12亿（1.2 billion）。"
-              },
-              {
-                "t": "p",
-                "x": "Profound研究员Allison Huang分析了超过83,000次用户对话，发现Muse上28%的对话带有商业意图，而ChatGPT为17%。至少三位广告采购方表示，由于Meta平台内尚无法进行效果衡量，他们无法将ROI归因于Muse。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Muse de Meta convierte más\nque ChatGPT para una marca de té",
-          "body": "En noviembre, Art of Tea registró casi 2,500 conversiones orgánicas desde Muse, de Meta, frente a solo 267 de ChatGPT.",
-          "mini_headline": "Muse supera a ChatGPT en ventas",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=1240",
-                "cap": "Crédito: Smith Collection/Gado / Contributor"
-              },
-              {
-                "t": "p",
-                "x": "En septiembre, ChatGPT era la principal fuente de conversiones de Art of Tea entre las plataformas de AI, con unas 3,000 conversiones orgánicas hacia el sitio web de la marca de té. En noviembre, esa cifra cayó a solo 267. Mientras tanto, Muse, de Meta, lanzado el 8 de septiembre, generó casi 2,500 conversiones orgánicas en noviembre."
-              },
-              {
-                "t": "p",
-                "x": "“Casi parece que este giro ocurrió de la noche a la mañana”, dijo Lisa Burton, directora de crecimiento de Art of Tea. Unas 1,000 conversiones adicionales en Muse procedieron de uno de los anuncios pagados de la marca en Instagram, y en lo que va de mes ha registrado 15 transacciones de Muse a través de la pestaña de pedidos agénticos de Shopify."
-              },
-              {
-                "t": "p",
-                "x": "Las cifras corresponden a una sola marca durante un periodo breve en torno a la Cyber Week. Un portavoz de OpenAI afirmó que las cifras no son comparables y destacó que ChatGPT tiene más de 1.2 mil millones de usuarios semanales."
-              },
-              {
-                "t": "p",
-                "x": "Allison Huang, investigadora de Profound, analizó más de 83,000 interacciones de usuarios y halló que el 28% de las conversaciones en Muse tiene intención comercial, frente al 17% en ChatGPT. Al menos tres compradores de medios dijeron que no pueden atribuir ROI a Muse porque la medición aún no está disponible en la plataforma de Meta."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "google-search-shrinkflation",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
-      "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
-      "mini_headline": "검색 광고 축소, 승자는 Google",
-      "tool": "Marketing",
-      "source": "Digiday",
-      "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "full": {
-        "mode": "summary",
-        "blocks": [
           {
             "t": "img",
-            "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+            "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+            "cap": "Menachem Ani의 게시물. 1월 14일부터 시작되는 자동 이미지 개선과 2027년 1월 31일 이미지 크기 마감일을 알리는 Google 이메일이 담겨 있다."
           },
           {
             "t": "p",
-            "x": "검색에도 슈링크플레이션 조짐이 보인다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔다. 그러나 유료 클릭 증가율은 직전 두 분기 각 13%에서 셋째 분기 8%로 꺾였다. 클릭당 가격은 그사이에도 올랐다. Alphabet 공시를 보면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
+            "x": "설정이 켜지면 Merchant Center는 텍스트, 워터마크, 로고 같은 홍보용 오버레이를 걷어내고 최소 요구 크기에 못 미치는 이미지는 업스케일한다. 이 과정에서 \"새로운 장면이나 크리에이티브 요소를 생성하지 않는다.\" 업스케일링은 \"점진적으로 배포되고 있다.\""
           },
           {
             "t": "p",
-            "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Digiday 타운홀에 모인 에이전시 임원들 말로는 고객사가 검색 예산을 줄이지는 않는다. 다만 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다. 한 에이전시는 내년 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토 중이다."
-          },
-          {
-            "t": "p",
-            "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion에 이를 것으로 본다. Kate Scott-Dawkins는 이를 “관리된 잠식(managed cannibalization)”이라고 불렀다."
+            "x": "자동으로 개선되지 않는 이미지도 있어서 판매자는 \"크기 요건을 충족하지 못하는 나머지 이미지를 2027년 1월 31일까지 직접 업데이트해야 한다.\" 설정은 Products 아래 Automations 탭에 있다. 이메일을 받은 계정이라면 이제 옵트인이 아니라 옵트아웃을 할지가 관건이다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Search ads shrink as Google\nkeeps cashing in",
-          "body": "Google's paid-click growth slowed to 8% in Q3 while CPCs kept rising, as AI Overviews leave less room for ads.",
-          "mini_headline": "Search ads shrink, Google wins",
+          "headline": "Google will auto-fix product\nimages in Merchant Center",
+          "body": "From Jan. 14 Google will auto-enable image fixes for notified accounts, upscaling low-res photos and stripping overlays.",
+          "mini_headline": "Merchant Center image auto-fixes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "Search is starting to show signs of shrinkflation. Alphabet says searches on Google are growing at their fastest rate in five years, yet growth in paid clicks slowed to 8% in the third quarter, down from 13% in each of the previous two, while the price of each click kept climbing. Alphabet’s filings put that CPC rise at 3% in the second quarter and 4% in the third."
+                "x": "Starting Jan. 14, Google will turn on automatic image improvements for Merchant Center accounts notified by email. It will try to improve qualifying low-resolution images ahead of the 500 x 500 pixel minimum image size requirement coming into effect on Jan. 31, changes made “without altering your products’ appearance.”"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Ani’s post showing Google’s email about automatic image improvements starting January 14 and the January 31, 2027 image size deadline."
               },
               {
                 "t": "p",
-                "x": "“If you look at ad presence in AI Overviews, there’s a lot less space for advertisers to compete for, which means the few spots of premium visibility will cost a lot more,” said Farhad Divecha of AccuraCast."
+                "x": "With the setting enabled, Merchant Center will strip out any promotional overlay, such as text, a watermark or a logo, and upscale the image if it is smaller than the minimum required dimensions. The process “does not generate new scenes or creative elements.” Upscaling is “rolling out gradually.”"
               },
               {
                 "t": "p",
-                "x": "Agency execs at a Digiday town hall said clients aren’t cutting search budgets, but many customers are “not clicking on ads” and get what they need from AI Overviews and organic listings. One agency is weighing shifting around 15% of a client’s search budget elsewhere next year."
-              },
-              {
-                "t": "p",
-                "x": "Performance Max lets a dollar pulled from search land in another Google product. WPP Media expects generative search ad revenue to more than double next year to about $23 billion — “managed cannibalization,” in Kate Scott-Dawkins’ words."
+                "x": "Some images can’t be automatically enhanced, so merchants “must update any remaining images that don’t meet the size requirements manually by January 31, 2027.” The setting is on the Automations tab under Products. For merchants whose accounts got the email, it’s now a question of opting out, rather than opting in."
               }
             ]
           }
         },
         "ko": {
-          "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
-          "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
-          "mini_headline": "검색 광고 축소, 승자는 Google",
+          "headline": "Google, 상품 이미지\n자동 보정 나선다",
+          "body": "Google이 1월 14일부터 통보한 계정의 상품 이미지를 자동 보정한다.",
+          "mini_headline": "Merchant Center 이미지 자동 보정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "검색에도 슈링크플레이션 조짐이 보인다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔다. 그러나 유료 클릭 증가율은 직전 두 분기 각 13%에서 셋째 분기 8%로 꺾였다. 클릭당 가격은 그사이에도 올랐다. Alphabet 공시를 보면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
+                "x": "Google은 1월 14일부터 이메일로 통보받은 Merchant Center 계정에 자동 이미지 개선 기능을 켠다. 1월 31일부터 500 x 500 픽셀 최소 이미지 크기 요건이 시행되는데, 그 전에 조건에 맞는 저해상도 이미지를 손보려는 조치다. 변경은 \"상품의 외관을 바꾸지 않고\" 이뤄진다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Ani의 게시물. 1월 14일부터 시작되는 자동 이미지 개선과 2027년 1월 31일 이미지 크기 마감일을 알리는 Google 이메일이 담겨 있다."
               },
               {
                 "t": "p",
-                "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
+                "x": "설정이 켜지면 Merchant Center는 텍스트, 워터마크, 로고 같은 홍보용 오버레이를 걷어내고 최소 요구 크기에 못 미치는 이미지는 업스케일한다. 이 과정에서 \"새로운 장면이나 크리에이티브 요소를 생성하지 않는다.\" 업스케일링은 \"점진적으로 배포되고 있다.\""
               },
               {
                 "t": "p",
-                "x": "Digiday 타운홀에 모인 에이전시 임원들 말로는 고객사가 검색 예산을 줄이지는 않는다. 다만 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다. 한 에이전시는 내년 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토 중이다."
-              },
-              {
-                "t": "p",
-                "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion에 이를 것으로 본다. Kate Scott-Dawkins는 이를 “관리된 잠식(managed cannibalization)”이라고 불렀다."
+                "x": "자동으로 개선되지 않는 이미지도 있어서 판매자는 \"크기 요건을 충족하지 못하는 나머지 이미지를 2027년 1월 31일까지 직접 업데이트해야 한다.\" 설정은 Products 아래 Automations 탭에 있다. 이메일을 받은 계정이라면 이제 옵트인이 아니라 옵트아웃을 할지가 관건이다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "検索広告は縮んでも\nGoogleは稼ぎ続ける",
-          "body": "Googleの有料クリックの伸びはQ3に8%へ鈍化したが、CPCsは上昇を続けた。",
-          "mini_headline": "検索広告は縮小、Googleは得をする",
+          "headline": "Google、商品画像を\n自動で修正へ",
+          "body": "Googleは1月14日から、通知済みアカウントの商品画像を自動で修正する。",
+          "mini_headline": "Merchant Centerの画像自動修正",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "検索にシュリンクフレーションの兆しが見え始めている。AlphabetはGoogleでの検索数がここ五年で最も速いペースで伸びているとするが、有料クリックの伸びはそれ以前の二四半期でいずれも13%だったのが、第三四半期には8%に鈍化した。その一方でクリック単価は上がり続けた。Alphabetの開示資料によると、CPCの上昇率は第二四半期が3%、第三四半期が4%だった。"
+                "x": "Googleは1月14日から、メールで通知したMerchant Centerアカウントで画像の自動改善を有効にする。1月31日に施行される500 x 500ピクセルの最小画像サイズ要件に先立ち、条件を満たす低解像度画像の改善を試みるもので、変更は「商品の見た目を変えることなく」行われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Aniの投稿。1月14日に始まる画像の自動改善と、2027年1月31日の画像サイズ期限を伝えるGoogleのメールが写っている。"
               },
               {
                 "t": "p",
-                "x": "AccuraCastのFarhad Divechaは「AI Overviewsでの広告の露出を見ると、広告主が競える枠はずっと少ない。つまり、目立つ数少ない枠の価格はずっと高くなる」と述べた。"
+                "x": "この設定を有効にすると、Merchant Centerはテキスト、透かし、ロゴといった販促用オーバーレイを取り除き、画像が最小要件サイズより小さければアップスケールする。この処理は「新たなシーンやクリエイティブ要素を生成しない」。アップスケールは「段階的に展開中」だ。"
               },
               {
                 "t": "p",
-                "x": "Digidayのタウンホールに参加したエージェンシー幹部らは、クライアントは検索予算を削っていないものの、多くの消費者が「広告をクリックせず」、AI Overviewsやオーガニックの検索結果から必要な情報を得ていると話した。あるエージェンシーは、来年クライアントの検索予算の約15%を別の用途に移すことを検討している。"
-              },
-              {
-                "t": "p",
-                "x": "Performance Maxを使えば、検索から引き揚げた予算が別のGoogle製品に回る。WPP Mediaは、生成型検索の広告収入が来年には倍以上に増え、約$23 billion に達すると予測する。Kate Scott-Dawkinsの言葉を借りれば「管理されたカニバリゼーション(managed cannibalization)」だ。"
+                "x": "自動で改善できない画像もあるため、販売者は「サイズ要件を満たさない残りの画像を2027年1月31日までに手動で更新しなければならない」。設定はProductsの下のAutomationsタブにある。メールを受け取ったアカウントの販売者にとっては、オプトインではなくオプトアウトするかどうかが問題になる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "搜索广告缩水\nGoogle照样赚钱",
-          "body": "Google付费点击增速在Q3放缓至8%，而CPCs持续上涨。",
-          "mini_headline": "搜索广告缩水，Google受益",
+          "headline": "Google将自动修复\n商品图片",
+          "body": "Google自1月14日起为已通知账户自动修复图片,放大低分辨率照片并去除叠加层。",
+          "mini_headline": "Merchant Center图片自动修复",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "搜索开始出现“缩水式通胀”的迹象。Alphabet称，Google搜索量正以五年来最快的速度增长，但付费点击增速在第三季度放缓至8%，而此前两个季度均为13%；与此同时，每次点击的价格持续攀升。Alphabet的财报文件显示，CPC在第二季度上涨3%，第三季度上涨4%。"
+                "x": "自1月14日起,Google将为收到电子邮件通知的Merchant Center账户开启自动图片改进。在500 x 500像素的最低图片尺寸要求于1月31日生效之前,它会尝试改进符合条件的低分辨率图片,这些改动“不会改变产品的外观”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Ani的帖子,展示了Google关于自1月14日起自动改进图片以及2027年1月31日图片尺寸截止日期的邮件。"
               },
               {
                 "t": "p",
-                "x": "AccuraCast的Farhad Divecha说：“看看AI Overviews里的广告展示，广告主可竞争的空间少了很多，这意味着为数不多的优质曝光位置会贵得多。”"
+                "x": "启用该设置后,Merchant Center会去除文字、水印或标志等任何促销叠加层,并在图片小于最低尺寸要求时将其放大。该过程“不会生成新的场景或创意元素”。放大功能正在“逐步推出”。"
               },
               {
                 "t": "p",
-                "x": "在Digiday的一场座谈会上，代理商高管们表示，客户并没有削减搜索预算，但许多消费者“不点广告”，而是从AI Overviews和自然搜索结果中获取所需信息。某家代理商正考虑明年将一位客户约15%的搜索预算转投他处。"
-              },
-              {
-                "t": "p",
-                "x": "借助Performance Max，从搜索中撤出的预算可以流向Google的其他产品。WPP Media预计，生成式搜索广告收入明年将翻倍有余，达到约$23 billion ——用Kate Scott-Dawkins的话说，这是“可控的自我蚕食”（managed cannibalization）。"
+                "x": "部分图片无法自动增强,因此商家“必须在2027年1月31日前手动更新其余不符合尺寸要求的图片”。该设置位于Products下的Automations标签页中。对于账户收到邮件的商家来说,现在的问题变成了是否选择退出,而不是选择加入。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La búsqueda paga se encoge\ny Google sigue ganando",
-          "body": "El crecimiento de clics pagados de Google bajó al 8% en Q3 y los CPCs subieron, con menos espacio en AI Overviews.",
-          "mini_headline": "Menos anuncios, más ingresos para Google",
+          "headline": "Google corregirá automáticamente\nlas imágenes de Merchant Center",
+          "body": "Desde el 14 de enero, Google ampliará fotos de baja resolución y quitará superposiciones en cuentas avisadas.",
+          "mini_headline": "Correcciones automáticas en Merchant Center",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "La búsqueda empieza a mostrar signos de reduflación. Alphabet afirma que las búsquedas en Google crecen al ritmo más rápido en cinco años, pero el crecimiento de los clics pagados se frenó al 8% en el tercer trimestre, frente al 13% de cada uno de los dos anteriores, mientras el precio de cada clic siguió subiendo. Los informes de Alphabet sitúan ese aumento del CPC en el 3% en el segundo trimestre y el 4% en el tercero."
+                "x": "A partir del 14 de enero, Google activará mejoras automáticas de imagen en las cuentas de Merchant Center a las que avisó por correo electrónico. Intentará mejorar las imágenes de baja resolución que cumplan los requisitos antes de que entre en vigor, el 31 de enero, el requisito de tamaño mínimo de imagen de 500 x 500 píxeles, con cambios hechos \"sin alterar la apariencia de tus productos\"."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Publicación de Menachem Ani con el correo de Google sobre las mejoras automáticas de imagen a partir del 14 de enero y el plazo de tamaño de imagen del 31 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "“Si se observa la presencia publicitaria en AI Overviews, hay mucho menos espacio por el que puedan competir los anunciantes, lo que significa que los pocos espacios de máxima visibilidad costarán mucho más”, dijo Farhad Divecha, de AccuraCast."
+                "x": "Con el ajuste activado, Merchant Center eliminará cualquier superposición promocional, como texto, una marca de agua o un logotipo, y ampliará la imagen si es más pequeña que las dimensiones mínimas exigidas. El proceso \"no genera escenas nuevas ni elementos creativos\". La ampliación \"se está desplegando gradualmente\"."
               },
               {
                 "t": "p",
-                "x": "Ejecutivos de agencias en un encuentro de Digiday dijeron que los clientes no están recortando sus presupuestos de búsqueda, pero que muchos consumidores “no hacen clic en los anuncios” y obtienen lo que necesitan de AI Overviews y de los resultados orgánicos. Una agencia estudia trasladar el próximo año cerca del 15% del presupuesto de búsqueda de un cliente a otros canales."
-              },
-              {
-                "t": "p",
-                "x": "Performance Max permite que un dólar retirado de la búsqueda acabe en otro producto de Google. WPP Media prevé que los ingresos publicitarios de la búsqueda generativa se dupliquen con creces el próximo año, hasta unos 23 mil millones de dólares: una “canibalización gestionada”, en palabras de Kate Scott-Dawkins."
+                "x": "Algunas imágenes no se pueden mejorar automáticamente, por lo que los comerciantes \"deben actualizar manualmente antes del 31 de enero de 2027 las imágenes restantes que no cumplan los requisitos de tamaño\". El ajuste está en la pestaña Automations, dentro de Products. Para los comerciantes cuyas cuentas recibieron el correo, ahora la cuestión es desactivarlo, no activarlo."
               }
             ]
           }
@@ -877,121 +521,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "검색 광고는 줄어도\nGoogle은 더 번다",
-          "body": "Google 유료 클릭 증가율은 Q3에 8%로 둔화했지만 CPCs는 계속 올랐다.",
-          "mini_headline": "검색 광고 축소, 승자는 Google",
+          "headline": "Google, 상품 이미지\n자동 보정 나선다",
+          "body": "Google이 1월 14일부터 통보 계정의 상품 이미지를 자동 보정한다.",
+          "mini_headline": "Merchant Center 이미지 자동 보정",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "검색에 슈링크플레이션 조짐이 보이기 시작했다. Alphabet은 Google 검색량이 지난 다섯 해 중 가장 빠르게 늘고 있다고 밝혔지만, 유료 클릭 증가율은 직전 두 분기의 각 13%에서 셋째 분기 8%로 둔화했다. 그사이 클릭당 가격은 계속 올랐다. Alphabet 공시에 따르면 CPC 상승률은 둘째 분기 3%, 셋째 분기 4%였다."
+                "x": "Google은 1월 14일부터 이메일로 통보받은 Merchant Center 계정에 자동 이미지 개선 기능을 켠다. 1월 31일 시행되는 500 x 500 픽셀 최소 이미지 크기 요건에 앞서 조건에 맞는 저해상도 이미지를 개선하려는 것으로, 이 변경은 \"상품의 외관을 바꾸지 않고\" 이뤄진다."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Ani의 게시물. 1월 14일부터 시작되는 자동 이미지 개선과 2027년 1월 31일 이미지 크기 마감일을 알리는 Google 이메일이 담겨 있다."
               },
               {
                 "t": "p",
-                "x": "AccuraCast의 Farhad Divecha는 “AI Overviews 안의 광고 노출을 보면 광고주가 경쟁할 공간이 훨씬 줄었다. 눈에 잘 띄는 몇 안 되는 자리는 그만큼 훨씬 비싸질 것”이라고 말했다."
+                "x": "이 설정이 켜지면 Merchant Center는 텍스트, 워터마크, 로고 같은 홍보용 오버레이를 제거하고, 이미지가 최소 요구 크기보다 작으면 업스케일한다. 이 과정은 \"새로운 장면이나 크리에이티브 요소를 생성하지 않는다.\" 업스케일링은 \"점진적으로 배포되고 있다.\""
               },
               {
                 "t": "p",
-                "x": "Digiday 타운홀에 모인 에이전시 임원들은 고객사가 검색 예산을 줄이지는 않지만, 많은 소비자가 “광고를 클릭하지 않고” AI Overviews와 오가닉 검색 결과에서 필요한 것을 얻는다고 말했다. 한 에이전시는 내년에 고객사 검색 예산의 약 15%를 다른 곳으로 옮기는 방안을 검토하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "Performance Max를 쓰면 검색에서 빠진 예산이 다른 Google 상품으로 옮겨 간다. WPP Media는 생성형 검색 광고 매출이 내년에 두 배 넘게 늘어 약 $23 billion 규모에 이를 것으로 내다본다. Kate Scott-Dawkins의 표현을 빌리면 “관리된 잠식(managed cannibalization)”이다."
+                "x": "일부 이미지는 자동으로 개선할 수 없으므로, 판매자는 \"크기 요건을 충족하지 못하는 나머지 이미지를 2027년 1월 31일까지 직접 업데이트해야 한다.\" 이 설정은 Products 아래 Automations 탭에 있다. 이메일을 받은 계정의 판매자에게는 이제 옵트인이 아니라 옵트아웃 여부가 문제가 된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "検索広告は縮んでも\nGoogleは稼ぎ続ける",
-          "body": "Googleの有料クリックの伸びはQ3に8%へ鈍化したが、CPCsは上昇を続けた。",
-          "mini_headline": "検索広告は縮小、Googleは得をする",
+          "headline": "Google、商品画像を\n自動で修正へ",
+          "body": "Googleは1月14日から、通知済みアカウントの商品画像を自動で修正する。",
+          "mini_headline": "Merchant Centerの画像自動修正",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "検索にシュリンクフレーションの兆しが見え始めている。AlphabetはGoogleでの検索数がここ五年で最も速いペースで伸びているとするが、有料クリックの伸びはそれ以前の二四半期でいずれも13%だったのが、第三四半期には8%に鈍化した。その一方でクリック単価は上がり続けた。Alphabetの開示資料によると、CPCの上昇率は第二四半期が3%、第三四半期が4%だった。"
+                "x": "Googleは1月14日から、メールで通知したMerchant Centerアカウントで画像の自動改善を有効にする。1月31日に施行される500 x 500ピクセルの最小画像サイズ要件に先立ち、条件を満たす低解像度画像の改善を試みるもので、変更は「商品の見た目を変えることなく」行われる。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Aniの投稿。1月14日に始まる画像の自動改善と、2027年1月31日の画像サイズ期限を伝えるGoogleのメールが写っている。"
               },
               {
                 "t": "p",
-                "x": "AccuraCastのFarhad Divechaは「AI Overviewsでの広告の露出を見ると、広告主が競える枠はずっと少ない。つまり、目立つ数少ない枠の価格はずっと高くなる」と述べた。"
+                "x": "この設定を有効にすると、Merchant Centerはテキスト、透かし、ロゴといった販促用オーバーレイを取り除き、画像が最小要件サイズより小さければアップスケールする。この処理は「新たなシーンやクリエイティブ要素を生成しない」。アップスケールは「段階的に展開中」だ。"
               },
               {
                 "t": "p",
-                "x": "Digidayのタウンホールに参加したエージェンシー幹部らは、クライアントは検索予算を削っていないものの、多くの消費者が「広告をクリックせず」、AI Overviewsやオーガニックの検索結果から必要な情報を得ていると話した。あるエージェンシーは、来年クライアントの検索予算の約15%を別の用途に移すことを検討している。"
-              },
-              {
-                "t": "p",
-                "x": "Performance Maxを使えば、検索から引き揚げた予算が別のGoogle製品に回る。WPP Mediaは、生成型検索の広告収入が来年には倍以上に増え、約$23 billion に達すると予測する。Kate Scott-Dawkinsの言葉を借りれば「管理されたカニバリゼーション(managed cannibalization)」だ。"
+                "x": "自動で改善できない画像もあるため、販売者は「サイズ要件を満たさない残りの画像を2027年1月31日までに手動で更新しなければならない」。設定はProductsの下のAutomationsタブにある。メールを受け取ったアカウントの販売者にとっては、オプトインではなくオプトアウトするかどうかが問題になる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "搜索广告缩水\nGoogle照样赚钱",
-          "body": "Google付费点击增速在Q3放缓至8%，而CPCs持续上涨。",
-          "mini_headline": "搜索广告缩水，Google受益",
+          "headline": "Google将自动修复\n商品图片",
+          "body": "Google自1月14日起为已通知账户自动修复图片,放大低分辨率照片并去除叠加层。",
+          "mini_headline": "Merchant Center图片自动修复",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "搜索开始出现“缩水式通胀”的迹象。Alphabet称，Google搜索量正以五年来最快的速度增长，但付费点击增速在第三季度放缓至8%，而此前两个季度均为13%；与此同时，每次点击的价格持续攀升。Alphabet的财报文件显示，CPC在第二季度上涨3%，第三季度上涨4%。"
+                "x": "自1月14日起,Google将为收到电子邮件通知的Merchant Center账户开启自动图片改进。在500 x 500像素的最低图片尺寸要求于1月31日生效之前,它会尝试改进符合条件的低分辨率图片,这些改动“不会改变产品的外观”。"
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Menachem Ani的帖子,展示了Google关于自1月14日起自动改进图片以及2027年1月31日图片尺寸截止日期的邮件。"
               },
               {
                 "t": "p",
-                "x": "AccuraCast的Farhad Divecha说：“看看AI Overviews里的广告展示，广告主可竞争的空间少了很多，这意味着为数不多的优质曝光位置会贵得多。”"
+                "x": "启用该设置后,Merchant Center会去除文字、水印或标志等任何促销叠加层,并在图片小于最低尺寸要求时将其放大。该过程“不会生成新的场景或创意元素”。放大功能正在“逐步推出”。"
               },
               {
                 "t": "p",
-                "x": "在Digiday的一场座谈会上，代理商高管们表示，客户并没有削减搜索预算，但许多消费者“不点广告”，而是从AI Overviews和自然搜索结果中获取所需信息。某家代理商正考虑明年将一位客户约15%的搜索预算转投他处。"
-              },
-              {
-                "t": "p",
-                "x": "借助Performance Max，从搜索中撤出的预算可以流向Google的其他产品。WPP Media预计，生成式搜索广告收入明年将翻倍有余，达到约$23 billion ——用Kate Scott-Dawkins的话说，这是“可控的自我蚕食”（managed cannibalization）。"
+                "x": "部分图片无法自动增强,因此商家“必须在2027年1月31日前手动更新其余不符合尺寸要求的图片”。该设置位于Products下的Automations标签页中。对于账户收到邮件的商家来说,现在的问题变成了是否选择退出,而不是选择加入。"
               }
             ]
           }
         },
         "es": {
-          "headline": "La búsqueda paga se encoge\ny Google sigue ganando",
-          "body": "El crecimiento de clics pagados de Google bajó al 8% en Q3 y los CPCs subieron, con menos espacio en AI Overviews.",
-          "mini_headline": "Menos anuncios, más ingresos para Google",
+          "headline": "Google corregirá automáticamente\nlas imágenes de Merchant Center",
+          "body": "Desde el 14 de enero, Google ampliará fotos de baja resolución y quitará superposiciones en cuentas avisadas.",
+          "mini_headline": "Correcciones automáticas en Merchant Center",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg?w=1030&h=579&crop=1"
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
               },
               {
                 "t": "p",
-                "x": "La búsqueda empieza a mostrar signos de reduflación. Alphabet afirma que las búsquedas en Google crecen al ritmo más rápido en cinco años, pero el crecimiento de los clics pagados se frenó al 8% en el tercer trimestre, frente al 13% de cada uno de los dos anteriores, mientras el precio de cada clic siguió subiendo. Los informes de Alphabet sitúan ese aumento del CPC en el 3% en el segundo trimestre y el 4% en el tercero."
+                "x": "A partir del 14 de enero, Google activará mejoras automáticas de imagen en las cuentas de Merchant Center a las que avisó por correo electrónico. Intentará mejorar las imágenes de baja resolución que cumplan los requisitos antes de que entre en vigor, el 31 de enero, el requisito de tamaño mínimo de imagen de 500 x 500 píxeles, con cambios hechos \"sin alterar la apariencia de tus productos\"."
+              },
+              {
+                "t": "img",
+                "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+                "cap": "Publicación de Menachem Ani con el correo de Google sobre las mejoras automáticas de imagen a partir del 14 de enero y el plazo de tamaño de imagen del 31 de enero de 2027."
               },
               {
                 "t": "p",
-                "x": "“Si se observa la presencia publicitaria en AI Overviews, hay mucho menos espacio por el que puedan competir los anunciantes, lo que significa que los pocos espacios de máxima visibilidad costarán mucho más”, dijo Farhad Divecha, de AccuraCast."
+                "x": "Con el ajuste activado, Merchant Center eliminará cualquier superposición promocional, como texto, una marca de agua o un logotipo, y ampliará la imagen si es más pequeña que las dimensiones mínimas exigidas. El proceso \"no genera escenas nuevas ni elementos creativos\". La ampliación \"se está desplegando gradualmente\"."
               },
               {
                 "t": "p",
-                "x": "Ejecutivos de agencias en un encuentro de Digiday dijeron que los clientes no están recortando sus presupuestos de búsqueda, pero que muchos consumidores “no hacen clic en los anuncios” y obtienen lo que necesitan de AI Overviews y de los resultados orgánicos. Una agencia estudia trasladar el próximo año cerca del 15% del presupuesto de búsqueda de un cliente a otros canales."
-              },
-              {
-                "t": "p",
-                "x": "Performance Max permite que un dólar retirado de la búsqueda acabe en otro producto de Google. WPP Media prevé que los ingresos publicitarios de la búsqueda generativa se dupliquen con creces el próximo año, hasta unos 23 mil millones de dólares: una “canibalización gestionada”, en palabras de Kate Scott-Dawkins."
+                "x": "Algunas imágenes no se pueden mejorar automáticamente, por lo que los comerciantes \"deben actualizar manualmente antes del 31 de enero de 2027 las imágenes restantes que no cumplan los requisitos de tamaño\". El ajuste está en la pestaña Automations, dentro de Products. Para los comerciantes cuyas cuentas recibieron el correo, ahora la cuestión es desactivarlo, no activarlo."
               }
             ]
           }
@@ -999,15 +647,15 @@
       }
     },
     {
-      "id": "dingell-medical-deepfakes-bill",
+      "id": "kochava-mcp-tiktok-agentic",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
-      "body": "법안은 플랫폼에 AI 의사 복제물 표시·삭제를 의무화하고 피해자 소송도 허용한다.",
-      "mini_headline": "AI 의사 복제 광고, 소송 대상",
+      "headline": "Kochava MCP로\nAI가 어트리뷰션 변경",
+      "body": "TikTok의 Kochava MCP엔 AI가 설정을 바꾸는 도구 19개가 있다.",
+      "mini_headline": "Kochava MCP, AI에 쓰기 권한",
       "tool": "Marketing",
       "source": "PPC Land",
-      "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/",
+      "url": "https://ppc.land/kochavas-mcp-in-tiktoks-agentic-hub-has-19-tools-that-let-ai-change-data/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -1015,179 +663,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-            "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
+            "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+            "cap": "TikTok Agentic Hub에 오른 Kochava MCP는 포스트백과 어트리뷰션 기간을 고치는 도구 19개를 AI에 준다"
           },
           {
             "t": "p",
-            "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 의료 제품을 팔거나 건강 정보를 전하는 데 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 쓰지 못하게 하는 법안이다."
+            "x": "Kochava는 2026년 12월 11일 발표한 \"Kochava for Advertisers\" MCP 서버를 TikTok Agentic Hub에 등록했다. TikTok Agentic Hub는 광고주용 AI 도구를 모아 둔 TikTok for Business 마켓플레이스다. Claude, Cursor, GitHub Copilot 같은 AI 어시스턴트가 어트리뷰션과 생애 가치 데이터를 읽어 들이고, 팀이 허용하면 캠페인, 트래커, 포스트백, 어트리뷰션 기간, SmartLinks까지 바꿀 수 있다."
           },
           {
             "t": "p",
-            "x": "면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 꾸민 오디오, 비디오, 시청각 콘텐츠가 대상이다. 가상의 의사나 텍스트 전용 챗봇은 빠진다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
+            "x": "Kochava의 GitHub README에 적힌 도구는 50개다. 31개는 읽기 전용이고 19개는 데이터를 쓰거나 지운다. 허브 목록에는 도구가 44개로 나온다. 무료 App Analytics는 데이터를 30일간 보존하고, 설정은 채팅 안에서 끝나며 API 키도 대화 중에 발급된다."
           },
           {
             "t": "p",
-            "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시하고, 법 위반임을 알았거나 합리적으로 알 수 있었다면 삭제해야 한다. 삭제 기한은 법안에 없다. 집행은 FTC가 맡는다. 피해를 입은 개인은 연방 법원에서 플랫폼에 소송을 걸 수 있고, 분쟁 전 중재 조항으로도 이를 막지 못한다."
-          },
-          {
-            "t": "p",
-            "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 이름을 올린 공동 발의자는 없다. 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
+            "x": "Kochava는 분석으로 먼저 시작하고 나서 \"원하는 곳 어디에든 둘 수 있는 human-in-the-loop 승인 단계\"를 넣으라고 권한다. 그런데 문서에 Kochava 쪽 승인 절차는 없고, 에이전트 변경 기록은 두 문서 어디에도 나오지 않는다. Advertiser Solutions 총괄(GM) Jason Hicks는 \"광고주가 AI 활용과 데이터 보안 중 하나를 골라야 해서는 안 된다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Bill targets AI clones\nof real doctors in ads",
-          "body": "The Stop Medical Deepfakes Act would make platforms label and remove AI replicas of doctors, and let harmed people sue.",
-          "mini_headline": "AI doctor-clone ads face suits",
+          "headline": "Kochava's MCP lets AI agents\nchange attribution settings",
+          "body": "In TikTok's Agentic Hub, Kochava's MCP has 19 tools that let AI agents change postbacks and attribution windows.",
+          "mini_headline": "Kochava MCP gives AI write access",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingell bill would ban AI deepfakes of real doctors in health ads and let people sue platforms"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "Kochava's MCP in TikTok's Agentic Hub gives AI 19 tools to edit postbacks and attribution windows"
               },
               {
                 "t": "p",
-                "x": "Rep. Debbie Dingell (D-Mich.) introduced the Stop Medical Deepfakes Act (H.R. 11337) on December 10, 2026. The bill would prohibit AI-generated replicas of real, licensed physicians used to sell medical products or provide health information."
+                "x": "Kochava has listed its \"Kochava for Advertisers\" MCP server, announced December 11, 2026, in TikTok's Agentic Hub, a TikTok for Business marketplace for AI tools for advertisers. AI assistants such as Claude, Cursor and GitHub Copilot can read attribution and lifetime value data and, once a team allows it, change campaigns, trackers, postbacks, attribution windows and SmartLinks."
               },
               {
                 "t": "p",
-                "x": "It covers audio, video, or audiovisual content that falsely shows a licensed physician endorsing a product or giving medical advice, but not invented doctors or text-only chatbots. Liability applies to knowing, reckless, or negligent conduct."
+                "x": "Kochava's GitHub README lists 50 tools: 31 read-only and 19 that write or delete data. The hub listing shows 44 tools. Free App Analytics includes 30 days of data retention and can be set up from inside a chat, with an API key returned in the conversation."
               },
               {
                 "t": "p",
-                "x": "Platforms would need to label such content as AI-generated and remove it once they know or reasonably should know it violates the law; the bill sets no removal deadline. The FTC would enforce the law, and harmed individuals could sue platforms in federal court, with predispute arbitration clauses unable to block these suits."
-              },
-              {
-                "t": "p",
-                "x": "Clearly labeled satire or parody, bona fide news or research disclosed as synthetic, and content the physician authorized in writing are exempt. The bill has no listed cosponsors, the 119th Congress ends January 3, 2027, and the American Medical Association endorses it."
+                "x": "Kochava recommends starting with analysis, then adding \"human-in-the-loop approval gates placed wherever you want them.\" Its documentation describes no approval step on Kochava's side, and neither document mentions a log of agent changes. \"Advertisers shouldn't have to choose between using AI and keeping their data secure,\" said Jason Hicks, GM of Advertiser Solutions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
-          "body": "법안은 플랫폼에 AI 의사 복제물 표시·삭제를 의무화하고 피해자 소송도 허용한다.",
-          "mini_headline": "AI 의사 복제 광고, 소송 대상",
+          "headline": "Kochava MCP로\nAI가 어트리뷰션 변경",
+          "body": "TikTok의 Kochava MCP엔 AI가 설정을 바꾸는 도구 19개가 있다.",
+          "mini_headline": "Kochava MCP, AI에 쓰기 권한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic Hub에 오른 Kochava MCP는 포스트백과 어트리뷰션 기간을 고치는 도구 19개를 AI에 준다"
               },
               {
                 "t": "p",
-                "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 의료 제품을 팔거나 건강 정보를 전하는 데 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 쓰지 못하게 하는 법안이다."
+                "x": "Kochava는 2026년 12월 11일 발표한 \"Kochava for Advertisers\" MCP 서버를 TikTok Agentic Hub에 등록했다. TikTok Agentic Hub는 광고주용 AI 도구를 모아 둔 TikTok for Business 마켓플레이스다. Claude, Cursor, GitHub Copilot 같은 AI 어시스턴트가 어트리뷰션과 생애 가치 데이터를 읽어 들이고, 팀이 허용하면 캠페인, 트래커, 포스트백, 어트리뷰션 기간, SmartLinks까지 바꿀 수 있다."
               },
               {
                 "t": "p",
-                "x": "면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 꾸민 오디오, 비디오, 시청각 콘텐츠가 대상이다. 가상의 의사나 텍스트 전용 챗봇은 빠진다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
+                "x": "Kochava의 GitHub README에 적힌 도구는 50개다. 31개는 읽기 전용이고 19개는 데이터를 쓰거나 지운다. 허브 목록에는 도구가 44개로 나온다. 무료 App Analytics는 데이터를 30일간 보존하고, 설정은 채팅 안에서 끝나며 API 키도 대화 중에 발급된다."
               },
               {
                 "t": "p",
-                "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시하고, 법 위반임을 알았거나 합리적으로 알 수 있었다면 삭제해야 한다. 삭제 기한은 법안에 없다. 집행은 FTC가 맡는다. 피해를 입은 개인은 연방 법원에서 플랫폼에 소송을 걸 수 있고, 분쟁 전 중재 조항으로도 이를 막지 못한다."
-              },
-              {
-                "t": "p",
-                "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 이름을 올린 공동 발의자는 없다. 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
+                "x": "Kochava는 분석으로 먼저 시작하고 나서 \"원하는 곳 어디에든 둘 수 있는 human-in-the-loop 승인 단계\"를 넣으라고 권한다. 그런데 문서에 Kochava 쪽 승인 절차는 없고, 에이전트 변경 기록은 두 문서 어디에도 나오지 않는다. Advertiser Solutions 총괄(GM) Jason Hicks는 \"광고주가 AI 활용과 데이터 보안 중 하나를 골라야 해서는 안 된다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "実在医師のAI複製\n広告を狙う法案",
-          "body": "法案はプラットフォームにAI医師の複製の表示と削除を求め、被害者の提訴も認める。",
-          "mini_headline": "AI医師クローン広告に訴訟リスク",
+          "headline": "Kochava MCPで\nAIが計測設定を変更",
+          "body": "TikTokのハブにあるKochava MCPは、AIが設定を変える19のツールを持つ。",
+          "mini_headline": "Kochava MCP、AIに書き込み権限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingellの法案は、健康広告で実在の医師のAIディープフェイクを禁じ、プラットフォームを提訴できるようにする"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic HubのKochava MCPは、ポストバックとアトリビューション期間を編集する19のツールをAIに与える"
               },
               {
                 "t": "p",
-                "x": "Debbie Dingell下院議員(D-Mich.)は2026年12月10日、Stop Medical Deepfakes Act(H.R. 11337)を提出した。法案は、医療製品の販売や健康情報の提供に使われる、免許を持つ実在の医師のAI生成(AI-generated)の複製を禁じる。"
+                "x": "Kochavaは、2026年12月11日に発表した「Kochava for Advertisers」MCPサーバーを、広告主向けAIツールのTikTok for BusinessマーケットプレイスであるTikTok Agentic Hubに掲載した。Claude、Cursor、GitHub CopilotなどのAIアシスタントは、アトリビューションや顧客生涯価値のデータを読み取れるほか、チームが許可すれば、キャンペーン、トラッカー、ポストバック、アトリビューション期間、SmartLinksを変更できる。"
               },
               {
                 "t": "p",
-                "x": "対象は、免許を持つ医師が製品を推奨したり医療上の助言をしたりしているかのように偽って見せる音声、動画、視聴覚コンテンツで、架空の医師やテキストのみのチャットボットは含まない。責任は、故意、無謀、過失による行為に適用される。"
+                "x": "KochavaのGitHub READMEには50のツールが記載されている。31は読み取り専用で、19はデータの書き込みや削除を行う。ハブの掲載情報には44のツールが表示されている。無料のApp Analyticsには30日間のデータ保持が含まれ、チャット内から設定でき、APIキーは会話の中で返される。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームはこうしたコンテンツをAI生成(AI-generated)と表示し、法律違反だと知った時点、または合理的に知り得た時点で削除しなければならない。削除期限は定めていない。執行はFTCが担い、被害を受けた個人は連邦裁判所でプラットフォームを提訴でき、紛争前の仲裁条項でこうした訴訟を妨げることはできない。"
-              },
-              {
-                "t": "p",
-                "x": "明確に表示された風刺やパロディ、合成であると開示した正当な報道や研究、医師が書面で許可したコンテンツは対象外となる。共同提案者は記載されておらず、第119議会は2027年1月3日に閉会する。American Medical Association(米国医師会)は法案を支持している。"
+                "x": "Kochavaは、まず分析から始め、その後「好きな場所に配置できるhuman-in-the-loopの承認ゲート」を加えることを推奨している。ドキュメントにはKochava側の承認手順は記されておらず、どちらの文書もエージェントによる変更の記録には触れていない。Advertiser SolutionsのGMであるJason Hicksは「広告主が、AIを使うことと自社データを安全に保つことのどちらかを選ばなければならない状況であってはならない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "法案剑指广告中\n真实医生的AI克隆",
-          "body": "该法案要求平台标注并删除医生的AI复制品，并允许受害者起诉。",
-          "mini_headline": "AI克隆医生广告或遭起诉",
+          "headline": "Kochava MCP让\nAI代理可改归因设置",
+          "body": "TikTok上的Kochava MCP有19个工具,可让AI代理修改回传和归因窗口。",
+          "mini_headline": "Kochava MCP给AI写入权限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingell的法案将禁止在健康广告中使用真实医生的AI深度伪造，并允许民众起诉平台"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic Hub中的Kochava MCP为AI提供19个工具,可编辑回传和归因窗口"
               },
               {
                 "t": "p",
-                "x": "众议员Debbie Dingell（D-Mich.）于2026年12月10日提出Stop Medical Deepfakes Act（H.R. 11337）。该法案将禁止用于销售医疗产品或提供健康信息的、有执照的真实医生的AI生成（AI-generated）复制品。"
+                "x": "Kochava已将其于2026年12月11日发布的“Kochava for Advertisers” MCP服务器上架TikTok Agentic Hub,这是TikTok for Business面向广告主的AI工具市场。Claude、Cursor和GitHub Copilot等AI助手可以读取归因和用户终身价值数据,并在团队允许后更改广告系列、追踪器、回传、归因窗口和SmartLinks。"
               },
               {
                 "t": "p",
-                "x": "法案涵盖虚假呈现执业医生为产品背书或提供医疗建议的音频、视频或视听内容，但不包括虚构的医生或纯文本聊天机器人。责任适用于明知、鲁莽或过失行为。"
+                "x": "Kochava的GitHub README列出了50个工具:31个为只读,19个可写入或删除数据。平台上的列表显示有44个工具。免费的App Analytics包含30天的数据保留期,可直接在聊天中设置,API密钥会在对话中返回。"
               },
               {
                 "t": "p",
-                "x": "平台须将此类内容标注为AI生成（AI-generated），并在知道或理应知道其违法后将其删除；法案未设定删除期限。该法由FTC执行，受害个人可在联邦法院起诉平台，争议前仲裁条款不能阻止此类诉讼。"
-              },
-              {
-                "t": "p",
-                "x": "明确标注的讽刺或戏仿作品、已披露为合成内容的真实新闻或研究，以及经医生书面授权的内容不受限制。该法案目前没有列出联署人，第119届国会将于2027年1月3日结束，American Medical Association（美国医学会）对法案表示支持。"
+                "x": "Kochava建议先从分析入手,再加入“设置在任何你想要位置的human-in-the-loop审批关卡”。其文档未描述Kochava一方的任何审批步骤,两份文档也都没有提到代理更改日志。Advertiser Solutions总经理(GM)Jason Hicks表示:“广告主不应被迫在使用AI和保障数据安全之间二选一。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto apunta a clones de AI\nde médicos reales en anuncios",
-          "body": "La Stop Medical Deepfakes Act obligaría a etiquetar y retirar clones de médicos con AI y abriría la vía a demandas.",
-          "mini_headline": "Demandas contra clones médicos con AI",
+          "headline": "Con el MCP de Kochava, la AI\ncambia ajustes de atribución",
+          "body": "En el Agentic Hub de TikTok, el MCP de Kochava da a la AI 19 herramientas para cambiar postbacks y atribución.",
+          "mini_headline": "Kochava MCP da a la AI permiso de escritura",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "El proyecto de Dingell prohibiría los deepfakes con AI de médicos reales en anuncios de salud y permitiría demandar a las plataformas"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "El MCP de Kochava en el Agentic Hub de TikTok da a la AI 19 herramientas para editar postbacks y ventanas de atribución"
               },
               {
                 "t": "p",
-                "x": "La representante Debbie Dingell (D-Mich.) presentó la Stop Medical Deepfakes Act (H.R. 11337) el 10 de diciembre de 2026. El proyecto prohibiría las réplicas generadas con AI (AI-generated) de médicos reales y con licencia que se usen para vender productos médicos o dar información de salud."
+                "x": "Kochava ha incluido su servidor MCP \"Kochava for Advertisers\", anunciado el 11 de diciembre de 2026, en el Agentic Hub de TikTok, un mercado de TikTok for Business con herramientas de AI para anunciantes. Asistentes de AI como Claude, Cursor y GitHub Copilot pueden leer datos de atribución y de valor del ciclo de vida y, si un equipo lo permite, cambiar campañas, trackers, postbacks, ventanas de atribución y SmartLinks."
               },
               {
                 "t": "p",
-                "x": "Abarca el contenido de audio, video o audiovisual que muestre falsamente a un médico con licencia respaldando un producto o dando consejo médico, pero no a médicos inventados ni a chatbots solo de texto. La responsabilidad se aplica a conductas a sabiendas, temerarias o negligentes."
+                "x": "El README de Kochava en GitHub enumera 50 herramientas: 31 de solo lectura y 19 que escriben o borran datos. La ficha del hub muestra 44 herramientas. App Analytics, gratuito, incluye 30 días de retención de datos y se puede configurar desde un chat, con una clave de API que se devuelve en la conversación."
               },
               {
                 "t": "p",
-                "x": "Las plataformas tendrían que etiquetar ese contenido como generado con AI (AI-generated) y retirarlo en cuanto sepan o deban saber razonablemente que infringe la ley; el proyecto no fija plazo de retirada. La FTC aplicaría la ley, y las personas perjudicadas podrían demandar a las plataformas ante un tribunal federal, sin que las cláusulas de arbitraje previas a la disputa puedan impedir esas demandas."
-              },
-              {
-                "t": "p",
-                "x": "Quedan exentos la sátira o parodia claramente etiquetadas, las noticias o investigaciones legítimas que declaren su carácter sintético y el contenido que el médico haya autorizado por escrito. El proyecto no tiene copatrocinadores registrados, el 119.º Congreso termina el 3 de enero de 2027 y la American Medical Association lo respalda."
+                "x": "Kochava recomienda empezar por el análisis y luego añadir \"puntos de aprobación human-in-the-loop colocados donde quieras\". Su documentación no describe ningún paso de aprobación por parte de Kochava, y ninguno de los dos documentos menciona un registro de los cambios de los agentes. \"Los anunciantes no deberían tener que elegir entre usar AI y mantener sus datos seguros\", dijo Jason Hicks, GM de Advertiser Solutions."
               }
             ]
           }
@@ -1195,125 +819,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "실제 의사 AI 복제\n광고 겨냥한 법안",
-          "body": "이 법안은 플랫폼이 AI 의사 복제물을 표시·삭제하고 피해자 소송도 허용한다.",
-          "mini_headline": "AI 의사 복제 광고, 소송 대상",
+          "headline": "Kochava MCP로\nAI가 어트리뷰션 변경",
+          "body": "TikTok의 Kochava MCP엔 AI가 설정을 바꾸는 도구 19개가 있다.",
+          "mini_headline": "Kochava MCP, AI에 쓰기 권한",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingell 법안은 건강 광고 속 실제 의사의 AI 딥페이크를 금지하고 플랫폼을 상대로 소송할 수 있게 한다"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic Hub에 등록된 Kochava MCP는 AI에 포스트백과 어트리뷰션 기간을 편집하는 도구 19개를 준다"
               },
               {
                 "t": "p",
-                "x": "Debbie Dingell(D-Mich.) 하원의원이 2026년 12월 10일 Stop Medical Deepfakes Act(H.R. 11337)를 발의했다. 법안은 의료 제품 판매나 건강 정보 제공에 쓰이는, 면허를 가진 실제 의사의 AI 생성(AI-generated) 복제물을 금지한다."
+                "x": "Kochava는 2026년 12월 11일 발표한 \"Kochava for Advertisers\" MCP 서버를 TikTok Agentic Hub에 등록했다. TikTok Agentic Hub는 광고주용 AI 도구를 모은 TikTok for Business 마켓플레이스다. Claude, Cursor, GitHub Copilot 같은 AI 어시스턴트는 어트리뷰션과 생애 가치 데이터를 읽을 수 있고, 팀이 허용하면 캠페인, 트래커, 포스트백, 어트리뷰션 기간, SmartLinks까지 바꿀 수 있다."
               },
               {
                 "t": "p",
-                "x": "대상은 면허를 가진 의사가 제품을 보증하거나 의료 조언을 하는 것처럼 거짓으로 보여 주는 오디오, 비디오, 시청각 콘텐츠다. 가상의 의사나 텍스트 전용 챗봇은 포함하지 않는다. 책임은 고의, 무모함, 과실에 따른 행위에 적용된다."
+                "x": "Kochava의 GitHub README에는 도구 50개가 나와 있다. 31개는 읽기 전용이고 19개는 데이터를 쓰거나 지운다. 허브 목록에는 도구 44개가 표시된다. 무료 App Analytics는 30일간의 데이터 보존을 포함하며, 채팅 안에서 설정할 수 있고 API 키는 대화 중에 발급된다."
               },
               {
                 "t": "p",
-                "x": "플랫폼은 이런 콘텐츠에 AI 생성물(AI-generated)이라고 표시해야 하며, 법 위반임을 알았거나 합리적으로 알 수 있었을 때 삭제해야 한다. 법안에 삭제 기한은 없다. 법 집행은 FTC가 맡고, 피해를 입은 개인은 연방 법원에서 플랫폼을 상대로 소송할 수 있으며, 분쟁 전 중재 조항으로 이 소송을 막을 수 없다."
-              },
-              {
-                "t": "p",
-                "x": "명확히 표시한 풍자나 패러디, 합성임을 밝힌 진정한 뉴스나 연구, 의사가 서면으로 허락한 콘텐츠는 예외다. 법안에 이름을 올린 공동 발의자는 없고, 제119대 의회는 2027년 1월 3일에 끝나며, American Medical Association(미국의사협회)이 법안을 지지한다."
+                "x": "Kochava는 분석부터 시작한 뒤 \"원하는 곳 어디에든 둘 수 있는 human-in-the-loop 승인 단계\"를 추가하라고 권한다. 문서에는 Kochava 쪽 승인 절차가 없고, 두 문서 모두 에이전트 변경 기록을 언급하지 않는다. Advertiser Solutions 총괄(GM) Jason Hicks는 \"광고주가 AI 활용과 데이터 보안 중 하나를 골라야 해서는 안 된다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "実在医師のAI複製\n広告を狙う法案",
-          "body": "法案はプラットフォームにAI医師の複製の表示と削除を求め、被害者の提訴も認める。",
-          "mini_headline": "AI医師クローン広告に訴訟リスク",
+          "headline": "Kochava MCPで\nAIが計測設定を変更",
+          "body": "TikTokのハブにあるKochava MCPは、AIが設定を変える19のツールを持つ。",
+          "mini_headline": "Kochava MCP、AIに書き込み権限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingellの法案は、健康広告で実在の医師のAIディープフェイクを禁じ、プラットフォームを提訴できるようにする"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic HubのKochava MCPは、ポストバックとアトリビューション期間を編集する19のツールをAIに与える"
               },
               {
                 "t": "p",
-                "x": "Debbie Dingell下院議員(D-Mich.)は2026年12月10日、Stop Medical Deepfakes Act(H.R. 11337)を提出した。法案は、医療製品の販売や健康情報の提供に使われる、免許を持つ実在の医師のAI生成(AI-generated)の複製を禁じる。"
+                "x": "Kochavaは、2026年12月11日に発表した「Kochava for Advertisers」MCPサーバーを、広告主向けAIツールのTikTok for BusinessマーケットプレイスであるTikTok Agentic Hubに掲載した。Claude、Cursor、GitHub CopilotなどのAIアシスタントは、アトリビューションや顧客生涯価値のデータを読み取れるほか、チームが許可すれば、キャンペーン、トラッカー、ポストバック、アトリビューション期間、SmartLinksを変更できる。"
               },
               {
                 "t": "p",
-                "x": "対象は、免許を持つ医師が製品を推奨したり医療上の助言をしたりしているかのように偽って見せる音声、動画、視聴覚コンテンツで、架空の医師やテキストのみのチャットボットは含まない。責任は、故意、無謀、過失による行為に適用される。"
+                "x": "KochavaのGitHub READMEには50のツールが記載されている。31は読み取り専用で、19はデータの書き込みや削除を行う。ハブの掲載情報には44のツールが表示されている。無料のApp Analyticsには30日間のデータ保持が含まれ、チャット内から設定でき、APIキーは会話の中で返される。"
               },
               {
                 "t": "p",
-                "x": "プラットフォームはこうしたコンテンツをAI生成(AI-generated)と表示し、法律違反だと知った時点、または合理的に知り得た時点で削除しなければならない。削除期限は定めていない。執行はFTCが担い、被害を受けた個人は連邦裁判所でプラットフォームを提訴でき、紛争前の仲裁条項でこうした訴訟を妨げることはできない。"
-              },
-              {
-                "t": "p",
-                "x": "明確に表示された風刺やパロディ、合成であると開示した正当な報道や研究、医師が書面で許可したコンテンツは対象外となる。共同提案者は記載されておらず、第119議会は2027年1月3日に閉会する。American Medical Association(米国医師会)は法案を支持している。"
+                "x": "Kochavaは、まず分析から始め、その後「好きな場所に配置できるhuman-in-the-loopの承認ゲート」を加えることを推奨している。ドキュメントにはKochava側の承認手順は記されておらず、どちらの文書もエージェントによる変更の記録には触れていない。Advertiser SolutionsのGMであるJason Hicksは「広告主が、AIを使うことと自社データを安全に保つことのどちらかを選ばなければならない状況であってはならない」と述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "法案剑指广告中\n真实医生的AI克隆",
-          "body": "该法案要求平台标注并删除医生的AI复制品，并允许受害者起诉。",
-          "mini_headline": "AI克隆医生广告或遭起诉",
+          "headline": "Kochava MCP让\nAI代理可改归因设置",
+          "body": "TikTok上的Kochava MCP有19个工具,可让AI代理修改回传和归因窗口。",
+          "mini_headline": "Kochava MCP给AI写入权限",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "Dingell的法案将禁止在健康广告中使用真实医生的AI深度伪造，并允许民众起诉平台"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "TikTok Agentic Hub中的Kochava MCP为AI提供19个工具,可编辑回传和归因窗口"
               },
               {
                 "t": "p",
-                "x": "众议员Debbie Dingell（D-Mich.）于2026年12月10日提出Stop Medical Deepfakes Act（H.R. 11337）。该法案将禁止用于销售医疗产品或提供健康信息的、有执照的真实医生的AI生成（AI-generated）复制品。"
+                "x": "Kochava已将其于2026年12月11日发布的“Kochava for Advertisers” MCP服务器上架TikTok Agentic Hub,这是TikTok for Business面向广告主的AI工具市场。Claude、Cursor和GitHub Copilot等AI助手可以读取归因和用户终身价值数据,并在团队允许后更改广告系列、追踪器、回传、归因窗口和SmartLinks。"
               },
               {
                 "t": "p",
-                "x": "法案涵盖虚假呈现执业医生为产品背书或提供医疗建议的音频、视频或视听内容，但不包括虚构的医生或纯文本聊天机器人。责任适用于明知、鲁莽或过失行为。"
+                "x": "Kochava的GitHub README列出了50个工具:31个为只读,19个可写入或删除数据。平台上的列表显示有44个工具。免费的App Analytics包含30天的数据保留期,可直接在聊天中设置,API密钥会在对话中返回。"
               },
               {
                 "t": "p",
-                "x": "平台须将此类内容标注为AI生成（AI-generated），并在知道或理应知道其违法后将其删除；法案未设定删除期限。该法由FTC执行，受害个人可在联邦法院起诉平台，争议前仲裁条款不能阻止此类诉讼。"
-              },
-              {
-                "t": "p",
-                "x": "明确标注的讽刺或戏仿作品、已披露为合成内容的真实新闻或研究，以及经医生书面授权的内容不受限制。该法案目前没有列出联署人，第119届国会将于2027年1月3日结束，American Medical Association（美国医学会）对法案表示支持。"
+                "x": "Kochava建议先从分析入手,再加入“设置在任何你想要位置的human-in-the-loop审批关卡”。其文档未描述Kochava一方的任何审批步骤,两份文档也都没有提到代理更改日志。Advertiser Solutions总经理(GM)Jason Hicks表示:“广告主不应被迫在使用AI和保障数据安全之间二选一。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "Proyecto apunta a clones de AI\nde médicos reales en anuncios",
-          "body": "La Stop Medical Deepfakes Act obligaría a etiquetar y retirar clones de médicos con AI y abriría la vía a demandas.",
-          "mini_headline": "Demandas contra clones médicos con AI",
+          "headline": "Con el MCP de Kochava, la AI\ncambia ajustes de atribución",
+          "body": "En el Agentic Hub de TikTok, el MCP de Kochava da a la AI 19 herramientas para cambiar postbacks y atribución.",
+          "mini_headline": "Kochava MCP da a la AI permiso de escritura",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg",
-                "cap": "El proyecto de Dingell prohibiría los deepfakes con AI de médicos reales en anuncios de salud y permitiría demandar a las plataformas"
+                "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+                "cap": "El MCP de Kochava en el Agentic Hub de TikTok da a la AI 19 herramientas para editar postbacks y ventanas de atribución"
               },
               {
                 "t": "p",
-                "x": "La representante Debbie Dingell (D-Mich.) presentó la Stop Medical Deepfakes Act (H.R. 11337) el 10 de diciembre de 2026. El proyecto prohibiría las réplicas generadas con AI (AI-generated) de médicos reales y con licencia que se usen para vender productos médicos o dar información de salud."
+                "x": "Kochava ha incluido su servidor MCP \"Kochava for Advertisers\", anunciado el 11 de diciembre de 2026, en el Agentic Hub de TikTok, un mercado de TikTok for Business con herramientas de AI para anunciantes. Asistentes de AI como Claude, Cursor y GitHub Copilot pueden leer datos de atribución y de valor del ciclo de vida y, si un equipo lo permite, cambiar campañas, trackers, postbacks, ventanas de atribución y SmartLinks."
               },
               {
                 "t": "p",
-                "x": "Abarca el contenido de audio, video o audiovisual que muestre falsamente a un médico con licencia respaldando un producto o dando consejo médico, pero no a médicos inventados ni a chatbots solo de texto. La responsabilidad se aplica a conductas a sabiendas, temerarias o negligentes."
+                "x": "El README de Kochava en GitHub enumera 50 herramientas: 31 de solo lectura y 19 que escriben o borran datos. La ficha del hub muestra 44 herramientas. App Analytics, gratuito, incluye 30 días de retención de datos y se puede configurar desde un chat, con una clave de API que se devuelve en la conversación."
               },
               {
                 "t": "p",
-                "x": "Las plataformas tendrían que etiquetar ese contenido como generado con AI (AI-generated) y retirarlo en cuanto sepan o deban saber razonablemente que infringe la ley; el proyecto no fija plazo de retirada. La FTC aplicaría la ley, y las personas perjudicadas podrían demandar a las plataformas ante un tribunal federal, sin que las cláusulas de arbitraje previas a la disputa puedan impedir esas demandas."
-              },
-              {
-                "t": "p",
-                "x": "Quedan exentos la sátira o parodia claramente etiquetadas, las noticias o investigaciones legítimas que declaren su carácter sintético y el contenido que el médico haya autorizado por escrito. El proyecto no tiene copatrocinadores registrados, el 119.º Congreso termina el 3 de enero de 2027 y la American Medical Association lo respalda."
+                "x": "Kochava recomienda empezar por el análisis y luego añadir \"puntos de aprobación human-in-the-loop colocados donde quieras\". Su documentación no describe ningún paso de aprobación por parte de Kochava, y ninguno de los dos documentos menciona un registro de los cambios de los agentes. \"Los anunciantes no deberían tener que elegir entre usar AI y mantener sus datos seguros\", dijo Jason Hicks, GM de Advertiser Solutions."
               }
             ]
           }
@@ -1321,15 +929,15 @@
       }
     },
     {
-      "id": "john-lewis-chatgpt-agent",
+      "id": "salesforce-in-claude-ga",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "John Lewis,\nChatGPT에 에이전트",
-      "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
-      "mini_headline": "ChatGPT 속 John Lewis 에이전트",
+      "headline": "Salesforce in\nClaude 마케팅·커머스",
+      "body": "Claude에서 Salesforce 데이터로 캠페인·견적·B2B 구매를 다룬다.",
+      "mini_headline": "Salesforce in Claude 정식 출시(GA)",
       "tool": "Marketing",
-      "source": "Retail Gazette",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
+      "source": "Salesforce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
@@ -1337,203 +945,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-            "cap": "John Lewis"
+            "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+            "cap": "연한 파란 배경에 놓인 Anthropic과 Salesforce 로고."
           },
           {
             "t": "p",
-            "x": "자체 사이트에 AI 어시스턴트를 선보인 John Lewis가 이번에는 OpenAI와 손잡고 ChatGPT 안에 후원 에이전트를 들인다."
+            "x": "Salesforce in Claude가 오늘 정식 출시됐다. 마케팅·커머스·매출 팀용 사전 구축 스킬이 새로 붙으면서 영업 밖으로 범위가 넓어진다. BACA Systems에서는 이미 직원 절반 이상이 Salesforce in Claude를 쓴다. Legora에서는 영업 기회의 50% 이상을 Salesforce와 연동된 Claude에서 만들고 갱신한다."
           },
           {
             "t": "p",
-            "x": "John Lewis는 UK(영국) 소매업체 가운데 처음으로 OpenAI와 함께 ChatGPT 안에 후원 에이전트를 출시했다. 초기 테스트로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 노릇을 한다."
+            "x": "Marketing 스킬을 쓰는 마케터는 Salesforce 고객 데이터로 Claude 안에서 캠페인을 기획부터 출시까지 끌고 간다. 오디언스를 짜고, 검토할 콘텐츠를 만들어 개인화하고, 성과도 추적한다. Revenue 스킬은 견적, 주문, 승인을 자연어로 관리한다. Commerce 스킬은 구매자별 가격 책정부터 구매 주문 번호를 이용한 결제까지 B2B 구매자를 돕는다."
           },
           {
             "t": "p",
-            "x": "쇼핑객은 John Lewis 광고에서 ‘start chat’을 누르면 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산을 알려 주고 엄선된 추천 상품을 둘러본 뒤 johnlewis.com으로 넘어가 구매를 마치는 식이다."
+            "x": "Agent Identity에 등록된 에이전트마다 고유한 ID와 책임 소유자, 범위가 정해진 접근 권한이 붙는다. Agent Tracing(Beta)으로는 에이전트의 도구 호출을 하나하나 볼 수 있다. AgentExchange의 사전 구축 아티팩트 템플릿은 실시간 CRM 데이터를 대시보드와 경영진 보고서로 바꿔 준다."
           },
           {
             "t": "p",
-            "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했고, 크리스마스 전에 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 중에서 맞춤 추천을 해 준다."
-          },
-          {
-            "t": "p",
-            "x": "John Lewis 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
+            "x": "Claude Team과 Enterprise 플랜에서 지금 정식으로 쓸 수 있다. 스킬 세트마다 Salesforce 제품 라이선스가 있어야 하고, 기존 Salesforce 권한 범위 안에서만 작동한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "John Lewis tests a sponsored\nagent inside ChatGPT",
-          "body": "Shoppers who see a John Lewis ad in ChatGPT can tap 'start chat' to talk to its AI gifting agent before buying.",
-          "mini_headline": "John Lewis agent in ChatGPT",
+          "headline": "Salesforce in Claude opens to\nmarketing and commerce teams",
+          "body": "Teams can now run campaigns, manage quotes and serve B2B buyers inside Claude, grounded in live Salesforce data.",
+          "mini_headline": "Salesforce in Claude goes GA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "Anthropic and Salesforce logos on a light blue background."
               },
               {
                 "t": "p",
-                "x": "John Lewis has not only launched its own on-site AI assistant, but will also partner with OpenAI to introduce a sponsored agent within ChatGPT."
+                "x": "Today, Salesforce in Claude is generally available and expanding beyond sales with new prebuilt skills for marketing, commerce, and revenue teams. At BACA Systems, more than half of employees are already using Salesforce in Claude, while at Legora, more than 50% of sales opportunities are created and updated in Claude with Salesforce."
               },
               {
                 "t": "p",
-                "x": "In a UK first, John Lewis is the first retailer to partner with OpenAI to launch a sponsored agent within ChatGPT. Available as part of an initial test, the feature acts as an AI-powered Christmas gifting companion inside ChatGPT."
+                "x": "Marketing skills let marketers take campaigns from planning through launch in Claude – building audiences, creating and personalizing content for review, and tracking performance, grounded in Salesforce customer data. Revenue skills manage quotes, orders and approvals in natural language; Commerce skills support B2B buyers, from buyer-specific pricing to checking out with purchase order numbers."
               },
               {
                 "t": "p",
-                "x": "When shoppers see a John Lewis ad, they can select ‘start chat’ to converse directly with the retailer’s AI representative, sharing details such as interests, age, and budget to explore curated recommendations before clicking through to johnlewis.com to complete their purchase."
+                "x": "With Agent Identity, each registered agent has its own identity, accountable owner, and scoped access; Agent Tracing (Beta) shows the individual tool calls an agent makes. Prebuilt artifact templates on AgentExchange turn live CRM data into dashboards and executive reports."
               },
               {
                 "t": "p",
-                "x": "John Lewis has also started testing its own conversational AI Assistant on its website with a small number of customers, expanding onto its app in the run up to Christmas. It gives tailored recommendations from across a range of over 300,000 products."
-              },
-              {
-                "t": "p",
-                "x": "Dom McBrien, chief digital and omnichannel officer at John Lewis, said it “marks an exciting step in our broader strategy to modernise how people discover products with us online.”"
+                "x": "It is generally available now for Claude Team and Enterprise plans. Each set of skills requires a Salesforce product license and works within existing Salesforce permissions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "John Lewis,\nChatGPT에 에이전트",
-          "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
-          "mini_headline": "ChatGPT 속 John Lewis 에이전트",
+          "headline": "Salesforce in\nClaude 마케팅·커머스",
+          "body": "Claude에서 Salesforce 데이터로 캠페인·견적·B2B 구매를 다룬다.",
+          "mini_headline": "Salesforce in Claude 정식 출시(GA)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "연한 파란 배경에 놓인 Anthropic과 Salesforce 로고."
               },
               {
                 "t": "p",
-                "x": "자체 사이트에 AI 어시스턴트를 선보인 John Lewis가 이번에는 OpenAI와 손잡고 ChatGPT 안에 후원 에이전트를 들인다."
+                "x": "Salesforce in Claude가 오늘 정식 출시됐다. 마케팅·커머스·매출 팀용 사전 구축 스킬이 새로 붙으면서 영업 밖으로 범위가 넓어진다. BACA Systems에서는 이미 직원 절반 이상이 Salesforce in Claude를 쓴다. Legora에서는 영업 기회의 50% 이상을 Salesforce와 연동된 Claude에서 만들고 갱신한다."
               },
               {
                 "t": "p",
-                "x": "John Lewis는 UK(영국) 소매업체 가운데 처음으로 OpenAI와 함께 ChatGPT 안에 후원 에이전트를 출시했다. 초기 테스트로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 노릇을 한다."
+                "x": "Marketing 스킬을 쓰는 마케터는 Salesforce 고객 데이터로 Claude 안에서 캠페인을 기획부터 출시까지 끌고 간다. 오디언스를 짜고, 검토할 콘텐츠를 만들어 개인화하고, 성과도 추적한다. Revenue 스킬은 견적, 주문, 승인을 자연어로 관리한다. Commerce 스킬은 구매자별 가격 책정부터 구매 주문 번호를 이용한 결제까지 B2B 구매자를 돕는다."
               },
               {
                 "t": "p",
-                "x": "쇼핑객은 John Lewis 광고에서 ‘start chat’을 누르면 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산을 알려 주고 엄선된 추천 상품을 둘러본 뒤 johnlewis.com으로 넘어가 구매를 마치는 식이다."
+                "x": "Agent Identity에 등록된 에이전트마다 고유한 ID와 책임 소유자, 범위가 정해진 접근 권한이 붙는다. Agent Tracing(Beta)으로는 에이전트의 도구 호출을 하나하나 볼 수 있다. AgentExchange의 사전 구축 아티팩트 템플릿은 실시간 CRM 데이터를 대시보드와 경영진 보고서로 바꿔 준다."
               },
               {
                 "t": "p",
-                "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했고, 크리스마스 전에 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 중에서 맞춤 추천을 해 준다."
-              },
-              {
-                "t": "p",
-                "x": "John Lewis 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
+                "x": "Claude Team과 Enterprise 플랜에서 지금 정식으로 쓸 수 있다. 스킬 세트마다 Salesforce 제품 라이선스가 있어야 하고, 기존 Salesforce 권한 범위 안에서만 작동한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "John Lewis、\nChatGPTにエージェント",
-          "body": "ChatGPTでJohn Lewisの広告を見た人は、AIギフト担当と会話できる。",
-          "mini_headline": "ChatGPT内にJohn Lewisのエージェント",
+          "headline": "Salesforce in\nClaude、販促と商取引に",
+          "body": "Claudeで、Salesforceデータを基にキャンペーンや見積、B2B顧客を扱える。",
+          "mini_headline": "Salesforce in ClaudeがGAに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "薄い青の背景に配されたAnthropicとSalesforceのロゴ。"
               },
               {
                 "t": "p",
-                "x": "John Lewisは自社サイトにAIアシスタントを導入しただけでなく、OpenAIと提携し、ChatGPT内にスポンサー付きエージェントも投入する。"
+                "x": "本日、Salesforce in Claudeが一般提供となり、マーケティング、コマース、レベニューの各チーム向けの新しい構築済みスキルにより、営業以外にも広がる。BACA Systemsでは既に従業員の半数以上がSalesforce in Claudeを使っており、Legoraでは営業商談の50%以上がSalesforceと連携したClaudeで作成・更新されている。"
               },
               {
                 "t": "p",
-                "x": "John LewisはUK(英国)で初めて、OpenAIと提携してChatGPT内にスポンサー付きエージェントを立ち上げる小売業者となった。初期テストの一環として提供されるこの機能は、ChatGPT内でAI搭載(AI-powered)のクリスマスギフト選びの相棒として働く。"
+                "x": "Marketingスキルを使えば、マーケターはSalesforceの顧客データに基づき、Claude上でキャンペーンを企画から開始まで進められる。オーディエンスの構築、レビュー用コンテンツの作成とパーソナライズ、成果の追跡までを担う。Revenueスキルは見積、注文、承認を自然言語で管理し、Commerceスキルは購入者ごとの価格設定から発注書番号を使ったチェックアウトまで、B2B購入者を支援する。"
               },
               {
                 "t": "p",
-                "x": "買い物客はJohn Lewisの広告を見ると「start chat」を選んで同社のAI担当者と直接会話でき、興味、年齢、予算といった情報を伝えて厳選されたおすすめを見たうえで、johnlewis.comに移って購入を完了する。"
+                "x": "Agent Identityにより、登録された各エージェントは固有のID、責任を負うオーナー、範囲を限定したアクセス権を持つ。Agent Tracing(Beta)は、エージェントが行う個々のツール呼び出しを表示する。AgentExchangeの構築済みアーティファクトテンプレートは、ライブのCRMデータをダッシュボードや経営陣向けレポートに変える。"
               },
               {
                 "t": "p",
-                "x": "John Lewisは自社ウェブサイトでも少数の顧客を対象に独自の対話型AI Assistantのテストを始めており、クリスマスに向けてアプリにも広げる。300,000点を超える商品の中から、個々の客に合わせたおすすめを提示する。"
-              },
-              {
-                "t": "p",
-                "x": "John Lewisのチーフ・デジタル&オムニチャネル・オフィサー、Dom McBrienは、これは「オンラインで人々が当社の商品を見つける方法を刷新する、より広い戦略における心躍る一歩だ」と述べた。"
+                "x": "現在、Claude TeamプランとEnterpriseプランで一般提供されている。各スキルセットにはSalesforce製品ライセンスが必要で、既存のSalesforce権限の範囲内で動作する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "John Lewis在\nChatGPT试水赞助智能体",
-          "body": "在ChatGPT看到John Lewis广告的用户，可与其AI送礼智能体对话。",
-          "mini_headline": "John Lewis智能体入驻ChatGPT",
+          "headline": "Salesforce in\nClaude扩至营销与商务",
+          "body": "团队现可在Claude中基于Salesforce数据运营活动、管理报价并服务B2B买家。",
+          "mini_headline": "Salesforce in Claude正式上线(GA)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "浅蓝色背景上的Anthropic和Salesforce标志。"
               },
               {
                 "t": "p",
-                "x": "John Lewis不仅在自家网站推出了AI助手，还将与OpenAI合作，在ChatGPT中推出赞助智能体。"
+                "x": "今天,Salesforce in Claude正式全面上线,并通过面向营销、商务和收入团队的新预置技能,从销售扩展到更多领域。在BACA Systems,已有超过一半的员工在使用Salesforce in Claude;在Legora,超过50%的销售机会是在连接Salesforce的Claude中创建和更新的。"
               },
               {
                 "t": "p",
-                "x": "John Lewis成为UK（英国）首家与OpenAI合作、在ChatGPT中推出赞助智能体的零售商。该功能作为初期测试的一部分上线，在ChatGPT内充当AI驱动（AI-powered）的圣诞送礼助手。"
+                "x": "借助Marketing技能,营销人员可以基于Salesforce客户数据,在Claude中完成从策划到上线的整个活动流程——构建受众、创建并个性化待审内容、追踪效果。Revenue技能用自然语言管理报价、订单和审批;Commerce技能为B2B买家提供支持,从买家专属定价到使用采购订单号结账。"
               },
               {
                 "t": "p",
-                "x": "购物者看到John Lewis广告时，可选择“start chat”，直接与该零售商的AI代表对话，提供兴趣、年龄和预算等信息，浏览精选推荐，再点击进入johnlewis.com完成购买。"
+                "x": "借助Agent Identity,每个注册的代理都有自己的身份、负责的所有者和限定范围的访问权限;Agent Tracing(Beta)会显示代理进行的每一次工具调用。AgentExchange上的预置artifact模板可将实时CRM数据转换为仪表板和高管报告。"
               },
               {
                 "t": "p",
-                "x": "John Lewis还开始在官网上面向少量顾客测试自有的对话式AI Assistant，并将在圣诞节前扩展到应用程序。它可从超过300,000件商品中给出个性化推荐。"
-              },
-              {
-                "t": "p",
-                "x": "John Lewis首席数字与全渠道官Dom McBrien表示，这“标志着我们更宏观战略中令人兴奋的一步，旨在让人们在网上发现我们商品的方式更加现代化”。"
+                "x": "目前已面向Claude Team和Enterprise计划全面开放。每套技能都需要Salesforce产品许可证,并在现有Salesforce权限范围内运行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "John Lewis prueba un agente\npatrocinado dentro de ChatGPT",
-          "body": "Quien vea un anuncio de John Lewis en ChatGPT puede pulsar 'start chat' y hablar con su agente de AI antes de comprar.",
-          "mini_headline": "Agente de John Lewis en ChatGPT",
+          "headline": "Salesforce in Claude se abre a\nequipos de marketing y comercio",
+          "body": "Los equipos ya pueden gestionar campañas, presupuestos y compradores B2B en Claude, con datos de Salesforce en vivo.",
+          "mini_headline": "Salesforce in Claude llega a GA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "Logotipos de Anthropic y Salesforce sobre un fondo azul claro."
               },
               {
                 "t": "p",
-                "x": "John Lewis no solo ha lanzado su propio asistente de AI en su sitio web, sino que también se asociará con OpenAI para introducir un agente patrocinado dentro de ChatGPT."
+                "x": "Desde hoy, Salesforce in Claude está disponible de forma general y se amplía más allá de las ventas con nuevas habilidades predefinidas para equipos de marketing, comercio e ingresos. En BACA Systems, más de la mitad de los empleados ya usa Salesforce in Claude, y en Legora más del 50% de las oportunidades de venta se crean y actualizan en Claude con Salesforce."
               },
               {
                 "t": "p",
-                "x": "En una primicia para UK, John Lewis es el primer minorista que se asocia con OpenAI para lanzar un agente patrocinado dentro de ChatGPT. Disponible como parte de una prueba inicial, la función actúa como un acompañante impulsado por AI (AI-powered) para elegir regalos de Navidad dentro de ChatGPT."
+                "x": "Las habilidades de Marketing permiten llevar campañas desde la planificación hasta el lanzamiento en Claude: crear audiencias, generar y personalizar contenido para revisión y seguir el rendimiento, con base en los datos de clientes de Salesforce. Las habilidades de Revenue gestionan presupuestos, pedidos y aprobaciones en lenguaje natural; las de Commerce atienden a compradores B2B, desde precios específicos por comprador hasta el pago con números de orden de compra."
               },
               {
                 "t": "p",
-                "x": "Cuando los compradores ven un anuncio de John Lewis, pueden seleccionar ‘start chat’ para conversar directamente con el representante de AI del minorista y compartir datos como intereses, edad y presupuesto para explorar recomendaciones seleccionadas antes de pasar a johnlewis.com y completar su compra."
+                "x": "Con Agent Identity, cada agente registrado tiene su propia identidad, un responsable y un acceso acotado; Agent Tracing (Beta) muestra cada llamada a herramientas que hace un agente. Las plantillas de artefactos predefinidas de AgentExchange convierten datos de CRM en vivo en paneles e informes para directivos."
               },
               {
                 "t": "p",
-                "x": "John Lewis también ha empezado a probar su propio AI Assistant conversacional en su sitio web con un pequeño número de clientes, y lo ampliará a su app en las semanas previas a Navidad. Ofrece recomendaciones personalizadas entre más de 300,000 productos."
-              },
-              {
-                "t": "p",
-                "x": "Dom McBrien, director digital y omnicanal de John Lewis, afirmó que esto “marca un paso emocionante en nuestra estrategia más amplia para modernizar la forma en que las personas descubren productos con nosotros en línea”."
+                "x": "Ya está disponible de forma general para los planes Claude Team y Enterprise. Cada conjunto de habilidades requiere una licencia de producto de Salesforce y funciona dentro de los permisos existentes de Salesforce."
               }
             ]
           }
@@ -1541,141 +1125,407 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "John Lewis,\nChatGPT에 에이전트",
-          "body": "ChatGPT 속 John Lewis 광고는 AI 선물 에이전트로 이어진다.",
-          "mini_headline": "ChatGPT 속 John Lewis 에이전트",
+          "headline": "Salesforce in\nClaude 마케팅·커머스",
+          "body": "Claude에서 Salesforce 데이터로 캠페인·견적·B2B 구매를 다룬다.",
+          "mini_headline": "Salesforce in Claude 정식 출시(GA)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "연한 파란색 배경 위의 Anthropic과 Salesforce 로고."
               },
               {
                 "t": "p",
-                "x": "John Lewis는 자체 사이트에 AI 어시스턴트를 선보인 데 이어, OpenAI와 손잡고 ChatGPT 안에 후원 에이전트도 들인다."
+                "x": "오늘 Salesforce in Claude가 정식 출시되며, 마케팅·커머스·매출 팀을 위한 새 사전 구축 스킬로 영업 밖 영역까지 확장된다. BACA Systems에서는 이미 직원 절반 이상이 Salesforce in Claude를 쓰고 있고, Legora에서는 영업 기회의 50% 이상이 Salesforce와 연동된 Claude에서 생성·갱신된다."
               },
               {
                 "t": "p",
-                "x": "UK(영국)에서 처음으로, John Lewis는 OpenAI와 협력해 ChatGPT 안에 후원 에이전트를 출시하는 첫 소매업체가 됐다. 초기 테스트의 일환으로 제공되는 이 기능은 ChatGPT 안에서 AI 기반(AI-powered) 크리스마스 선물 도우미 역할을 한다."
+                "x": "Marketing 스킬을 쓰면 마케터는 Salesforce 고객 데이터를 바탕으로 Claude에서 캠페인을 기획부터 출시까지 진행할 수 있다. 오디언스를 구성하고, 검토용 콘텐츠를 만들어 개인화하며, 성과를 추적한다. Revenue 스킬은 견적, 주문, 승인을 자연어로 관리하고, Commerce 스킬은 구매자별 가격 책정부터 구매 주문 번호를 이용한 결제까지 B2B 구매자를 지원한다."
               },
               {
                 "t": "p",
-                "x": "쇼핑객은 John Lewis 광고를 보면 ‘start chat’을 눌러 이 소매업체의 AI 상담원과 바로 대화할 수 있다. 관심사, 나이, 예산 같은 정보를 알려 주고 엄선된 추천 상품을 살펴본 뒤 johnlewis.com으로 넘어가 구매를 마치면 된다."
+                "x": "Agent Identity로 등록된 각 에이전트는 고유한 ID, 책임 소유자, 범위가 정해진 접근 권한을 갖는다. Agent Tracing(Beta)은 에이전트가 수행하는 개별 도구 호출을 보여준다. AgentExchange의 사전 구축 아티팩트 템플릿은 실시간 CRM 데이터를 대시보드와 경영진 보고서로 바꿔 준다."
               },
               {
                 "t": "p",
-                "x": "John Lewis는 웹사이트에서도 소수 고객을 대상으로 자체 대화형 AI Assistant를 시험하기 시작했으며, 크리스마스를 앞두고 앱으로 넓힌다. 이 어시스턴트는 300,000개가 넘는 상품 가운데서 맞춤 추천을 제공한다."
-              },
-              {
-                "t": "p",
-                "x": "John Lewis의 최고 디지털·옴니채널 책임자 Dom McBrien은 이번 조치가 “온라인에서 사람들이 우리 상품을 발견하는 방식을 현대화하려는 더 넓은 전략에서 흥미로운 한 걸음”이라고 말했다."
+                "x": "현재 Claude Team과 Enterprise 플랜에서 정식으로 쓸 수 있다. 각 스킬 세트에는 Salesforce 제품 라이선스가 필요하며, 기존 Salesforce 권한 범위 안에서 작동한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "John Lewis、\nChatGPTにエージェント",
-          "body": "ChatGPTでJohn Lewisの広告を見た人は、AIギフト担当と会話できる。",
-          "mini_headline": "ChatGPT内にJohn Lewisのエージェント",
+          "headline": "Salesforce in\nClaude、販促と商取引に",
+          "body": "Claudeで、Salesforceデータを基にキャンペーンや見積、B2B顧客を扱える。",
+          "mini_headline": "Salesforce in ClaudeがGAに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "薄い青の背景に配されたAnthropicとSalesforceのロゴ。"
               },
               {
                 "t": "p",
-                "x": "John Lewisは自社サイトにAIアシスタントを導入しただけでなく、OpenAIと提携し、ChatGPT内にスポンサー付きエージェントも投入する。"
+                "x": "本日、Salesforce in Claudeが一般提供となり、マーケティング、コマース、レベニューの各チーム向けの新しい構築済みスキルにより、営業以外にも広がる。BACA Systemsでは既に従業員の半数以上がSalesforce in Claudeを使っており、Legoraでは営業商談の50%以上がSalesforceと連携したClaudeで作成・更新されている。"
               },
               {
                 "t": "p",
-                "x": "John LewisはUK(英国)で初めて、OpenAIと提携してChatGPT内にスポンサー付きエージェントを立ち上げる小売業者となった。初期テストの一環として提供されるこの機能は、ChatGPT内でAI搭載(AI-powered)のクリスマスギフト選びの相棒として働く。"
+                "x": "Marketingスキルを使えば、マーケターはSalesforceの顧客データに基づき、Claude上でキャンペーンを企画から開始まで進められる。オーディエンスの構築、レビュー用コンテンツの作成とパーソナライズ、成果の追跡までを担う。Revenueスキルは見積、注文、承認を自然言語で管理し、Commerceスキルは購入者ごとの価格設定から発注書番号を使ったチェックアウトまで、B2B購入者を支援する。"
               },
               {
                 "t": "p",
-                "x": "買い物客はJohn Lewisの広告を見ると「start chat」を選んで同社のAI担当者と直接会話でき、興味、年齢、予算といった情報を伝えて厳選されたおすすめを見たうえで、johnlewis.comに移って購入を完了する。"
+                "x": "Agent Identityにより、登録された各エージェントは固有のID、責任を負うオーナー、範囲を限定したアクセス権を持つ。Agent Tracing(Beta)は、エージェントが行う個々のツール呼び出しを表示する。AgentExchangeの構築済みアーティファクトテンプレートは、ライブのCRMデータをダッシュボードや経営陣向けレポートに変える。"
               },
               {
                 "t": "p",
-                "x": "John Lewisは自社ウェブサイトでも少数の顧客を対象に独自の対話型AI Assistantのテストを始めており、クリスマスに向けてアプリにも広げる。300,000点を超える商品の中から、個々の客に合わせたおすすめを提示する。"
-              },
-              {
-                "t": "p",
-                "x": "John Lewisのチーフ・デジタル&オムニチャネル・オフィサー、Dom McBrienは、これは「オンラインで人々が当社の商品を見つける方法を刷新する、より広い戦略における心躍る一歩だ」と述べた。"
+                "x": "現在、Claude TeamプランとEnterpriseプランで一般提供されている。各スキルセットにはSalesforce製品ライセンスが必要で、既存のSalesforce権限の範囲内で動作する。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "John Lewis在\nChatGPT试水赞助智能体",
-          "body": "在ChatGPT看到John Lewis广告的用户，可与其AI送礼智能体对话。",
-          "mini_headline": "John Lewis智能体入驻ChatGPT",
+          "headline": "Salesforce in\nClaude扩至营销与商务",
+          "body": "团队现可在Claude中基于Salesforce数据运营活动、管理报价并服务B2B买家。",
+          "mini_headline": "Salesforce in Claude正式上线(GA)",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "浅蓝色背景上的Anthropic和Salesforce标志。"
               },
               {
                 "t": "p",
-                "x": "John Lewis不仅在自家网站推出了AI助手，还将与OpenAI合作，在ChatGPT中推出赞助智能体。"
+                "x": "今天,Salesforce in Claude正式全面上线,并通过面向营销、商务和收入团队的新预置技能,从销售扩展到更多领域。在BACA Systems,已有超过一半的员工在使用Salesforce in Claude;在Legora,超过50%的销售机会是在连接Salesforce的Claude中创建和更新的。"
               },
               {
                 "t": "p",
-                "x": "John Lewis成为UK（英国）首家与OpenAI合作、在ChatGPT中推出赞助智能体的零售商。该功能作为初期测试的一部分上线，在ChatGPT内充当AI驱动（AI-powered）的圣诞送礼助手。"
+                "x": "借助Marketing技能,营销人员可以基于Salesforce客户数据,在Claude中完成从策划到上线的整个活动流程——构建受众、创建并个性化待审内容、追踪效果。Revenue技能用自然语言管理报价、订单和审批;Commerce技能为B2B买家提供支持,从买家专属定价到使用采购订单号结账。"
               },
               {
                 "t": "p",
-                "x": "购物者看到John Lewis广告时，可选择“start chat”，直接与该零售商的AI代表对话，提供兴趣、年龄和预算等信息，浏览精选推荐，再点击进入johnlewis.com完成购买。"
+                "x": "借助Agent Identity,每个注册的代理都有自己的身份、负责的所有者和限定范围的访问权限;Agent Tracing(Beta)会显示代理进行的每一次工具调用。AgentExchange上的预置artifact模板可将实时CRM数据转换为仪表板和高管报告。"
               },
               {
                 "t": "p",
-                "x": "John Lewis还开始在官网上面向少量顾客测试自有的对话式AI Assistant，并将在圣诞节前扩展到应用程序。它可从超过300,000件商品中给出个性化推荐。"
-              },
-              {
-                "t": "p",
-                "x": "John Lewis首席数字与全渠道官Dom McBrien表示，这“标志着我们更宏观战略中令人兴奋的一步，旨在让人们在网上发现我们商品的方式更加现代化”。"
+                "x": "目前已面向Claude Team和Enterprise计划全面开放。每套技能都需要Salesforce产品许可证,并在现有Salesforce权限范围内运行。"
               }
             ]
           }
         },
         "es": {
-          "headline": "John Lewis prueba un agente\npatrocinado dentro de ChatGPT",
-          "body": "Quien vea un anuncio de John Lewis en ChatGPT puede pulsar 'start chat' y hablar con su agente de AI antes de comprar.",
-          "mini_headline": "Agente de John Lewis en ChatGPT",
+          "headline": "Salesforce in Claude se abre a\nequipos de marketing y comercio",
+          "body": "Los equipos ya pueden gestionar campañas, presupuestos y compradores B2B en Claude, con datos de Salesforce en vivo.",
+          "mini_headline": "Salesforce in Claude llega a GA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-                "cap": "John Lewis"
+                "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+                "cap": "Logotipos de Anthropic y Salesforce sobre un fondo azul claro."
               },
               {
                 "t": "p",
-                "x": "John Lewis no solo ha lanzado su propio asistente de AI en su sitio web, sino que también se asociará con OpenAI para introducir un agente patrocinado dentro de ChatGPT."
+                "x": "Desde hoy, Salesforce in Claude está disponible de forma general y se amplía más allá de las ventas con nuevas habilidades predefinidas para equipos de marketing, comercio e ingresos. En BACA Systems, más de la mitad de los empleados ya usa Salesforce in Claude, y en Legora más del 50% de las oportunidades de venta se crean y actualizan en Claude con Salesforce."
               },
               {
                 "t": "p",
-                "x": "En una primicia para UK, John Lewis es el primer minorista que se asocia con OpenAI para lanzar un agente patrocinado dentro de ChatGPT. Disponible como parte de una prueba inicial, la función actúa como un acompañante impulsado por AI (AI-powered) para elegir regalos de Navidad dentro de ChatGPT."
+                "x": "Las habilidades de Marketing permiten llevar campañas desde la planificación hasta el lanzamiento en Claude: crear audiencias, generar y personalizar contenido para revisión y seguir el rendimiento, con base en los datos de clientes de Salesforce. Las habilidades de Revenue gestionan presupuestos, pedidos y aprobaciones en lenguaje natural; las de Commerce atienden a compradores B2B, desde precios específicos por comprador hasta el pago con números de orden de compra."
               },
               {
                 "t": "p",
-                "x": "Cuando los compradores ven un anuncio de John Lewis, pueden seleccionar ‘start chat’ para conversar directamente con el representante de AI del minorista y compartir datos como intereses, edad y presupuesto para explorar recomendaciones seleccionadas antes de pasar a johnlewis.com y completar su compra."
+                "x": "Con Agent Identity, cada agente registrado tiene su propia identidad, un responsable y un acceso acotado; Agent Tracing (Beta) muestra cada llamada a herramientas que hace un agente. Las plantillas de artefactos predefinidas de AgentExchange convierten datos de CRM en vivo en paneles e informes para directivos."
               },
               {
                 "t": "p",
-                "x": "John Lewis también ha empezado a probar su propio AI Assistant conversacional en su sitio web con un pequeño número de clientes, y lo ampliará a su app en las semanas previas a Navidad. Ofrece recomendaciones personalizadas entre más de 300,000 productos."
+                "x": "Ya está disponible de forma general para los planes Claude Team y Enterprise. Cada conjunto de habilidades requiere una licencia de producto de Salesforce y funciona dentro de los permisos existentes de Salesforce."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "kakaopay-meta-muse-pay",
+      "source_lang": "ko",
+      "eyebrow": "AI NEWS",
+      "headline": "카카오페이 결제,\n메타 AI 뮤즈에 연동",
+      "body": "메타 AI 에이전트 뮤즈에서 상품 추천부터 카카오페이 결제까지 가능해진다.",
+      "mini_headline": "카카오페이, 뮤즈 결제 연동",
+      "tool": "Marketing",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261215000399",
+      "accent": "#eb367f",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+            "cap": "사진=생성형 AI"
+          },
+          {
+            "t": "p",
+            "x": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. 국내 결제 서비스 가운데 뮤즈에 공식 결제수단으로 연동되는 것은 카카오페이가 유일하다."
+          },
+          {
+            "t": "p",
+            "x": "뮤즈는 지난 10일 국내 서비스를 시작한 AI 에이전트다. 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행한다. 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤 외부 결제 앱으로 이동하지 않고 카카오페이로 결제할 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "AI 에이전트가 상품 탐색과 비교, 주문을 대신하는 환경에서는 소비자가 쇼핑몰에 직접 접속하지 않고도 구매를 완료할 수 있다. 결제사업자 입장에서도 기존 가맹점 확보뿐 아니라 AI 플랫폼과의 연동이 중요해지는 셈이다. 향후 AI 에이전트를 통한 상품 구매와 서비스 예약이 활성화되면 새로운 결제 거래액을 확보할 수 있을 것으로 전망된다."
+          }
+        ]
+      },
+      "text": {
+        "ko": {
+          "headline": "카카오페이 결제,\n메타 AI 뮤즈에 연동",
+          "body": "메타 AI 에이전트 뮤즈에서 상품 추천부터 카카오페이 결제까지 가능해진다.",
+          "mini_headline": "카카오페이, 뮤즈 결제 연동",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "사진=생성형 AI"
               },
               {
                 "t": "p",
-                "x": "Dom McBrien, director digital y omnicanal de John Lewis, afirmó que esto “marca un paso emocionante en nuestra estrategia más amplia para modernizar la forma en que las personas descubren productos con nosotros en línea”."
+                "x": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. 국내 결제 서비스 가운데 뮤즈에 공식 결제수단으로 연동되는 것은 카카오페이가 유일하다."
+              },
+              {
+                "t": "p",
+                "x": "뮤즈는 지난 10일 국내 서비스를 시작한 AI 에이전트다. 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행한다. 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤 외부 결제 앱으로 이동하지 않고 카카오페이로 결제할 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "AI 에이전트가 상품 탐색과 비교, 주문을 대신하는 환경에서는 소비자가 쇼핑몰에 직접 접속하지 않고도 구매를 완료할 수 있다. 결제사업자 입장에서도 기존 가맹점 확보뿐 아니라 AI 플랫폼과의 연동이 중요해지는 셈이다. 향후 AI 에이전트를 통한 상품 구매와 서비스 예약이 활성화되면 새로운 결제 거래액을 확보할 수 있을 것으로 전망된다."
+              }
+            ]
+          }
+        },
+        "en": {
+          "headline": "KakaoPay payments come to\nMeta's AI agent Muse",
+          "body": "Meta's AI agent Muse will let users go from product recommendations to paying with KakaoPay.",
+          "mini_headline": "KakaoPay links payments to Muse",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "Image: generative AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay is linking its payment service to Muse, Meta's personal artificial intelligence (AI) agent. The move extends its payment touchpoints beyond online shopping malls and offline stores to AI agents. Among domestic payment services, KakaoPay is the only one linked to Muse as an official payment method."
+              },
+              {
+                "t": "p",
+                "x": "Muse is an AI agent that launched its domestic service on the 10th. Going beyond simple question-and-answer, it carries out users' everyday tasks such as web searches, reservations and shopping. In the Muse app, users can browse and order products conversationally and then pay with KakaoPay without switching to an external payment app."
+              },
+              {
+                "t": "p",
+                "x": "When AI agents handle product search, comparison and ordering, consumers can complete purchases without visiting a shopping mall directly. For payment providers, this means integration with AI platforms is becoming as important as securing merchants. As product purchases and service bookings through AI agents take off, new payment transaction volume is expected to follow."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "KakaoPay決済、\nMetaのAI「Muse」に",
+          "body": "MetaのAIエージェントMuseで、商品推薦からKakaoPay決済までできるようになる。",
+          "mini_headline": "KakaoPay、Muse決済に対応",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "写真=生成AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPayが、Metaの個人向け人工知能(AI)エージェント「Muse」に決済サービスを連携させる。オンラインショッピングモールやオフライン店舗を超え、AIエージェントへと決済の接点を広げる形だ。国内の決済サービスのうち、Museに公式の決済手段として連携するのはKakaoPayだけだ。"
+              },
+              {
+                "t": "p",
+                "x": "Museは去る10日に国内サービスを始めたAIエージェントだ。単純な質疑応答にとどまらず、ウェブ検索や予約、ショッピングなど利用者の日常業務を代行する。利用者はMuseアプリで対話形式で商品を探して注文した後、外部の決済アプリに移動せずにKakaoPayで支払える。"
+              },
+              {
+                "t": "p",
+                "x": "AIエージェントが商品の検索や比較、注文を代行する環境では、消費者はショッピングモールに直接アクセスしなくても購入を完了できる。決済事業者にとっても、既存の加盟店の確保だけでなく、AIプラットフォームとの連携が重要になるわけだ。今後、AIエージェントを通じた商品購入やサービス予約が活発になれば、新たな決済取扱高を確保できると見込まれる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "KakaoPay支付\n接入Meta AI Muse",
+          "body": "在Meta的AI代理Muse中,从商品推荐到KakaoPay支付都将可以完成。",
+          "mini_headline": "KakaoPay接入Muse支付",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "图片=生成式AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay将把支付服务接入Meta的个人人工智能(AI)代理“Muse”,将支付触点从线上购物商城和线下门店扩展到AI代理。在韩国国内支付服务中,KakaoPay是唯一作为官方支付方式接入Muse的。"
+              },
+              {
+                "t": "p",
+                "x": "Muse是于10日在韩国国内上线的AI代理。它不止于简单问答,还能代替用户完成网页搜索、预订、购物等日常事务。用户可在Muse应用中以对话方式浏览并下单商品,随后无需跳转外部支付应用,直接用KakaoPay付款。"
+              },
+              {
+                "t": "p",
+                "x": "在AI代理代替消费者搜索、比较商品并下单的环境中,消费者无需直接访问购物商城即可完成购买。对支付企业而言,除了拓展现有商户,与AI平台的对接也变得越来越重要。预计今后随着通过AI代理购买商品和预约服务日益普及,将能获得新的支付交易额。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los pagos de KakaoPay llegan a\nMuse, el agente de AI de Meta",
+          "body": "En Muse, el agente de AI de Meta, se podrá pasar de recomendaciones de productos al pago con KakaoPay.",
+          "mini_headline": "KakaoPay se integra en Muse",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "Imagen = AI generativa"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay integrará su servicio de pagos en Muse, el agente personal de inteligencia artificial (AI) de Meta. Así amplía sus puntos de contacto de pago más allá de las tiendas online y los comercios físicos, hasta los agentes de AI. Entre los servicios de pago nacionales, KakaoPay es el único integrado en Muse como medio de pago oficial."
+              },
+              {
+                "t": "p",
+                "x": "Muse es un agente de AI que empezó a ofrecer su servicio en el país el día 10. Va más allá de las simples preguntas y respuestas y realiza en nombre del usuario tareas cotidianas como búsquedas web, reservas y compras. En la app de Muse, los usuarios pueden buscar y pedir productos de forma conversacional y luego pagar con KakaoPay sin pasar a una app de pago externa."
+              },
+              {
+                "t": "p",
+                "x": "En un entorno en el que los agentes de AI se encargan de buscar, comparar y pedir productos, los consumidores pueden completar la compra sin entrar directamente en una tienda online. Para los proveedores de pago, la integración con plataformas de AI gana importancia además de la captación de comercios. Se prevé que, si se generalizan las compras de productos y las reservas de servicios a través de agentes de AI, podrán captar un nuevo volumen de transacciones de pago."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "en": {
+          "headline": "KakaoPay payments come to\nMeta's AI agent Muse",
+          "body": "Meta's AI agent Muse will let users go from product recommendations to paying with KakaoPay.",
+          "mini_headline": "KakaoPay links payments to Muse",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "Image: generative AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay is linking its payment service to Muse, Meta's personal artificial intelligence (AI) agent. The move extends its payment touchpoints beyond online shopping malls and offline stores to AI agents. Among domestic payment services, KakaoPay is the only one linked to Muse as an official payment method."
+              },
+              {
+                "t": "p",
+                "x": "Muse is an AI agent that launched its domestic service on the 10th. Going beyond simple question-and-answer, it carries out users' everyday tasks such as web searches, reservations and shopping. In the Muse app, users can browse and order products conversationally and then pay with KakaoPay without switching to an external payment app."
+              },
+              {
+                "t": "p",
+                "x": "When AI agents handle product search, comparison and ordering, consumers can complete purchases without visiting a shopping mall directly. For payment providers, this means integration with AI platforms is becoming as important as securing merchants. As product purchases and service bookings through AI agents take off, new payment transaction volume is expected to follow."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "KakaoPay決済、\nMetaのAI「Muse」に",
+          "body": "MetaのAIエージェントMuseで、商品推薦からKakaoPay決済までできるようになる。",
+          "mini_headline": "KakaoPay、Muse決済に対応",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "写真=生成AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPayが、Metaの個人向け人工知能(AI)エージェント「Muse」に決済サービスを連携させる。オンラインショッピングモールやオフライン店舗を超え、AIエージェントへと決済の接点を広げる形だ。国内の決済サービスのうち、Museに公式の決済手段として連携するのはKakaoPayだけだ。"
+              },
+              {
+                "t": "p",
+                "x": "Museは去る10日に国内サービスを始めたAIエージェントだ。単純な質疑応答にとどまらず、ウェブ検索や予約、ショッピングなど利用者の日常業務を代行する。利用者はMuseアプリで対話形式で商品を探して注文した後、外部の決済アプリに移動せずにKakaoPayで支払える。"
+              },
+              {
+                "t": "p",
+                "x": "AIエージェントが商品の検索や比較、注文を代行する環境では、消費者はショッピングモールに直接アクセスしなくても購入を完了できる。決済事業者にとっても、既存の加盟店の確保だけでなく、AIプラットフォームとの連携が重要になるわけだ。今後、AIエージェントを通じた商品購入やサービス予約が活発になれば、新たな決済取扱高を確保できると見込まれる。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "KakaoPay支付\n接入Meta AI Muse",
+          "body": "在Meta的AI代理Muse中,从商品推荐到KakaoPay支付都将可以完成。",
+          "mini_headline": "KakaoPay接入Muse支付",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "图片=生成式AI"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay将把支付服务接入Meta的个人人工智能(AI)代理“Muse”,将支付触点从线上购物商城和线下门店扩展到AI代理。在韩国国内支付服务中,KakaoPay是唯一作为官方支付方式接入Muse的。"
+              },
+              {
+                "t": "p",
+                "x": "Muse是于10日在韩国国内上线的AI代理。它不止于简单问答,还能代替用户完成网页搜索、预订、购物等日常事务。用户可在Muse应用中以对话方式浏览并下单商品,随后无需跳转外部支付应用,直接用KakaoPay付款。"
+              },
+              {
+                "t": "p",
+                "x": "在AI代理代替消费者搜索、比较商品并下单的环境中,消费者无需直接访问购物商城即可完成购买。对支付企业而言,除了拓展现有商户,与AI平台的对接也变得越来越重要。预计今后随着通过AI代理购买商品和预约服务日益普及,将能获得新的支付交易额。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Los pagos de KakaoPay llegan a\nMuse, el agente de AI de Meta",
+          "body": "En Muse, el agente de AI de Meta, se podrá pasar de recomendaciones de productos al pago con KakaoPay.",
+          "mini_headline": "KakaoPay se integra en Muse",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+                "cap": "Imagen = AI generativa"
+              },
+              {
+                "t": "p",
+                "x": "KakaoPay integrará su servicio de pagos en Muse, el agente personal de inteligencia artificial (AI) de Meta. Así amplía sus puntos de contacto de pago más allá de las tiendas online y los comercios físicos, hasta los agentes de AI. Entre los servicios de pago nacionales, KakaoPay es el único integrado en Muse como medio de pago oficial."
+              },
+              {
+                "t": "p",
+                "x": "Muse es un agente de AI que empezó a ofrecer su servicio en el país el día 10. Va más allá de las simples preguntas y respuestas y realiza en nombre del usuario tareas cotidianas como búsquedas web, reservas y compras. En la app de Muse, los usuarios pueden buscar y pedir productos de forma conversacional y luego pagar con KakaoPay sin pasar a una app de pago externa."
+              },
+              {
+                "t": "p",
+                "x": "En un entorno en el que los agentes de AI se encargan de buscar, comparar y pedir productos, los consumidores pueden completar la compra sin entrar directamente en una tienda online. Para los proveedores de pago, la integración con plataformas de AI gana importancia además de la captación de comercios. Se prevé que, si se generalizan las compras de productos y las reservas de servicios a través de agentes de AI, podrán captar un nuevo volumen de transacciones de pago."
               }
             ]
           }

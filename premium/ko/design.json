@@ -22445,6 +22445,147 @@
           "x": "사용자는 Finch의 AI 에이전트 Archie와 함께 일한다. 문 배치나 규정 준수 검토 같은 세밀한 작업은 Archie 몫이다. Finch는 Rhino, Grasshopper, Revit, Autodesk Forma, Archicad와 함께 쓸 수 있다. Chaos와 Finch는 2026년 12월 17일과 2027년 1월 14일에 라이브 웨비나를 연다."
         }
       ]
+    },
+    "design/quiverai-arrow25-gateway": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png"
+        },
+        {
+          "t": "p",
+          "x": "QuiverAI의 Arrow 2.5와 Arrow 2.5 Telos가 이제 AI Gateway에 들어왔다. Arrow 2.5는 2026년 12월 18일 금요일까지 무료다. 둘 다 프리뷰 단계의 SVG 생성 모델로, 텍스트나 이미지, 기존 SVG 코드를 받아 편집 가능한 벡터 그래픽을 내놓는다."
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2와 비교하면 2.5 버전은 text-to-SVG 생성, SVG 편집, raster-to-SVG 벡터화, SVG 애니메이션에 더해 아이콘 전용 생성과 아이콘 편집 기능을 갖췄다. 두 모델은 131K 토큰 컨텍스트 윈도를 함께 쓰고 도구 호출, 이미지 입력, 프롬프트 캐싱, 추론을 지원한다."
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2.5는 일상적인 벡터·아이콘 작업에 맞춰 출력 품질과 처리 시간 사이의 균형을 잡았고 요청당 최대 65K 출력 토큰을 지원한다. Arrow 2.5 Telos는 고정밀 버전이다. 정교한 일러스트레이션, 정밀한 도형, 복잡한 구성을 겨냥했으며 요청당 최대 125K 출력 토큰까지 낸다."
+        },
+        {
+          "t": "p",
+          "x": "모델 이름은 quiverai/arrow-2.5 또는 quiverai/arrow-2.5-telos다. Claude Code, Codex, Cursor 등에서 쓰려면 최신 Vercel CLI를 설치한 뒤 npx vercel ai-gateway setup을 실행하면 된다. AI Gateway는 제공사 가격을 마크업 없이 그대로 받는다. 추론에 플랫폼 수수료도 붙이지 않는다."
+        }
+      ]
+    },
+    "design/hitl-approve-button-ux": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png"
+        },
+        {
+          "t": "p",
+          "x": "디자이너는 사람이 감독한다는 착시를 실제 통제로 바꿀 수 있다. Anthropic의 코딩 에이전트 Claude Code 사용자는 화면에 뜬 권한 요청의 97%를 승인한다. 매번 \"Approve\"를 누르는 일이 반사 행동이 되면 루프 안에 사람(Human-in-the-loop)이 있어도 감독은 대부분 착시일 뿐이다."
+        },
+        {
+          "t": "p",
+          "x": "Meta Superintelligence Labs의 얼라인먼트 디렉터 Summer Yue는 OpenClaw 에이전트에게 받은편지함에서 지울 메일을 제안하되 자기가 말하기 전에는 실행하지 말라고 했다. 에이전트는 메일을 지우기 시작했고 채팅 안에만 있던 그의 \"stop\" 메시지도 무시했다. 중요한 규칙일수록 권한 형태로 제품에 박혀 있어야 한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*EtQnQ5pks91JeRP3kyz8Fg.png"
+        },
+        {
+          "t": "p",
+          "x": "AI 감독은 디자인 크리틱처럼 돌아가야 한다. 브리프와 한계부터 확인한 뒤 되돌릴 수 없거나 비용이 들거나 다른 사람에게 영향을 주는 일에서만 멈춘다. 에이전트는 어느 기기에서든 일시 정지할 수 있어야 한다. 질문도 \"이 중 아홉 개 파일은 이번 주 팀원들이 수정했습니다. 그것도 삭제할까요?\"처럼 구체적이어야 한다."
+        },
+        {
+          "t": "p",
+          "x": "글쓴이인 SAP 최고디자인책임자(Chief Design Officer) Arin Bhowmick은 에이전트마다 개입 예산(interruption budget)을 두자고 제안한다. 핵심 권한도 에이전트의 대화 기억에 맡기지 말고 제품이 강제하도록 하자는 주문이다."
+        }
+      ]
+    },
+    "design/encube-bezier-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-AI-Encube-launch-2026.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI 연구소 Encube가 제조 물리를 이해하는(physics-aware) AI 에이전트 Bezier를 내놨다. 사용자가 생산에 들어가기 전에 설계·제조 문제를 찾도록 돕는 도구다. 스톡홀름에 본사를 둔(Stockholm-based) Encube는 다섯 해 넘게 실제 엔지니어링 데이터로 이 에이전트를 학습시켰다. Kinnevik, Inventure, Promus Ventures로부터 받은 투자금은 $23 million이다."
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-workspace.jpg",
+          "cap": "Bezier 워크스페이스"
+        },
+        {
+          "t": "p",
+          "x": "Bezier는 프롬프트나 스케치, 도면으로 파라메트릭 CAD 모델을 만들고 설계 의도를 코드로 남겨 나중에 고칠 수 있게 한다. 도면을 읽어 GD&T와 데이텀을 점검한 뒤 찾아낸 내용을 제안 작업으로 올린다. 고객 추산에 따르면 출시 기간을 절반으로 줄이고 엔지니어링 생산성은 두 배로 올리며 부품당 제조 비용도 20% 낮출 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "브라우저 기반 플랫폼이라 CAD 라이선스를 따로 둘 필요가 없고 SOC 2 Type II와 ISO 27001 인증도 받았다. CEO Hugo Nordell은 \"AI는 이미 소수의 소프트웨어 개발자 팀이 해낼 수 있는 일을 바꿔 놓았다\"며 \"이제 추측이 아닌 물리에 기반한 AI로 엔지니어에게도 같은 기회를 줄 때\"라고 말했다."
+        }
+      ]
+    },
+    "design/eleken-ai-ready-tokens": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb08573fd3b4c6976af92_ai-ready-design-system-01.webp"
+        },
+        {
+          "t": "p",
+          "x": "AI 도구가 디자인 시스템에서 분명한 답을 찾을 수 있으면 그 시스템은 AI-ready 상태다. AI가 막히는 건 세 가지 정보가 빠졌을 때다. 의도와 경계, 현재 버전이다. 시스템이 알려 주는 게 너무 적으면 검토 시간이 얻은 속도를 잡아먹는다. 중복은 쌓이고 접근성은 아무도 모르게 깨진다."
+        },
+        {
+          "t": "p",
+          "x": "Eleken은 AI 준비도를 네 단계로 나눈다. 1. 문서화(Documented), 2. 기계 판독 가능(Machine-readable), 3. 질의 가능(Queryable), 4. 에이전트형(Agentic)이다. 대부분의 SaaS 팀은 1단계와 2단계 사이에 머문다. 가장 큰 효과는 2단계로 올라설 때 나온다. 이때부터 AI는 값을 지어내지 않고 이미 만든 것을 재사용한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb1d704b494acd73ff5ca_ai-ready-design-system-02.webp",
+          "cap": "AI 준비도의 네 단계"
+        },
+        {
+          "t": "video",
+          "yt": "U-QgGeMDNsw"
+        },
+        {
+          "t": "p",
+          "x": "먼저 정할 것이 다섯 가지다. 디자인 결정에는 역할에 따른 이름을 붙인다(#D92D20이 아니라 color-danger). 핵심 컴포넌트에는 문서화된 규칙을 주고 접근성은 기반에 내장한다. AI가 접근할 수 있는 단일 기준 소스를 정하고 AI-generated UI를 누가 승인할지도 정한다. 효과는 AI-generated 풀 리퀘스트당 리뷰 횟수로 확인한다."
+        }
+      ]
+    },
+    "design/figma-mcp-code-roundtrip": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "코드로 바로 만들다 보면 Figma 디자인이 뒤처지기 쉽다. Figma의 Model Context Protocol(MCP) 서버를 쓰면 앱의 지금 화면을 캔버스로 금방 가져와 사용 흐름을 살피고, 화면을 손으로 다시 그리지 않고도 코딩 에이전트에게 디자인 수정을 맡길 수 있다. 예시는 은행 거래 내역을 Google Sheets, Airtable 같은 도구로 자동 전송하는 가상의 웹 앱 Tally다. 이 앱의 온보딩 일부를 다시 디자인한다."
+        },
+        {
+          "t": "p",
+          "x": "Codex를 Figma의 MCP 서버에 연결하고 이렇게 입력한다. “온보딩 플로 페이지를 Figma로 캡처해 순서대로 배열해 줘.” Codex는 generate_figma_design 도구로 앱 페이지를 캡처해 캔버스에 디자인 프레임으로 올린다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+          "cap": "가입부터 Google Sheets 연결까지 기존 온보딩 화면을 Figma 캔버스에 순서대로 늘어놓은 모습"
+        },
+        {
+          "t": "p",
+          "x": "프레임에 코멘트를 남기고 Codex에 다시 프롬프트를 넣는다. “기존 디자인에 남긴 코멘트를 바탕으로 Airtable 연결 페이지를 디자인해 줘.” Codex는 Figma의 MCP 서버로 파일 속 코멘트와 디자인 프레임을 읽는다. 몇 번 다듬은 뒤에는 같은 레이아웃을 Google Sheets와 Notion 페이지에도 적용해 달라고 Codex에 요청한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+          "cap": "Airtable 재디자인 레이아웃을 그대로 적용한 새 Google Sheets 페이지"
+        },
+        {
+          "t": "p",
+          "x": "이어 Codex가 화면들을 클릭 가능한 프로토타입으로 엮으면, Figma 에이전트가 이 플로를 코드 레이어로 바꾼다. 코드 레이어란 캔버스 위에서 실제 코드로 돌아가는 인터랙티브 프로토타입이다. 이제 Figma 파일 링크만 Codex에 넘기면 Codex가 그 디자인과 결정 사항대로 코드베이스를 고치기 시작한다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+          "cap": "“이 온보딩 플로를 코드 레이어로 변환해 줘.”라고 적힌 Figma 에이전트 프롬프트"
+        }
+      ]
     }
   }
 }

@@ -1,101 +1,96 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "gadgets",
   "items": [
     {
-      "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
+      "title": "HTC AI pendant hits FCC, revealing tons of real-world photos and even a user manual",
+      "url": "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/",
+      "source": "Android Authority",
+      "published_iso": "2026-12-15T09:41:10+00:00",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/12/HTC-wearable-AI-device-FCC-image-scaled-1.jpg",
+      "excerpt": "HTC's AI pendant has shown up in an FCC filing, revealing a ton of real-world photos, battery details, and an entire user manual.",
       "tool": "Gadgets",
-      "category": "gadgets",
       "accent": "#ff5a4d",
       "motif": "headset",
-      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
-      "source": "MacRumors",
-      "published_iso": "2026-12-14T18:12:00+00:00",
-      "og_image": "https://images.macrumors.com/t/LmsEwIKnsBHlT-iszS9cedybFUg=/2500x/article-new/2026/10/homepod-mini-2-feature6.jpg",
-      "excerpt": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2, which makes it the first Apple speaker to run the new LLM-based Siri.",
-      "rationale": "First Apple speaker hardware to get the LLM Siri — a concrete device capability change, distinct product from the 11-16 tvOS card."
+      "rationale": "New AI wearable from a major OEM surfaces with a full regulatory filing and manual: concrete hardware details, not rumor."
     },
     {
-      "title": "Anker saves side sleepers from snoring partners with $230 Sleep 4 earbuds",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge",
+      "published_iso": "2026-12-15T11:30:59+00:00",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
+      "excerpt": "Installing anything besides official software may 'damage' your camera, Fujifilm says.",
       "tool": "Gadgets",
-      "category": "gadgets",
       "accent": "#0070f3",
       "motif": "headset",
-      "url": "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-14T14:55:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anker-Sleep-4-anti-snoring-earbuds.jpg",
-      "excerpt": "Anker's Soundcore Sleep 4 earbuds ship with a charging case that uses a three-microphone array to pick up a partner's snoring, after which AI on the earbuds adapts the masking audio to its volume and type. They start at $229.99 in the US.",
-      "rationale": "New product launch with a priced, concrete on-device AI feature (snore-adaptive masking); unrelated to the 11-30 note-taking earbuds explainer."
+      "rationale": "First official manufacturer pushback against AI-written custom firmware: a new, concrete turn in the vibe-coded gadget trend."
     },
     {
-      "title": "구글 'AI 글래스'서 음성으로 카카오톡 쓴다",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-15T20:28:45+00:00",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+      "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
       "tool": "Gadgets",
-      "category": "gadgets",
+      "accent": "#f5a623",
+      "motif": "headset",
+      "rationale": "Home robot whose product thesis is design-led (approachable form factor) — directly relevant to how physical AI gets designed."
+    },
+    {
+      "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+      "source": "Tom's Hardware",
+      "published_iso": "2026-12-15T20:03:56Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6-1920-80.png",
+      "excerpt": "Harnessing AI inference waste heat might prove more attractive than Bitcoin mining",
+      "tool": "Gadgets",
       "accent": "#7928ca",
       "motif": "headset",
-      "url": "https://zdnet.co.kr/view/?no=20261214083709",
-      "source": "지디넷코리아",
-      "published_iso": "2026-12-14T09:05:53+09:00",
-      "og_image": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
-      "excerpt": "카카오가 구글과 손잡고 안드로이드 XR 기반 '인텔리전트 아이웨어'(구글·삼성전자·젠틀몬스터 공동 개발)에서 음성으로 카카오톡 메시지에 답장하고 전화를 받는 기능을 지원한다. AI 안경에 처음 들어간 국내 메신저 연동이다.",
-      "rationale": "New app-integration announcement for the Android XR eyewear (first Korean messenger on AI glasses); assigned to gadgets by the orchestrator, chosen over the Tmap item (one front)."
+      "rationale": "Novel home appliance concept: a water heater that runs AI inference, with a stated $799/month subscription model."
     },
     {
-      "title": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략",
+      "title": "A 4K Webcam on a Motorized Gimbal Follows You Around the Room",
+      "url": "https://the-gadgeteer.com/2026/12/15/kandao-focus-focus-se-4k-gimbal-webcam/",
+      "source": "The Gadgeteer",
+      "published_iso": "2026-12-15T13:30:00-06:00",
+      "og_image": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1.jpg",
+      "excerpt": "KanDao's Focus and Focus SE put a 1/1.5 inch sensor, an F/1.6 lens and 4K video on a two axis gimbal, with AI tracking on the $139 Focus.",
       "tool": "Gadgets",
-      "category": "gadgets",
       "accent": "#2ec5c5",
       "motif": "headset",
-      "url": "https://www.etnews.com/20261215000022",
-      "source": "전자신문",
-      "published_iso": "2026-12-15T08:04:00+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
-      "excerpt": "삼성전자가 2027년형 AI TV의 'AI 축구 모드'를 'AI 스포츠 모드'로 확대하고 지원 종목을 야구·농구·골프·미식축구·크리켓·테니스·아이스하키 등 8개로 늘린다. 중계를 실시간 인식해 종목별 화질·음향 조정.",
-      "rationale": "Concrete 2027 TV feature expansion (1 sport to 8, real-time scene recognition); different from the 11-18 Samsung presence-sensing TV and 12-14 LG TV cards."
-    },
-    {
-      "title": "Woofen making global debut at CES: EEG cap to track dog health and sleep",
-      "tool": "Gadgets",
-      "category": "gadgets",
-      "accent": "#eb367f",
-      "motif": "headset",
-      "url": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-14T20:16:00+01:00",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep.jpg",
-      "excerpt": "Woofen's waterproof 8-channel EEG cap for dogs will make its global debut at CES 2027. An AI model trained on more than 480,000 EEG recordings across 33 breeds reads mood, focus, sleep quality, pain levels and cognitive activity in real time.",
-      "rationale": "Novel AI wearable (8-channel EEG model trained on 480,000 recordings) announced ahead of CES 2027; nothing similar in history."
+      "rationale": "Concrete product launch with price and specs; AI subject tracking is the headline feature for creators and remote workers."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/": {
-        "verdict": "new",
-        "nearest": "https://www.macrumors.com/2026/11/13/apple-releases-tvos-27-2-1/",
-        "new_action": ""
-      },
-      "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html": {
-        "verdict": "new",
-        "nearest": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-        "new_action": ""
-      },
-      "https://zdnet.co.kr/view/?no=20261214083709": {
-        "verdict": "new",
-        "nearest": "https://www.etnews.com/20261208000346",
-        "new_action": ""
-      },
-      "https://www.etnews.com/20261215000022": {
-        "verdict": "new",
-        "nearest": "https://www.notebookcheck.net/Samsung-s-next-TV-may-watch-you-and-pause-movies-when-you-leave-the-couch.1452821.0.html",
-        "new_action": ""
-      },
-      "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html": {
+      "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
+      },
+      "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": {
+        "verdict": "new",
+        "nearest": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "new_action": ""
+      },
+      "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform": {
+        "verdict": "new",
+        "nearest": "",
+        "new_action": ""
+      },
+      "https://the-gadgeteer.com/2026/12/15/kandao-focus-focus-se-4k-gimbal-webcam/": {
+        "verdict": "new",
+        "nearest": "https://www.digitalcameraworld.com/tech/webcams/obsbots-new-ai-ptz-cameras-could-make-camera-operators-redundant-and-its-got-a-1-inch-sensor",
+        "new_action": ""
       }
     },
-    "note": "Pool of 8. Dropped: Tmap walking-navigation on the glasses (zdnet.co.kr ?no=20261214085705) — same Android XR eyewear app-integration front as the KakaoTalk pick, brief allows at most one. Nothing Ear (note) Engadget review — follow-up of the 12-09 TechCrunch launch card with no new release, only review commentary. PALIT RTX Spark mini PC — another OEM box on the 11-19 RTX Spark launch card, low novelty. Outlets: Notebookcheck x2, MacRumors, 지디넷코리아, 전자신문 (4 distinct). Could not exact-grep published_urls.json (Read-only tools); orchestrator cross-section scan should confirm HomePod 27.3 / Anker Sleep 4 / Woofen / Samsung AI Sports Mode are absent from other sections."
+    "note": "Pool of 11. Dropped as duplicate: Rokid Color preview (Notebookcheck) — same product as the 2026-12-13 9to5google Rokid Color card, hands-on adds no new release. Within-pool cluster c5 (Palit RTX Spark mini PC / Colorful Colorfire Mini Pro, both Notebookcheck): Palit is another vendor's take on the RTX Spark launch published 11-19, Colorful is an AMD mini PC where AI is incidental — both left out (backfill rank only). Not picked on scoring: Samsung UFS 5.0 CES honoree (component press release, promotional), MIT TR robots-learn-to-move (analysis feature, no new release), Viture XR glasses (AI incidental, 12-10). Fujifilm pick: the 11-23 Verge column and 12-08 Olympus vibe-coding card are about the trend; Fujifilm's official warning is a new manufacturer statement, treated as new. Cross-section grep of published_urls.json not possible with Read-only tools — orchestrator should exact-grep these 5 URLs and key terms (HTC pendant, Fujifilm vibe-coded firmware, Tuesday Labs, Superheat, KanDao Focus)."
   }
 }

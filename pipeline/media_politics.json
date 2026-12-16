@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "politics",
-  "media": [
-    {
-      "id": "politics-frontier-visibility-act",
-      "type": "image",
-      "src": "pipeline/media/politics-frontier-visibility-act.jpg"
-    },
-    {
-      "id": "politics-hawley-no-ai-chips-china",
-      "type": "image",
-      "src": "pipeline/media/politics-hawley-no-ai-chips-china.jpg"
-    },
-    {
-      "id": "politics-tta-high-impact-ai-cert",
-      "type": "image",
-      "src": "pipeline/media/politics-tta-high-impact-ai-cert.jpg"
-    },
-    {
-      "id": "politics-wired-forbidden-clothes-slop",
-      "type": "image",
-      "src": "pipeline/media/politics-wired-forbidden-clothes-slop.jpg"
-    },
-    {
-      "id": "politics-ai-agent-privacy-sandbox-bill",
-      "type": "image",
-      "src": "pipeline/media/politics-ai-agent-privacy-sandbox-bill.jpg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"politics","media":[
+{"id":"politics-g20-doral-declaration","type":"svg"},
+{"id":"politics-eu-quality-jobs-act","type":"image","src":"pipeline/media/politics-eu-quality-jobs-act.jpg"},
+{"id":"politics-cma-whatsapp-interim","type":"image","src":"pipeline/media/politics-cma-whatsapp-interim.jpg"},
+{"id":"politics-openai-agency-pitch","type":"image","src":"pipeline/media/politics-openai-agency-pitch.jpg"},
+{"id":"politics-dc-power-tax-bill","type":"image","src":"pipeline/media/politics-dc-power-tax-bill.jpg"}
+]}

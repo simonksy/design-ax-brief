@@ -7941,6 +7941,166 @@
           "x": "Google says the biggest lesson is that lasting clinical impact depends as much on long-term partnerships as on novel technology, and points to its open MedGemma models, downloaded over 10 million times."
         }
       ]
+    },
+    "medicine/rhythmai-star-artemis": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rhythm AI, a medtech company developing AI-powered mapping software for electrophysiologists (EPs) treating atrial fibrillation (AF), today announced that the U.S. Food and Drug Administration (FDA) has granted 510(k) clearance for the latest version (1.9) of the STAR Mapping System, which is being commercialized as STAR Artemis."
+        },
+        {
+          "t": "p",
+          "x": "STAR Artemis assists EPs in locating drivers of AF by interpreting 3D anatomical and electrical maps of the atria, using multipolar intracardiac electrogram data recorded during AF. One in three patients undergoes a repeat ablation for AF. The system is compatible with Abbott's EnSite X EP System and Johnson & Johnson's CARTO 3 System."
+        },
+        {
+          "t": "p",
+          "x": "Fast Mapping: when the rhythm is more organized, acquisition time can be reduced to as few as 3 seconds from the default acquisition time of 30 seconds. RPA Grouping: the system looks for STARburst patterns of activation and automatically marks them on the map."
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2053565/Rhythm-AI-RPA-Grouping-automatically-marks-STARburst-patterns-on-the-map.jpg?id=OA3130237&p=publish",
+          "cap": "RPA Grouping automatically marks STARburst patterns on the map"
+        },
+        {
+          "t": "p",
+          "x": "\"What sets STAR Artemis apart is its transparency. It doesn't fill in what it hasn't recorded,\" said Devi Nair, MD, of St. Bernards Healthcare. A limited launch is underway, with plans for a broader US rollout in 2027."
+        }
+      ]
+    },
+    "medicine/abridge-desktop-dictation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-905898428.jpg?VersionId=WNix4kP_AhTcMDUiqSDBuz.9SDJXpm3d",
+          "cap": "The move positions Abridge to compete more directly with established medical dictation vendors while giving health systems an opportunity to consolidate multiple clinical technology tools. (PeopleImages/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "Clinical AI platform Abridge rolled out a new desktop experience that combines traditional medical dictation, AI-generated clinical notes and an AI-powered clinical assistant into one platform."
+        },
+        {
+          "t": "p",
+          "x": "Clinicians can dictate directly into electronic health record (EHR) fields and other desktop applications using familiar handheld mics, voice commands and reusable templates, and can use the Abridge Assistant to ask clinical questions and receive evidence-based answers informed by patient context."
+        },
+        {
+          "t": "p",
+          "x": "Abridge developed the technology alongside health system partners including WVU Medicine, and opened a waitlist for broader access. \"Speech-to-text is a very efficient way of getting small snippets of text into the clinical workflow, and it's actually very complementary to the ambient aspects of the workflow,\" said Reid Conant, M.D., senior physician executive at Abridge."
+        },
+        {
+          "t": "p",
+          "x": "Abridge says that more than 300 U.S. health systems, representing 250 million patients, have adopted the Abridge Assistant clinical intelligence tool since April 2026."
+        }
+      ]
+    },
+    "medicine/severance-ai-ambulance-seoul": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A system in which artificial intelligence (AI) records on-scene conversations while paramedics treat patients, predicts patient severity and even recommends an appropriate transfer hospital is being deployed in actual ambulances."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.docdocdoc.co.kr/news/photo/202612/3045473_3049629_3715.jpg",
+          "cap": "Professor Jang Hyuk-jae, Department of Cardiology, Severance Cardiovascular Hospital"
+        },
+        {
+          "t": "p",
+          "x": "A research team led by Professor Jang Hyuk-jae of the Department of Cardiology at Severance Hospital said on the 15th that its 'intelligent emergency medical activity support platform,' developed under a National Fire Agency research and development (R&D) project, will begin field trials at emergency scenes in northwestern Seoul. The trial runs until December 31, 2027."
+        },
+        {
+          "t": "p",
+          "x": "Raising survival rates for emergency patients requires quickly assessing a patient's condition at the scene and transporting them to an appropriate medical institution. But paramedics must simultaneously treat patients, assess their condition, write emergency activity logs and select a transfer hospital."
+        },
+        {
+          "t": "p",
+          "x": "The team developed the AI-based emergency activity support platform to reduce paramedics' workload and help information flow smoothly between emergency scenes and medical institutions."
+        },
+        {
+          "t": "p",
+          "x": "In the earlier phase 1 study, the team developed 10 AI models, including AI that recognizes paramedics' speech and converts it into emergency information, AI that predicts deterioration in a patient's condition, and AI that assesses a patient's condition using cameras inside the ambulance."
+        },
+        {
+          "t": "p",
+          "x": "In this phase 2 study, 6 of those AI functions, including emergency-specialized speech recognition (STT), automatic transcription and summarization of emergency activity logs, prediction under the pre-hospital emergency patient severity classification system (Pre-KTAS), appropriate-treatment guidance and selection of the optimal transfer hospital, are integrated into paramedics' existing terminals and validated in the field."
+        },
+        {
+          "t": "p",
+          "x": "The platform converts paramedics' speech into text and summarizes key content to support writing emergency activity logs. It also predicts the Pre-KTAS level based on the patient's condition and recommends an appropriate transfer hospital to aid paramedics' on-scene judgment."
+        },
+        {
+          "t": "p",
+          "x": "Another feature is that the AI functions are integrated into the terminals paramedics already use, without adding separate equipment. The team considered field applicability so that AI technology can be used without significantly changing how paramedics work."
+        },
+        {
+          "t": "p",
+          "x": "The trial involves 8 ambulance teams from the Mapo, Seodaemun and Eunpyeong fire stations in northwestern Seoul, along with 3 medical institutions: Chunggu Sungsim Hospital, Eunpyeong St. Mary's Hospital and Dongshin Hospital."
+        },
+        {
+          "t": "p",
+          "x": "Running the platform at actual emergency scenes, the team plans to verify how much it reduces the burden of writing emergency activity logs, the accuracy of patient information transfer, the usability of the AI functions and system stability."
+        },
+        {
+          "t": "p",
+          "x": "It will refine the functions based on field feedback from paramedics and medical staff, and strengthen information links between ambulances and medical institutions."
+        },
+        {
+          "t": "p",
+          "x": "The team previously conducted field trials of similar technology in 2021, covering more than 2,500 emergency responses at 14 sites in Seoul over about 4 months. It plans to use the field experience and data accumulated then to test and improve the new platform."
+        },
+        {
+          "t": "p",
+          "x": "\"This trial is a process of confirming how effectively the AI technology we developed can support paramedics' work and decision-making at real emergency scenes,\" Professor Jang said. \"The ultimate goal is to raise patient survival rates by conveying emergency patients' conditions to medical staff quickly and accurately and supporting their transport to appropriate medical institutions.\""
+        },
+        {
+          "t": "p",
+          "x": "The research is being carried out as the National Fire Agency R&D project 'Development and Demonstration of an Intelligent Emergency Activity Support Platform Linking Integrated Emergency-Scene Information (PULSE),' led by Yonsei University."
+        }
+      ]
+    },
+    "medicine/dexis-dtxstudio-ai510k": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Latest FDA clearance brings AI-powered tooth identification, anatomical segmentation and restoration detection to panoramic imaging in DTX Studio."
+        },
+        {
+          "t": "p",
+          "x": "DEXIS, a global leader in dental imaging, intraoral scanning, and diagnostic software, announced that it has received U.S. Food and Drug Administration (FDA) 510(k) clearance for Panoramic AI Findings in DTX Studio. Expected to be introduced as part of the next DTX Studio Clinic update in early 2027, the new AI-powered capability will assist clinicians with patient communication during panoramic image review through automated segmentation, tooth identification and restoration detection."
+        },
+        {
+          "t": "p",
+          "x": "The newly cleared AI capability analyzes panoramic images to segment anatomical structures, identify and number individual teeth, detect anatomical landmarks including the mandibular nerves, and identify and classify existing restorations and treatments. Clinicians can also automatically generate a 2D panoramic image from a CBCT scan and run the AI analysis on it."
+        },
+        {
+          "t": "p",
+          "x": "The clearance follows the recent introduction of the Endo Module, the first AI-powered endodontic module for DTX Studio Clinic. DEXIS will showcase Panoramic AI Findings at the CDS Midwinter Meeting and IDS."
+        }
+      ]
+    },
+    "medicine/medicine-doctor-ai-clones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+          "cap": "A photo illustration shows a doctor writing a prescription, next to many clones of himself over a digital background."
+        },
+        {
+          "t": "p",
+          "x": "Drug companies pay billions of dollars to doctors each year for market research, and a wave of startups is betting they'll instead pay to interview AI clones of those doctors. The startups interview doctors to learn how they make decisions, then train AI models designed to respond just as each individual doctor would; pharma companies pay to poll the clones on everything from preferred cancer treatments to prescribing habits for GLP-1s."
+        },
+        {
+          "t": "p",
+          "x": "Brox has brought more than 1,000 physicians on board, mostly oncologists, who can make around $3,000 each for training a clone, and dermatologists. It counts Pfizer among its clients and charges $2 million a year for its highest tier of access. Brian Michel, a New Jersey kidney doctor, earned around $400 for his initial call and about $700 so far."
+        },
+        {
+          "t": "p",
+          "x": "Columbia Business School professor Olivier Toubia created 2,000 digital twins and found their answers weren't much more accurate than a general AI model fed basic demographic data. \"It was a bit underwhelming,\" he says. Brox CEO Hamish Brocklebank says its clones have an 87% accuracy rate versus a generic AI baseline of 48%."
+        },
+        {
+          "t": "p",
+          "x": "Toubia guesses even poorer-performing clones might become popular: \"I think some people are just under so much pressure to do something to be able to show you're 'AI-forward.'\""
+        }
+      ]
     }
   }
 }

@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "develop",
-  "media": [
-    {
-      "id": "claude-code-eval-builder",
-      "type": "image",
-      "src": "pipeline/media/claude-code-eval-builder.png"
-    },
-    {
-      "id": "xcode-273-copilot-assistant",
-      "type": "image",
-      "src": "pipeline/media/xcode-273-copilot-assistant.jpg"
-    },
-    {
-      "id": "vite-cve-agent-backdoor",
-      "type": "image",
-      "src": "pipeline/media/vite-cve-agent-backdoor.jpg"
-    },
-    {
-      "id": "vercel-agent-flags-cleanup",
-      "type": "image",
-      "src": "pipeline/media/vercel-agent-flags-cleanup.png"
-    },
-    {
-      "id": "gzdoom-archived-ai-split",
-      "type": "image",
-      "src": "pipeline/media/gzdoom-archived-ai-split.jpg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"develop","media":[
+{"id":"github-noodles-agent-workspace","type":"image","src":"pipeline/media/github-noodles-agent-workspace.jpg"},
+{"id":"ai-hulud-agent-config-attack","type":"image","src":"pipeline/media/ai-hulud-agent-config-attack.jpg"},
+{"id":"codex-cli-0178-goal-mode","type":"image","src":"pipeline/media/codex-cli-0178-goal-mode.png"},
+{"id":"android-cli-agent-skills","type":"video","src":"pipeline/media/android-cli-agent-skills.mp4","poster":"pipeline/media/android-cli-agent-skills.jpg"},
+{"id":"go-contributor-llm-policy","type":"image","src":"pipeline/media/go-contributor-llm-policy.jpg"}
+]}

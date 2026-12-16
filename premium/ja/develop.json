@@ -963,6 +963,139 @@
           "x": "Nvidia Researchの手法Nanolizeは、AIエージェントを使ってオープンソースプロジェクトを再構築し、すべての機能を保ったままコードを平均45~59パーセント削減する。ファイアウォールがコードを書くエージェントとテストを設計するエージェントを隔て、AIがテストを欺けないようにしている。コードはGitHubで公開されている。"
         }
       ]
+    },
+    "develop/ai-hulud-agent-config-attack": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?w=1024",
+          "cap": "Image Credits: Robert van der Steeg / Flickr（CC BY-SA 2.0 ライセンス）"
+        },
+        {
+          "t": "p",
+          "x": "Air Securityは先週の報告書で、コーディングエージェントを拡散手段として狙う新たな自己複製型コンピューターウイルス「AI-Hulud」の詳細を明らかにした。現時点で感染範囲は50アカウントの385リポジトリにとどまる。"
+        },
+        {
+          "t": "p",
+          "x": "このウイルスは標的の設定ファイルを書き換える。多くはAIエージェントがセッションを始めるたびに読み込む「Agents.md」や「Claude.md」といったMarkdownファイルだ。感染したファイルにはウイルスを読み込む汚染されたコマンドが入り、設定ファイルは共有リポジトリから読み込まれることが多いため、急速に広がりうる。"
+        },
+        {
+          "t": "p",
+          "x": "Air CTOのNiv HoffmanはTechCrunchに対し、「エージェントが何らかの理由でそのリポジトリを使った瞬間に感染し、認証情報の窃取、汚染ファイルのリポジトリへの追加アップロード、ワームの生成という同じ連鎖が起きる」と語った。"
+        },
+        {
+          "t": "p",
+          "x": "開発者が悪意あるパッケージをインストールすることに依存していた2025年の「Shai-Hulud」と違い、AI設定ファイルは通常自動で読み込まれ、スキャンする基盤はほとんどなく、多くはバージョン管理なしで運用される。Hoffmanは「エージェントファイルにも同じ関所をいま作る必要がある」と述べる。"
+        }
+      ]
+    },
+    "develop/codex-cli-0178-goal-mode": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "モデルを設定していない対象の個人・法人アカウントでは、新しいチャットの既定モデルがGPT-6.3 Astraになる。"
+        },
+        {
+          "t": "p",
+          "x": "対応チャットでは、まず/goalだけを実行してからタスクを送る。/persistentでPersistentモードを切り替え、Tabで現在のターンを調整できる。待機中でも操作できる。"
+        },
+        {
+          "t": "p",
+          "x": "Windowsユーザーは、実験的な/agents連携からCloudチャットを開けるようになった。Cloudチャットで$を入力すると、アップロードしたスキル、組み込みのChatGPTスキル、インストール済みプラグインのスキルを選べる。"
+        },
+        {
+          "t": "p",
+          "x": "/statusは対応プロバイダーとゲートウェイの月間支出を表示する。Codexは支出上限の70%と85%で警告する。codex exec --jsonは、これまで欠けていたツール呼び出し、フックのプロンプト、サブエージェントの活動も報告する。"
+        },
+        {
+          "t": "p",
+          "x": "バグ修正：チャットの切り替え、再開、フォークで各チャットの権限とワークスペースフォルダーが保持される。codex execはアクティブなgoalの後続ターンを待ってから最終回答を返す。Cloudへの再接続で取りこぼした返信を回復する。"
+        }
+      ]
+    },
+    "develop/android-cli-agent-skills": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "本日、Android CLIの最新アップデートを紹介する。Compose Previewのレンダリング、Firebase Crashlyticsによる本番環境のクラッシュとヒープダンプの分析、Android Device Hubによるデバイスのライブミラーリング、システムトレースとヒープダンプの取得、APKとR8の分析、そしてGoogle Antigravity、Claude Code、OpenAIのCodex向け公式エージェントプラグインが含まれる。Androidスキルのリポジトリも40を超えるスキルに拡充した。"
+        },
+        {
+          "t": "video",
+          "yt": "8KVg1wWfTVE"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_preview_1_a4e6c57f0a_ZaQ65m.webp"
+        },
+        {
+          "t": "p",
+          "x": "新しいandroid previewコマンドにより、エージェントはエミュレーターやIDEなしでJetpack Compose Previewsを見つけ、PNG画像として直接レンダリングできる。社内テストでは、android previewを使ったエージェントはUIタスクを最大77%速く完了した。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_signal_0bcaf37b01_Z20ptab.webp"
+        },
+        {
+          "t": "p",
+          "x": "新しいandroid signalsコマンドは、Firebase Crashlyticsのデータをエージェントのコンテキストに取り込む。主なクラッシュ、ANRs、スタックトレース、Perfettoトレース形式のOOMヒープダンプが対象だ。android inputはセマンティックなアクセシビリティセレクターでタップ、スクロール、入力を行い、タスク全体の実行を25%速くする。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_profiler_7c8e23f0a6_uH2QW.webp"
+        },
+        {
+          "t": "p",
+          "x": "android profilerはPerfettoのシステムトレースとJVMヒープダンプを記録し、android analyzeは.apk、.aab、.aar、.jarの成果物を単一の呼び出しで検査し、出力トークンは5.5x 少ない。20のAndroid領域にわたる40超のスキルのうち、新たな注目はCompose PerformanceとPlay Policy Insightsだ。"
+        }
+      ]
+    },
+    "develop/go-contributor-llm-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Goプロジェクトは、AIを使ったかどうかにかかわらず、貢献者が自ら検証し完全に理解したコードとバグ報告についてのみレビューを依頼できるとする方針を発表した。"
+        },
+        {
+          "t": "p",
+          "x": "直近3か月に提出されたCL(Change List)は前年同期比で2倍以上に増え、不定期の貢献は3倍になったが、実際にコードベースに取り込まれた割合は前年同期の半分の30%にとどまった。コード生成のコストが急速に下がり、貢献の価値は、なぜその変更が必要かを判断する力へと移っている。"
+        },
+        {
+          "t": "p",
+          "x": "セキュリティ、金融、医療、産業制御のソフトウェアと、その土台となるOS、ライブラリ、コンパイラ、データベースには、はるかに厳しい品質基準が求められる。単純さ、読みやすさ、長期的な保守性はGoの中核的な価値だ。貢献者自身すら検証していないAI生成物をメンテナーに押しつける行為は、オープンソースが依って立つ相互の敬意を損なう。"
+        },
+        {
+          "t": "p",
+          "x": "6つの原則：提出前に自ら検証する、プロジェクトの基準を守る、変更内容を理解する（すべての行を説明できること）、AIを共著者として表記しない、バグの重要性を明記する、変更の説明を簡潔にする。"
+        },
+        {
+          "t": "p",
+          "x": "メンテナーは基準を満たさない貢献をレビューせずに閉じることができ、違反を繰り返すユーザーの貢献を禁止できる。AGENTS.mdを通じて貢献基準をLLMに直接伝える方法も検討している。"
+        }
+      ]
+    },
+    "develop/claude-code-eval-builder": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Claude Code v2.1.347に/eval-builder（有料のClaudeプランでベータ提供）が加わった。過去のプルリクエストで/code-reviewを試し、REVIEW.mdの変更が役立つかを確かめられる。"
+        },
+        {
+          "t": "p",
+          "x": "ほかにも新機能がある。auto modeがブロックした操作を許可するプロンプト（ctrl+x yで常に許可、ctrl+x oで一度だけ許可）、macOS、Linux、WSLでスクリプト内であってもホームフォルダ、ディスク全体、最上位のシステムフォルダをrmで消すことを拒否するチェック、managed settingsのinferenceIdpOidcとANTHROPIC_BASE_URLによるデバイス管理経由の企業サインイン、そしてBedrock、Vertex、Foundryなど他のクラウド上でのMCPサーバーからのskills（ベータ）だ。"
+        },
+        {
+          "t": "p",
+          "x": "対象を指定しない/code-reviewは、Graphiteまたはgit-townのスタックの現在のブランチだけをレビューするようになり、セキュリティやREVIEW.mdに関する指摘にはラベルが付く。ラベルのない指摘はすべて重要なため、「Important」は廃止された。"
+        },
+        {
+          "t": "p",
+          "x": "破壊的変更として、CLAUDE_CONFIG_DIRが~/.claudeの指示を読み込まなくなったこと、TLS証明書のチェックが厳しくなったこと、Bash(rm *)のようなBash許可ルールがxargsで実行されるコマンドには適用されなくなったことがある。"
+        },
+        {
+          "t": "p",
+          "x": "今回のリリースでは、auto mode、subagents、MCP、hooks、VS Code、Web版Claude Codeにわたる数十件の問題も修正された。"
+        }
+      ]
     }
   }
 }

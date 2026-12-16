@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "marketing",
-  "media": [
-    {
-      "id": "gemini-shopping-agent-launch",
-      "type": "image",
-      "src": "pipeline/media/gemini-shopping-agent-launch.jpg"
-    },
-    {
-      "id": "muse-art-of-tea-conversions",
-      "type": "image",
-      "src": "pipeline/media/muse-art-of-tea-conversions.jpg"
-    },
-    {
-      "id": "google-search-shrinkflation",
-      "type": "image",
-      "src": "pipeline/media/google-search-shrinkflation.jpg"
-    },
-    {
-      "id": "dingell-medical-deepfakes-bill",
-      "type": "image",
-      "src": "pipeline/media/dingell-medical-deepfakes-bill.jpg"
-    },
-    {
-      "id": "john-lewis-chatgpt-agent",
-      "type": "image",
-      "src": "pipeline/media/john-lewis-chatgpt-agent.jpg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"marketing","media":[
+{"id":"googleads-aimax-four-updates","type":"image","src":"pipeline/media/googleads-aimax-four-updates.png"},
+{"id":"merchant-center-image-autofix","type":"image","src":"pipeline/media/merchant-center-image-autofix.jpg"},
+{"id":"kochava-mcp-tiktok-agentic","type":"image","src":"pipeline/media/kochava-mcp-tiktok-agentic.jpg"},
+{"id":"salesforce-in-claude-ga","type":"video","src":"pipeline/media/salesforce-in-claude-ga.mp4","poster":"pipeline/media/salesforce-in-claude-ga.jpg"},
+{"id":"kakaopay-meta-muse-pay","type":"image","src":"pipeline/media/kakaopay-meta-muse-pay.png"}
+]}

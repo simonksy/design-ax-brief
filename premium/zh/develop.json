@@ -963,6 +963,139 @@
           "x": "Nvidia Research的方法Nanolize利用AI智能体重建开源项目，在保留全部功能的同时，代码量平均减少45%至59%。一道防火墙将编写代码的智能体与设计测试的智能体隔开，使AI无法钻测试的空子。代码已在GitHub上公开。"
         }
       ]
+    },
+    "develop/ai-hulud-agent-config-attack": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?w=1024",
+          "cap": "Image Credits: Robert van der Steeg / Flickr（CC BY-SA 2.0 许可）"
+        },
+        {
+          "t": "p",
+          "x": "Air Security 在上周的报告中详细介绍了一种名为“AI-Hulud”的新型自我复制计算机病毒，它专门以编码智能体作为传播途径。目前该病毒的影响范围仅限于 50 个账户下的 385 个仓库。"
+        },
+        {
+          "t": "p",
+          "x": "该病毒通过篡改目标的配置文件发挥作用，通常是“Agents.md”或“Claude.md”这类 Markdown 文件，AI 智能体每次开始会话时都会读取它们。文件被感染后会包含加载病毒的恶意命令，而配置文件常常从共享仓库加载，因此病毒可能迅速扩散。"
+        },
+        {
+          "t": "p",
+          "x": "Air CTO Niv Hoffman 对 TechCrunch 表示：“智能体出于某种原因使用该仓库的那一刻就会被感染，随后我们会看到同样的链条：窃取凭据、向仓库上传更多被污染的文件，并形成蠕虫。”"
+        },
+        {
+          "t": "p",
+          "x": "2025 年的“Shai-Hulud”依赖开发者安装恶意软件包，而 AI 配置文件通常会被自动加载，几乎没有扫描它们的基础设施，而且往往不受版本控制。Hoffman 说：“现在也需要为智能体文件建立同样的关卡。”"
+        }
+      ]
+    },
+    "develop/codex-cli-0178-goal-mode": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "对于未配置模型的合格个人和企业账户，新对话默认使用 GPT-6.3 Astra。"
+        },
+        {
+          "t": "p",
+          "x": "在支持的对话中，先单独运行 /goal，再发送任务。用 /persistent 切换 Persistent 模式，用 Tab 引导当前轮次，即使它处于休眠中也可以。"
+        },
+        {
+          "t": "p",
+          "x": "Windows 用户现在可以通过实验性的 /agents 集成打开 Cloud 对话。在 Cloud 对话中输入 $，即可选择上传的技能、内置 ChatGPT 技能或已安装插件中的技能。"
+        },
+        {
+          "t": "p",
+          "x": "/status 会显示受支持的提供方和网关的月度支出。Codex 会在支出上限的 70% 和 85% 时发出警告。codex exec --json 会报告此前缺失的工具调用、hook 提示和子智能体活动。"
+        },
+        {
+          "t": "p",
+          "x": "错误修复：切换、恢复或分叉对话时，会保留各对话的权限和工作区文件夹；codex exec 会等待活动 goal 的后续轮次完成后再返回最终答案；重新连接 Cloud 可找回错过的回复。"
+        }
+      ]
+    },
+    "develop/android-cli-agent-skills": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "今天我们发布 Android CLI 的最新更新，包括 Compose Preview 渲染、借助 Firebase Crashlytics 的生产环境崩溃和堆转储分析、借助 Android Device Hub 的实时设备镜像、系统跟踪与堆转储捕获、APK 与 R8 分析，以及面向 Google Antigravity、Claude Code 和 OpenAI 的 Codex 的官方智能体插件。我们还把 Android 技能库扩展到 40 多项技能。"
+        },
+        {
+          "t": "video",
+          "yt": "8KVg1wWfTVE"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_preview_1_a4e6c57f0a_ZaQ65m.webp"
+        },
+        {
+          "t": "p",
+          "x": "借助新的 android preview 命令，智能体无需模拟器或 IDE，就能发现 Jetpack Compose Previews 并直接渲染为 PNG 图像。在内部测试中，使用 android preview 的智能体完成 UI 任务的速度最多快 77%。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_signal_0bcaf37b01_Z20ptab.webp"
+        },
+        {
+          "t": "p",
+          "x": "新的 android signals 命令把 Firebase Crashlytics 数据带入智能体的上下文：主要崩溃、ANRs、堆栈跟踪，以及以 Perfetto 跟踪形式呈现的 OOM 堆转储。android input 让智能体通过语义化无障碍选择器点按、滚动和输入，整体任务执行快 25%。"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_profiler_7c8e23f0a6_uH2QW.webp"
+        },
+        {
+          "t": "p",
+          "x": "android profiler 可记录 Perfetto 系统跟踪和 JVM 堆转储，android analyze 可在单次调用中检查 .apk、.aab、.aar 和 .jar 构件，输出 token 少 5.5x 。覆盖 20 个 Android 领域的 40 多项技能中，新的重点包括 Compose Performance 和 Play Policy Insights。"
+        }
+      ]
+    },
+    "develop/go-contributor-llm-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Go 项目发布政策：无论是否使用 AI，贡献者只能为自己亲自审查并完全理解的代码和缺陷报告申请审查。"
+        },
+        {
+          "t": "p",
+          "x": "最近 3 个月提交的 CL(Change List) 同比增长超过 2 倍，非固定贡献增至 3 倍，但真正并入代码库的比例只有 30%，仅为去年同期的半数。随着代码生成成本急剧下降，贡献的价值已转向判断这项变更为何必要的能力。"
+        },
+        {
+          "t": "p",
+          "x": "安全、金融、医疗、工业控制软件，以及支撑它们的操作系统、库、编译器和数据库，需要严格得多的质量标准；简洁、可读和长期可维护性是 Go 的核心价值。把连贡献者自己都没审查过的 AI 生成内容丢给维护者，会破坏开源赖以存在的相互尊重。"
+        },
+        {
+          "t": "p",
+          "x": "6 项原则：提交前亲自审查；遵守项目标准；理解变更内容（必须能解释每行代码）；不得将 AI 署名为共同作者；说明缺陷的重要性；变更说明保持简洁。"
+        },
+        {
+          "t": "p",
+          "x": "维护者可以不经审查直接关闭未达标的贡献，并可禁止屡次违规用户的贡献。项目也在考虑通过 AGENTS.md 把贡献标准直接传达给 LLM。"
+        }
+      ]
+    },
+    "develop/claude-code-eval-builder": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Claude Code v2.1.347 新增 /eval-builder（Claude 付费计划测试版），可用你过去的拉取请求测试 /code-review，看看修改 REVIEW.md 是否有帮助。"
+        },
+        {
+          "t": "p",
+          "x": "其他新功能包括：auto mode 拦截某个操作时弹出允许提示（ctrl+x y 始终允许，ctrl+x o 仅允许一次）；在 macOS、Linux 和 WSL 上，即便在脚本中也拒绝用 rm 删除主目录、整个磁盘或顶层系统目录的检查；通过 managed settings 中的 inferenceIdpOidc 和 ANTHROPIC_BASE_URL 借助设备管理实现企业登录；以及在 Bedrock、Vertex、Foundry 等其他云上使用来自 MCP 服务器的 skills（测试版）。"
+        },
+        {
+          "t": "p",
+          "x": "不指定目标的 /code-review 现在只审查 Graphite 或 git-town 堆栈中的当前分支，并为涉及安全或 REVIEW.md 的发现加上标签；\"Important\" 已取消，因为未加标签的发现都属于重要问题。"
+        },
+        {
+          "t": "p",
+          "x": "破坏性变更包括：CLAUDE_CONFIG_DIR 不再加载 ~/.claude 指令，TLS 证书检查更加严格，以及 Bash(rm *) 等 Bash 允许规则在命令由 xargs 运行时不再适用。"
+        },
+        {
+          "t": "p",
+          "x": "此次发布还修复了 auto mode、subagents、MCP、hooks、VS Code 以及网页版 Claude Code 中的数十个问题。"
+        }
+      ]
     }
   }
 }

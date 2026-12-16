@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "music",
   "items": [
     {
-      "title": "Suno rolls out v6.1 and v6.1-wild: crisper vocals, more control and bigger exploration",
-      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
-      "source": "Suno",
-      "published_iso": "2026-12-14T16:53:00Z",
-      "og_image": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?rect=0,37,1966,1032&w=1200&h=630&fit=crop&auto=format",
-      "excerpt": "Suno's v6.1 model family is rolling out to subscribers with improvements driven by community feedback after the muffled-audio backlash to v6: crisper vocals, tighter prompt adherence and a wilder exploration variant.",
+      "title": "Lyria 4 launches in Google Flow Music: precise editing, audio references, stem separation, lyric translation",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "source": "Google (The Keyword)",
+      "published_iso": "2026-12-15T18:03:00+00:00",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+      "excerpt": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
       "tool": "Music",
       "accent": "#ff2d55",
       "motif": "sphere",
-      "rationale": "Primary-source model release from the category's biggest generator, answering the v6 audio-quality backlash; directly changes what creators get tomorrow."
+      "rationale": "Primary-source launch of Google's new music model inside Flow Music; section-level editing, stems and audio references change how producers work now. One card for the whole Lyria 4 cluster (DeepMind, Verge, Billboard dropped)."
     },
     {
-      "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
-      "url": "https://musictech.com/news/industry/aiode-open-platform/",
-      "source": "MusicTech",
-      "published_iso": "2026-12-14T16:50:54+00:00",
-      "og_image": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500-1068x801.jpg",
-      "excerpt": "BandLab-owned Aiode launches Aiode Open Platform, opening its licensed-data AI models (prompt-based stem separation, take generation, beat mapping) to third-party DAWs, DJ software, games and AI assistants.",
+      "title": "Eleven Dubbing v2.5: the first dubbing model that can sing, in 90+ languages",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "source": "ElevenLabs",
+      "published_iso": "2026-12-15T12:00:00+00:00",
+      "og_image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
+      "excerpt": "Eleven Dubbing v2.5 dubs songs and video in 90+ languages while keeping the original voice and performance — ElevenLabs says it is the first dubbing model that can sing.",
       "tool": "Music",
       "accent": "#0070f3",
       "motif": "sphere",
-      "rationale": "New developer platform putting licensed-data stem separation and take generation into third-party DAWs and DJ apps; on-list outlet, concrete launch."
+      "rationale": "New release: sung-vocal dubbing across 90+ languages while keeping the original voice, opening song localisation to artists."
     },
     {
-      "title": "Nereus Audio releases Nereid guitar synth plugin with a neural note tracker",
-      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/",
-      "source": "Rekkerd.org",
-      "published_iso": "2026-12-14T14:26:19+00:00",
-      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid.jpg",
-      "excerpt": "Nereid turns an ordinary guitar into polyphonic synth parts with a neural note tracker trained on real guitar playing — up to eight notes, bends and slides, ~13 ms latency, no hex pickup — then runs it through a talk box and 90s cassette chain.",
+      "title": "PNK Audio is building virtual AI versions of Korean instruments",
+      "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
+      "source": "Music Ally",
+      "published_iso": "2026-12-14T13:30:00+00:00",
+      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+      "excerpt": "South Korean startup PNK Audio uses AI to create virtual versions of traditional Korean instruments for producers worldwide.",
       "tool": "Music",
       "accent": "#f5a623",
       "motif": "sphere",
-      "rationale": "Shipping plugin where the neural tracker is the core feature (8-voice polyphony, ~13 ms, no hex pickup) — a hands-on tool for players."
+      "rationale": "New producer tool from a Korean startup that puts AI-modelled traditional Korean instruments in producers' hands; on-whitelist trade outlet."
     },
     {
-      "title": "Record label 'industry controllers' operating a 'market-exclusion scheme' against AI creators, says Suno user in lawsuit",
-      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
-      "source": "CMU",
-      "published_iso": "2026-12-14T16:35:56Z",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-      "excerpt": "Mark Grissom (Grissom Music Group), who made ~400 songs with Suno, has sued trade bodies and streaming services over AI-music definitions, labelling rules and demonetisation of AI tracks.",
+      "title": "Abramus and Autvis press for copyright in Brazil's AI bill",
+      "url": "https://interspacemusic.com/blog/abramus-and-autvis-urge-copyright-protections-in-brazils-ai-bill/",
+      "source": "InterSpace Music",
+      "published_iso": "2026-12-15T13:36:36+00:00",
+      "og_image": "https://i0.wp.com/interspacemusic.com/blog/wp-content/uploads/2026/12/miniatura-1.jpg?fit=500%2C340&ssl=1",
+      "excerpt": "Brazilian collecting society Abramus and Autvis join 37 creative-sector groups seeking prior licensing, transparency and fair payment under AI bill PL 2338/2023.",
       "tool": "Music",
       "accent": "#7928ca",
       "motif": "sphere",
-      "rationale": "New, broader filing by the same plaintiff as the 12-10 Tidal card — now targeting trade bodies and multiple streamers over AI labelling/demonetisation rules."
+      "rationale": "Policy: 37 creative groups including the collecting society Abramus push for prior licensing and payment in Brazil's PL 2338/2023, a market the 30-day history hasn't covered yet."
     },
     {
-      "title": "SGAE says shops and gyms are canceling music licenses for AI tracks",
-      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/",
-      "source": "InterSpace Music",
-      "published_iso": "2026-12-14T18:17:02+00:00",
-      "og_image": "https://i0.wp.com/interspacemusic.com/blog/wp-content/uploads/2026/12/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=2560%2C1707&ssl=1",
-      "excerpt": "Spain's SGAE says businesses are terminating public-performance licences and swapping in 'royalty-free' AI music libraries such as MuzakIA and Ondeon; SGAE estimates up to 28% of music copyright revenue at risk by 2028.",
+      "title": "Artists' Identities Are Becoming a Multibillion-Dollar AI Industry. So Who Gets to Profit?",
+      "url": "https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/",
+      "source": "Billboard",
+      "published_iso": "2026-12-15T20:11:25+00:00",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+      "excerpt": "AI has made artists' name, image, likeness and voice rights a big business; Billboard maps where the money goes as the licensed-voice market heats up.",
       "tool": "Music",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "rationale": "Hard industry signal from a collecting society (licence cancellations, 28% revenue at risk by 2028) — the economics angle the other four picks lack."
+      "rationale": "Credible market map of the licensed voice/likeness economy; tells artists where AI money for their identity actually flows."
     }
   ],
   "dedup": {
     "checks": {
-      "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration": {
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": {
         "verdict": "new",
-        "nearest": "https://suno.com/blog/introducing-visuals",
+        "nearest": "https://www.semafor.com/article/11/17/2026/inside-googles-push-to-make-ai-the-new-auto-tune",
         "new_action": ""
       },
-      "https://musictech.com/news/industry/aiode-open-platform/": {
+      "https://elevenlabs.io/blog/eleven-dubbing-v2-5": {
         "verdict": "new",
-        "nearest": "https://www.gearnews.com/ua-universe-studio/",
+        "nearest": "https://elevenlabs.io/blog/introducing-audio-effects",
         "new_action": ""
       },
-      "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/": {
+      "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/": {
         "verdict": "new",
-        "nearest": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/": {
-        "verdict": "follow-up",
-        "nearest": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
-        "new_action": "New, broader lawsuit filed by Grissom against trade bodies and streaming services (not just Tidal) over AI-music definitions, labelling rules and demonetisation of AI tracks."
-      },
-      "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/": {
+      "https://interspacemusic.com/blog/abramus-and-autvis-urge-copyright-protections-in-brazils-ai-bill/": {
         "verdict": "new",
-        "nearest": "https://www.newsis.com/view/NISX20261204_0003896389",
+        "nearest": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+        "new_action": ""
+      },
+      "https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/": {
+        "verdict": "new",
+        "nearest": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicates/follow-ups without new action: Kyunghyang and YTN 'Seoul's Silent Night' (one story, follow-up of the 12-02 Yonhap premiere card; post-show reactions/quotes are not a new release — consistent with the 12-14 drop). Not chosen (lower score, not duplicates): Music Ally PNK Audio (startup profile; tools already 3 of 5), Music Week CTS Eventim x Gemini (ticketing pilot, history_match related to Google Recorder only by keyword), Music Week CISAC interview, New Yorker feature, Blabbermouth Carmine Appice, AI Post Cyril Jimenez interview, Newsis EBS documentary, American Songwriter Neal Schon (AI misinformation, not music creation), etnews Moody Music (PR). Outlets: 5 distinct (Suno, MusicTech, Rekkerd, CMU, InterSpace). Cross-section: Read-only tools here — orchestrator should exact-grep published_urls.json for these 5 URLs and the terms 'Suno v6.1', 'Aiode', 'Nereid', 'Grissom', 'SGAE' (Grissom's 12-10 card was music; no other section expected)."
+    "note": "Lyria 4 / Flow Music cluster treated as ONE story: kept the Google Keyword primary post; dropped DeepMind blog, The Verge (history_match related to Semafor 11-19 preview, but the launch itself is a new release) and Billboard's Flow Music team interview (related to Audiotool x Flow Music 11-26; interview = commentary). Dropped the Google Korea Seoul Phil 'Silent Night in Seoul' remix post: same running story as Yonhap 12-02 premiere card, the stem/prompt release is a promotional follow-up rather than a new event, and it would be a second Google-blog card. Not picked (lower score, not duplicates): Tinashe AI comments (celebrity commentary), Perfect Corp YouCam Muse challenge (promo, no image), Reepeet Abuja launch (minor), Newsis EBS documentary preview, AI Post Cyril Himenez interview, arXiv corpus-laundering, zero-shot singing voice cloning (distinct from Mureka-Synth 12-05), SkyAudio-V1 (distinct from MiguMusic 12-06). Cross-section: published_urls.json is URL-keyed only; Lyria 4 and Eleven Dubbing v2.5 went live after the previous run (12-14 22:00 UTC), so they can't be in earlier sections. The orchestrator should still scan today's other sections (develop/gadgets) for Lyria 4 / Eleven Dubbing."
   }
 }

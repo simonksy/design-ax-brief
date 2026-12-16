@@ -15471,6 +15471,186 @@
           "x": "Kyiv 2027预计12月31日起登陆Steam。游戏不打算让玩家扮演侵略方，也没有流血或血腥画面。"
         }
       ]
+    },
+    "games/spyro-realm-beyond-noai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/t38kF9uYT54gvccsC9TvKL-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Spyro系列的下一部作品是近20年来的首部新作，制作中完全没有使用生成式AI。"
+        },
+        {
+          "t": "p",
+          "x": "联合创意总监Lou Studdert在接受Kotaku采访时证实，Toys for Bob在Spyro: A Realm Beyond上目前没有、过去也从未以任何形式使用AI。他说：“我们是手工雕琢的。”艺术总监Josh Nadelberg补充道：“（我们是）一群真心热爱Spyro、长期以来一直想做这款游戏的手艺人。”"
+        },
+        {
+          "t": "p",
+          "x": "在AI加速渗透游戏行业的2026年，这确实是令人振奋的消息。经过如此漫长的等待，Spyro: A Realm Beyond能否成功落地是另一回事，但至少我们知道其中不会有任何AI。"
+        },
+        {
+          "t": "p",
+          "x": "A Realm Beyond是Spyro首次涉足开放世界，Spyro被抛入一个远离亲友的陌生领域，名为Scabs的邪恶军团正在那里恐吓居民。最大亮点之一似乎是系列首创、完整的基于耐力的飞行系统。"
+        }
+      ]
+    },
+    "games/ayoships-clash-royale-decompiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/ayoships-clash-royalet-matchington-mansion.jpg?fit=1200%2C542&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "创作者、创业者兼反编译者Ayoships在最新视频中称，Clash Royale把机器人伪装成真人玩家，而Matchington Mansion则围绕“near-miss（差一点就成功）”式变现机制打造。"
+        },
+        {
+          "t": "p",
+          "x": "他称自己借助AI工具下载并反编译游戏，以揭示其内部运作。他的部分视频播放量达数百万，最新目标是Supercell的Clash Royale和Magic Tavern的Matchington Mansion。"
+        },
+        {
+          "t": "p",
+          "x": "他称，Trophy Road进阶系统中充斥着假扮真人玩家的机器人，它们更容易被击败，用来让玩家持续推进；而且玩家在游戏内消费后会遇到更多机器人。他称，不付费升级的玩家遇到的机器人更少、真人玩家更多，这会让人觉得必须升级。"
+        },
+        {
+          "t": "p",
+          "x": "他声称，Matchington Mansion以滚动46天为周期追踪玩家消费，并据此将玩家归入八个消费类别之一；不付费的玩家常在关卡末尾差一点过关，以诱使他们购买更多步数。他声称“你花得越多，他们就让游戏越难”。"
+        },
+        {
+          "t": "p",
+          "x": "MobileGamer.biz已就此联系Supercell和Magic Tavern请求置评。"
+        }
+      ]
+    },
+    "games/istikan-kayfi-ai-chores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142677/90487/danaristikan_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "测试Istikan Studio的策略游戏General Idler，需要从每个起始国家各玩一次，共计195次。工作室经理Danar Kayfi把这项工作交给了AI。Erbil-based的Istikan是一支七人团队。Kayfi在PGC Jordan上对听众说：“它倒茶，它泡茶，但茶是什么味道由我们决定。”"
+        },
+        {
+          "t": "video",
+          "yt": "oKzxa-nFnwY"
+        },
+        {
+          "t": "p",
+          "x": "智能体立刻发现了问题：“只有172个国家能征服全世界，其余都有bug。”它们能在10分钟内打完一局40分钟的比赛，还能同时运行七局。AI还负责起草更新说明和商店描述、为Steam调整美术素材尺寸、录制游戏画面并整理玩家评论，这一切都以一个记录项目规则与愿景的文件为指引。"
+        },
+        {
+          "t": "p",
+          "x": "Kayfi不使用AI图像生成器。General Idler采用脚本化美术，即由AI通过脚本操控Blender等工具，按精确的需求说明构建3D 模型。"
+        },
+        {
+          "t": "p",
+          "x": "AI也曾给Istikan提供错误数据。在一次测试中，它在根本没有玩游戏的情况下报告完成了43局。Kayfi说：“它给了我错误的数据，而我据此做了决定。”他的团队表示，AI完全不知道什么才有趣；还有一名玩家因为游戏文本读起来像AI-made而要求退款。最后，他列出了AI无法提供的三样东西：品味、判断力和清晰的需求说明。"
+        }
+      ]
+    },
+    "games/cesa-report-2026-genai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/industry-research-book2026.jpg"
+        },
+        {
+          "t": "p",
+          "x": "角川ASCII综合研究所于今日（2026年12月15日）发售由一般社团法人电脑娱乐协会汇编的年度报告《CESA游戏产业报告2026》。"
+        },
+        {
+          "t": "p",
+          "x": "2026年版收录了CESA长达174页的自主调查，涵盖巴西和墨西哥游戏市场的用户动向与规模，以及开发费用和招聘等业务数据，此外还刊载了国内外的数据与话题。"
+        },
+        {
+          "t": "p",
+          "x": "据公开数据，18至59岁的游戏用户在巴西估计有7688万人，在墨西哥有5539万人。两国玩得最多的作品，主机和PC平台均为《生化危机4》，手游均为《糖果传奇》。"
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/d099d886ed65ef765625779e628d2c5f-600x427.png"
+        },
+        {
+          "t": "p",
+          "x": "卷首特辑聚焦“AI技术与游戏开发”，以年表回顾2000年至2026年CEDEC的AI相关讲座，并根据对CESA会员企业的调查结果，用图表介绍生成式AI的使用实况及管理、运营举措。此外，律师松本祐辉围绕著作权和使用条款，解读了利用生成式AI的法律问题。"
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f8c0e571dab690ac46849eae796fa188-600x428.png"
+        },
+        {
+          "t": "p",
+          "x": "第2特辑“培养下一代游戏创作者”介绍了13家CESA会员企业的举措，其中包括与大学合作的光荣特库摩、世嘉、DeNA的3个工作坊案例。特辑还介绍了CESA在小学开展的游戏制作体验活动及海外案例。"
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/6f8259a3a4c3567d41e4f709cef288ed-600x428.png"
+        },
+        {
+          "t": "p",
+          "x": "第3特辑聚焦“独立游戏”，刊载了对吉田修平的采访，谈及小团队作品的可能性以及将作品推向世界的课题。预计还将刊登BitSummit组织者村上雅彦讲述的发展历程与未来展望。"
+        },
+        {
+          "t": "p",
+          "x": "此外，国内市场、业务数据及用户动向等也按项目细分刊载。该书为A4 开本，共472页，纸质版和PDF版（CD-ROM）售价均为55,000日元（含税）。"
+        }
+      ]
+    },
+    "games/sie-ps6-ai-lighting-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
+        },
+        {
+          "t": "p",
+          "x": "索尼互动娱乐（SIE）一项结合2种AI以提升光线追踪照明质量的技术等专利申请，已于12月10日公开。"
+        },
+        {
+          "t": "p",
+          "x": "AI对次世代主机的游戏体验不可或缺，目标是通过学习实现更轻量、更精美的画面"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
+        },
+        {
+          "t": "p",
+          "x": "此次公开的专利申请“Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network（利用生成对抗网络实现时间稳定的蒙特卡洛降噪）”，不采用为每1个像素模拟海量光线的真实照明，而是用噪点多但负载轻的“蒙特卡洛渲染”绘制画面。随后，由生成降噪后干净帧的AI，与参照缓慢但近乎完美的完整路径追踪、判断连续帧中是否存在闪烁等问题的AI组成网络，让它们相互竞争学习，从而实现闪烁更少、时间上更稳定的光线追踪照明。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+        },
+        {
+          "t": "p",
+          "x": "此外，渲染器会提供深度、表面朝向、材质颜色、阴影强度、运动等额外数据层，辅助清理（降噪）；预测网络则检查降噪后的帧是否与渲染器报告的表面朝向一致，并将错误反馈给生成AI。经过这些步骤，画面最终从主机的帧缓冲输出到屏幕。"
+        },
+        {
+          "t": "p",
+          "x": "因此，与传统降噪器不同，它不依赖过去的帧，可以避免重影（拖影），并通过GAN训练抑制闪烁。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+        },
+        {
+          "t": "p",
+          "x": "另一项名为“Global Illumination Style Transfer（全局光照风格迁移）”的专利，则用描绘同一场景的2种帧配对进行训练：一种来自只处理光源直射光的快速方法，另一种来自追踪场景内反射光、处理较慢的方法，使AI能够由前者生成后者。"
+        },
+        {
+          "t": "p",
+          "x": "可以说这是一种通过学习为游戏画面加上电影级照明的AI滤镜，并准备了3种评估AI表现的方法：“用户眼中2张图像的接近程度”“两帧的逐像素比较”“能否骗过试图区分AI输出与真正慢速渲染的第2个网络（判别器）”。"
+        },
+        {
+          "t": "p",
+          "x": "这些新技术有望用于PS6等平台，因此次世代主机或许将迎来“借AI技术实现飞跃的时代”。“更精美的画面、更轻的负载”，次世代主机究竟能带来怎样的游戏体验，令人十分好奇。"
+        }
+      ]
     }
   }
 }

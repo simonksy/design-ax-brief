@@ -1,142 +1,149 @@
 {
   "section": "gadgets",
-  "now_iso": "2026-12-14T22:54:53Z",
+  "now_iso": "2026-12-16T00:06:20Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Anker saves side sleepers from snoring partners with $230 Sleep 4 earbuds",
-      "url": "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html",
+      "title": "HTC AI pendant hits FCC, revealing tons of real-world photos and even a user manual",
+      "url": "https://www.androidauthority.com/htc-ai-pendant-fcc-3746541/",
+      "source": "Android Authority",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T09:41:10+00:00",
+      "excerpt": "HTC's AI pendant has shown up in an FCC filing, revealing a ton of real-world photos, battery details, and an entire user manual.",
+      "og_image": "https://www.androidauthority.com/wp-content/uploads/2026/12/HTC-wearable-AI-device-FCC-image-scaled-1.jpg"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T20:28:45+00:00",
+      "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200"
+    },
+    {
+      "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s — subscribers pay $799 monthly fee, offset by selling tokens through company's software platform",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+      "source": "Tom's Hardware",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T20:03:56Z",
+      "excerpt": "Harnessing AI inference waste heat might prove more attractive than Bitcoin mining",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6-1920-80.png"
+    },
+    {
+      "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI - Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+      "source": "Samsung Newsroom",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T15:25:00+09:00",
+      "excerpt": "As AI moves beyond massive data centers and into the smartphones and PCs we use every day,",
+      "og_image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/15152242/Samsung-Semiconductors-UFS-5.0-CES-2027-CES-Innovation-Awards_Thumb932_F.jpg"
+    },
+    {
+      "title": "A 4K Webcam on a Motorized Gimbal Follows You Around the Room",
+      "url": "https://the-gadgeteer.com/2026/12/15/kandao-focus-focus-se-4k-gimbal-webcam/",
+      "source": "The Gadgeteer",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T13:30:00-06:00",
+      "excerpt": "KanDao's Focus and Focus SE put a 1/1.5 inch sensor, an F/1.6 lens and 4K video on a two axis gimbal, with AI tracking on the $139 Focus.",
+      "og_image": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1.jpg"
+    },
+    {
+      "title": "Powerful RTX Spark mini PC unveiled with up to 128 GB RAM and 6,144 CUDA cores",
+      "url": "https://www.notebookcheck.net/Powerful-RTX-Spark-mini-PC-unveiled-with-up-to-128-GB-RAM-and-6-144-CUDA-cores.1478912.0.html",
       "source": "Notebookcheck",
-      "published_iso": "2026-12-14T14:55:00+01:00",
-      "excerpt": "Anker's Soundcore Sleep 4 earbuds ship with a charging case that uses a three-microphone array to pick up a partner's snoring, after which AI on the earbuds adapts the masking audio to its volume and type. They start at $229.99 in the US.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anker-Sleep-4-anti-snoring-earbuds.jpg",
       "category": "gadgets",
+      "published_iso": "2026-12-15T07:57:00+01:00",
+      "excerpt": "Palit has announced its first mini PC with an Nvidia RTX Spark N1X chip, a 20-core Grace CPU and up to 128 GB of unified memory. The system runs Windows 11 and supports local AI processing.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/palit-rtx-spark-n1x-mini-pc.png",
       "history_match": {
-        "score": 0.239,
-        "date": "2026-11-30",
-        "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-        "title": "How do AI note-taking earbuds work?",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Woofen making global debut at CES: EEG cap to track dog health and sleep",
-      "url": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
-      "source": "Notebookcheck",
-      "published_iso": "2026-12-14T20:16:00+01:00",
-      "excerpt": "Woofen's waterproof 8-channel EEG cap for dogs will make its global debut at CES 2027. An AI model trained on more than 480,000 EEG recordings across 33 breeds reads mood, focus, sleep quality, pain levels and cognitive activity in real time.",
-      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Woofen-makes-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep.jpg",
-      "category": "gadgets"
-    },
-    {
-      "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
-      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
-      "source": "MacRumors",
-      "published_iso": "2026-12-14T18:12:00+00:00",
-      "excerpt": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2, which makes it the first Apple speaker to run the new LLM-based Siri. Note: this is a software update, and the brief caps Apple OS software at 0, so the curator decides whether hardware gaining Siri AI qualifies.",
-      "og_image": "https://images.macrumors.com/t/LmsEwIKnsBHlT-iszS9cedybFUg=/2500x/article-new/2026/10/homepod-mini-2-feature6.jpg",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.272,
-        "date": "2026-11-16",
-        "url": "https://www.macrumors.com/2026/11/13/apple-releases-tvos-27-2-1/",
-        "title": "Apple Releases tvOS 27.2.1 With Siri AI for Older Apple TVs",
-        "band": "related"
-      }
-    },
-    {
-      "title": "구글 'AI 글래스'서 음성으로 카카오톡 쓴다",
-      "url": "https://zdnet.co.kr/view/?no=20261214083709",
-      "source": "지디넷코리아",
-      "published_iso": "2026-12-14T09:05:53+09:00",
-      "excerpt": "카카오가 구글과 손잡고 안드로이드 XR 기반 '인텔리전트 아이웨어'(구글·삼성전자·젠틀몬스터 공동 개발)에서 음성으로 카카오톡 메시지에 답장하고 전화를 받는 기능을 지원한다. AI 안경에 처음 들어간 국내 메신저 연동이다.",
-      "og_image": "https://image.zdnet.co.kr/2026/12/08/3a2435f9656aa49e725ca3626e700425.jpg",
-      "category": "gadgets"
-    },
-    {
-      "title": "폰은 주머니에, 길안내는 안경으로…티맵, 도보 음성 안내",
-      "url": "https://zdnet.co.kr/view/?no=20261214085705",
-      "source": "지디넷코리아",
-      "published_iso": "2026-12-14T08:57:05+09:00",
-      "excerpt": "티맵모빌리티가 구글·삼성전자·젠틀몬스터의 '인텔리전트 아이웨어'에 실시간 도보 음성 안내를 넣었다. 휴대폰을 꺼내지 않아도 횡단보도·계단 위치를 알려 주고, 길을 벗어나면 새 경로를 음성으로 안내한다.",
-      "og_image": "https://image.zdnet.co.kr/2026/12/14/f1ca969aa72e31f27be3ec6e3e33b3b3.png",
-      "category": "gadgets"
-    },
-    {
-      "title": "Nothing Ear (note) review: Great case, unfinished software",
-      "url": "https://www.engadget.com/2344950/nothing-ear-note-review/",
-      "source": "Engadget",
-      "published_iso": "2026-12-14T15:00:00+00:00",
-      "excerpt": "Engadget's full review of Nothing's $199 note-taking AI earbuds, the company's first AI hardware. The reviewer liked the case design but found the transcription and summary app half-baked. The product launch itself was carded on 12-09.",
-      "og_image": "https://www.engadget.com/img/gallery/nothing-ear-note-review-great-case-unfinished-software/l-intro-1797257658.jpg",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.32,
-        "date": "2026-12-09",
-        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-        "title": "Nothing's $199 notetaking earbuds are the company's first bet at AI productivity",
-        "band": "related"
-      }
-    },
-    {
-      "title": "PALIT Announces Its First Mini PC Powered by NVIDIA RTX Spark",
-      "url": "https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark",
-      "source": "TechPowerUp",
-      "published_iso": "2026-12-14T14:52:00+00:00",
-      "excerpt": "Palit unveiled its first mini PC, built around NVIDIA's RTX Spark N1X superchip. It is a Windows 11 desktop aimed at developers and AI workloads. The publish time comes from the TPU RSS pubDate because the page has no meta date.",
-      "og_image": "https://www.techpowerup.com/img/j7IBXLIzXiWa6H5Y.jpg",
-      "category": "gadgets",
-      "history_match": {
-        "score": 0.315,
+        "score": 0.264,
         "date": "2026-11-19",
         "url": "https://www.theverge.com/tech/1036880/nvidia-rtx-spark-ai-mini-pc-desktops",
         "title": "The first Nvidia RTX Spark mini PCs launch today from Asus, Dell, and MSI",
         "band": "related"
+      },
+      "cluster": "c5"
+    },
+    {
+      "title": "High-end mini PC with up to 192 GB RAM and 16-core AMD Zen 5 processor gets launch date",
+      "url": "https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Zen-5-processor-gets-launch-date.1479387.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-12-16T00:37:00+01:00",
+      "excerpt": "Colorful will introduce its Colorfire Mini Pro on December 17. The mini PC features a 16-core AMD Ryzen AI Max+ PRO 495 processor, Radeon 8065S graphics and up to 192 GB of unified memory.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/colorful-colorfire-mini-pro-mini-pc.png",
+      "cluster": "c5"
+    },
+    {
+      "title": "Rokid Color smart glasses preview: Solid Meta Ray-Ban Display rival with a catch",
+      "url": "https://www.notebookcheck.net/Rokid-Color-smart-glasses-preview-Solid-Meta-Ray-Ban-Display-rival-with-a-catch.1478859.0.html",
+      "source": "Notebookcheck",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T09:54:00+01:00",
+      "excerpt": "The Rokid Color AI smart glasses debuted in China in October 2026 and are set to go global at CES 2027. Ahead of the big event, we got the chance to have a hands-on experience with the wearable, and our initial impression is mostly positive.",
+      "og_image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Rokid-Color-AI-glasses-hands-on-preview.jpg",
+      "history_match": {
+        "score": 0.372,
+        "date": "2026-12-13",
+        "url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+        "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
+        "band": "related"
       }
     },
     {
-      "title": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략",
-      "url": "https://www.etnews.com/20261215000022",
-      "source": "전자신문",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge",
       "category": "gadgets",
-      "published_iso": "2026-12-15T08:04:00+09:00",
-      "excerpt": "삼성전자가 2027년형 AI TV의 'AI 축구 모드'를 'AI 스포츠 모드'로 확대하고 지원 종목을 야구·농구·골프·미식축구·크리켓·테니스·아이스하키 등 8개로 늘린다. 중계를 실시간 인식해 종목별 화질·음향 조정. (orchestrator re-gated vs actual run time; 10 min after now_iso)",
-      "og_image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.60f972cdb20e4cf1bd8aab82cfb5c9d5_P1.jpg",
-      "freshness": "FRESH"
+      "published_iso": "2026-12-15T11:30:59+00:00",
+      "excerpt": "Installing anything besides official software may ‘damage’ your camera, Fujifilm says.﻿",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
+      "history_match": {
+        "score": 0.188,
+        "date": "2026-11-23",
+        "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
+        "title": "The vibe-coding revolution is coming to all the gadgets",
+        "band": "related"
+      }
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "category": "gadgets",
+      "published_iso": "2026-12-15T03:24:23-05:00",
+      "excerpt": "Frontier models can tell a robot what to do, but carrying those instructions out must be learned on the robot’s body.",
+      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
+    },
+    {
+      "title": "Viture Cyberpunk: Edgerunners 2 XR glasses have 6DoF without the compute puck",
+      "url": "https://9to5google.com/2026/12/10/viture-cyberpunk-edgerunners-2-xr-glasses-have-6dof-without-the-compute-puck/",
+      "source": "9to5Google",
+      "category": "gadgets",
+      "published_iso": "2026-12-10T14:22:26+00:00",
+      "excerpt": "Viture Luma Cyber Ultra, Cyberpunk: Edgerunners 2 Collector's Edition is the most advanced pair of XR Glasses yet from the company.",
+      "og_image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/viture-luma-cyber-ultra-official-render-hero.jpg?quality=82&strip=all&resize=1200,628"
     }
   ],
+  "dedup": {
+    "dropped": 0,
+    "kept": 11,
+    "against_days": 5
+  },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 4,
-    "same_story_pairs": []
+    "review": 3,
+    "same_story_pairs": [
+      [
+        "https://www.notebookcheck.net/Powerful-RTX-Spark-mini-PC-unveiled-with-up-to-128-GB-RAM-and-6-144-CUDA-cores.1478912.0.html",
+        "https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Zen-5-processor-gets-launch-date.1479387.0.html",
+        0.319
+      ]
+    ]
   },
   "history_digest": [
-    {
-      "date": "2026-11-15",
-      "title": "GR00T 2 learns skills from human video and runs them on robots that never practiced them",
-      "url": "https://the-gadgeteer.com/2026/11/14/gr00t-2-learns-skills-from-human-video-and-runs-them-on-robots-that-never-practiced-them/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Perplexity Teammates bring autonomous AI agents to the Mac app",
-      "url": "https://www.digitaltrends.com/computing/perplexity-teammates-bring-autonomous-ai-agents-to-the-mac-app/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "[CES 2027] 최고혁신상 60% 韓 차지…로봇·AI칩",
-      "url": "https://www.etnews.com/20261110000251"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "The Amazon Alexa Photo Frame made me cry — in a good way",
-      "url": "https://www.tomsguide.com/home/smart-home/amazon-alexa-photo-frame-review"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "1994 Jeep Cherokee owner hacks 32-year-old car with Claude AI to pass California smog tests",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-owner-hacks-32-year-old-car-with-claude-ai-to-pass-california-smog-tests-enthusiast-reverse-engineered-the-ancient-ecu-for-diagnostics-and-control"
-    },
     {
       "date": "2026-11-16",
       "title": "The Xiaomi 18 Pro's rear displays support Google apps, Spotify, and custom GenAI apps",
@@ -826,6 +833,31 @@
       "date": "2026-12-14",
       "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
       "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "축구 넘어 야구·골프까지…삼성 AI TV, 'AI 스포츠 모드'로 스포츠 팬 공략",
+      "url": "https://www.etnews.com/20261215000022"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
+      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Anker saves side sleepers from snoring partners with $230 Sleep 4 earbuds",
+      "url": "https://www.notebookcheck.net/Anker-saves-side-sleepers-from-snoring-partners-with-230-Sleep-4-earbuds.1478722.0.html"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Woofen making global debut at CES: EEG cap to track dog health and sleep",
+      "url": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "구글 'AI 글래스'서 음성으로 카카오톡 쓴다",
+      "url": "https://zdnet.co.kr/view/?no=20261214083709"
     }
   ]
 }

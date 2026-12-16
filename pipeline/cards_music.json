@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "music",
   "cards": [
     {
-      "id": "suno-v61-wild",
+      "id": "music-lyria4-flowmusic",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
-      "body": "Suno v6.1은 보컬을 다듬고 프롬프트도 잘 따라 v6 음질 불만에 답했다.",
-      "mini_headline": "Suno v6.1, 보컬 선명해져",
+      "headline": "Flow Music에\nLyria 4 스템 편집",
+      "body": "Lyria 4가 Flow Music에 정밀 편집·스템 분리·가사 번역을 들여왔다.",
+      "mini_headline": "Lyria 4, Flow Music 합류",
       "tool": "Music",
-      "source": "Suno",
-      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "source": "Google (The Keyword)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
       "accent": "#ff2d55",
       "motif": "sphere",
       "full": {
@@ -19,209 +19,233 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-            "cap": ""
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+            "cap": "Google Flow Music x Lyria 4"
           },
           {
             "t": "p",
-            "x": "v6.1은 오늘부터 구독자에게 풀린다. 커뮤니티 피드백에서 나온 개선점을 구체적으로 반영했다. 바탕이 된 v6는 Suno가 업계 파트너 WMG, BMG, Believe와 함께 개발하는 모델 세대다."
+            "x": "Google이 최신 음악 생성 모델 Lyria 4를 뮤지션용 공간 Google Flow Music에 공개한다. 회사는 이 모델을 \"음악판 Nano Banana\"라고 부른다. 첫 생성부터 반복 편집까지 손댈 수 있는 폭이 넓어졌다. 직접 부르거나 연주한 녹음을 오디오 레퍼런스로 올리고, 흥얼거린 멜로디를 악기 소리로 바꾼다. 처음부터 다시 만들 필요 없이 특정 구간이나 장르, 개별 스템만 골라 고칠 수도 있다."
           },
           {
             "t": "p",
-            "x": "v6를 두고 가장 많이 나온 불만은 먹먹한 음질과, 곡이 길어질수록 음질이 떨어지는 문제였다. 새 모델은 음질을 고르게 유지하는 쪽으로 조정됐다. 보컬은 깨끗해지고 여러 언어에서 발음이 더 정확해졌다. 악기 소리는 더 선명하고 힘 있어졌으며, 품질이 곡 처음부터 끝까지 유지되고 보컬과 악기 사이 스템 번짐도 줄었다."
-          },
-          {
-            "t": "p",
-            "x": "v6.1은 길고 자세한 프롬프트를 더 잘 따른다. MIDI 컨디셔닝도 개선돼 프롬프트로 지정한 멜로디나 악보에 한층 가깝게 맞춘다. 대괄호 안에 넣는 프로덕션 큐에도 더 잘 반응해 듀엣 만들기가 한결 수월해졌다."
+            "x": "오디오 입력과 레퍼런스, 악기나 보컬을 떼어내거나 갈아 끼우는 스템 생성·교체, 멜로디는 두고 특정 가사 줄만 다시 쓰는 타깃 인페인팅이 새로 들어갔다. 원곡의 멜로디·리듬·가사를 살린 채 가사를 번역하거나 스타일을 바꾸는 cross-genre 및 다국어 변환도 있다."
           },
           {
             "t": "img",
-            "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-            "cap": ""
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+            "cap": "Google Flow Music에서 분리한 스템"
           },
           {
             "t": "p",
-            "x": "v6.1-wild는 예측 가능성을 조금 내주고 폭을 넓혔다. v6-wild의 다채로운 악기 구성과 톤, 음색은 그대로 살리면서 생성할 때마다 멜로디도 더 다양하게 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고 미니멀한 실험 트랙은 악기 사이 여백을 그대로 지킨다."
+            "x": "Lyria 4는 음 하나를 만들기 전에 최대 오 분 길이 곡의 구조, 템포, 악기, 스타일, 가사를 담은 개요부터 짠다. 생성·편집한 모든 곡에는 들리지 않는 SynthID 오디오 워터마크가 들어간다. 프롬프트에 아티스트 이름이 있어도 모델은 폭넓은 영감으로만 받아들인다."
+          },
+          {
+            "t": "video",
+            "yt": "7xRooahzm-8"
+          },
+          {
+            "t": "p",
+            "x": "Google은 Mathame과 함께 Flow Music에서 Lyria 4를 시험했다. 프로듀서 Patrick Jordan-Patrikios는 얼리 액세스로 새 앨범 Hallucinations를 작업했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Suno ships v6.1 with crisper\nvocals and a wild variant",
-          "body": "Suno's v6.1 answers the muffled-audio complaints about v6 with crisper vocals and tighter prompt adherence.",
-          "mini_headline": "Suno v6.1 sharpens vocals",
+          "headline": "Lyria 4 brings stem editing\nto Google Flow Music",
+          "body": "Google's Lyria 4 lands in Flow Music with precise editing, audio references, stem separation and lyric translation.",
+          "mini_headline": "Lyria 4 joins\nFlow Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1 is rolling out to subscribers today with specific improvements stemming from community feedback. It builds on v6, a generation of models Suno is developing with industry partners WMG, BMG and Believe."
+                "x": "Google is releasing Lyria 4, its newest music generation model — \"the Nano Banana for music\" — in Google Flow Music, its home for musicians. Lyria 4 brings more control from initial creation to iterative editing: you can upload a recording of yourself singing or playing an instrument as an audio reference, turn a hummed melody into an instrument, and make precise edits to specific sections, genres, or individual stems without starting over."
               },
               {
                 "t": "p",
-                "x": "Muffled audio and fidelity degradation in longer songs were some of the most common pieces of feedback about v6. The model is tuned to emphasize consistent fidelity: cleaner vocals pronounced more accurately across languages, clearer and stronger instruments, quality that holds from the first second to the last, and less stem bleed between vocals and instruments."
-              },
-              {
-                "t": "p",
-                "x": "v6.1 listens better to longer, more detailed prompts, and improved MIDI conditioning means it more closely follows a prompted melody or score. It also responds better to instructions in brackets – production cues – which helps support better duets."
+                "x": "New capabilities include audio inputs and references; stem generation and replacement to isolate or replace instruments or vocals; targeted inpainting that rewrites specific lines while keeping the melody intact; and cross-genre and multilingual adaptations that translate lyrics or shift style while preserving the original melody, rhythm and lyrics."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Isolated stems in Google Flow Music"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild trades a bit of predictability for range: beyond v6-wild's variety in instrumentation, tone and timbre, it brings more varied melodies every time you create, and is better for fringe genres – your punk song will have gritty vocals and your minimal experimental track will keep the space in between instruments."
+                "x": "Before generating a single note, Lyria 4 maps out a structured outline — structure, tempo, instruments, style, and lyrics for tracks up to five minutes. Every generated or edited track carries an imperceptible SynthID audio watermark, and if a prompt names an artist, the model takes that as broad inspiration."
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google partnered with Mathame to test Lyria 4 in Flow Music, and producer Patrick Jordan-Patrikios used early access to develop a new album, Hallucinations."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
-          "body": "Suno v6.1은 보컬을 다듬고 프롬프트도 잘 따라 v6 음질 불만에 답했다.",
-          "mini_headline": "Suno v6.1, 보컬 선명해져",
+          "headline": "Flow Music에\nLyria 4 스템 편집",
+          "body": "Lyria 4가 Flow Music에 정밀 편집·스템 분리·가사 번역을 들여왔다.",
+          "mini_headline": "Lyria 4, Flow Music 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1은 오늘부터 구독자에게 풀린다. 커뮤니티 피드백에서 나온 개선점을 구체적으로 반영했다. 바탕이 된 v6는 Suno가 업계 파트너 WMG, BMG, Believe와 함께 개발하는 모델 세대다."
+                "x": "Google이 최신 음악 생성 모델 Lyria 4를 뮤지션용 공간 Google Flow Music에 공개한다. 회사는 이 모델을 \"음악판 Nano Banana\"라고 부른다. 첫 생성부터 반복 편집까지 손댈 수 있는 폭이 넓어졌다. 직접 부르거나 연주한 녹음을 오디오 레퍼런스로 올리고, 흥얼거린 멜로디를 악기 소리로 바꾼다. 처음부터 다시 만들 필요 없이 특정 구간이나 장르, 개별 스템만 골라 고칠 수도 있다."
               },
               {
                 "t": "p",
-                "x": "v6를 두고 가장 많이 나온 불만은 먹먹한 음질과, 곡이 길어질수록 음질이 떨어지는 문제였다. 새 모델은 음질을 고르게 유지하는 쪽으로 조정됐다. 보컬은 깨끗해지고 여러 언어에서 발음이 더 정확해졌다. 악기 소리는 더 선명하고 힘 있어졌으며, 품질이 곡 처음부터 끝까지 유지되고 보컬과 악기 사이 스템 번짐도 줄었다."
-              },
-              {
-                "t": "p",
-                "x": "v6.1은 길고 자세한 프롬프트를 더 잘 따른다. MIDI 컨디셔닝도 개선돼 프롬프트로 지정한 멜로디나 악보에 한층 가깝게 맞춘다. 대괄호 안에 넣는 프로덕션 큐에도 더 잘 반응해 듀엣 만들기가 한결 수월해졌다."
+                "x": "오디오 입력과 레퍼런스, 악기나 보컬을 떼어내거나 갈아 끼우는 스템 생성·교체, 멜로디는 두고 특정 가사 줄만 다시 쓰는 타깃 인페인팅이 새로 들어갔다. 원곡의 멜로디·리듬·가사를 살린 채 가사를 번역하거나 스타일을 바꾸는 cross-genre 및 다국어 변환도 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Music에서 분리한 스템"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild는 예측 가능성을 조금 내주고 폭을 넓혔다. v6-wild의 다채로운 악기 구성과 톤, 음색은 그대로 살리면서 생성할 때마다 멜로디도 더 다양하게 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고 미니멀한 실험 트랙은 악기 사이 여백을 그대로 지킨다."
+                "x": "Lyria 4는 음 하나를 만들기 전에 최대 오 분 길이 곡의 구조, 템포, 악기, 스타일, 가사를 담은 개요부터 짠다. 생성·편집한 모든 곡에는 들리지 않는 SynthID 오디오 워터마크가 들어간다. 프롬프트에 아티스트 이름이 있어도 모델은 폭넓은 영감으로만 받아들인다."
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google은 Mathame과 함께 Flow Music에서 Lyria 4를 시험했다. 프로듀서 Patrick Jordan-Patrikios는 얼리 액세스로 새 앨범 Hallucinations를 작업했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno v6.1公開\nボーカル明瞭化とwild版",
-          "body": "Suno v6.1はボーカルを鮮明にし、v6のこもった音への不満に応えた。",
-          "mini_headline": "Suno v6.1、ボーカルが鮮明に",
+          "headline": "Flow Musicに\nLyria 4のステム編集",
+          "body": "Lyria 4がFlow Musicに登場し、精密編集やステム分離、歌詞翻訳が可能になった。",
+          "mini_headline": "Lyria 4がFlow Musicに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1は本日から購読者向けに順次提供され、コミュニティのフィードバックに基づく具体的な改良を盛り込んだ。土台となるv6は、Sunoが業界パートナーのWMG、BMG、Believeと共同で開発しているモデル世代である。"
+                "x": "Googleは最新の音楽生成モデルLyria 4を、ミュージシャンのための拠点Google Flow Musicで公開する。同社はこれを「音楽版のNano Banana」と呼ぶ。Lyria 4は最初の生成から反復編集まで、より細かな制御を可能にする。自分の歌声や楽器演奏の録音をオーディオリファレンスとしてアップロードしたり、鼻歌のメロディーを楽器の音に変えたり、最初からやり直すことなく特定のセクションやジャンル、個別のステムを精密に編集したりできる。"
               },
               {
                 "t": "p",
-                "x": "v6に寄せられたフィードバックで特に多かったのは、こもった音と、長い曲での音質劣化だった。新モデルは一貫した音質を重視して調整されている。多言語でより正確に発音されるクリアなボーカル、より明瞭で力強い楽器音、曲の頭から終わりまで保たれる品質、そしてボーカルと楽器の間のステムの混ざり込みの低減である。"
-              },
-              {
-                "t": "p",
-                "x": "v6.1は長く詳細なプロンプトをより的確に反映し、改良されたMIDIコンディショニングにより、指定したメロディや譜面により忠実に従う。角括弧内の指示、つまりプロダクションキューへの反応も良くなり、デュエットを作りやすくなった。"
+                "x": "新機能には、オーディオ入力とリファレンス、楽器やボーカルを分離・差し替えるステムの生成と置換、メロディーを保ったまま特定の行だけを書き換えるターゲット型インペインティング、そして元のメロディー、リズム、歌詞を保ちながら歌詞を翻訳したりスタイルを変えたりするcross-genreかつ多言語の変換がある。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Musicで分離したステム"
               },
               {
                 "t": "p",
-                "x": "v6.1-wildは予測しやすさを少し犠牲にして幅を広げた。v6-wildが持つ楽器編成、トーン、音色の多様さに加え、生成のたびにより変化に富んだメロディを生み、ニッチなジャンルにも強い。パンクの曲ならざらついたボーカルになり、ミニマルな実験的トラックなら楽器同士の間合いが保たれる。"
+                "x": "Lyria 4は一音を生成する前に、最長五分の曲の構成、テンポ、楽器、スタイル、歌詞を盛り込んだ構造的なアウトラインを描く。生成・編集されたすべての曲には知覚できないSynthIDオーディオ透かしが入り、プロンプトでアーティスト名が挙げられた場合、モデルはそれを大まかなインスピレーションとして扱う。"
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "GoogleはMathameと組んでFlow MusicでLyria 4をテストし、プロデューサーのPatrick Jordan-Patrikiosはアーリーアクセスを使って新アルバムHallucinationsを制作した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno发布v6.1\n人声更清晰，另推wild版",
-          "body": "Suno v6.1以更清晰的人声和更好的提示词遵循度，回应了对v6声音发闷的抱怨。",
-          "mini_headline": "Suno v6.1人声更清晰",
+          "headline": "Flow Music迎来\nLyria 4分轨编辑",
+          "body": "Lyria 4登陆Flow Music，带来精细编辑、音频参考、分轨分离与歌词翻译。",
+          "mini_headline": "Lyria 4加入Flow Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1今天起向订阅用户推送，其中的具体改进源自社区反馈。它以v6为基础；v6是Suno与行业伙伴WMG、BMG和Believe共同开发的一代模型。"
+                "x": "Google正在其面向音乐人的平台Google Flow Music中推出最新音乐生成模型Lyria 4，并称其为“音乐界的Nano Banana”。Lyria 4让创作者从最初生成到反复编辑都能掌握更多控制权：可以上传自己唱歌或演奏乐器的录音作为音频参考，把哼唱的旋律变成乐器演奏，并对特定段落、曲风或单独分轨进行精确修改，无需从头再来。"
               },
               {
                 "t": "p",
-                "x": "声音发闷、长歌曲中音质下降，是用户对v6最常见的反馈之一。新模型的调校着重于音质的一致性：人声更干净，在各种语言中发音更准确；乐器更清晰有力；音质从头到尾保持如一；人声与乐器之间的分轨串音也更少。"
-              },
-              {
-                "t": "p",
-                "x": "v6.1能更好地理解更长、更详细的提示词，改进后的MIDI条件控制也让它更贴近提示中给出的旋律或乐谱。它对方括号中的指令（即制作提示）反应也更好，有助于生成更好的二重唱。"
+                "x": "新功能包括音频输入与参考；用于分离或替换乐器、人声的分轨生成与替换；在保持旋律不变的前提下改写特定歌词行的定向修补；以及在保留原有旋律、节奏和歌词的同时翻译歌词或转换风格的cross-genre与多语言改编。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Music中分离出的分轨"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild以少许可预测性换取更大的表现幅度：除了v6-wild在配器、音调与音色上的多样性，它每次生成的旋律也更多变，更适合小众曲风——朋克歌曲会有粗粝的人声，极简实验音轨则会保留乐器之间的空间。"
+                "x": "在生成任何一个音符之前，Lyria 4会先拟定结构化大纲，涵盖最长五分钟曲目的结构、速度、乐器、风格和歌词。每首生成或编辑过的曲目都带有不可察觉的SynthID音频水印；如果提示词点名某位艺人，模型只会将其视为宽泛的灵感来源。"
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google与Mathame合作在Flow Music中测试Lyria 4，制作人Patrick Jordan-Patrikios借助抢先体验开发了新专辑Hallucinations。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Suno lanza v6.1 con voces más\nnítidas y una variante wild",
-          "body": "La v6.1 de Suno responde a las quejas por el audio apagado de v6 con voces más nítidas y mayor fidelidad al prompt.",
-          "mini_headline": "Suno v6.1 afina las voces",
+          "headline": "Lyria 4 trae edición por stems\na Google Flow Music",
+          "body": "Lyria 4 de Google llega a Flow Music con edición, referencias de audio, separación de stems y traducción de letras.",
+          "mini_headline": "Lyria 4 llega a Flow Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1 llega hoy a los suscriptores con mejoras concretas surgidas de los comentarios de la comunidad. Se basa en v6, una generación de modelos que Suno desarrolla con los socios del sector WMG, BMG y Believe."
+                "x": "Google lanza Lyria 4, su modelo de generación musical más reciente —\"el Nano Banana de la música\"—, en Google Flow Music, su espacio para músicos. Lyria 4 ofrece más control desde la creación inicial hasta la edición iterativa: se puede subir una grabación propia cantando o tocando un instrumento como referencia de audio, convertir una melodía tarareada en un instrumento y editar con precisión secciones, géneros o stems individuales sin empezar de cero."
               },
               {
                 "t": "p",
-                "x": "El audio apagado y la pérdida de fidelidad en canciones largas estuvieron entre las críticas más frecuentes a v6. El modelo está ajustado para priorizar una fidelidad constante: voces más limpias y mejor pronunciadas en distintos idiomas, instrumentos más claros y potentes, una calidad que se mantiene de principio a fin y menos filtración entre las pistas de voz e instrumentos."
-              },
-              {
-                "t": "p",
-                "x": "v6.1 sigue mejor los prompts largos y detallados, y un condicionamiento MIDI mejorado hace que se ciña más a la melodía o partitura indicada. También responde mejor a las instrucciones entre corchetes —indicaciones de producción—, lo que ayuda a lograr mejores dúos."
+                "x": "Entre las nuevas funciones están las entradas y referencias de audio; la generación y sustitución de stems para aislar o reemplazar instrumentos o voces; el inpainting dirigido, que reescribe líneas concretas sin alterar la melodía; y adaptaciones cross-genre y multilingües que traducen letras o cambian el estilo conservando la melodía, el ritmo y la letra originales."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Stems aislados en Google Flow Music"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild cambia algo de previsibilidad por amplitud: además de la variedad de instrumentación, tono y timbre de v6-wild, ofrece melodías más variadas en cada creación y funciona mejor con géneros minoritarios: una canción punk tendrá voces ásperas y una pista experimental minimalista conservará el espacio entre los instrumentos."
+                "x": "Antes de generar una sola nota, Lyria 4 traza un esquema estructurado —estructura, tempo, instrumentos, estilo y letra— para temas de hasta cinco minutos. Cada pista generada o editada lleva una marca de agua de audio SynthID imperceptible y, si una instrucción menciona a un artista, el modelo lo toma como inspiración general."
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google se asoció con Mathame para probar Lyria 4 en Flow Music, y el productor Patrick Jordan-Patrikios usó el acceso anticipado para desarrollar un nuevo álbum, Hallucinations."
               }
             ]
           }
@@ -229,145 +253,161 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Suno v6.1 출시\n보컬 개선·wild 변형",
-          "body": "Suno v6.1은 보컬을 다듬고 프롬프트를 잘 따라 v6의 음질 불만에 답했다.",
-          "mini_headline": "Suno v6.1, 보컬 선명해져",
+          "headline": "Flow Music에\nLyria 4 스템 편집",
+          "body": "Lyria 4가 Flow Music에 정밀 편집, 스템 분리, 가사 번역을 더했다.",
+          "mini_headline": "Lyria 4, Flow Music 합류",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1은 오늘부터 구독자에게 배포되며, 커뮤니티 피드백에서 나온 구체적인 개선 사항을 담았다. 바탕이 된 v6는 Suno가 업계 파트너인 WMG, BMG, Believe와 함께 개발 중인 모델 세대다."
+                "x": "Google이 최신 음악 생성 모델 Lyria 4를 뮤지션을 위한 공간인 Google Flow Music에 공개한다. 회사는 이 모델을 \"음악판 Nano Banana\"라고 부른다. Lyria 4는 첫 생성부터 반복 편집까지 더 많은 제어권을 준다. 직접 노래하거나 악기를 연주한 녹음을 오디오 레퍼런스로 올릴 수 있고, 흥얼거린 멜로디를 악기 소리로 바꿀 수 있으며, 처음부터 다시 만들지 않고도 특정 구간이나 장르, 개별 스템을 정밀하게 고칠 수 있다."
               },
               {
                 "t": "p",
-                "x": "v6에 관한 피드백 가운데 가장 흔한 것은 먹먹한 음질과 긴 곡에서 음질이 떨어지는 문제였다. 새 모델은 일관된 음질에 초점을 맞춰 조정됐다. 여러 언어에서 더 정확하게 발음하는 깨끗한 보컬, 더 선명하고 힘 있는 악기 소리, 곡의 처음부터 끝까지 유지되는 품질, 보컬과 악기 사이의 스템 번짐 감소가 그 내용이다."
-              },
-              {
-                "t": "p",
-                "x": "v6.1은 더 길고 자세한 프롬프트를 더 잘 따르고, 개선된 MIDI 컨디셔닝 덕분에 프롬프트로 지정한 멜로디나 악보에 더 가깝게 맞춘다. 대괄호 안 지시어, 즉 프로덕션 큐에도 더 잘 반응해 듀엣을 만들기가 한결 수월해졌다."
+                "x": "새 기능으로는 오디오 입력과 레퍼런스, 악기나 보컬을 분리하거나 교체하는 스템 생성·교체, 멜로디는 그대로 두고 특정 가사 줄만 다시 쓰는 타깃 인페인팅, 원곡의 멜로디·리듬·가사를 살리면서 가사를 번역하거나 스타일을 바꾸는 cross-genre 및 다국어 변환이 있다."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Music에서 분리한 스템"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild는 예측 가능성을 조금 내주는 대신 폭을 넓혔다. v6-wild가 보여 준 악기 구성, 톤, 음색의 다양성에 더해 생성할 때마다 더 다양한 멜로디를 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고, 미니멀한 실험 트랙은 악기 사이의 여백을 그대로 지킨다."
+                "x": "Lyria 4는 음 하나를 생성하기 전에 최대 오 분 길이 곡의 구조, 템포, 악기, 스타일, 가사를 담은 개요부터 짠다. 생성하거나 편집한 모든 곡에는 들리지 않는 SynthID 오디오 워터마크가 들어가며, 프롬프트에 아티스트 이름이 있으면 모델은 이를 폭넓은 영감으로만 받아들인다."
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google은 Mathame과 손잡고 Flow Music에서 Lyria 4를 시험했으며, 프로듀서 Patrick Jordan-Patrikios는 얼리 액세스로 새 앨범 Hallucinations를 작업했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno v6.1公開\nボーカル明瞭化とwild版",
-          "body": "Suno v6.1はボーカルを鮮明にし、v6のこもった音への不満に応えた。",
-          "mini_headline": "Suno v6.1、ボーカルが鮮明に",
+          "headline": "Flow Musicに\nLyria 4のステム編集",
+          "body": "Lyria 4がFlow Musicに登場し、精密編集やステム分離、歌詞翻訳が可能になった。",
+          "mini_headline": "Lyria 4がFlow Musicに",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1は本日から購読者向けに順次提供され、コミュニティのフィードバックに基づく具体的な改良を盛り込んだ。土台となるv6は、Sunoが業界パートナーのWMG、BMG、Believeと共同で開発しているモデル世代である。"
+                "x": "Googleは最新の音楽生成モデルLyria 4を、ミュージシャンのための拠点Google Flow Musicで公開する。同社はこれを「音楽版のNano Banana」と呼ぶ。Lyria 4は最初の生成から反復編集まで、より細かな制御を可能にする。自分の歌声や楽器演奏の録音をオーディオリファレンスとしてアップロードしたり、鼻歌のメロディーを楽器の音に変えたり、最初からやり直すことなく特定のセクションやジャンル、個別のステムを精密に編集したりできる。"
               },
               {
                 "t": "p",
-                "x": "v6に寄せられたフィードバックで特に多かったのは、こもった音と、長い曲での音質劣化だった。新モデルは一貫した音質を重視して調整されている。多言語でより正確に発音されるクリアなボーカル、より明瞭で力強い楽器音、曲の頭から終わりまで保たれる品質、そしてボーカルと楽器の間のステムの混ざり込みの低減である。"
-              },
-              {
-                "t": "p",
-                "x": "v6.1は長く詳細なプロンプトをより的確に反映し、改良されたMIDIコンディショニングにより、指定したメロディや譜面により忠実に従う。角括弧内の指示、つまりプロダクションキューへの反応も良くなり、デュエットを作りやすくなった。"
+                "x": "新機能には、オーディオ入力とリファレンス、楽器やボーカルを分離・差し替えるステムの生成と置換、メロディーを保ったまま特定の行だけを書き換えるターゲット型インペインティング、そして元のメロディー、リズム、歌詞を保ちながら歌詞を翻訳したりスタイルを変えたりするcross-genreかつ多言語の変換がある。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Musicで分離したステム"
               },
               {
                 "t": "p",
-                "x": "v6.1-wildは予測しやすさを少し犠牲にして幅を広げた。v6-wildが持つ楽器編成、トーン、音色の多様さに加え、生成のたびにより変化に富んだメロディを生み、ニッチなジャンルにも強い。パンクの曲ならざらついたボーカルになり、ミニマルな実験的トラックなら楽器同士の間合いが保たれる。"
+                "x": "Lyria 4は一音を生成する前に、最長五分の曲の構成、テンポ、楽器、スタイル、歌詞を盛り込んだ構造的なアウトラインを描く。生成・編集されたすべての曲には知覚できないSynthIDオーディオ透かしが入り、プロンプトでアーティスト名が挙げられた場合、モデルはそれを大まかなインスピレーションとして扱う。"
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "GoogleはMathameと組んでFlow MusicでLyria 4をテストし、プロデューサーのPatrick Jordan-Patrikiosはアーリーアクセスを使って新アルバムHallucinationsを制作した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno发布v6.1\n人声更清晰，另推wild版",
-          "body": "Suno v6.1以更清晰的人声和更好的提示词遵循度，回应了对v6声音发闷的抱怨。",
-          "mini_headline": "Suno v6.1人声更清晰",
+          "headline": "Flow Music迎来\nLyria 4分轨编辑",
+          "body": "Lyria 4登陆Flow Music，带来精细编辑、音频参考、分轨分离与歌词翻译。",
+          "mini_headline": "Lyria 4加入Flow Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1今天起向订阅用户推送，其中的具体改进源自社区反馈。它以v6为基础；v6是Suno与行业伙伴WMG、BMG和Believe共同开发的一代模型。"
+                "x": "Google正在其面向音乐人的平台Google Flow Music中推出最新音乐生成模型Lyria 4，并称其为“音乐界的Nano Banana”。Lyria 4让创作者从最初生成到反复编辑都能掌握更多控制权：可以上传自己唱歌或演奏乐器的录音作为音频参考，把哼唱的旋律变成乐器演奏，并对特定段落、曲风或单独分轨进行精确修改，无需从头再来。"
               },
               {
                 "t": "p",
-                "x": "声音发闷、长歌曲中音质下降，是用户对v6最常见的反馈之一。新模型的调校着重于音质的一致性：人声更干净，在各种语言中发音更准确；乐器更清晰有力；音质从头到尾保持如一；人声与乐器之间的分轨串音也更少。"
-              },
-              {
-                "t": "p",
-                "x": "v6.1能更好地理解更长、更详细的提示词，改进后的MIDI条件控制也让它更贴近提示中给出的旋律或乐谱。它对方括号中的指令（即制作提示）反应也更好，有助于生成更好的二重唱。"
+                "x": "新功能包括音频输入与参考；用于分离或替换乐器、人声的分轨生成与替换；在保持旋律不变的前提下改写特定歌词行的定向修补；以及在保留原有旋律、节奏和歌词的同时翻译歌词或转换风格的cross-genre与多语言改编。"
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Google Flow Music中分离出的分轨"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild以少许可预测性换取更大的表现幅度：除了v6-wild在配器、音调与音色上的多样性，它每次生成的旋律也更多变，更适合小众曲风——朋克歌曲会有粗粝的人声，极简实验音轨则会保留乐器之间的空间。"
+                "x": "在生成任何一个音符之前，Lyria 4会先拟定结构化大纲，涵盖最长五分钟曲目的结构、速度、乐器、风格和歌词。每首生成或编辑过的曲目都带有不可察觉的SynthID音频水印；如果提示词点名某位艺人，模型只会将其视为宽泛的灵感来源。"
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google与Mathame合作在Flow Music中测试Lyria 4，制作人Patrick Jordan-Patrikios借助抢先体验开发了新专辑Hallucinations。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Suno lanza v6.1 con voces más\nnítidas y una variante wild",
-          "body": "La v6.1 de Suno responde a las quejas por el audio apagado de v6 con voces más nítidas y mayor fidelidad al prompt.",
-          "mini_headline": "Suno v6.1 afina las voces",
+          "headline": "Lyria 4 trae edición por stems\na Google Flow Music",
+          "body": "Lyria 4 de Google llega a Flow Music con edición, referencias de audio, separación de stems y traducción de letras.",
+          "mini_headline": "Lyria 4 llega a Flow Music",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png",
+                "cap": "Google Flow Music x Lyria 4"
               },
               {
                 "t": "p",
-                "x": "v6.1 llega hoy a los suscriptores con mejoras concretas surgidas de los comentarios de la comunidad. Se basa en v6, una generación de modelos que Suno desarrolla con los socios del sector WMG, BMG y Believe."
+                "x": "Google lanza Lyria 4, su modelo de generación musical más reciente —\"el Nano Banana de la música\"—, en Google Flow Music, su espacio para músicos. Lyria 4 ofrece más control desde la creación inicial hasta la edición iterativa: se puede subir una grabación propia cantando o tocando un instrumento como referencia de audio, convertir una melodía tarareada en un instrumento y editar con precisión secciones, géneros o stems individuales sin empezar de cero."
               },
               {
                 "t": "p",
-                "x": "El audio apagado y la pérdida de fidelidad en canciones largas estuvieron entre las críticas más frecuentes a v6. El modelo está ajustado para priorizar una fidelidad constante: voces más limpias y mejor pronunciadas en distintos idiomas, instrumentos más claros y potentes, una calidad que se mantiene de principio a fin y menos filtración entre las pistas de voz e instrumentos."
-              },
-              {
-                "t": "p",
-                "x": "v6.1 sigue mejor los prompts largos y detallados, y un condicionamiento MIDI mejorado hace que se ciña más a la melodía o partitura indicada. También responde mejor a las instrucciones entre corchetes —indicaciones de producción—, lo que ayuda a lograr mejores dúos."
+                "x": "Entre las nuevas funciones están las entradas y referencias de audio; la generación y sustitución de stems para aislar o reemplazar instrumentos o voces; el inpainting dirigido, que reescribe líneas concretas sin alterar la melodía; y adaptaciones cross-genre y multilingües que traducen letras o cambian el estilo conservando la melodía, el ritmo y la letra originales."
               },
               {
                 "t": "img",
-                "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
-                "cap": ""
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Generated_Image_9m6dgd9m6.width-1200.format-webp.webp",
+                "cap": "Stems aislados en Google Flow Music"
               },
               {
                 "t": "p",
-                "x": "v6.1-wild cambia algo de previsibilidad por amplitud: además de la variedad de instrumentación, tono y timbre de v6-wild, ofrece melodías más variadas en cada creación y funciona mejor con géneros minoritarios: una canción punk tendrá voces ásperas y una pista experimental minimalista conservará el espacio entre los instrumentos."
+                "x": "Antes de generar una sola nota, Lyria 4 traza un esquema estructurado —estructura, tempo, instrumentos, estilo y letra— para temas de hasta cinco minutos. Cada pista generada o editada lleva una marca de agua de audio SynthID imperceptible y, si una instrucción menciona a un artista, el modelo lo toma como inspiración general."
+              },
+              {
+                "t": "video",
+                "yt": "7xRooahzm-8"
+              },
+              {
+                "t": "p",
+                "x": "Google se asoció con Mathame para probar Lyria 4 en Flow Music, y el productor Patrick Jordan-Patrikios usó el acceso anticipado para desarrollar un nuevo álbum, Hallucinations."
               }
             ]
           }
@@ -375,219 +415,219 @@
       }
     },
     {
-      "id": "aiode-open-platform",
+      "id": "elevenlabs-dubbing-v25-sing",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
-      "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
-      "mini_headline": "Aiode, AI 도구 개방",
+      "headline": "ElevenLabs 더빙\n90+ 개 언어로 노래",
+      "body": "Dubbing v2.5는 원래 목소리로 90+ 개 언어를 노래하는 첫 모델이다.",
+      "mini_headline": "노래하는 ElevenLabs 더빙",
       "tool": "Music",
-      "source": "MusicTech",
-      "url": "https://musictech.com/news/industry/aiode-open-platform/",
+      "source": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
       "accent": "#0070f3",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
+            "t": "video",
+            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+          },
+          {
+            "t": "p",
+            "x": "ElevenLabs가 오늘 Eleven Dubbing v2.5를 내놓는다. 원래 화자의 감정과 연기를 살려, 더빙한 목소리가 자연스럽고 원본에 충실하게 들리도록 만든 모델이다. 회사가 아는 한 노래까지 하는 더빙 모델은 이번이 처음이다. Dubbing v2.5는 90개가 넘는 언어에서도 화자를 알아볼 수 있게 유지한다. 출시 시점부터 Vimeo, monday.com, eToro가 쓴다."
+          },
+          {
             "t": "img",
-            "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-            "cap": "출처: Aiode"
+            "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+            "cap": "Dubbing v2.5 평가"
           },
           {
             "t": "p",
-            "x": "7월 BandLab Technologies가 인수한 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 내놓았다. 자체 소프트웨어를 만드는 뮤지션과 개발자는 API 하나로 Aiode의 AI 모델을 가져다 쓸 수 있다."
+            "x": "내부 평가 결과 Eleven Dubbing v2보다 단어 오류율은 60%, 더빙되지 않은 구간은 64%, 중복 보이스오버는 96%, 원어 억양 유출은 51% 줄었다."
           },
           {
             "t": "p",
-            "x": "기능은 크게 세 가지다. 기존 녹음에 맞춰 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾는 비트 매핑이다."
+            "x": "Eleven Dubbing v2.5는 음악을 직접 다룬다. full-mix 오디오나 영상 파일을 넣으면 스템 분리나 보컬 분리를 거치지 않고 현지화된 보컬이 담긴 풀 믹스가 나온다. 팝, 힙합, 록, 컨트리, R&B 어디서든 전달력을 지키고, 리듬과 음정이 그대로라 더빙한 보컬이 음악과 어긋나지 않는다. Vimeo의 AI 리드 Alessandro Pedrani는 \"Dubbing v2.5는 노래하는 동안 음정이 완벽하게 맞는다\"고 말했다."
           },
           {
             "t": "p",
-            "x": "Aiode가 기대하는 쓰임새는 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등이다. 회사는 모든 모델을 라이선스를 받은, 출처 추적이 가능한 오디오로 학습했다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "Aiode Open Platform은 지금 공개 베타로 쓸 수 있다. 무료 플랜과 월 $10~$100 유료 구독이 있다."
+            "x": "Eleven Dubbing v2.5는 오늘부터 ElevenCreative, ElevenAPI, ElevenMusic에서 쓸 수 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Aiode opens its licensed AI\nmusic tools to developers",
-          "body": "BandLab-owned Aiode now lets outside developers build its licensed-data AI music models into their own software.",
-          "mini_headline": "Aiode opens its AI tools",
+          "headline": "ElevenLabs dubbing model\nnow sings in 90+ languages",
+          "body": "ElevenLabs says Dubbing v2.5 is the first dubbing model that can sing, keeping the original voice in 90+ languages.",
+          "mini_headline": "ElevenLabs dubbing\nlearns to sing",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Today, ElevenLabs is launching Eleven Dubbing v2.5, a model that keeps the emotion and performance of the original speaker, so dubbed voices sound natural and true to the source. It's also, as far as we know, the first dubbing model that can sing. Dubbing v2.5 keeps the speaker recognizable across more than 90 languages; Vimeo, monday.com, and eToro are using it at launch."
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "Credit: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5 evals"
               },
               {
                 "t": "p",
-                "x": "Following its acquisition by BandLab Technologies in July, AI music tool developer Aiode has launched Aiode Open Platform, which allows musicians and developers making their own software to access Aiode’s AI models via a single API."
+                "x": "Versus Eleven Dubbing v2, internal evaluations found word error rate falls by 60%, undubbed segments by 64%, duplicated voiceover by 96%, and source accent leakage by 51%."
               },
               {
                 "t": "p",
-                "x": "It offers three core capabilities: stem generation (new instrumental performances based on an existing recording), stem separation using natural language prompts like “separate the acoustic guitars”, and beat mapping that detects downbeats, tempo and time signature."
+                "x": "Eleven Dubbing v2.5 handles music directly. Pass in a full-mix audio or video file and the model returns a full mix with localized vocals, with no stem separation or vocal isolation required. It preserves delivery across pop, hip hop, rock, country and R&B, and keeps rhythm and pitch so dubbed vocals stay aligned with the music. \"Dubbing v2.5 stays perfectly in tune during songs,\" said Alessandro Pedrani, AI lead at Vimeo."
               },
               {
                 "t": "p",
-                "x": "Aiode hopes the models will be used in DJ software and hardware, video games, music-synced lighting systems and more, and says they have been trained on fully licensed and traceable audio."
-              },
-              {
-                "t": "p",
-                "x": "“Whether someone is writing a song, editing a video, or working with an AI assistant, we want them to be able to use Aiode’s technology without leaving the tool they’re already working in,” says CEO and Co-Founder Idan Dobrecki."
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform is available now in public beta, with a free plan plus paid subscriptions from $10 to $100 per month."
+                "x": "Eleven Dubbing v2.5 is available today in ElevenCreative, ElevenAPI and ElevenMusic."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
-          "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
-          "mini_headline": "Aiode, AI 도구 개방",
+          "headline": "ElevenLabs 더빙\n90+ 개 언어로 노래",
+          "body": "Dubbing v2.5는 원래 목소리로 90+ 개 언어를 노래하는 첫 모델이다.",
+          "mini_headline": "노래하는 ElevenLabs 더빙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs가 오늘 Eleven Dubbing v2.5를 내놓는다. 원래 화자의 감정과 연기를 살려, 더빙한 목소리가 자연스럽고 원본에 충실하게 들리도록 만든 모델이다. 회사가 아는 한 노래까지 하는 더빙 모델은 이번이 처음이다. Dubbing v2.5는 90개가 넘는 언어에서도 화자를 알아볼 수 있게 유지한다. 출시 시점부터 Vimeo, monday.com, eToro가 쓴다."
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "출처: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5 평가"
               },
               {
                 "t": "p",
-                "x": "7월 BandLab Technologies가 인수한 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 내놓았다. 자체 소프트웨어를 만드는 뮤지션과 개발자는 API 하나로 Aiode의 AI 모델을 가져다 쓸 수 있다."
+                "x": "내부 평가 결과 Eleven Dubbing v2보다 단어 오류율은 60%, 더빙되지 않은 구간은 64%, 중복 보이스오버는 96%, 원어 억양 유출은 51% 줄었다."
               },
               {
                 "t": "p",
-                "x": "기능은 크게 세 가지다. 기존 녹음에 맞춰 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾는 비트 매핑이다."
+                "x": "Eleven Dubbing v2.5는 음악을 직접 다룬다. full-mix 오디오나 영상 파일을 넣으면 스템 분리나 보컬 분리를 거치지 않고 현지화된 보컬이 담긴 풀 믹스가 나온다. 팝, 힙합, 록, 컨트리, R&B 어디서든 전달력을 지키고, 리듬과 음정이 그대로라 더빙한 보컬이 음악과 어긋나지 않는다. Vimeo의 AI 리드 Alessandro Pedrani는 \"Dubbing v2.5는 노래하는 동안 음정이 완벽하게 맞는다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Aiode가 기대하는 쓰임새는 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등이다. 회사는 모든 모델을 라이선스를 받은, 출처 추적이 가능한 오디오로 학습했다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform은 지금 공개 베타로 쓸 수 있다. 무료 플랜과 월 $10~$100 유료 구독이 있다."
+                "x": "Eleven Dubbing v2.5는 오늘부터 ElevenCreative, ElevenAPI, ElevenMusic에서 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aiode、ライセンスAI\n音楽ツールを開発者に開放",
-          "body": "BandLab-ownedのAiodeが、AI音楽モデルを外部開発者に開放した。",
-          "mini_headline": "Aiode、AIツールを開放",
+          "headline": "ElevenLabsの吹替\n90+ 言語で歌う",
+          "body": "Dubbing v2.5は元の声のまま90+ 言語で歌える初の吹替モデルだという。",
+          "mini_headline": "ElevenLabsの吹替が歌う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabsは本日、Eleven Dubbing v2.5を公開する。元の話者の感情と演技を保ち、吹き替えた声を自然かつ原音に忠実に聞かせるモデルだ。同社の知る限り、歌える初の吹き替えモデルでもある。Dubbing v2.5は90を超える言語で話者の声を識別できる状態に保ち、提供開始時点でVimeo、monday.com、eToroが採用している。"
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "提供: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5の評価"
               },
               {
                 "t": "p",
-                "x": "7月にBandLab Technologiesに買収されたAI音楽ツール開発企業Aiodeが、Aiode Open Platformを公開した。独自のソフトウェアを作るミュージシャンや開発者が、単一のAPIでAiodeのAIモデルを利用できる。"
+                "x": "社内評価では、Eleven Dubbing v2と比べて単語誤り率が60%、吹き替え漏れの区間が64%、重複したボイスオーバーが96%、元の言語のアクセント漏れが51%減少した。"
               },
               {
                 "t": "p",
-                "x": "中核となる機能は三つある。既存の録音をもとに新たな楽器演奏を生成するステム生成、「アコースティックギターを分離して」といった自然言語プロンプトによるステム分離、そしてダウンビート、テンポ、拍子を検出するビートマッピングだ。"
+                "x": "Eleven Dubbing v2.5は音楽を直接扱う。full-mixの音声または動画ファイルを入力すると、ステム分離やボーカル抽出なしで、ローカライズされたボーカル入りのフルミックスが返ってくる。ポップ、ヒップホップ、ロック、カントリー、R&Bにわたって歌い回しを保ち、リズムとピッチを維持するため、吹き替えたボーカルが音楽とずれない。VimeoのAIリードであるAlessandro Pedraniは「Dubbing v2.5は曲の間ずっと音程が完璧に合っている」と語った。"
               },
               {
                 "t": "p",
-                "x": "AiodeはこれらのモデルがDJ用のソフトウェアやハードウェア、ビデオゲーム、音楽と連動する照明システムなどで使われることを期待しており、完全にライセンスを取得し出所をたどれる音声で学習させたとしている。"
-              },
-              {
-                "t": "p",
-                "x": "「曲を書くときも、動画を編集するときも、AIアシスタントと作業するときも、いま使っているツールを離れずにAiodeの技術を使えるようにしたい」と、CEO兼共同創業者（Co-Founder）のIdan Dobreckiは語る。"
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platformはパブリックベータとして提供中で、無料プランのほか、月額$10から$100の有料サブスクリプションがある。"
+                "x": "Eleven Dubbing v2.5は本日からElevenCreative、ElevenAPI、ElevenMusicで利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aiode向开发者开放\n授权数据AI音乐工具",
-          "body": "BandLab-owned的Aiode向外部开发者开放其授权数据AI音乐模型。",
-          "mini_headline": "Aiode开放AI工具",
+          "headline": "ElevenLabs配音\n能以90+ 种语言唱歌",
+          "body": "Dubbing v2.5是首个会唱歌的配音模型，可在90+ 种语言中保留原声。",
+          "mini_headline": "ElevenLabs配音学会唱歌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs今天推出Eleven Dubbing v2.5。该模型保留原说话者的情感与表演，让配音听起来自然且忠于原声。据该公司所知，这也是首个会唱歌的配音模型。Dubbing v2.5可在超过90种语言中保持说话者的辨识度，Vimeo、monday.com和eToro在发布时即已采用。"
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "图片来源：Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5评测"
               },
               {
                 "t": "p",
-                "x": "AI音乐工具开发商Aiode在7月被BandLab Technologies收购后，推出了Aiode Open Platform，让开发自有软件的音乐人和开发者通过单一API调用Aiode的AI模型。"
+                "x": "内部评测显示，与Eleven Dubbing v2相比，词错误率下降60%，未配音片段减少64%，重复旁白减少96%，源语言口音泄漏减少51%。"
               },
               {
                 "t": "p",
-                "x": "它提供三项核心功能：分轨生成（基于现有录音生成新的器乐演奏）、通过“分离原声吉他”这类自然语言提示进行分轨分离，以及检测强拍、速度和拍号的节拍映射。"
+                "x": "Eleven Dubbing v2.5可直接处理音乐。输入full-mix音频或视频文件，模型即可返回带有本地化人声的完整混音，无需分轨或人声分离。它在流行、嘻哈、摇滚、乡村和R&B等风格中都能保留演唱表现，并保持节奏与音高，使配音人声与音乐保持同步。Vimeo的AI负责人Alessandro Pedrani表示：“Dubbing v2.5在歌曲中始终完美保持音准。”"
               },
               {
                 "t": "p",
-                "x": "Aiode希望这些模型能用于DJ软件和硬件、电子游戏、随音乐同步的灯光系统等场景，并表示模型完全使用经授权、可溯源的音频训练。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼联合创始人（Co-Founder）Idan Dobrecki说：“无论是写歌、剪视频，还是与AI助手协作，我们都希望用户无需离开正在使用的工具，就能用上Aiode的技术。”"
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform现已开放公测，提供免费方案，以及每月$10至$100的付费订阅。"
+                "x": "Eleven Dubbing v2.5即日起在ElevenCreative、ElevenAPI和ElevenMusic中上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aiode abre sus herramientas AI\ncon licencia a desarrolladores",
-          "body": "Aiode (BandLab-owned) abre a desarrolladores externos sus modelos de música AI con datos licenciados.",
-          "mini_headline": "Aiode abre sus herramientas AI",
+          "headline": "El doblaje de ElevenLabs\nya canta en 90+ idiomas",
+          "body": "ElevenLabs afirma que Dubbing v2.5 es el primer modelo de doblaje que canta y conserva la voz original en 90+ idiomas.",
+          "mini_headline": "El doblaje de ElevenLabs aprende a cantar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs lanza hoy Eleven Dubbing v2.5, un modelo que conserva la emoción y la interpretación del hablante original para que las voces dobladas suenen naturales y fieles a la fuente. Además, hasta donde sabe la empresa, es el primer modelo de doblaje capaz de cantar. Dubbing v2.5 mantiene reconocible al hablante en más de 90 idiomas; Vimeo, monday.com y eToro lo usan desde el lanzamiento."
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "Crédito: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Evaluaciones de Dubbing v2.5"
               },
               {
                 "t": "p",
-                "x": "Tras su adquisición por BandLab Technologies en julio, Aiode, desarrolladora de herramientas musicales con AI, lanzó Aiode Open Platform, que permite a músicos y desarrolladores que crean su propio software acceder a los modelos de AI de Aiode mediante una única API."
+                "x": "Frente a Eleven Dubbing v2, las evaluaciones internas registran caídas del 60% en la tasa de error de palabras, del 64% en segmentos sin doblar, del 96% en locuciones duplicadas y del 51% en la filtración del acento de origen."
               },
               {
                 "t": "p",
-                "x": "Ofrece tres funciones principales: generación de stems (nuevas interpretaciones instrumentales a partir de una grabación existente), separación de stems con prompts en lenguaje natural como “separa las guitarras acústicas” y mapeo de ritmo que detecta tiempos fuertes, tempo y compás."
+                "x": "Eleven Dubbing v2.5 procesa música directamente. Basta con introducir un archivo de audio o video full-mix para que el modelo devuelva una mezcla completa con voces localizadas, sin necesidad de separar stems ni aislar la voz. Conserva la interpretación en pop, hip hop, rock, country y R&B, y mantiene el ritmo y la afinación para que las voces dobladas sigan alineadas con la música. \"Dubbing v2.5 se mantiene perfectamente afinado durante las canciones\", dijo Alessandro Pedrani, AI lead de Vimeo."
               },
               {
                 "t": "p",
-                "x": "Aiode espera que los modelos se usen en software y hardware para DJ, videojuegos, sistemas de iluminación sincronizados con la música y más, y afirma que se entrenaron con audio totalmente licenciado y rastreable."
-              },
-              {
-                "t": "p",
-                "x": "“Ya sea que alguien esté escribiendo una canción, editando un video o trabajando con un asistente de AI, queremos que pueda usar la tecnología de Aiode sin salir de la herramienta en la que ya trabaja”, dice Idan Dobrecki, CEO y cofundador (Co-Founder)."
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform ya está disponible en beta pública, con un plan gratuito y suscripciones de pago de $10 a $100 al mes."
+                "x": "Eleven Dubbing v2.5 está disponible desde hoy en ElevenCreative, ElevenAPI y ElevenMusic."
               }
             ]
           }
@@ -595,141 +635,141 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Aiode, 라이선스 AI\n음악 도구 개발자에 개방",
-          "body": "BandLab-owned Aiode가 AI 음악 모델을 외부 개발자에게 열었다.",
-          "mini_headline": "Aiode, AI 도구 개방",
+          "headline": "ElevenLabs 더빙\n90+ 개 언어로 노래",
+          "body": "Dubbing v2.5는 원래 목소리로 90+ 개 언어를 노래하는 첫 모델이다.",
+          "mini_headline": "노래하는 ElevenLabs 더빙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs가 오늘 Eleven Dubbing v2.5를 출시한다. 원래 화자의 감정과 연기를 그대로 살려 더빙한 목소리가 자연스럽고 원본에 충실하게 들리도록 하는 모델이다. 회사가 아는 한 노래할 수 있는 첫 더빙 모델이기도 하다. Dubbing v2.5는 90개가 넘는 언어에서 화자를 알아볼 수 있게 유지하며, 출시 시점부터 Vimeo, monday.com, eToro가 사용한다."
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "출처: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5 평가"
               },
               {
                 "t": "p",
-                "x": "7월 BandLab Technologies에 인수된 AI 음악 도구 개발사 Aiode가 Aiode Open Platform을 출시했다. 자체 소프트웨어를 만드는 뮤지션과 개발자가 하나의 API로 Aiode의 AI 모델을 쓸 수 있게 해 준다."
+                "x": "내부 평가에서 Eleven Dubbing v2 대비 단어 오류율은 60%, 더빙되지 않은 구간은 64%, 중복 보이스오버는 96%, 원어 억양 유출은 51% 줄었다."
               },
               {
                 "t": "p",
-                "x": "핵심 기능은 세 가지다. 기존 녹음을 바탕으로 새 악기 연주를 만드는 스템 생성, “어쿠스틱 기타를 분리해 줘” 같은 자연어 프롬프트로 하는 스템 분리, 다운비트와 템포, 박자표를 찾아내는 비트 매핑이다."
+                "x": "Eleven Dubbing v2.5는 음악을 직접 처리한다. full-mix 오디오나 영상 파일을 넣으면 스템 분리나 보컬 분리 없이 현지화된 보컬이 담긴 풀 믹스를 돌려준다. 팝, 힙합, 록, 컨트리, R&B 전반에서 전달력을 지키고, 리듬과 음정을 유지해 더빙한 보컬이 음악과 어긋나지 않는다. Vimeo의 AI 리드 Alessandro Pedrani는 \"Dubbing v2.5는 노래하는 동안 음정이 완벽하게 맞는다\"고 말했다."
               },
               {
                 "t": "p",
-                "x": "Aiode는 이 모델들이 DJ 소프트웨어와 하드웨어, 비디오 게임, 음악에 맞춰 움직이는 조명 시스템 등에 쓰이길 기대한다. 모델은 모두 라이선스를 받았고 출처를 추적할 수 있는 오디오로 학습했다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "CEO 겸 공동창업자(Co-Founder) Idan Dobrecki는 “곡을 쓰든, 영상을 편집하든, AI 어시스턴트와 작업하든, 지금 쓰는 도구를 떠나지 않고 Aiode의 기술을 쓸 수 있게 하고 싶다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform은 현재 공개 베타로 이용할 수 있으며, 무료 플랜과 월 $10~$100의 유료 구독을 제공한다."
+                "x": "Eleven Dubbing v2.5는 오늘부터 ElevenCreative, ElevenAPI, ElevenMusic에서 쓸 수 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Aiode、ライセンスAI\n音楽ツールを開発者に開放",
-          "body": "BandLab-ownedのAiodeが、AI音楽モデルを外部開発者に開放した。",
-          "mini_headline": "Aiode、AIツールを開放",
+          "headline": "ElevenLabsの吹替\n90+ 言語で歌う",
+          "body": "Dubbing v2.5は元の声のまま90+ 言語で歌える初の吹替モデルだという。",
+          "mini_headline": "ElevenLabsの吹替が歌う",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabsは本日、Eleven Dubbing v2.5を公開する。元の話者の感情と演技を保ち、吹き替えた声を自然かつ原音に忠実に聞かせるモデルだ。同社の知る限り、歌える初の吹き替えモデルでもある。Dubbing v2.5は90を超える言語で話者の声を識別できる状態に保ち、提供開始時点でVimeo、monday.com、eToroが採用している。"
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "提供: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5の評価"
               },
               {
                 "t": "p",
-                "x": "7月にBandLab Technologiesに買収されたAI音楽ツール開発企業Aiodeが、Aiode Open Platformを公開した。独自のソフトウェアを作るミュージシャンや開発者が、単一のAPIでAiodeのAIモデルを利用できる。"
+                "x": "社内評価では、Eleven Dubbing v2と比べて単語誤り率が60%、吹き替え漏れの区間が64%、重複したボイスオーバーが96%、元の言語のアクセント漏れが51%減少した。"
               },
               {
                 "t": "p",
-                "x": "中核となる機能は三つある。既存の録音をもとに新たな楽器演奏を生成するステム生成、「アコースティックギターを分離して」といった自然言語プロンプトによるステム分離、そしてダウンビート、テンポ、拍子を検出するビートマッピングだ。"
+                "x": "Eleven Dubbing v2.5は音楽を直接扱う。full-mixの音声または動画ファイルを入力すると、ステム分離やボーカル抽出なしで、ローカライズされたボーカル入りのフルミックスが返ってくる。ポップ、ヒップホップ、ロック、カントリー、R&Bにわたって歌い回しを保ち、リズムとピッチを維持するため、吹き替えたボーカルが音楽とずれない。VimeoのAIリードであるAlessandro Pedraniは「Dubbing v2.5は曲の間ずっと音程が完璧に合っている」と語った。"
               },
               {
                 "t": "p",
-                "x": "AiodeはこれらのモデルがDJ用のソフトウェアやハードウェア、ビデオゲーム、音楽と連動する照明システムなどで使われることを期待しており、完全にライセンスを取得し出所をたどれる音声で学習させたとしている。"
-              },
-              {
-                "t": "p",
-                "x": "「曲を書くときも、動画を編集するときも、AIアシスタントと作業するときも、いま使っているツールを離れずにAiodeの技術を使えるようにしたい」と、CEO兼共同創業者（Co-Founder）のIdan Dobreckiは語る。"
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platformはパブリックベータとして提供中で、無料プランのほか、月額$10から$100の有料サブスクリプションがある。"
+                "x": "Eleven Dubbing v2.5は本日からElevenCreative、ElevenAPI、ElevenMusicで利用できる。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Aiode向开发者开放\n授权数据AI音乐工具",
-          "body": "BandLab-owned的Aiode向外部开发者开放其授权数据AI音乐模型。",
-          "mini_headline": "Aiode开放AI工具",
+          "headline": "ElevenLabs配音\n能以90+ 种语言唱歌",
+          "body": "Dubbing v2.5是首个会唱歌的配音模型，可在90+ 种语言中保留原声。",
+          "mini_headline": "ElevenLabs配音学会唱歌",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs今天推出Eleven Dubbing v2.5。该模型保留原说话者的情感与表演，让配音听起来自然且忠于原声。据该公司所知，这也是首个会唱歌的配音模型。Dubbing v2.5可在超过90种语言中保持说话者的辨识度，Vimeo、monday.com和eToro在发布时即已采用。"
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "图片来源：Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Dubbing v2.5评测"
               },
               {
                 "t": "p",
-                "x": "AI音乐工具开发商Aiode在7月被BandLab Technologies收购后，推出了Aiode Open Platform，让开发自有软件的音乐人和开发者通过单一API调用Aiode的AI模型。"
+                "x": "内部评测显示，与Eleven Dubbing v2相比，词错误率下降60%，未配音片段减少64%，重复旁白减少96%，源语言口音泄漏减少51%。"
               },
               {
                 "t": "p",
-                "x": "它提供三项核心功能：分轨生成（基于现有录音生成新的器乐演奏）、通过“分离原声吉他”这类自然语言提示进行分轨分离，以及检测强拍、速度和拍号的节拍映射。"
+                "x": "Eleven Dubbing v2.5可直接处理音乐。输入full-mix音频或视频文件，模型即可返回带有本地化人声的完整混音，无需分轨或人声分离。它在流行、嘻哈、摇滚、乡村和R&B等风格中都能保留演唱表现，并保持节奏与音高，使配音人声与音乐保持同步。Vimeo的AI负责人Alessandro Pedrani表示：“Dubbing v2.5在歌曲中始终完美保持音准。”"
               },
               {
                 "t": "p",
-                "x": "Aiode希望这些模型能用于DJ软件和硬件、电子游戏、随音乐同步的灯光系统等场景，并表示模型完全使用经授权、可溯源的音频训练。"
-              },
-              {
-                "t": "p",
-                "x": "CEO兼联合创始人（Co-Founder）Idan Dobrecki说：“无论是写歌、剪视频，还是与AI助手协作，我们都希望用户无需离开正在使用的工具，就能用上Aiode的技术。”"
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform现已开放公测，提供免费方案，以及每月$10至$100的付费订阅。"
+                "x": "Eleven Dubbing v2.5即日起在ElevenCreative、ElevenAPI和ElevenMusic中上线。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Aiode abre sus herramientas AI\ncon licencia a desarrolladores",
-          "body": "Aiode (BandLab-owned) abre a desarrolladores externos sus modelos de música AI con datos licenciados.",
-          "mini_headline": "Aiode abre sus herramientas AI",
+          "headline": "El doblaje de ElevenLabs\nya canta en 90+ idiomas",
+          "body": "ElevenLabs afirma que Dubbing v2.5 es el primer modelo de doblaje que canta y conserva la voz original en 90+ idiomas.",
+          "mini_headline": "El doblaje de ElevenLabs aprende a cantar",
           "full": {
             "mode": "summary",
             "blocks": [
               {
+                "t": "video",
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+              },
+              {
+                "t": "p",
+                "x": "ElevenLabs lanza hoy Eleven Dubbing v2.5, un modelo que conserva la emoción y la interpretación del hablante original para que las voces dobladas suenen naturales y fieles a la fuente. Además, hasta donde sabe la empresa, es el primer modelo de doblaje capaz de cantar. Dubbing v2.5 mantiene reconocible al hablante en más de 90 idiomas; Vimeo, monday.com y eToro lo usan desde el lanzamiento."
+              },
+              {
                 "t": "img",
-                "src": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500.jpg",
-                "cap": "Crédito: Aiode"
+                "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+                "cap": "Evaluaciones de Dubbing v2.5"
               },
               {
                 "t": "p",
-                "x": "Tras su adquisición por BandLab Technologies en julio, Aiode, desarrolladora de herramientas musicales con AI, lanzó Aiode Open Platform, que permite a músicos y desarrolladores que crean su propio software acceder a los modelos de AI de Aiode mediante una única API."
+                "x": "Frente a Eleven Dubbing v2, las evaluaciones internas registran caídas del 60% en la tasa de error de palabras, del 64% en segmentos sin doblar, del 96% en locuciones duplicadas y del 51% en la filtración del acento de origen."
               },
               {
                 "t": "p",
-                "x": "Ofrece tres funciones principales: generación de stems (nuevas interpretaciones instrumentales a partir de una grabación existente), separación de stems con prompts en lenguaje natural como “separa las guitarras acústicas” y mapeo de ritmo que detecta tiempos fuertes, tempo y compás."
+                "x": "Eleven Dubbing v2.5 procesa música directamente. Basta con introducir un archivo de audio o video full-mix para que el modelo devuelva una mezcla completa con voces localizadas, sin necesidad de separar stems ni aislar la voz. Conserva la interpretación en pop, hip hop, rock, country y R&B, y mantiene el ritmo y la afinación para que las voces dobladas sigan alineadas con la música. \"Dubbing v2.5 se mantiene perfectamente afinado durante las canciones\", dijo Alessandro Pedrani, AI lead de Vimeo."
               },
               {
                 "t": "p",
-                "x": "Aiode espera que los modelos se usen en software y hardware para DJ, videojuegos, sistemas de iluminación sincronizados con la música y más, y afirma que se entrenaron con audio totalmente licenciado y rastreable."
-              },
-              {
-                "t": "p",
-                "x": "“Ya sea que alguien esté escribiendo una canción, editando un video o trabajando con un asistente de AI, queremos que pueda usar la tecnología de Aiode sin salir de la herramienta en la que ya trabaja”, dice Idan Dobrecki, CEO y cofundador (Co-Founder)."
-              },
-              {
-                "t": "p",
-                "x": "Aiode Open Platform ya está disponible en beta pública, con un plan gratuito y suscripciones de pago de $10 a $100 al mes."
+                "x": "Eleven Dubbing v2.5 está disponible desde hoy en ElevenCreative, ElevenAPI y ElevenMusic."
               }
             ]
           }
@@ -737,15 +777,15 @@
       }
     },
     {
-      "id": "nereus-nereid-synth",
+      "id": "pnk-audio-korean-instruments",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾼다",
-      "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
-      "mini_headline": "Nereid, 신경망 기타 신스",
+      "headline": "PNK Audio, AI로\n한국 전통 악기 구현",
+      "body": "PNK Audio가 AI로 세계 프로듀서가 쓸 한국 전통 악기를 가상화한다.",
+      "mini_headline": "PNK Audio의 AI 한국 악기",
       "tool": "Music",
-      "source": "Rekkerd.org",
-      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/",
+      "source": "Music Ally",
+      "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
       "accent": "#f5a623",
       "motif": "sphere",
       "full": {
@@ -753,179 +793,131 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-            "cap": ""
+            "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+            "cap": "대한민국 국기"
           },
           {
             "t": "p",
-            "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 코드까지 그대로 신스 파트로 옮긴다. 특수 픽업이나 별도 하드웨어는 필요 없다."
+            "x": "한국 스타트업 PNK Audio가 AI를 색다르게 쓴다. 전 세계 프로듀서가 쓸 수 있는 한국 전통 악기의 가상 버전을 만든다."
           },
           {
             "t": "p",
-            "x": "핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에 잡고, 아래로는 E1까지 따라간다. 학습에 쓰이지 않은 기타리스트의 녹음으로 단음을 피킹해 보면 약 13 ms 뒤 소리가 나고, 지연은 어느 음에서나 같다."
-          },
-          {
-            "t": "p",
-            "x": "추적한 음으로 Nereid에 내장된 사인·톱니·사각·오르간 보이스나 안에 불러온 VST3 신스를 연주하고, MIDI나 MPE로 DAW에 넘길 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 있다."
-          },
-          {
-            "t": "p",
-            "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid는 $27 USD에 팔리며 무료 7-day 데모도 있다."
+            "x": "Chosun Biz 보도에 따르면 회사는 가야금, 해금, 장구 등을 연주하는 음악가들을 녹음해 그 소리로 가상 버전을 만든다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Nereid turns a plain guitar\ninto a polyphonic synth",
-          "body": "Nereid's neural note tracker follows up to eight guitar notes at once and sounds a picked note about 13 ms later.",
-          "mini_headline": "Nereid's neural guitar synth",
+          "headline": "PNK Audio models Korean\ninstruments with AI",
+          "body": "Startup PNK Audio is using AI to build virtual versions of traditional Korean instruments for producers worldwide.",
+          "mini_headline": "AI Korean instruments\nfrom PNK Audio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "South Korea flag"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio has released Nereid, a guitar synth plugin for Windows and macOS (VST3/AU and standalone). It listens to a normal guitar through an audio interface and turns what is played into synth parts, chords included, with no special pickup or hardware."
+                "x": "South Korean startup PNK Audio is putting AI to an interesting use: creating virtual versions of traditional Korean instruments that can be used by producers around the world."
               },
               {
                 "t": "p",
-                "x": "Nereid is built around a neural note tracker trained on recordings of real guitar playing. It follows strummed chords, arpeggios, bends, slides and hammer-ons, up to eight notes at once, down to E1. On recordings of a guitarist the tracker never trained on, a single picked note sounds about 13 ms after the pick, and the delay is the same for every note."
-              },
-              {
-                "t": "p",
-                "x": "Tracked notes can play Nereid’s own sine, saw, square and organ voices or any VST3 synth loaded inside it, or go to the DAW as MIDI or MPE. The chain adds a talk box, a cassette 4-track preamp, chorus and a lo-fi reverb."
-              },
-              {
-                "t": "p",
-                "x": "“Most guitar-to-MIDI tools stop at the notes,” said founder David Rain. “I wanted to plug in my guitar and hear a finished synth sound straight away.” Nereid costs $27 USD, with a free 7-day demo."
+                "x": "Chosun Biz reported on the company, which is recording musicians playing instruments including the gayageum, haegeum and janggu, and using those recordings to build virtual versions."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾼다",
-          "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
-          "mini_headline": "Nereid, 신경망 기타 신스",
+          "headline": "PNK Audio, AI로\n한국 전통 악기 구현",
+          "body": "PNK Audio가 AI로 세계 프로듀서가 쓸 한국 전통 악기를 가상화한다.",
+          "mini_headline": "PNK Audio의 AI 한국 악기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "대한민국 국기"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 코드까지 그대로 신스 파트로 옮긴다. 특수 픽업이나 별도 하드웨어는 필요 없다."
+                "x": "한국 스타트업 PNK Audio가 AI를 색다르게 쓴다. 전 세계 프로듀서가 쓸 수 있는 한국 전통 악기의 가상 버전을 만든다."
               },
               {
                 "t": "p",
-                "x": "핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에 잡고, 아래로는 E1까지 따라간다. 학습에 쓰이지 않은 기타리스트의 녹음으로 단음을 피킹해 보면 약 13 ms 뒤 소리가 나고, 지연은 어느 음에서나 같다."
-              },
-              {
-                "t": "p",
-                "x": "추적한 음으로 Nereid에 내장된 사인·톱니·사각·오르간 보이스나 안에 불러온 VST3 신스를 연주하고, MIDI나 MPE로 DAW에 넘길 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 있다."
-              },
-              {
-                "t": "p",
-                "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid는 $27 USD에 팔리며 무료 7-day 데모도 있다."
+                "x": "Chosun Biz 보도에 따르면 회사는 가야금, 해금, 장구 등을 연주하는 음악가들을 녹음해 그 소리로 가상 버전을 만든다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nereid、普通のギターを\nポリフォニックシンセに変える",
-          "body": "Nereidのニューラル音程トラッカーは最大8音を同時に追い、約13 msで発音する。",
-          "mini_headline": "Nereidのニューラル・ギターシンセ",
+          "headline": "PNK Audio、AIで\n韓国伝統楽器を再現",
+          "body": "PNK AudioがAIで韓国伝統楽器の仮想版を作り、世界のプロデューサーに届ける。",
+          "mini_headline": "PNK AudioのAI韓国楽器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "韓国の国旗"
               },
               {
                 "t": "p",
-                "x": "Nereus Audioは、Windows/macOS向け（VST3/AU、スタンドアロン）のギターシンセ・プラグインNereidを発売した。オーディオインターフェース経由で普通のギターの音を聴き取り、弾いた内容をコードも含めてシンセのパートに変える。特別なピックアップやハードウェアは要らない。"
+                "x": "韓国のスタートアップPNK AudioがAIを興味深い用途に活用している。世界中のプロデューサーが使える韓国伝統楽器の仮想版を作っているのだ。"
               },
               {
                 "t": "p",
-                "x": "Nereidの中核は、実際のギター演奏の録音で学習したニューラル音程トラッカーだ。ストロークのコード、アルペジオ、ベンド、スライド、ハンマリングを、最大八音まで同時に、下はE1まで追従する。トラッカーが学習していないギタリストの録音では、単音をピッキングしてから約13 ms後に音が鳴り、この遅延はどの音でも同じだ。"
-              },
-              {
-                "t": "p",
-                "x": "追従した音で、Nereid内蔵のサイン、ノコギリ、矩形、オルガンの各ボイスや、内部に読み込んだ任意のVST3シンセを鳴らせるほか、MIDIまたはMPEとしてDAWに送ることもできる。チェーンにはトークボックス、カセット4-trackプリアンプ、コーラス、ローファイ・リバーブが加わる。"
-              },
-              {
-                "t": "p",
-                "x": "「ほとんどのguitar-to-MIDIツールは音符を拾うところで止まってしまう」と創業者のDavid Rainは言う。「ギターをつないだら、すぐに完成したシンセサウンドを聴きたかった」。Nereidの価格は$27 USDで、無料の7-dayデモが用意されている。"
+                "x": "Chosun Bizの報道によると、同社は伽耶琴（gayageum）、奚琴（haegeum）、杖鼓（janggu）などを演奏する音楽家を録音し、その録音をもとに仮想版を構築している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nereid让普通吉他\n变身复音合成器",
-          "body": "Nereid的神经网络音符追踪器可同时追踪最多八个吉他音，拨弦后约13 ms 发声。",
-          "mini_headline": "Nereid神经网络吉他合成器",
+          "headline": "PNK Audio用AI\n打造韩国传统乐器",
+          "body": "初创公司PNK Audio正用AI为全球制作人打造韩国传统乐器的虚拟版本。",
+          "mini_headline": "PNK Audio的AI韩国乐器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "韩国国旗"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio推出吉他合成器插件Nereid，支持Windows和macOS（VST3/AU及独立运行版）。它通过音频接口收听普通吉他的声音，把演奏内容（包括和弦）转成合成器声部，无需特殊拾音器或硬件。"
+                "x": "韩国初创公司PNK Audio正以一种有趣的方式运用AI：打造可供全球制作人使用的韩国传统乐器虚拟版本。"
               },
               {
                 "t": "p",
-                "x": "Nereid的核心是一款用真实吉他演奏录音训练的神经网络音符追踪器。它能跟踪扫弦和弦、琶音、推弦、滑音和击弦，最多同时八个音，最低可到E1。在追踪器从未训练过的吉他手录音上，单个拨弦音约在拨弦后13 ms 发声，且每个音的延迟都相同。"
-              },
-              {
-                "t": "p",
-                "x": "追踪到的音符可以驱动Nereid自带的正弦、锯齿、方波和风琴音色，或其中加载的任意VST3合成器，也可以作为MIDI或MPE发送到DAW。效果链还加入了人声盒效果、卡带4-track前级、合唱和低保真混响。"
-              },
-              {
-                "t": "p",
-                "x": "创始人David Rain说：“大多数guitar-to-MIDI工具止步于音符。我想插上吉他，马上就听到成品合成器音色。”Nereid售价$27 USD，提供免费的7-day试用版。"
+                "x": "据Chosun Biz报道，该公司正在录制音乐人演奏伽倻琴（gayageum）、奚琴（haegeum）和杖鼓（janggu）等乐器，并利用这些录音构建虚拟版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nereid convierte una guitarra\ncomún en un synth polifónico",
-          "body": "El rastreador neuronal de Nereid sigue hasta ocho notas de guitarra a la vez y suena unos 13 ms tras pulsar la cuerda.",
-          "mini_headline": "El synth de guitarra neuronal de Nereid",
+          "headline": "PNK Audio recrea con IA\ninstrumentos coreanos",
+          "body": "La startup PNK Audio usa IA para crear instrumentos coreanos tradicionales virtuales para productores del mundo.",
+          "mini_headline": "Instrumentos coreanos con IA de PNK Audio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "Bandera de Corea del Sur"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio lanzó Nereid, un plugin de sintetizador de guitarra para Windows y macOS (VST3/AU e independiente). Escucha una guitarra normal a través de una interfaz de audio y convierte lo que se toca en partes de sintetizador, acordes incluidos, sin pastillas ni hardware especiales."
+                "x": "La startup surcoreana PNK Audio da a la inteligencia artificial (AI) un uso interesante: crear versiones virtuales de instrumentos tradicionales coreanos que productores de todo el mundo pueden utilizar."
               },
               {
                 "t": "p",
-                "x": "Nereid se basa en un rastreador neuronal de notas entrenado con grabaciones de guitarra real. Sigue acordes rasgueados, arpegios, bends, slides y hammer-ons, hasta ocho notas a la vez, y llega hasta E1. En grabaciones de un guitarrista con el que el rastreador nunca se entrenó, una nota pulsada suena unos 13 ms después del ataque, y el retardo es el mismo para todas las notas."
-              },
-              {
-                "t": "p",
-                "x": "Las notas rastreadas pueden tocar las voces propias de Nereid (seno, sierra, cuadrada y órgano) o cualquier sintetizador VST3 cargado dentro, o enviarse a la DAW como MIDI o MPE. La cadena añade un talk box, un preamplificador de casete 4-track, chorus y una reverb lo-fi."
-              },
-              {
-                "t": "p",
-                "x": "“La mayoría de las herramientas guitar-to-MIDI se quedan en las notas”, dijo el fundador David Rain. “Quería conectar mi guitarra y oír de inmediato un sonido de sintetizador terminado”. Nereid cuesta $27 USD, con una demo 7-day gratuita."
+                "x": "Según informó Chosun Biz, la empresa graba a músicos que tocan instrumentos como el gayageum, el haegeum y el janggu, y usa esas grabaciones para construir versiones virtuales."
               }
             ]
           }
@@ -933,125 +925,93 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Nereid, 일반 기타를\n폴리포닉 신스로 바꾸다",
-          "body": "Nereid는 기타 음을 최대 8개 동시에 잡고 약 13 ms 뒤 소리를 낸다.",
-          "mini_headline": "Nereid, 신경망 기타 신스",
+          "headline": "PNK Audio, AI로\n한국 전통 악기 구현",
+          "body": "PNK Audio가 AI로 세계 프로듀서를 위한 한국 전통 악기를 가상화한다.",
+          "mini_headline": "PNK Audio의 AI 한국 악기",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "대한민국 국기"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio가 Windows와 macOS용 기타 신스 플러그인 Nereid(VST3/AU, 단독 실행형)를 내놓았다. 오디오 인터페이스로 일반 기타 소리를 받아 연주 내용을 코드까지 포함한 신스 파트로 바꾸며, 특수 픽업이나 하드웨어가 필요 없다."
+                "x": "한국 스타트업 PNK Audio가 AI를 흥미로운 방식으로 쓰고 있다. 전 세계 프로듀서가 사용할 수 있는 한국 전통 악기의 가상 버전을 만드는 일이다."
               },
               {
                 "t": "p",
-                "x": "Nereid의 핵심은 실제 기타 연주 녹음으로 학습한 신경망 음 추적기다. 스트럼 코드, 아르페지오, 벤딩, 슬라이드, 해머링을 최대 여덟 음까지 동시에, 낮게는 E1까지 따라간다. 추적기가 학습한 적 없는 기타리스트의 녹음에서 단음을 피킹하면 약 13 ms 뒤 소리가 나며, 이 지연은 모든 음에서 같다."
-              },
-              {
-                "t": "p",
-                "x": "추적된 음은 Nereid 자체의 사인·톱니·사각·오르간 보이스나 내부에 불러온 VST3 신스를 연주할 수 있고, MIDI나 MPE로 DAW에 보낼 수도 있다. 신호 체인에는 토크 박스, 카세트 4-track 프리앰프, 코러스, 로파이 리버브가 들어 있다."
-              },
-              {
-                "t": "p",
-                "x": "창업자 David Rain은 “guitar-to-MIDI 도구 대부분은 음을 뽑는 데서 멈춘다”며 “기타를 꽂자마자 완성된 신스 사운드를 듣고 싶었다”고 말했다. Nereid 가격은 $27 USD이며, 무료 7-day 데모를 제공한다."
+                "x": "Chosun Biz 보도에 따르면 이 회사는 가야금, 해금, 장구 등을 연주하는 음악가들을 녹음하고, 그 녹음으로 가상 버전을 만들고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Nereid、普通のギターを\nポリフォニックシンセに変える",
-          "body": "Nereidのニューラル音程トラッカーは最大8音を同時に追い、約13 msで発音する。",
-          "mini_headline": "Nereidのニューラル・ギターシンセ",
+          "headline": "PNK Audio、AIで\n韓国伝統楽器を再現",
+          "body": "PNK AudioがAIで韓国伝統楽器の仮想版を作り、世界のプロデューサーに届ける。",
+          "mini_headline": "PNK AudioのAI韓国楽器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "韓国の国旗"
               },
               {
                 "t": "p",
-                "x": "Nereus Audioは、Windows/macOS向け（VST3/AU、スタンドアロン）のギターシンセ・プラグインNereidを発売した。オーディオインターフェース経由で普通のギターの音を聴き取り、弾いた内容をコードも含めてシンセのパートに変える。特別なピックアップやハードウェアは要らない。"
+                "x": "韓国のスタートアップPNK AudioがAIを興味深い用途に活用している。世界中のプロデューサーが使える韓国伝統楽器の仮想版を作っているのだ。"
               },
               {
                 "t": "p",
-                "x": "Nereidの中核は、実際のギター演奏の録音で学習したニューラル音程トラッカーだ。ストロークのコード、アルペジオ、ベンド、スライド、ハンマリングを、最大八音まで同時に、下はE1まで追従する。トラッカーが学習していないギタリストの録音では、単音をピッキングしてから約13 ms後に音が鳴り、この遅延はどの音でも同じだ。"
-              },
-              {
-                "t": "p",
-                "x": "追従した音で、Nereid内蔵のサイン、ノコギリ、矩形、オルガンの各ボイスや、内部に読み込んだ任意のVST3シンセを鳴らせるほか、MIDIまたはMPEとしてDAWに送ることもできる。チェーンにはトークボックス、カセット4-trackプリアンプ、コーラス、ローファイ・リバーブが加わる。"
-              },
-              {
-                "t": "p",
-                "x": "「ほとんどのguitar-to-MIDIツールは音符を拾うところで止まってしまう」と創業者のDavid Rainは言う。「ギターをつないだら、すぐに完成したシンセサウンドを聴きたかった」。Nereidの価格は$27 USDで、無料の7-dayデモが用意されている。"
+                "x": "Chosun Bizの報道によると、同社は伽耶琴（gayageum）、奚琴（haegeum）、杖鼓（janggu）などを演奏する音楽家を録音し、その録音をもとに仮想版を構築している。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Nereid让普通吉他\n变身复音合成器",
-          "body": "Nereid的神经网络音符追踪器可同时追踪最多八个吉他音，拨弦后约13 ms 发声。",
-          "mini_headline": "Nereid神经网络吉他合成器",
+          "headline": "PNK Audio用AI\n打造韩国传统乐器",
+          "body": "初创公司PNK Audio正用AI为全球制作人打造韩国传统乐器的虚拟版本。",
+          "mini_headline": "PNK Audio的AI韩国乐器",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "韩国国旗"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio推出吉他合成器插件Nereid，支持Windows和macOS（VST3/AU及独立运行版）。它通过音频接口收听普通吉他的声音，把演奏内容（包括和弦）转成合成器声部，无需特殊拾音器或硬件。"
+                "x": "韩国初创公司PNK Audio正以一种有趣的方式运用AI：打造可供全球制作人使用的韩国传统乐器虚拟版本。"
               },
               {
                 "t": "p",
-                "x": "Nereid的核心是一款用真实吉他演奏录音训练的神经网络音符追踪器。它能跟踪扫弦和弦、琶音、推弦、滑音和击弦，最多同时八个音，最低可到E1。在追踪器从未训练过的吉他手录音上，单个拨弦音约在拨弦后13 ms 发声，且每个音的延迟都相同。"
-              },
-              {
-                "t": "p",
-                "x": "追踪到的音符可以驱动Nereid自带的正弦、锯齿、方波和风琴音色，或其中加载的任意VST3合成器，也可以作为MIDI或MPE发送到DAW。效果链还加入了人声盒效果、卡带4-track前级、合唱和低保真混响。"
-              },
-              {
-                "t": "p",
-                "x": "创始人David Rain说：“大多数guitar-to-MIDI工具止步于音符。我想插上吉他，马上就听到成品合成器音色。”Nereid售价$27 USD，提供免费的7-day试用版。"
+                "x": "据Chosun Biz报道，该公司正在录制音乐人演奏伽倻琴（gayageum）、奚琴（haegeum）和杖鼓（janggu）等乐器，并利用这些录音构建虚拟版本。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Nereid convierte una guitarra\ncomún en un synth polifónico",
-          "body": "El rastreador neuronal de Nereid sigue hasta ocho notas de guitarra a la vez y suena unos 13 ms tras pulsar la cuerda.",
-          "mini_headline": "El synth de guitarra neuronal de Nereid",
+          "headline": "PNK Audio recrea con IA\ninstrumentos coreanos",
+          "body": "La startup PNK Audio usa IA para crear instrumentos coreanos tradicionales virtuales para productores del mundo.",
+          "mini_headline": "Instrumentos coreanos con IA de PNK Audio",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid-700x394.jpg",
-                "cap": ""
+                "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+                "cap": "Bandera de Corea del Sur"
               },
               {
                 "t": "p",
-                "x": "Nereus Audio lanzó Nereid, un plugin de sintetizador de guitarra para Windows y macOS (VST3/AU e independiente). Escucha una guitarra normal a través de una interfaz de audio y convierte lo que se toca en partes de sintetizador, acordes incluidos, sin pastillas ni hardware especiales."
+                "x": "La startup surcoreana PNK Audio da a la inteligencia artificial (AI) un uso interesante: crear versiones virtuales de instrumentos tradicionales coreanos que productores de todo el mundo pueden utilizar."
               },
               {
                 "t": "p",
-                "x": "Nereid se basa en un rastreador neuronal de notas entrenado con grabaciones de guitarra real. Sigue acordes rasgueados, arpegios, bends, slides y hammer-ons, hasta ocho notas a la vez, y llega hasta E1. En grabaciones de un guitarrista con el que el rastreador nunca se entrenó, una nota pulsada suena unos 13 ms después del ataque, y el retardo es el mismo para todas las notas."
-              },
-              {
-                "t": "p",
-                "x": "Las notas rastreadas pueden tocar las voces propias de Nereid (seno, sierra, cuadrada y órgano) o cualquier sintetizador VST3 cargado dentro, o enviarse a la DAW como MIDI o MPE. La cadena añade un talk box, un preamplificador de casete 4-track, chorus y una reverb lo-fi."
-              },
-              {
-                "t": "p",
-                "x": "“La mayoría de las herramientas guitar-to-MIDI se quedan en las notas”, dijo el fundador David Rain. “Quería conectar mi guitarra y oír de inmediato un sonido de sintetizador terminado”. Nereid cuesta $27 USD, con una demo 7-day gratuita."
+                "x": "Según informó Chosun Biz, la empresa graba a músicos que tocan instrumentos como el gayageum, el haegeum y el janggu, y usa esas grabaciones para construir versiones virtuales."
               }
             ]
           }
@@ -1059,15 +1019,15 @@
       }
     },
     {
-      "id": "grissom-suno-tradebody-suit",
+      "id": "abramus-brazil-ai-bill",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
-      "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계와 플랫폼을 고소했다.",
-      "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
+      "headline": "Abramus, 브라질\nAI 법안에 저작권 촉구",
+      "body": "Abramus·Autvis가 37개 단체와 AI 법안에 공정 보상을 요구했다.",
+      "mini_headline": "브라질 AI 법안에 저작권 압박",
       "tool": "Music",
-      "source": "CMU",
-      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
+      "source": "InterSpace Music",
+      "url": "https://interspacemusic.com/blog/abramus-and-autvis-urge-copyright-protections-in-brazils-ai-bill/",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -1075,179 +1035,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-            "cap": ""
+            "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+            "cap": "창작 부문(creative-sector) 단체들이 낸 공개서한은 브라질 AI 법안의 저작권 보호 문제를 다룬다."
           },
           {
             "t": "p",
-            "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 그가 문제 삼은 것은 AI-generated 음악을 정의하고 표기하는 규칙이 잇따라 생기는 흐름과, AI-generated 트랙의 수익을 끊거나 아예 막는 스트리밍 서비스 정책이다."
+            "x": "Abramus와 Autvis가 다른 창작 부문 단체 37곳과 함께 브라질 의원들에게 PL nº 2338/2023에서 저작권과 저작인접권을 보호하라고 촉구했다. 브라질의 인공지능 규제 체계를 마련하는 법안이다. 이들은 공개서한에서 생성형 AI 시스템을 학습시키고 활용할 때 보호 저작물을 어떻게 쓸지 정한 규칙을 요구했다."
           },
           {
             "t": "p",
-            "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사와 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 곡을 완성한다. 2025년 7월부터 2026년 12월까지 약 400곡을 냈다고 한다."
+            "x": "연방 하원의원들에게 보낸 서한이 요구하는 보호 장치는 세 가지다. 보호 저작물을 쓰기 전 사전 라이선스, 각 AI 제품이나 서비스에 쓰인 콘텐츠의 실질적 투명성, 직접 협상이나 집중 관리로 이뤄지는 권리자 공정 보상이다."
           },
           {
             "t": "p",
-            "x": "피고는 RIAA, A2IM, Recording Academy, SAG-AFTRA, Suno와 함께 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스다. 소장은 이들 사이에 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고, Tidal은 이런 트랙을 지운다."
-          },
-          {
-            "t": "p",
-            "x": "Grissom은 변호사 없이 혼자 소송을 끌고 있다. 앨라배마 법원은 이미 소장을 각하하고, 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
+            "x": "서명 단체들은 생성형 AI 시스템의 개발자와 이용자가 자신들의 어떤 저작물을 썼는지 권리자가 알아야 하고, 그 사용을 제한할 수도 있어야 한다고 말한다. 옵트아웃(opt-out) 장치를 둔다면 적용 대상 콘텐츠와 사용 유형을 명시해야 한다는 입장이다. 서한은 브라질 연방 헌법 제5조 XXVII와 베른 협약을 인용하며, 보호 장치가 분명해지면 저작권 소송이 줄어든다고 주장한다. 단체들은 창작 산업이 브라질 GDP의 약 3%를 차지한다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Suno user sues trade bodies\nand streamers over AI rules",
-          "body": "Suno creator Mark Grissom is suing trade bodies and streamers over how AI music is labelled and demonetised.",
-          "mini_headline": "Suno user sues over AI rules",
+          "headline": "Abramus presses for copyright\nin Brazil's AI bill",
+          "body": "Abramus and Autvis join 37 creative groups seeking prior licensing, transparency and fair pay in Brazil's AI bill.",
+          "mini_headline": "Brazil's AI bill\nfaces copyright push",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "An open letter from creative-sector organizations addresses copyright protections in Brazil's AI bill."
               },
               {
                 "t": "p",
-                "x": "An American Suno-using music creator has sued pretty much the entire record industry over the rapidly emerging rules for defining and labelling AI-generated music, and streaming services’ policies to demonetise or block AI-generated tracks."
+                "x": "Abramus, Autvis and 37 other creative-sector organizations have called on Brazilian lawmakers to protect copyright and related rights in PL nº 2338/2023, the bill establishing a regulatory framework for artificial intelligence in Brazil. Their open letter seeks rules for the use of protected works in the training and application of generative AI systems."
               },
               {
                 "t": "p",
-                "x": "Mark Grissom, doing business as Grissom Music Group, writes lyrics, hooks, choruses and narrative structure and uses Suno to turn them into finished songs; he says he published approximately 400 songs between July 2025 and December 2026."
+                "x": "Addressed to federal deputies, the letter calls for three protections: prior licensing for the use of protected works; effective transparency about the content used in each AI product or service; and fair payment to rights holders, through either direct negotiation or collective management."
               },
               {
                 "t": "p",
-                "x": "The lawsuit targets RIAA, A2IM, the Recording Academy and SAG-AFTRA, plus Suno and the streaming services run by Tidal, Apple and YouTube, alleging a “market-exclusion scheme”. IFPI’s proposed AI-generated label would cover tracks where the “lead vocal performance” or “key instrumental performance” were AI-generated; YouTube is demonetising AI tracks on its premium music service and Tidal is removing them."
-              },
-              {
-                "t": "p",
-                "x": "Grissom is representing himself, and the Alabama court has already struck down the lawsuit and told him to file an amended complaint with “greater concision and clarity” by the end of the month."
+                "x": "The signatories say rights holders need to know which of their works developers and users of generative AI systems have used, and want to be able to restrict use of their works, with any opt-out mechanism specifying the content and types of use it covers. The letter cites article 5, XXVII of Brazil's Federal Constitution and the Berne Convention, and argues clearer protections could reduce copyright litigation. The groups say the creative industry accounts for approximately 3% of Brazil's GDP."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
-          "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계와 플랫폼을 고소했다.",
-          "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
+          "headline": "Abramus, 브라질\nAI 법안에 저작권 촉구",
+          "body": "Abramus·Autvis가 37개 단체와 AI 법안에 공정 보상을 요구했다.",
+          "mini_headline": "브라질 AI 법안에 저작권 압박",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "창작 부문(creative-sector) 단체들이 낸 공개서한은 브라질 AI 법안의 저작권 보호 문제를 다룬다."
               },
               {
                 "t": "p",
-                "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 그가 문제 삼은 것은 AI-generated 음악을 정의하고 표기하는 규칙이 잇따라 생기는 흐름과, AI-generated 트랙의 수익을 끊거나 아예 막는 스트리밍 서비스 정책이다."
+                "x": "Abramus와 Autvis가 다른 창작 부문 단체 37곳과 함께 브라질 의원들에게 PL nº 2338/2023에서 저작권과 저작인접권을 보호하라고 촉구했다. 브라질의 인공지능 규제 체계를 마련하는 법안이다. 이들은 공개서한에서 생성형 AI 시스템을 학습시키고 활용할 때 보호 저작물을 어떻게 쓸지 정한 규칙을 요구했다."
               },
               {
                 "t": "p",
-                "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사와 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 곡을 완성한다. 2025년 7월부터 2026년 12월까지 약 400곡을 냈다고 한다."
+                "x": "연방 하원의원들에게 보낸 서한이 요구하는 보호 장치는 세 가지다. 보호 저작물을 쓰기 전 사전 라이선스, 각 AI 제품이나 서비스에 쓰인 콘텐츠의 실질적 투명성, 직접 협상이나 집중 관리로 이뤄지는 권리자 공정 보상이다."
               },
               {
                 "t": "p",
-                "x": "피고는 RIAA, A2IM, Recording Academy, SAG-AFTRA, Suno와 함께 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스다. 소장은 이들 사이에 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고, Tidal은 이런 트랙을 지운다."
-              },
-              {
-                "t": "p",
-                "x": "Grissom은 변호사 없이 혼자 소송을 끌고 있다. 앨라배마 법원은 이미 소장을 각하하고, 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
+                "x": "서명 단체들은 생성형 AI 시스템의 개발자와 이용자가 자신들의 어떤 저작물을 썼는지 권리자가 알아야 하고, 그 사용을 제한할 수도 있어야 한다고 말한다. 옵트아웃(opt-out) 장치를 둔다면 적용 대상 콘텐츠와 사용 유형을 명시해야 한다는 입장이다. 서한은 브라질 연방 헌법 제5조 XXVII와 베른 협약을 인용하며, 보호 장치가 분명해지면 저작권 소송이 줄어든다고 주장한다. 단체들은 창작 산업이 브라질 GDP의 약 3%를 차지한다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno利用者がAI規則で\n業界団体と配信を提訴",
-          "body": "Suno利用者のMark GrissomがAI音楽を巡り業界団体と配信各社を提訴した。",
-          "mini_headline": "Suno利用者、AI規則で提訴",
+          "headline": "Abramus、ブラジルの\nAI法案に著作権保護を",
+          "body": "AbramusとAutvisが37団体とブラジルAI法案に事前許諾や公正な対価を求めた。",
+          "mini_headline": "ブラジルAI法案に著作権の圧力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "creative-sector（クリエイティブ分野）の団体による公開書簡は、ブラジルのAI法案における著作権保護を取り上げている。"
               },
               {
                 "t": "p",
-                "x": "Sunoを使う（Suno-using）米国の音楽クリエイターが、事実上レコード業界全体を提訴した。争点は、AI-generatedの音楽を定義・表示する規則が急速に整いつつあることと、AI-generatedのトラックを収益化対象から外したりブロックしたりするストリーミングサービスの方針である。"
+                "x": "AbramusとAutvis、ほか37のクリエイティブ分野の団体は、ブラジルの人工知能規制の枠組みを定める法案PL nº 2338/2023で著作権と著作隣接権を保護するよう、同国の議員に求めた。公開書簡は、生成AIシステムの学習と利用における保護著作物の使用ルールを求めている。"
               },
               {
                 "t": "p",
-                "x": "Grissom Music Groupの名で活動するMark Grissomは、歌詞、フック、コーラス、物語構成を自ら書き、Sunoで完成曲に仕上げている。2025年7月から2026年12月までに約400曲を公開したという。"
+                "x": "連邦下院議員に宛てた書簡は三つの保護策を求める。保護著作物の使用に対する事前許諾、各AI製品・サービスで使われたコンテンツに関する実効的な透明性、そして直接交渉または集中管理による権利者への公正な対価の支払いだ。"
               },
               {
                 "t": "p",
-                "x": "訴えの対象はRIAA、A2IM、Recording Academy、SAG-AFTRAに加え、Sunoと、Tidal、Apple、YouTubeが運営するストリーミングサービスで、「市場排除の企み」があったと主張している。IFPIが提案するAI-generatedラベルは、「リードボーカルの演奏」または「主要な楽器演奏」がAIで生成されたトラックを対象とする。YouTubeはプレミアム音楽サービスでAIトラックの収益化を停止し、Tidalは削除を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "Grissomは弁護士を立てずに本人訴訟を起こしているが、アラバマ州の裁判所はすでに訴えを退け、月末までに「より簡潔かつ明瞭に」書き直した修正訴状を出すよう命じた。"
+                "x": "署名団体は、生成AIシステムの開発者や利用者が自分たちのどの作品を使ったのかを権利者が知る必要があり、作品の使用を制限できるようにすべきだとし、opt-outの仕組みを設ける場合は対象となるコンテンツと使用の種類を明示すべきだと主張する。書簡はブラジル連邦憲法第5条XXVIIとベルヌ条約を引用し、保護を明確にすれば著作権訴訟を減らせると論じる。各団体によれば、クリエイティブ産業はブラジルのGDPの約3%を占める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno用户就AI规则\n起诉行业组织与流媒体",
-          "body": "Suno创作者Mark Grissom就AI音乐标注与去货币化起诉行业组织和流媒体平台。",
-          "mini_headline": "Suno用户就AI规则提起诉讼",
+          "headline": "Abramus呼吁巴西\nAI法案保护版权",
+          "body": "Abramus与Autvis联合37个团体，要求巴西AI法案纳入事先授权、透明度与公平报酬。",
+          "mini_headline": "巴西AI法案面临版权诉求",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "creative-sector（创意领域）组织发布的公开信聚焦巴西AI法案中的版权保护。"
               },
               {
                 "t": "p",
-                "x": "一位使用Suno的（Suno-using）美国音乐创作者几乎把整个唱片业告上了法庭，起因是界定和标注AI-generated音乐的规则正迅速成形，以及流媒体服务对AI-generated曲目去货币化或屏蔽的政策。"
+                "x": "Abramus、Autvis及另外37家创意领域组织呼吁巴西立法者在PL nº 2338/2023中保护版权及相关权利，该法案旨在为巴西人工智能建立监管框架。他们在公开信中要求为生成式AI系统训练和应用中使用受保护作品制定规则。"
               },
               {
                 "t": "p",
-                "x": "以Grissom Music Group名义经营的Mark Grissom自己创作歌词、钩子段落、副歌和叙事结构，再用Suno制作成完整歌曲；他称自己在2025年7月至2026年12月间发布了约400首歌。"
+                "x": "这封致联邦众议员的信提出三项保护措施：使用受保护作品须事先获得许可；每项AI产品或服务所用内容须切实透明；以及通过直接谈判或集体管理向权利人支付公平报酬。"
               },
               {
                 "t": "p",
-                "x": "被告包括RIAA、A2IM、Recording Academy和SAG-AFTRA，以及Suno和Tidal、Apple、YouTube旗下的流媒体服务，诉状指控存在“市场排斥计划”。IFPI提议的AI-generated标签将适用于“主唱演出”或“主要器乐演出”由AI生成的曲目；YouTube正在其高级音乐服务上对AI曲目去货币化，Tidal则在下架这类曲目。"
-              },
-              {
-                "t": "p",
-                "x": "Grissom未聘律师、自行出庭，阿拉巴马州法院已驳回此诉，并要求他在月底前提交一份“更简洁、更清晰”的修正诉状。"
+                "x": "签署方表示，权利人需要知道生成式AI系统的开发者和用户使用了自己的哪些作品，并希望能够限制作品的使用；任何opt-out机制都应明确其涵盖的内容和使用类型。信中援引巴西联邦宪法第5条第XXVII款及《伯尔尼公约》，认为更明确的保护可以减少版权诉讼。这些组织称，创意产业约占巴西GDP的3%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Usuario de Suno demanda a la\nindustria por las reglas de AI",
-          "body": "Mark Grissom, creador que usa Suno, demanda a gremios y plataformas por cómo se etiqueta y desmonetiza la música AI.",
-          "mini_headline": "Usuario de Suno demanda por reglas de AI",
+          "headline": "Abramus pide derechos de autor\nen la ley de IA de Brasil",
+          "body": "Abramus y Autvis se suman a 37 grupos que piden licencia previa, transparencia y pago justo en la ley de IA de Brasil.",
+          "mini_headline": "Presión por derechos de autor en la ley de IA de Brasil",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "Una carta abierta de organizaciones del sector creativo (creative-sector) aborda la protección de los derechos de autor en el proyecto de ley de IA (AI) de Brasil."
               },
               {
                 "t": "p",
-                "x": "Un creador musical estadounidense que usa Suno (Suno-using) demandó prácticamente a toda la industria discográfica por las normas que surgen con rapidez para definir y etiquetar la música AI-generated, y por las políticas de los servicios de streaming para desmonetizar o bloquear las pistas AI-generated."
+                "x": "Abramus, Autvis y otras 37 organizaciones del sector creativo pidieron a los legisladores brasileños que protejan los derechos de autor y conexos en el PL nº 2338/2023, el proyecto que establece un marco regulatorio para la inteligencia artificial en Brasil. Su carta abierta reclama reglas para el uso de obras protegidas en el entrenamiento y la aplicación de sistemas de IA generativa."
               },
               {
                 "t": "p",
-                "x": "Mark Grissom, que opera como Grissom Music Group, escribe letras, hooks, estribillos y estructura narrativa, y usa Suno para convertirlos en canciones terminadas; afirma haber publicado unas 400 canciones entre julio de 2025 y diciembre de 2026."
+                "x": "Dirigida a los diputados federales, la carta pide tres protecciones: licencia previa para el uso de obras protegidas; transparencia efectiva sobre el contenido utilizado en cada producto o servicio de IA; y una remuneración justa a los titulares de derechos, mediante negociación directa o gestión colectiva."
               },
               {
                 "t": "p",
-                "x": "La demanda apunta contra RIAA, A2IM, la Recording Academy y SAG-AFTRA, además de Suno y los servicios de streaming de Tidal, Apple y YouTube, y alega un “plan de exclusión del mercado”. La etiqueta AI-generated propuesta por IFPI abarcaría las pistas en las que la “interpretación vocal principal” o la “interpretación instrumental clave” se hayan generado con AI; YouTube está desmonetizando las pistas de AI en su servicio de música premium y Tidal las está retirando."
-              },
-              {
-                "t": "p",
-                "x": "Grissom se representa a sí mismo, y el tribunal de Alabama ya desestimó la demanda y le ordenó presentar una demanda enmendada con “mayor concisión y claridad” antes de fin de mes."
+                "x": "Los firmantes sostienen que los titulares de derechos necesitan saber cuáles de sus obras han usado los desarrolladores y usuarios de sistemas de IA generativa, y quieren poder restringir su uso, de modo que cualquier mecanismo de opt-out especifique los contenidos y tipos de uso que abarca. La carta cita el artículo 5, XXVII de la Constitución Federal de Brasil y el Convenio de Berna, y argumenta que unas protecciones más claras podrían reducir los litigios por derechos de autor. Según los grupos, la industria creativa representa aproximadamente el 3% del PIB (GDP) de Brasil."
               }
             ]
           }
@@ -1255,125 +1191,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Suno 유저, AI 규칙\n놓고 업계·스트리밍 제소",
-          "body": "Suno 유저 Mark Grissom이 AI 규정을 두고 업계·플랫폼을 고소했다.",
-          "mini_headline": "Suno 유저, AI 규칙 놓고 소송",
+          "headline": "Abramus, 브라질\nAI 법안에 저작권 촉구",
+          "body": "Abramus·Autvis가 37개 단체와 AI 법안에 공정 보상을 요구했다.",
+          "mini_headline": "브라질 AI 법안에 저작권 압박",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "창작 부문(creative-sector) 단체들의 공개서한은 브라질 AI 법안의 저작권 보호 문제를 다룬다."
               },
               {
                 "t": "p",
-                "x": "Suno를 쓰는(Suno-using) 미국의 한 음악 창작자가 사실상 음반업계 전체를 상대로 소송을 냈다. 쟁점은 AI-generated 음악을 정의하고 표기하는 규칙이 빠르게 생겨나는 흐름과, AI-generated 트랙의 수익을 끊거나 차단하는 스트리밍 서비스의 정책이다."
+                "x": "Abramus와 Autvis, 그리고 다른 창작 부문 단체 37곳이 브라질 의원들에게 PL nº 2338/2023에서 저작권과 저작인접권을 보호하라고 촉구했다. 이 법안은 브라질의 인공지능 규제 체계를 마련하는 법안이다. 이들은 공개서한에서 생성형 AI 시스템의 학습과 활용에 보호 저작물을 쓰는 데 관한 규칙을 요구했다."
               },
               {
                 "t": "p",
-                "x": "Grissom Music Group이라는 상호로 활동하는 Mark Grissom은 가사, 훅, 후렴, 서사 구조를 직접 쓰고 Suno로 완성곡을 만든다. 그는 2025년 7월부터 2026년 12월까지 약 400곡을 발표했다고 밝혔다."
+                "x": "연방 하원의원들에게 보낸 이 서한은 세 가지 보호 장치를 요구한다. 보호 저작물 사용에 대한 사전 라이선스, 각 AI 제품이나 서비스에 쓰인 콘텐츠에 대한 실질적 투명성, 그리고 직접 협상이나 집중 관리를 통한 권리자 공정 보상이다."
               },
               {
                 "t": "p",
-                "x": "소송 상대는 RIAA, A2IM, Recording Academy, SAG-AFTRA와 Suno, 그리고 Tidal, Apple, YouTube가 운영하는 스트리밍 서비스로, 소장은 “시장 배제 계획”이 있다고 주장한다. IFPI가 제안한 AI-generated 표기는 “리드 보컬 퍼포먼스”나 “핵심 악기 퍼포먼스”를 AI로 만든 트랙에 붙는다. YouTube는 프리미엄 음악 서비스에서 AI 트랙의 수익화를 막고 있고, Tidal은 이런 트랙을 삭제하고 있다."
-              },
-              {
-                "t": "p",
-                "x": "Grissom은 변호사 없이 직접 소송을 하고 있으며, 앨라배마 법원은 이미 소장을 각하하고 이달 말까지 “더 간결하고 명확하게” 고친 수정 소장을 내라고 했다."
+                "x": "서명 단체들은 생성형 AI 시스템의 개발자와 이용자가 자신들의 어떤 저작물을 썼는지 권리자가 알아야 하며, 저작물 사용을 제한할 수 있어야 한다고 말한다. 옵트아웃(opt-out) 장치를 둔다면 적용 대상 콘텐츠와 사용 유형을 명시해야 한다는 것이다. 서한은 브라질 연방 헌법 제5조 XXVII와 베른 협약을 인용하며, 보호 장치가 명확해지면 저작권 소송을 줄일 수 있다고 주장한다. 이들 단체는 창작 산업이 브라질 GDP의 약 3%를 차지한다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Suno利用者がAI規則で\n業界団体と配信を提訴",
-          "body": "Suno利用者のMark GrissomがAI音楽を巡り業界団体と配信各社を提訴した。",
-          "mini_headline": "Suno利用者、AI規則で提訴",
+          "headline": "Abramus、ブラジルの\nAI法案に著作権保護を",
+          "body": "AbramusとAutvisが37団体とブラジルAI法案に事前許諾や公正な対価を求めた。",
+          "mini_headline": "ブラジルAI法案に著作権の圧力",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "creative-sector（クリエイティブ分野）の団体による公開書簡は、ブラジルのAI法案における著作権保護を取り上げている。"
               },
               {
                 "t": "p",
-                "x": "Sunoを使う（Suno-using）米国の音楽クリエイターが、事実上レコード業界全体を提訴した。争点は、AI-generatedの音楽を定義・表示する規則が急速に整いつつあることと、AI-generatedのトラックを収益化対象から外したりブロックしたりするストリーミングサービスの方針である。"
+                "x": "AbramusとAutvis、ほか37のクリエイティブ分野の団体は、ブラジルの人工知能規制の枠組みを定める法案PL nº 2338/2023で著作権と著作隣接権を保護するよう、同国の議員に求めた。公開書簡は、生成AIシステムの学習と利用における保護著作物の使用ルールを求めている。"
               },
               {
                 "t": "p",
-                "x": "Grissom Music Groupの名で活動するMark Grissomは、歌詞、フック、コーラス、物語構成を自ら書き、Sunoで完成曲に仕上げている。2025年7月から2026年12月までに約400曲を公開したという。"
+                "x": "連邦下院議員に宛てた書簡は三つの保護策を求める。保護著作物の使用に対する事前許諾、各AI製品・サービスで使われたコンテンツに関する実効的な透明性、そして直接交渉または集中管理による権利者への公正な対価の支払いだ。"
               },
               {
                 "t": "p",
-                "x": "訴えの対象はRIAA、A2IM、Recording Academy、SAG-AFTRAに加え、Sunoと、Tidal、Apple、YouTubeが運営するストリーミングサービスで、「市場排除の企み」があったと主張している。IFPIが提案するAI-generatedラベルは、「リードボーカルの演奏」または「主要な楽器演奏」がAIで生成されたトラックを対象とする。YouTubeはプレミアム音楽サービスでAIトラックの収益化を停止し、Tidalは削除を進めている。"
-              },
-              {
-                "t": "p",
-                "x": "Grissomは弁護士を立てずに本人訴訟を起こしているが、アラバマ州の裁判所はすでに訴えを退け、月末までに「より簡潔かつ明瞭に」書き直した修正訴状を出すよう命じた。"
+                "x": "署名団体は、生成AIシステムの開発者や利用者が自分たちのどの作品を使ったのかを権利者が知る必要があり、作品の使用を制限できるようにすべきだとし、opt-outの仕組みを設ける場合は対象となるコンテンツと使用の種類を明示すべきだと主張する。書簡はブラジル連邦憲法第5条XXVIIとベルヌ条約を引用し、保護を明確にすれば著作権訴訟を減らせると論じる。各団体によれば、クリエイティブ産業はブラジルのGDPの約3%を占める。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Suno用户就AI规则\n起诉行业组织与流媒体",
-          "body": "Suno创作者Mark Grissom就AI音乐标注与去货币化起诉行业组织和流媒体平台。",
-          "mini_headline": "Suno用户就AI规则提起诉讼",
+          "headline": "Abramus呼吁巴西\nAI法案保护版权",
+          "body": "Abramus与Autvis联合37个团体，要求巴西AI法案纳入事先授权、透明度与公平报酬。",
+          "mini_headline": "巴西AI法案面临版权诉求",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "creative-sector（创意领域）组织发布的公开信聚焦巴西AI法案中的版权保护。"
               },
               {
                 "t": "p",
-                "x": "一位使用Suno的（Suno-using）美国音乐创作者几乎把整个唱片业告上了法庭，起因是界定和标注AI-generated音乐的规则正迅速成形，以及流媒体服务对AI-generated曲目去货币化或屏蔽的政策。"
+                "x": "Abramus、Autvis及另外37家创意领域组织呼吁巴西立法者在PL nº 2338/2023中保护版权及相关权利，该法案旨在为巴西人工智能建立监管框架。他们在公开信中要求为生成式AI系统训练和应用中使用受保护作品制定规则。"
               },
               {
                 "t": "p",
-                "x": "以Grissom Music Group名义经营的Mark Grissom自己创作歌词、钩子段落、副歌和叙事结构，再用Suno制作成完整歌曲；他称自己在2025年7月至2026年12月间发布了约400首歌。"
+                "x": "这封致联邦众议员的信提出三项保护措施：使用受保护作品须事先获得许可；每项AI产品或服务所用内容须切实透明；以及通过直接谈判或集体管理向权利人支付公平报酬。"
               },
               {
                 "t": "p",
-                "x": "被告包括RIAA、A2IM、Recording Academy和SAG-AFTRA，以及Suno和Tidal、Apple、YouTube旗下的流媒体服务，诉状指控存在“市场排斥计划”。IFPI提议的AI-generated标签将适用于“主唱演出”或“主要器乐演出”由AI生成的曲目；YouTube正在其高级音乐服务上对AI曲目去货币化，Tidal则在下架这类曲目。"
-              },
-              {
-                "t": "p",
-                "x": "Grissom未聘律师、自行出庭，阿拉巴马州法院已驳回此诉，并要求他在月底前提交一份“更简洁、更清晰”的修正诉状。"
+                "x": "签署方表示，权利人需要知道生成式AI系统的开发者和用户使用了自己的哪些作品，并希望能够限制作品的使用；任何opt-out机制都应明确其涵盖的内容和使用类型。信中援引巴西联邦宪法第5条第XXVII款及《伯尔尼公约》，认为更明确的保护可以减少版权诉讼。这些组织称，创意产业约占巴西GDP的3%。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Usuario de Suno demanda a la\nindustria por las reglas de AI",
-          "body": "Mark Grissom, creador que usa Suno, demanda a gremios y plataformas por cómo se etiqueta y desmonetiza la música AI.",
-          "mini_headline": "Usuario de Suno demanda por reglas de AI",
+          "headline": "Abramus pide derechos de autor\nen la ley de IA de Brasil",
+          "body": "Abramus y Autvis se suman a 37 grupos que piden licencia previa, transparencia y pago justo en la ley de IA de Brasil.",
+          "mini_headline": "Presión por derechos de autor en la ley de IA de Brasil",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
-                "cap": ""
+                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+                "cap": "Una carta abierta de organizaciones del sector creativo (creative-sector) aborda la protección de los derechos de autor en el proyecto de ley de IA (AI) de Brasil."
               },
               {
                 "t": "p",
-                "x": "Un creador musical estadounidense que usa Suno (Suno-using) demandó prácticamente a toda la industria discográfica por las normas que surgen con rapidez para definir y etiquetar la música AI-generated, y por las políticas de los servicios de streaming para desmonetizar o bloquear las pistas AI-generated."
+                "x": "Abramus, Autvis y otras 37 organizaciones del sector creativo pidieron a los legisladores brasileños que protejan los derechos de autor y conexos en el PL nº 2338/2023, el proyecto que establece un marco regulatorio para la inteligencia artificial en Brasil. Su carta abierta reclama reglas para el uso de obras protegidas en el entrenamiento y la aplicación de sistemas de IA generativa."
               },
               {
                 "t": "p",
-                "x": "Mark Grissom, que opera como Grissom Music Group, escribe letras, hooks, estribillos y estructura narrativa, y usa Suno para convertirlos en canciones terminadas; afirma haber publicado unas 400 canciones entre julio de 2025 y diciembre de 2026."
+                "x": "Dirigida a los diputados federales, la carta pide tres protecciones: licencia previa para el uso de obras protegidas; transparencia efectiva sobre el contenido utilizado en cada producto o servicio de IA; y una remuneración justa a los titulares de derechos, mediante negociación directa o gestión colectiva."
               },
               {
                 "t": "p",
-                "x": "La demanda apunta contra RIAA, A2IM, la Recording Academy y SAG-AFTRA, además de Suno y los servicios de streaming de Tidal, Apple y YouTube, y alega un “plan de exclusión del mercado”. La etiqueta AI-generated propuesta por IFPI abarcaría las pistas en las que la “interpretación vocal principal” o la “interpretación instrumental clave” se hayan generado con AI; YouTube está desmonetizando las pistas de AI en su servicio de música premium y Tidal las está retirando."
-              },
-              {
-                "t": "p",
-                "x": "Grissom se representa a sí mismo, y el tribunal de Alabama ya desestimó la demanda y le ordenó presentar una demanda enmendada con “mayor concisión y claridad” antes de fin de mes."
+                "x": "Los firmantes sostienen que los titulares de derechos necesitan saber cuáles de sus obras han usado los desarrolladores y usuarios de sistemas de IA generativa, y quieren poder restringir su uso, de modo que cualquier mecanismo de opt-out especifique los contenidos y tipos de uso que abarca. La carta cita el artículo 5, XXVII de la Constitución Federal de Brasil y el Convenio de Berna, y argumenta que unas protecciones más claras podrían reducir los litigios por derechos de autor. Según los grupos, la industria creativa representa aproximadamente el 3% del PIB (GDP) de Brasil."
               }
             ]
           }
@@ -1381,219 +1301,195 @@
       }
     },
     {
-      "id": "sgae-ai-licence-cancels",
+      "id": "billboard-artist-identity-ai",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
-      "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
-      "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
+      "headline": "아티스트 정체성,\n수십억 달러 AI 사업으로",
+      "body": "Billboard가 AI로 수십억 달러 규모가 된 아티스트 권리의 몫을 묻는다.",
+      "mini_headline": "AI 아티스트 정체성, 누가 버나",
       "tool": "Music",
-      "source": "InterSpace Music",
-      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/",
+      "source": "Billboard",
+      "url": "https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-            "cap": ""
+            "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+            "cap": "Market Opener"
           },
           {
             "t": "p",
-            "x": "SGAE에 따르면 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악 대신 AI-generated 트랙을 튼다. 다만 이 스페인 저작권 관리 단체는 해지된 라이선스가 몇 건인지, 영향받는 수입이 얼마인지는 공개하지 않았다."
+            "x": "AI 시대에 아티스트의 이름, 이미지, 초상, 목소리 권리는 어느 때보다 값지다. 그 돈은 누구 몫일까. 올해 초 Taylor Swift, Lionel Richie, Matthew McConaughey는 자기 목소리를 상표로 등록하는 신청을 시작했다."
           },
           {
             "t": "p",
-            "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 했다. 예로 든 것은 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”이다."
+            "x": "전문가들은 이름·이미지·초상·목소리(NILV) 권리 시장이 AI 라이선스 계약과 Eleven Labs 같은 음성 기업 덕분에 수십억 달러 규모(multibillion-dollar) 산업으로 불어나고 있다고 본다. Vermillio 창업자/CEO Dan Neely는 초상 사용이 2028년까지 \"$100 billion\" 규모 사업이 되리라고 주장한다."
           },
           {
             "t": "p",
-            "x": "SGAE는 7월 브뤼셀에 서한을 보내 생성형 AI에 맞설 법적 보호를 요청했다. 서한에 따르면 MuzakIA, Ondeon 등 저작권료가 없다는 AI 음악 라이브러리를 쓴다며 라이선스가 필요 없다고 주장하는 업체가 늘고 있다. 그 결과 라이선스 거부와 해지 요청, 요율 인하 요구가 잇따른다."
+            "x": "Spotify, Udio, KLAY, Suno 등은 아티스트의 이름과 목소리를 쓰는 AI 제품을 준비 중이다. 그런데 아티스트는 마스터와 퍼블리싱 권리를 넘긴 뒤에도 이 권리만은 쥐고 있는 경우가 많다. 참여할지 빠질지는 그들이 정한다. 이제 일부 카탈로그 거래에 NILV 권리가 들어가면서 가격이 오르고 있다."
           },
           {
             "t": "p",
-            "x": "SGAE가 2025년 9월 내놓은 연구는 생성형 AI 탓에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있다고 봤다. 2025~2028년 누적 영향은 160~180 million 유로로 추정했다. 다만 이 수치는 최근 발언 이전에 나온 것이라 라이선스 해지의 영향은 측정하지 않았다."
-          },
-          {
-            "t": "p",
-            "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos가 실시한 조사에서는 응답자 80%가 AI-generated 음악에 표기가 필요하다고 답했다."
+            "x": "문제는 따로 있다. AI 딥페이크가 라이선스를 받은 음성 계약보다 훨씬 흔하고, NILV 권리는 주 차원에서만 보호된다. RIAA 회장/CEO Mitch Glazier는 연방 차원의 NO FAKES Act 통과를 밀고 있지만, 이 법안은 처음 발의되고 세 해가 지나도록 통과되지 못했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Spanish shops drop licences\nfor royalty-free AI music",
-          "body": "Spain's SGAE says shops and gyms drop licences for AI music, and sees up to 28% of copyright revenue at risk in 2028.",
-          "mini_headline": "AI music cuts SGAE licences",
+          "headline": "Artist identity becomes\na multibillion AI business",
+          "body": "Billboard asks who profits as AI turns artists' name, likeness and voice rights into a multibillion-dollar business.",
+          "mini_headline": "Who profits from\nAI artist identity",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAE says some shops and gyms are canceling music licenses and replacing human-created music with AI-generated tracks. The Spanish collecting society has not disclosed how many licenses have been canceled or how much revenue is affected."
+                "x": "In the AI age, artists' name, image, likeness and voice rights have never been more valuable. Who gets that money? Earlier this year, Taylor Swift, Lionel Richie and Matthew McConaughey began applying to trademark their voices."
               },
               {
                 "t": "p",
-                "x": "“We are already seeing it in our day-to-day work,” SGAE director general Cristina Perpiñá-Robert said in comments published on December 6. She described “shops or gyms that terminate SGAE licenses and replace human music with synthetic music.”"
+                "x": "According to experts, the market for name, image, likeness and voice (NILV) rights is ballooning into a multibillion-dollar industry, thanks to AI licensing deals and voice companies like Eleven Labs. Vermillio founder/CEO Dan Neely argues likeness usage will amount to a \"$100 billion\" business by 2028."
               },
               {
                 "t": "p",
-                "x": "In July, SGAE sent a letter to Brussels seeking legal protection in response to generative AI. It said businesses increasingly claimed they did not need a license because they used supposedly royalty-free AI music libraries, including MuzakIA and Ondeon, leading to license refusals, termination requests and demands for lower rates."
+                "x": "Spotify, Udio, KLAY, Suno and more plan AI products that use an artist's name and voice, but artists often retain control over this right even when they sign away masters and publishing — putting the power to opt in or out in their hands. NILV rights are now being included in some catalog deals, driving up prices."
               },
               {
                 "t": "p",
-                "x": "A study SGAE presented in September 2025 estimated that generative AI could put up to 28% of music copyright revenue at risk in 2028, with a cumulative impact of between 160 and 180 million euros between 2025 and 2028. Those estimates predate the latest comments and do not measure the effect of canceled licenses."
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert also called for “transparency and labeling obligations.” In a Deezer and Ipsos survey, 80 % of respondents said AI-generated music should be labeled."
+                "x": "The catch: AI deepfakes are much more rampant than licensed voice deals, and NILV rights are protected only at the state level. RIAA chairman/CEO Mitch Glazier is pushing for the federal NO FAKES Act, which still hasn't passed three years after it was first introduced."
               }
             ]
           }
         },
         "ko": {
-          "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
-          "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
-          "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
+          "headline": "아티스트 정체성,\n수십억 달러 AI 사업으로",
+          "body": "Billboard가 AI로 수십억 달러 규모가 된 아티스트 권리의 몫을 묻는다.",
+          "mini_headline": "AI 아티스트 정체성, 누가 버나",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAE에 따르면 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악 대신 AI-generated 트랙을 튼다. 다만 이 스페인 저작권 관리 단체는 해지된 라이선스가 몇 건인지, 영향받는 수입이 얼마인지는 공개하지 않았다."
+                "x": "AI 시대에 아티스트의 이름, 이미지, 초상, 목소리 권리는 어느 때보다 값지다. 그 돈은 누구 몫일까. 올해 초 Taylor Swift, Lionel Richie, Matthew McConaughey는 자기 목소리를 상표로 등록하는 신청을 시작했다."
               },
               {
                 "t": "p",
-                "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 했다. 예로 든 것은 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”이다."
+                "x": "전문가들은 이름·이미지·초상·목소리(NILV) 권리 시장이 AI 라이선스 계약과 Eleven Labs 같은 음성 기업 덕분에 수십억 달러 규모(multibillion-dollar) 산업으로 불어나고 있다고 본다. Vermillio 창업자/CEO Dan Neely는 초상 사용이 2028년까지 \"$100 billion\" 규모 사업이 되리라고 주장한다."
               },
               {
                 "t": "p",
-                "x": "SGAE는 7월 브뤼셀에 서한을 보내 생성형 AI에 맞설 법적 보호를 요청했다. 서한에 따르면 MuzakIA, Ondeon 등 저작권료가 없다는 AI 음악 라이브러리를 쓴다며 라이선스가 필요 없다고 주장하는 업체가 늘고 있다. 그 결과 라이선스 거부와 해지 요청, 요율 인하 요구가 잇따른다."
+                "x": "Spotify, Udio, KLAY, Suno 등은 아티스트의 이름과 목소리를 쓰는 AI 제품을 준비 중이다. 그런데 아티스트는 마스터와 퍼블리싱 권리를 넘긴 뒤에도 이 권리만은 쥐고 있는 경우가 많다. 참여할지 빠질지는 그들이 정한다. 이제 일부 카탈로그 거래에 NILV 권리가 들어가면서 가격이 오르고 있다."
               },
               {
                 "t": "p",
-                "x": "SGAE가 2025년 9월 내놓은 연구는 생성형 AI 탓에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있다고 봤다. 2025~2028년 누적 영향은 160~180 million 유로로 추정했다. 다만 이 수치는 최근 발언 이전에 나온 것이라 라이선스 해지의 영향은 측정하지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos가 실시한 조사에서는 응답자 80%가 AI-generated 음악에 표기가 필요하다고 답했다."
+                "x": "문제는 따로 있다. AI 딥페이크가 라이선스를 받은 음성 계약보다 훨씬 흔하고, NILV 권리는 주 차원에서만 보호된다. RIAA 회장/CEO Mitch Glazier는 연방 차원의 NO FAKES Act 통과를 밀고 있지만, 이 법안은 처음 발의되고 세 해가 지나도록 통과되지 못했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "スペインの店舗が\n無料AI音楽で契約解除",
-          "body": "スペインのSGAEは、AI音楽による2028年の著作権収入の最大28%が危ういと見る。",
-          "mini_headline": "AI音楽でSGAEのライセンス減少",
+          "headline": "アーティストの人格が\n数十億ドルのAI事業に",
+          "body": "Billboardは、AIで数十億ドル規模となった声や肖像の権利で誰が稼ぐかを問う。",
+          "mini_headline": "AIアーティスト人格で誰が稼ぐか",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAEによると、一部の店舗やジムが音楽ライセンスを解約し、人間が作った音楽をAI-generatedのトラックに置き換えている。このスペインの著作権管理団体は、解約されたライセンスの数や影響を受ける収入額を明らかにしていない。"
+                "x": "AI時代、アーティストの名前、イメージ、肖像、声の権利はかつてないほど価値を増している。その金は誰の手に渡るのか。今年初め、Taylor Swift、Lionel Richie、Matthew McConaugheyは自らの声の商標登録申請を始めた。"
               },
               {
                 "t": "p",
-                "x": "「日々の業務の中で、すでにそれを目にしている」。SGAEのCristina Perpiñá-Robert事務局長は、12月6日に公表されたコメントでこう述べ、「SGAEのライセンスを解約し、人間の音楽を合成音楽に置き換える店舗やジム」について語った。"
+                "x": "専門家によると、名前・イメージ・肖像・声（NILV）の権利市場は、AIライセンス契約やEleven Labsのような音声企業のおかげで、数十億ドル規模（multibillion-dollar）の産業へと膨らみつつある。Vermillioの創業者/CEOであるDan Neelyは、肖像の利用が2028年までに\"$100 billion\" 規模のビジネスになると主張する。"
               },
               {
                 "t": "p",
-                "x": "SGAEは7月、生成AIへの対応として法的保護を求める書簡をブリュッセルに送った。その中で、MuzakIAやOndeonなど、ロイヤリティフリーとされるAI音楽ライブラリを使っているためライセンスは不要だと主張する事業者が増え、ライセンスの拒否、解約の申し入れ、料率引き下げの要求につながっているとした。"
+                "x": "Spotify、Udio、KLAY、Sunoなどはアーティストの名前と声を使うAI製品を計画しているが、アーティストは原盤権や出版権を手放した後もこの権利の管理権を保持していることが多く、参加するか否かを決める力は彼らの手にある。NILV権利は一部のカタログ取引にも含まれるようになり、価格を押し上げている。"
               },
               {
                 "t": "p",
-                "x": "SGAEが2025年9月に発表した調査は、生成AIによって2028年に音楽著作権収入の最大28%が危険にさらされ、2025年から2028年までの累積影響は160〜180 million ユーロに上ると推計した。これらの推計は今回のコメントより前のもので、ライセンス解約の影響は測っていない。"
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robertは「透明性と表示の義務」も求めた。DeezerとIpsosの調査では、回答者の80%がAI-generatedの音楽には表示が必要だと答えた。"
+                "x": "問題は、AIディープフェイクがライセンスを得た音声契約よりはるかに横行しており、NILV権利が州レベルでしか保護されていないことだ。RIAAの会長/CEOであるMitch Glazierは連邦法NO FAKES Actの成立を推進しているが、同法は最初に提出されてから三年たっても成立していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "西班牙商家弃用版权许可\n改用免版税AI音乐",
-          "body": "西班牙SGAE称商家和健身房因AI音乐退订许可，预计2028年最多28%版权收入受威胁。",
-          "mini_headline": "AI音乐冲击SGAE许可",
+          "headline": "艺人身份成为\n数十亿美元AI生意",
+          "body": "Billboard追问：AI让艺人姓名、肖像与声音权利成为数十亿美元生意，谁在获利？",
+          "mini_headline": "AI艺人身份谁获利",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAE表示，一些商店和健身房正在取消音乐许可，用AI-generated曲目取代人类创作的音乐。这家西班牙著作权集体管理组织没有披露被取消的许可数量，也没有说明受影响的收入规模。"
+                "x": "在AI时代，艺人的姓名、形象、肖像和声音权利从未如此值钱。这笔钱归谁？今年早些时候，Taylor Swift、Lionel Richie和Matthew McConaughey开始为自己的声音申请商标。"
               },
               {
                 "t": "p",
-                "x": "SGAE总干事Cristina Perpiñá-Robert在12月6日发表的评论中说：“我们在日常工作中已经看到了这种情况。”她描述了“终止SGAE许可、用合成音乐取代人类音乐的商店或健身房”。"
+                "x": "专家表示，得益于AI授权协议以及Eleven Labs等语音公司，姓名、形象、肖像与声音（NILV）权利市场正膨胀为数十亿美元（multibillion-dollar）级别的产业。Vermillio创始人/CEO Dan Neely认为，到2028年，肖像使用将成为一门\"$100 billion\" 规模的生意。"
               },
               {
                 "t": "p",
-                "x": "7月，SGAE致信布鲁塞尔，寻求针对生成式AI的法律保护。信中称，越来越多的企业声称自己使用的是MuzakIA、Ondeon等号称免版税的AI音乐库，因此无需许可，由此出现了拒绝许可、要求终止许可和要求降低费率的情况。"
+                "x": "Spotify、Udio、KLAY、Suno等公司都在规划使用艺人姓名和声音的AI产品，但艺人即便签出了母带和版权，往往仍保留对这项权利的控制，选择加入或退出的权力掌握在他们手中。如今，部分曲库交易已纳入NILV权利，推高了价格。"
               },
               {
                 "t": "p",
-                "x": "SGAE于2025年9月发布的一项研究估计，生成式AI到2028年可能使最多28%的音乐版权收入面临风险，2025年至2028年间的累计影响在160至180 million 欧元之间。这些估算早于最新的评论，也没有衡量取消许可带来的影响。"
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert还呼吁设立“透明度和标注义务”。在Deezer与Ipsos的一项调查中，80%的受访者表示AI-generated音乐应当加以标注。"
+                "x": "问题在于，AI深度伪造远比获得授权的声音交易猖獗，而NILV权利只在州一级受到保护。RIAA董事长/CEO Mitch Glazier正推动联邦层面的NO FAKES Act，但该法案首次提出三年后仍未通过。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Comercios españoles cancelan\nlicencias y pasan a música AI",
-          "body": "La SGAE dice que tiendas y gimnasios dejan licencias por música AI y ve en riesgo hasta el 28% de ingresos en 2028.",
-          "mini_headline": "La música AI recorta licencias de la SGAE",
+          "headline": "La identidad del artista, un\nnegocio de IA multimillonario",
+          "body": "Billboard pregunta quién gana mientras la IA convierte nombre, imagen y voz de artistas en un negocio multimillonario.",
+          "mini_headline": "¿Quién gana con la identidad artística en la IA?",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "La SGAE afirma que algunas tiendas y gimnasios están cancelando sus licencias musicales y sustituyendo la música creada por personas por pistas AI-generated. La entidad española de gestión colectiva no ha revelado cuántas licencias se han cancelado ni cuántos ingresos se ven afectados."
+                "x": "En la era de la IA, los derechos sobre el nombre, la imagen, la semejanza y la voz de los artistas nunca han sido tan valiosos. ¿Quién se queda con ese dinero? A principios de este año, Taylor Swift, Lionel Richie y Matthew McConaughey empezaron a solicitar el registro de sus voces como marca."
               },
               {
                 "t": "p",
-                "x": "“Ya lo estamos viendo en nuestro día a día”, dijo la directora general de la SGAE, Cristina Perpiñá-Robert, en declaraciones publicadas el 6 de diciembre. Describió “tiendas o gimnasios que dan de baja las licencias de la SGAE y sustituyen la música humana por música sintética”."
+                "x": "Según los expertos, el mercado de los derechos de nombre, imagen, semejanza y voz (NILV) se está convirtiendo en una industria multimillonaria (multibillion-dollar), gracias a los acuerdos de licencia de inteligencia artificial (AI) y a empresas de voz como Eleven Labs. Dan Neely, fundador/CEO de Vermillio, sostiene que el uso de la semejanza llegará a ser un negocio de \"$100 billion\" para 2028."
               },
               {
                 "t": "p",
-                "x": "En julio, la SGAE envió una carta a Bruselas en la que pedía protección legal frente a la AI generativa. Señaló que cada vez más negocios alegaban no necesitar licencia porque usaban bibliotecas de música AI supuestamente libres de derechos, como MuzakIA y Ondeon, lo que derivaba en rechazos de licencias, solicitudes de baja y exigencias de tarifas más bajas."
+                "x": "Spotify, Udio, KLAY, Suno y otras compañías planean productos de IA que usan el nombre y la voz de un artista, pero los artistas suelen conservar el control de este derecho incluso cuando ceden sus masters y su edición, lo que deja en sus manos el poder de participar o no. Los derechos NILV ya se incluyen en algunas operaciones de catálogo, lo que eleva los precios."
               },
               {
                 "t": "p",
-                "x": "Un estudio que la SGAE presentó en septiembre de 2025 estimó que la AI generativa podría poner en riesgo hasta el 28% de los ingresos por derechos de autor musicales en 2028, con un impacto acumulado de entre 160 y 180 millones de euros entre 2025 y 2028. Esas estimaciones son anteriores a las últimas declaraciones y no miden el efecto de las licencias canceladas."
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert también pidió “obligaciones de transparencia y etiquetado”. En una encuesta de Deezer e Ipsos, el 80 % de los encuestados dijo que la música AI-generated debería etiquetarse."
+                "x": "El problema: los deepfakes de IA están mucho más extendidos que los acuerdos de voz con licencia, y los derechos NILV solo están protegidos a nivel estatal. Mitch Glazier, presidente/CEO de la RIAA, impulsa la ley federal NO FAKES Act, que sigue sin aprobarse tres años después de su primera presentación."
               }
             ]
           }
@@ -1601,141 +1497,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "스페인 매장들\nAI 음악 쓰며 계약 해지",
-          "body": "SGAE는 AI 음악 탓에 2028년 저작권 수입 최대 28%가 위험하다고 본다.",
-          "mini_headline": "AI 음악에 줄어드는 SGAE 라이선스",
+          "headline": "아티스트 정체성,\n수십억 달러 AI 사업으로",
+          "body": "Billboard는 AI로 수십억 달러 규모가 된 아티스트 권리의 수혜자를 묻는다.",
+          "mini_headline": "AI 아티스트 정체성, 누가 버나",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAE는 일부 매장과 체육관이 음악 라이선스를 해지하고 사람이 만든 음악을 AI-generated 트랙으로 바꾸고 있다고 밝혔다. 이 스페인 저작권 관리 단체는 해지된 라이선스 수나 영향받는 수입 규모는 공개하지 않았다."
+                "x": "AI 시대에 아티스트의 이름, 이미지, 초상, 목소리 권리는 그 어느 때보다 값지다. 그 돈은 누구에게 돌아갈까? 올해 초 Taylor Swift, Lionel Richie, Matthew McConaughey는 자신의 목소리를 상표로 등록하는 신청을 시작했다."
               },
               {
                 "t": "p",
-                "x": "SGAE 사무총장 Cristina Perpiñá-Robert는 12월 6일 공개된 발언에서 “이미 일상 업무에서 이를 목격하고 있다”고 말했다. 그는 “SGAE 라이선스를 해지하고 사람의 음악을 합성 음악으로 바꾸는 매장이나 체육관”을 사례로 들었다."
+                "x": "전문가들에 따르면 이름·이미지·초상·목소리(NILV) 권리 시장은 AI 라이선스 계약과 Eleven Labs 같은 음성 기업 덕분에 수십억 달러 규모(multibillion-dollar) 산업으로 불어나고 있다. Vermillio 창업자/CEO Dan Neely는 초상 사용이 2028년까지 \"$100 billion\" 규모의 사업이 될 것이라고 주장한다."
               },
               {
                 "t": "p",
-                "x": "SGAE는 7월 생성형 AI에 대응한 법적 보호를 요청하는 서한을 브뤼셀에 보냈다. 서한에서 SGAE는 MuzakIA, Ondeon 등 저작권료가 없다고 알려진 AI 음악 라이브러리를 쓴다는 이유로 라이선스가 필요 없다고 주장하는 업체가 늘고 있으며, 이 때문에 라이선스 거부와 해지 요청, 요율 인하 요구가 이어진다고 밝혔다."
+                "x": "Spotify, Udio, KLAY, Suno 등은 아티스트의 이름과 목소리를 쓰는 AI 제품을 계획하고 있다. 하지만 아티스트는 마스터와 퍼블리싱 권리를 넘긴 뒤에도 이 권리에 대한 통제권을 쥐고 있는 경우가 많아, 참여할지 빠질지 결정할 힘이 그들 손에 있다. 이제 일부 카탈로그 거래에 NILV 권리가 포함되면서 가격이 오르고 있다."
               },
               {
                 "t": "p",
-                "x": "SGAE가 2025년 9월 발표한 연구는 생성형 AI 때문에 2028년 음악 저작권 수입의 최대 28%가 위험해질 수 있고, 2025~2028년 누적 영향은 160~180 million 유로에 이를 것으로 추정했다. 이 추정치는 최근 발언보다 앞선 것이며, 라이선스 해지의 영향은 측정하지 않았다."
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert는 “투명성과 표기 의무”도 요구했다. Deezer와 Ipsos의 조사에서 응답자의 80%가 AI-generated 음악에는 표기가 필요하다고 답했다."
+                "x": "문제는 AI 딥페이크가 라이선스를 받은 음성 계약보다 훨씬 만연하고, NILV 권리는 주 차원에서만 보호된다는 점이다. RIAA 회장/CEO Mitch Glazier는 연방 차원의 NO FAKES Act 통과를 추진하고 있지만, 이 법안은 처음 발의된 지 세 해가 지나도록 통과되지 않았다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "スペインの店舗が\n無料AI音楽で契約解除",
-          "body": "スペインのSGAEは、AI音楽による2028年の著作権収入の最大28%が危ういと見る。",
-          "mini_headline": "AI音楽でSGAEのライセンス減少",
+          "headline": "アーティストの人格が\n数十億ドルのAI事業に",
+          "body": "Billboardは、AIで数十億ドル規模となった声や肖像の権利で誰が稼ぐかを問う。",
+          "mini_headline": "AIアーティスト人格で誰が稼ぐか",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAEによると、一部の店舗やジムが音楽ライセンスを解約し、人間が作った音楽をAI-generatedのトラックに置き換えている。このスペインの著作権管理団体は、解約されたライセンスの数や影響を受ける収入額を明らかにしていない。"
+                "x": "AI時代、アーティストの名前、イメージ、肖像、声の権利はかつてないほど価値を増している。その金は誰の手に渡るのか。今年初め、Taylor Swift、Lionel Richie、Matthew McConaugheyは自らの声の商標登録申請を始めた。"
               },
               {
                 "t": "p",
-                "x": "「日々の業務の中で、すでにそれを目にしている」。SGAEのCristina Perpiñá-Robert事務局長は、12月6日に公表されたコメントでこう述べ、「SGAEのライセンスを解約し、人間の音楽を合成音楽に置き換える店舗やジム」について語った。"
+                "x": "専門家によると、名前・イメージ・肖像・声（NILV）の権利市場は、AIライセンス契約やEleven Labsのような音声企業のおかげで、数十億ドル規模（multibillion-dollar）の産業へと膨らみつつある。Vermillioの創業者/CEOであるDan Neelyは、肖像の利用が2028年までに\"$100 billion\" 規模のビジネスになると主張する。"
               },
               {
                 "t": "p",
-                "x": "SGAEは7月、生成AIへの対応として法的保護を求める書簡をブリュッセルに送った。その中で、MuzakIAやOndeonなど、ロイヤリティフリーとされるAI音楽ライブラリを使っているためライセンスは不要だと主張する事業者が増え、ライセンスの拒否、解約の申し入れ、料率引き下げの要求につながっているとした。"
+                "x": "Spotify、Udio、KLAY、Sunoなどはアーティストの名前と声を使うAI製品を計画しているが、アーティストは原盤権や出版権を手放した後もこの権利の管理権を保持していることが多く、参加するか否かを決める力は彼らの手にある。NILV権利は一部のカタログ取引にも含まれるようになり、価格を押し上げている。"
               },
               {
                 "t": "p",
-                "x": "SGAEが2025年9月に発表した調査は、生成AIによって2028年に音楽著作権収入の最大28%が危険にさらされ、2025年から2028年までの累積影響は160〜180 million ユーロに上ると推計した。これらの推計は今回のコメントより前のもので、ライセンス解約の影響は測っていない。"
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robertは「透明性と表示の義務」も求めた。DeezerとIpsosの調査では、回答者の80%がAI-generatedの音楽には表示が必要だと答えた。"
+                "x": "問題は、AIディープフェイクがライセンスを得た音声契約よりはるかに横行しており、NILV権利が州レベルでしか保護されていないことだ。RIAAの会長/CEOであるMitch Glazierは連邦法NO FAKES Actの成立を推進しているが、同法は最初に提出されてから三年たっても成立していない。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "西班牙商家弃用版权许可\n改用免版税AI音乐",
-          "body": "西班牙SGAE称商家和健身房因AI音乐退订许可，预计2028年最多28%版权收入受威胁。",
-          "mini_headline": "AI音乐冲击SGAE许可",
+          "headline": "艺人身份成为\n数十亿美元AI生意",
+          "body": "Billboard追问：AI让艺人姓名、肖像与声音权利成为数十亿美元生意，谁在获利？",
+          "mini_headline": "AI艺人身份谁获利",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "SGAE表示，一些商店和健身房正在取消音乐许可，用AI-generated曲目取代人类创作的音乐。这家西班牙著作权集体管理组织没有披露被取消的许可数量，也没有说明受影响的收入规模。"
+                "x": "在AI时代，艺人的姓名、形象、肖像和声音权利从未如此值钱。这笔钱归谁？今年早些时候，Taylor Swift、Lionel Richie和Matthew McConaughey开始为自己的声音申请商标。"
               },
               {
                 "t": "p",
-                "x": "SGAE总干事Cristina Perpiñá-Robert在12月6日发表的评论中说：“我们在日常工作中已经看到了这种情况。”她描述了“终止SGAE许可、用合成音乐取代人类音乐的商店或健身房”。"
+                "x": "专家表示，得益于AI授权协议以及Eleven Labs等语音公司，姓名、形象、肖像与声音（NILV）权利市场正膨胀为数十亿美元（multibillion-dollar）级别的产业。Vermillio创始人/CEO Dan Neely认为，到2028年，肖像使用将成为一门\"$100 billion\" 规模的生意。"
               },
               {
                 "t": "p",
-                "x": "7月，SGAE致信布鲁塞尔，寻求针对生成式AI的法律保护。信中称，越来越多的企业声称自己使用的是MuzakIA、Ondeon等号称免版税的AI音乐库，因此无需许可，由此出现了拒绝许可、要求终止许可和要求降低费率的情况。"
+                "x": "Spotify、Udio、KLAY、Suno等公司都在规划使用艺人姓名和声音的AI产品，但艺人即便签出了母带和版权，往往仍保留对这项权利的控制，选择加入或退出的权力掌握在他们手中。如今，部分曲库交易已纳入NILV权利，推高了价格。"
               },
               {
                 "t": "p",
-                "x": "SGAE于2025年9月发布的一项研究估计，生成式AI到2028年可能使最多28%的音乐版权收入面临风险，2025年至2028年间的累计影响在160至180 million 欧元之间。这些估算早于最新的评论，也没有衡量取消许可带来的影响。"
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert还呼吁设立“透明度和标注义务”。在Deezer与Ipsos的一项调查中，80%的受访者表示AI-generated音乐应当加以标注。"
+                "x": "问题在于，AI深度伪造远比获得授权的声音交易猖獗，而NILV权利只在州一级受到保护。RIAA董事长/CEO Mitch Glazier正推动联邦层面的NO FAKES Act，但该法案首次提出三年后仍未通过。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Comercios españoles cancelan\nlicencias y pasan a música AI",
-          "body": "La SGAE dice que tiendas y gimnasios dejan licencias por música AI y ve en riesgo hasta el 28% de ingresos en 2028.",
-          "mini_headline": "La música AI recorta licencias de la SGAE",
+          "headline": "La identidad del artista, un\nnegocio de IA multimillonario",
+          "body": "Billboard pregunta quién gana mientras la IA convierte nombre, imagen y voz de artistas en un negocio multimillonario.",
+          "mini_headline": "¿Quién gana con la identidad artística en la IA?",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/14182806/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=1044%2C696&ssl=1",
-                "cap": ""
+                "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+                "cap": "Market Opener"
               },
               {
                 "t": "p",
-                "x": "La SGAE afirma que algunas tiendas y gimnasios están cancelando sus licencias musicales y sustituyendo la música creada por personas por pistas AI-generated. La entidad española de gestión colectiva no ha revelado cuántas licencias se han cancelado ni cuántos ingresos se ven afectados."
+                "x": "En la era de la IA, los derechos sobre el nombre, la imagen, la semejanza y la voz de los artistas nunca han sido tan valiosos. ¿Quién se queda con ese dinero? A principios de este año, Taylor Swift, Lionel Richie y Matthew McConaughey empezaron a solicitar el registro de sus voces como marca."
               },
               {
                 "t": "p",
-                "x": "“Ya lo estamos viendo en nuestro día a día”, dijo la directora general de la SGAE, Cristina Perpiñá-Robert, en declaraciones publicadas el 6 de diciembre. Describió “tiendas o gimnasios que dan de baja las licencias de la SGAE y sustituyen la música humana por música sintética”."
+                "x": "Según los expertos, el mercado de los derechos de nombre, imagen, semejanza y voz (NILV) se está convirtiendo en una industria multimillonaria (multibillion-dollar), gracias a los acuerdos de licencia de inteligencia artificial (AI) y a empresas de voz como Eleven Labs. Dan Neely, fundador/CEO de Vermillio, sostiene que el uso de la semejanza llegará a ser un negocio de \"$100 billion\" para 2028."
               },
               {
                 "t": "p",
-                "x": "En julio, la SGAE envió una carta a Bruselas en la que pedía protección legal frente a la AI generativa. Señaló que cada vez más negocios alegaban no necesitar licencia porque usaban bibliotecas de música AI supuestamente libres de derechos, como MuzakIA y Ondeon, lo que derivaba en rechazos de licencias, solicitudes de baja y exigencias de tarifas más bajas."
+                "x": "Spotify, Udio, KLAY, Suno y otras compañías planean productos de IA que usan el nombre y la voz de un artista, pero los artistas suelen conservar el control de este derecho incluso cuando ceden sus masters y su edición, lo que deja en sus manos el poder de participar o no. Los derechos NILV ya se incluyen en algunas operaciones de catálogo, lo que eleva los precios."
               },
               {
                 "t": "p",
-                "x": "Un estudio que la SGAE presentó en septiembre de 2025 estimó que la AI generativa podría poner en riesgo hasta el 28% de los ingresos por derechos de autor musicales en 2028, con un impacto acumulado de entre 160 y 180 millones de euros entre 2025 y 2028. Esas estimaciones son anteriores a las últimas declaraciones y no miden el efecto de las licencias canceladas."
-              },
-              {
-                "t": "p",
-                "x": "Perpiñá-Robert también pidió “obligaciones de transparencia y etiquetado”. En una encuesta de Deezer e Ipsos, el 80 % de los encuestados dijo que la música AI-generated debería etiquetarse."
+                "x": "El problema: los deepfakes de IA están mucho más extendidos que los acuerdos de voz con licencia, y los derechos NILV solo están protegidos a nivel estatal. Mitch Glazier, presidente/CEO de la RIAA, impulsa la ley federal NO FAKES Act, que sigue sin aprobarse tres años después de su primera presentación."
               }
             ]
           }

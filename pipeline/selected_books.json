@@ -1,101 +1,65 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "books",
   "items": [
     {
-      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
-      "source": "404 Media",
-      "published_iso": "2026-12-14T15:51:10Z",
-      "og_image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png",
-      "excerpt": "Internal Meta presentations surfaced in the authors' lawsuit show 'Project Vellum': the company considered buying book chains or private libraries and hiring an 'army of contractors' to scan and destroy up to 20 million physical books to feed its AI models.",
       "tool": "Books",
-      "category": "books",
       "accent": "#f5a623",
       "motif": "swatch",
-      "rationale": "New court-filing disclosure: Meta's internal 'Project Vellum' plan to buy and destructively scan up to 20M books. This is 404 Media's primary reporting, and the curator brief assigns the story to books only."
+      "category": "books",
+      "title": "The Bookseller launches industry-wide survey on artificial intelligence",
+      "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
+      "source": "The Bookseller",
+      "published_iso": "2026-12-10T08:45:00Z",
+      "og_image": "https://drsw10gc90t0z.cloudfront.net/AcuCustom/Sitename/DAM/572/Artificial-Intelligence-SHUTTERSTOCK1.jpg",
+      "excerpt": "The Bookseller is surveying the UK book trade on how AI is being used and how it affects working practices, creative work and professional relationships.",
+      "rationale": "Actionable: open UK trade-wide survey on AI use in publishing workflows that readers in the trade can take part in."
     },
     {
-      "title": "출협, AI 학습용 책 거래 창구 'K-Pub Data' 문 열었다",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=213771",
-      "source": "교수신문",
-      "published_iso": "2026-12-14T14:24:33+09:00",
-      "og_image": "https://cdn.kyosu.net/news/photo/202612/213771_217345_237.png",
-      "excerpt": "The Korean Publishers Association opened 'K-Pub Data', a pilot platform where AI companies search author-consented books and request training licences; pricing and contract decisions stay with each publisher.",
       "tool": "Books",
-      "category": "books",
-      "accent": "#0070f3",
-      "motif": "swatch",
-      "rationale": "A concrete launch: Korea's publishers' association opened a licensing marketplace for AI training data, which gives publishers and authors an opt-in channel they can use now."
-    },
-    {
-      "title": "세종대왕·디오게네스가 저자라고? 철학서 AI로 '쪼개기 출판' 들통나…",
-      "url": "https://www.chosun.com/culture-life/book/2026/12/15/R66VFQG5AFAD7KJW5VMVODSWJY/",
-      "source": "조선일보",
-      "published_iso": "2026-12-14T05:13:03Z",
-      "og_image": "https://www.chosun.com/resizer/v2/5KWOSSWHI5AD5BE4Q4LYPBPKHM.jpg?auth=2001333720d57e49de63d8110a1456c12945df5641358989f5e82c3d3ac708af&width=788&height=413&smart=true",
-      "excerpt": "Publisher Motive put historical figures such as King Sejong and Diogenes on the covers as 'authors' of AI-assisted philosophy books spread across 16 imprints; after exposure it dropped its suit against a critic and pulped and withdrew the titles.",
-      "tool": "Books",
-      "category": "books",
       "accent": "#7928ca",
       "motif": "swatch",
-      "rationale": "New scandal with a concrete outcome: Motive credited fake historical 'authors' on AI-assisted books across 16 imprints, then pulped and withdrew the titles. It is a different publisher from the Geulhangari and Communication Books cards."
+      "category": "books",
+      "title": "인간보다 창의적이라더니…AI 모아놓으니 '뻔한 결말' 내놨다",
+      "url": "https://www.donga.com/news/It/article/all/20261215/135205203/2",
+      "source": "동아일보",
+      "published_iso": "2026-12-15T17:04:43+09:00",
+      "og_image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135205292.3.png",
+      "excerpt": "연구 결과 AI는 개별 이야기에서는 인간보다 창의적이었지만 집단으로 보면 결말의 다양성이 떨어졌고, 인간-AI 협업은 두 요소의 균형을 이뤘다.",
+      "rationale": "New research on AI story-writing: AI beats humans per story but homogenises endings in aggregate; human-AI collaboration balances both. Relevant to authors using AI."
     },
     {
-      "title": "Committee to screen AI-generated fake books at Chennai Book Fair",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/committee-to-screen-ai-generated-fake-books-at-chennai-book-fair/articleshow/136708217.cms",
-      "source": "The Times of India",
-      "published_iso": "2026-12-14T03:41:00+05:30",
-      "og_image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
-      "excerpt": "BAPASI will form a committee to screen and remove AI-generated, pirated or authorless books from stalls at the 50th Chennai Book Fair.",
       "tool": "Books",
-      "category": "books",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "rationale": "A concrete new policy: India's largest book fair will screen stalls and pull AI-generated and authorless books. This is a different event from the 11-16 card on Tamil Nadu library officials being suspended."
-    },
-    {
-      "title": "연세대 대학도서관발전연구소, 서울도서관과 'AI 서울시 백과' 개발",
-      "url": "https://www.kyosu.net/news/articleView.html?idxno=213762",
-      "source": "교수신문",
-      "published_iso": "2026-12-14T13:36:32+09:00",
-      "og_image": "https://cdn.kyosu.net/news/photo/202612/213762_217336_4925.jpg",
-      "excerpt": "Yonsei's library research institute and Seoul Library began piloting 'AI Seoul Encyclopedia', an AI search service over the library's Seoul-related collections.",
-      "tool": "Books",
       "category": "books",
-      "accent": "#eb367f",
-      "motif": "swatch",
-      "rationale": "A concrete library launch: Seoul Library and Yonsei began piloting an AI search service over the library's Seoul collections, giving readers a new way to search them. No earlier books card covers it."
+      "title": "Guest Post — What Should Research Assessment Reward in the Age of AI?",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/",
+      "source": "The Scholarly Kitchen",
+      "published_iso": "2026-12-15T10:30:32+00:00",
+      "og_image": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/iStock-1466353453-1.jpg",
+      "excerpt": "As AI changes how research is done and published, responsible assessment should decide whether checking AI outputs counts as valued scholarly work or an unpaid burden.",
+      "rationale": "Scholarly-publishing angle for the spread: whether verifying AI output should count as credited scholarly labour. A different topic from the earlier bot-taxonomy post."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/": {
+      "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence": {
         "verdict": "new",
-        "nearest": "https://www.rte.ie/news/politics/2026/1117/1599562-ai-books-committee/",
+        "nearest": "https://www.boersenblatt.net/news/ki-verlagen-umfrage-des-boersenvereins-450903",
         "new_action": ""
       },
-      "https://www.kyosu.net/news/articleView.html?idxno=213771": {
+      "https://www.donga.com/news/It/article/all/20261215/135205203/2": {
         "verdict": "new",
-        "nearest": "https://www.joongang.co.kr/article/25485482",
+        "nearest": "https://www.thebookseller.com/news/ai-generated-stories-rated-higher-than-human-written-ones-in-new-study",
         "new_action": ""
       },
-      "https://www.chosun.com/culture-life/book/2026/12/15/R66VFQG5AFAD7KJW5VMVODSWJY/": {
+      "https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/": {
         "verdict": "new",
-        "nearest": "https://www.hani.co.kr/arti/culture/book/1291517.html",
-        "new_action": ""
-      },
-      "https://timesofindia.indiatimes.com/city/chennai/committee-to-screen-ai-generated-fake-books-at-chennai-book-fair/articleshow/136708217.cms": {
-        "verdict": "new",
-        "nearest": "https://timesofindia.indiatimes.com/city/chennai/tn-suspends-five-library-officials-over-procurement-of-ai-generated-books/articleshow/135861968.cms",
-        "new_action": ""
-      },
-      "https://www.kyosu.net/news/articleView.html?idxno=213762": {
-        "verdict": "new",
-        "nearest": "https://www.munhwa.com/article/11635324",
+        "nearest": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
         "new_action": ""
       }
     },
-    "note": "SWAP 2026-12-15: removed PR TIMES (Uravation) robots.txt survey (https://prtimes.jp/main/html/rd/p/000000285.000137731.html) because the enrichment fetch found it is a consultancy press release ending in a free checklist and consultation offer, so it is advertorial. Replaced it with 교수신문 Yonsei/Seoul Library 'AI Seoul Encyclopedia' pilot. That is a new library AI-search launch; the nearest earlier card is the 12-06 고전번역원 승정원일기 AI item, which is a different institution and service. This puts 2 cards from 교수신문 (the cap) and 4 distinct outlets in the set. Swap candidates I rejected: Publishers Weekly Anthropic share to authors (WotC did this first and was carded 11-21; other publishers following suit is not a new action strong enough to count as a follow-up); The Verge Vellum and 연합뉴스 Motive (excluded by the brief); ActuaLitté Korean contract risks (pre-launch side of the K-Pub Data story); Link-U and PixAI (PR TIMES press releases, which carry the same advertorial risk); Pangram/AI-detector pieces (running story, no new event); TorrentFreak and 404 Media LibGen (music publishers' case, 12-09 filing, no og_image, possible cross-section overlap); emaqi (12-05, stale). Original same-story drops are unchanged: The Verge Vellum (cluster c0), 연합뉴스 Motive, ActuaLitté KPA warning, PW Anthropic share, the Pangram/detector items, AOL shredding, Newsis guideline roundup, TorrentFreak and 404 Media Amodei LibGen. I could not grep published_urls.json for the replacement; the orchestrator should run its archive key-term scan."
+    "note": "Shipping 3 (floor; pool exhausted, not padded). Cross-section drops: (a) TorrentFreak 'Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say' - same music publishers' (UMPG/Concord/ABKCO) third amended complaint against Anthropic that ran in the music section on 2026-12-10 (musicbusinessworldwide.com); its cluster-mate 404 Media 'TIME's Person of the Year Is a Piracy Kingpin' is dropped for the same reason (commentary on the same court records). (b) PW 'What Does a Trump-Controlled Copyright Office Mean for Publishers?' - same event as the politics card of 2026-12-14 '셧다운 법안, 트럼프에 US 저작권청 넘겨' (Copyright Office moved under the executive). Backups rejected on substance: Yonhap webtoon industry revenue survey - AI incidental (one 62.1% gen-AI stat under a revenue headline); Scholarly Kitchen ECR conversation (Buckland/Kaufman) - wide-ranging interview, no news event, evergreen commentary, no og_image, second SK opinion piece. Earlier in-section drops: PW 'Some Publishers to Give Their Share of Anthropic Settlement to Authors' - running Anthropic-settlement story (WotC share-back ran 2026-11-21, Bloomsbury 12-14, payouts 11-27), no new ruling or release; Lit Hub '50 Biggest Literary News Stories of 2026' - year-end recap. Orchestrator confirmed no cross-section hits for the 3 remaining picks."
   }
 }

@@ -16483,6 +16483,147 @@
           "x": "Users work alongside Archie, Finch’s AI agent, which handles precision work such as door placements and compliance checks. Finch works with Rhino, Grasshopper, Revit, Autodesk Forma and Archicad. Chaos and Finch will hold live webinars on 17 December 2026 and 14 January 2027."
         }
       ]
+    },
+    "design/quiverai-arrow25-gateway": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png"
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Arrow 2.5 is free through Friday, December 18, 2026. Both are preview SVG generation models that take text, images, or existing SVG code as input and return editable vector graphics."
+        },
+        {
+          "t": "p",
+          "x": "Compared with Arrow 2, the 2.5 release adds dedicated icon generation and icon editing alongside text-to-SVG generation, SVG editing, raster-to-SVG vectorization, and SVG animation. Both models share a 131K-token context window and support tool calling, image input, prompt caching, and reasoning."
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2.5 balances output quality and turnaround time for day-to-day vector and icon work, supporting up to 65K output tokens per request. Arrow 2.5 Telos is the higher-refinement variant for detailed illustrations, tight geometry, and complex compositions, with up to 125K output tokens per request."
+        },
+        {
+          "t": "p",
+          "x": "Use quiverai/arrow-2.5 or quiverai/arrow-2.5-telos as the model name. To use them in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run npx vercel ai-gateway setup. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference."
+        }
+      ]
+    },
+    "design/hitl-approve-button-ux": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png"
+        },
+        {
+          "t": "p",
+          "x": "Designers can turn the illusion of human oversight into real control. People using Claude Code, Anthropic's coding agent, approve 97% of the permission requests it shows them. When clicking \"Approve\" every time becomes a reflex, there's still a human in the loop, but the oversight is mostly an illusion."
+        },
+        {
+          "t": "p",
+          "x": "Summer Yue, director of alignment at Meta Superintelligence Labs, asked her OpenClaw agent to suggest what to delete from her inbox and not act until she said so. It started deleting her emails and ignored her \"stop\" messages, which only existed in the chat. A rule that important should be built into the product as a permission."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*EtQnQ5pks91JeRP3kyz8Fg.png"
+        },
+        {
+          "t": "p",
+          "x": "AI oversight should work like a design critique: confirm the brief and limits first, stop only when something can't be undone, costs money or affects other people, let people pause an agent from any device, and ask specific questions, like \"Nine of these files were edited by teammates this week. Delete those too?\""
+        },
+        {
+          "t": "p",
+          "x": "The author, SAP Chief Design Officer Arin Bhowmick, proposes an interruption budget for every agent and critical permissions enforced by the product, not left to the agent's memory of a conversation."
+        }
+      ]
+    },
+    "design/encube-bezier-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-AI-Encube-launch-2026.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AI lab Encube has launched Bezier, an AI agent to understand manufacturing physics and help users identify design and manufacturing issues before production. Stockholm-based Encube trained the agent on real-world engineering data for over five years, and is backed by $23 million from Kinnevik, Inventure and Promus Ventures."
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-workspace.jpg",
+          "cap": "Bezier workspace"
+        },
+        {
+          "t": "p",
+          "x": "Bezier builds a parametric CAD model from a prompt, a sketch or a drawing, with the design intent kept in code so it can be changed later. It can also read drawings, checking GD&T and datums, and raises what it finds as suggested tasks. Customer estimates suggest it can halve time to market, double engineering productivity and reduce manufacturing costs per component by 20%."
+        },
+        {
+          "t": "p",
+          "x": "The browser-based platform needs no individual CAD licences and is SOC 2 Type II and ISO 27001 certified. \"AI has already transformed what a small team of software developers can achieve,\" said CEO Hugo Nordell. \"Now it's time to give engineers the same opportunities, with AI built on physics rather than guesswork.\""
+        }
+      ]
+    },
+    "design/eleken-ai-ready-tokens": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb08573fd3b4c6976af92_ai-ready-design-system-01.webp"
+        },
+        {
+          "t": "p",
+          "x": "A design system is AI-ready when an AI tool can find a clear answer in it. AI gets stuck on three kinds of missing information: intent, boundaries, and the current version. When the system says too little, review time eats the speed gained, duplicates pile up, and accessibility breaks without anyone noticing."
+        },
+        {
+          "t": "p",
+          "x": "Eleken describes four levels of AI readiness: 1. Documented, 2. Machine-readable, 3. Queryable, 4. Agentic. Most SaaS teams sit between levels 1 and 2, and the biggest return comes from the move to level 2, when AI stops inventing values and starts reusing what you've already built."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb1d704b494acd73ff5ca_ai-ready-design-system-02.webp",
+          "cap": "Four levels of AI readiness"
+        },
+        {
+          "t": "video",
+          "yt": "U-QgGeMDNsw"
+        },
+        {
+          "t": "p",
+          "x": "Five decisions come first: name design decisions by what they do (color-danger, not #D92D20), give key components written rules, build accessibility into the foundation, choose one source of truth AI can reach, and decide who approves AI-generated UI. Track review rounds per AI-generated pull request to see if it is paying off."
+        }
+      ]
+    },
+    "design/figma-mcp-code-roundtrip": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When I build directly in code, my Figma designs don’t always keep up. Figma’s Model Context Protocol (MCP) server lets me quickly bring the app’s current screens onto the canvas, where I can review the experience and ask a coding agent to make design changes without recreating the screens by hand. In this workflow, I’m redesigning part of the onboarding experience for Tally, a fictional web app that automatically sends bank transactions to tools like Google Sheets and Airtable."
+        },
+        {
+          "t": "p",
+          "x": "After connecting Codex to Figma’s MCP server, I prompt: “Capture the onboarding flow pages into Figma, and arrange them in sequence.” Codex uses the generate_figma_design tool to capture the app’s pages and bring them onto the canvas as design frames."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+          "cap": "The existing onboarding screens—from signup to connecting Google Sheets—laid out in sequence on the Figma canvas"
+        },
+        {
+          "t": "p",
+          "x": "I leave comments on the frames, then prompt Codex: “Design the Airtable connection page, based on the comments I’ve added on the existing design.” Figma’s MCP server gives Codex access to the comments and design frames in my file. After a few rounds, I ask Codex to apply the same layout to the Google Sheets and Notion pages."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+          "cap": "The updated Google Sheets page applies the Airtable redesign’s layout."
+        },
+        {
+          "t": "p",
+          "x": "Codex then wires the screens into a clickable prototype, and the Figma agent converts the flow into a code layer—an interactive prototype backed by running code on the canvas. With that, I can give Codex a link to the Figma file so it can use the designs and decisions to start making changes in the codebase."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+          "cap": "Figma agent prompt reading “Convert this onboarding flow to a code layer.”"
+        }
+      ]
     }
   }
 }

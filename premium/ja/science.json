@@ -15257,6 +15257,110 @@
           "x": "二つの成果は、AIの予測結果を科学的な手がかりとあわせて検討すれば、低分子や抗体が標的に結合する仕方をより正確に見極められることを示している。結合の仕方を事前に予測できれば、実験で検証すべき薬の候補を絞り込み、新薬開発初期の試行錯誤を減らすのに役立つ。ソク教授が2020年に共同創業したGaluxは、AIによる精密タンパク質設計技術を開発し、国内外の製薬企業と共同研究を進めている。"
         }
       ]
+    },
+    "science/denario-cosmology-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+          "cap": "AIと人間。クレジット：Tara Winstead（Pexels）"
+        },
+        {
+          "t": "p",
+          "x": "University of CambridgeのCavendish LaboratoryとInfosys-Cambridge AI Centreのチームは、ENS Parisとともにマルチエージェント（multi-agent）AIシステムDenarioを用い、2025年12月にNeurIPSの一環として開かれたFAIR Universe Weak Lensing Uncertainty Challengeで、三つあるリーダーボードの一つで首位に立った。"
+        },
+        {
+          "t": "p",
+          "x": "Denarioは問題を小さなタスクに分け、自らの出力を点検する。分析モジュールCMBagentにはチームの過去の解法とスコアを与え、改善を求めた。最良の提出は人間とAIの頻繁な反復（human-AI iteration）から生まれ、プロセスを主導し、どの手法が妥当かを判断したのは人間だった。"
+        },
+        {
+          "t": "p",
+          "x": "筆頭著者のThomas Borrettと共同責任者のBoris Bollietは、若手研究者に良い問いを立てる訓練を施すことの重要性を強調する。論文「Agent-driven discovery of a competitive weak lensing inference pipeline」はCommunications AI & Computingに掲載された。"
+        }
+      ]
+    },
+    "science/cornell-ai-writing-networks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+          "cap": "人間とAIが協働すれば、どちらか単独では実現できない創造的可能性が開けるかもしれない。クレジット：AI/ScienceDaily.com"
+        },
+        {
+          "t": "p",
+          "x": "Cornell Universityが主導し、PNASに掲載された新研究「Hybrid Human-AI Societies Balance Creativity and Diversity」は、879人の参加者を募り、人間のみ（human-only）、AIのみ（AI-only）、混合のグループで、25ラウンドにわたり短い物語の選択と書き直しを繰り返させた。AIエージェントはOpenAIのGPT-4oで動かし、AnthropicのClaudeでも補足実験を行った。"
+        },
+        {
+          "t": "p",
+          "x": "さらに約600人の参加者が、AIが生成した（AI-generated）改稿をより創造的だと評価した。AIエージェントは舞台設定を変えることが多く、しばしば宇宙空間に移したのに対し、人間は物語の中心要素を保った。だがAI-onlyネットワークの物語は似た方向へ展開し、human-onlyネットワークより多様性が低かった。"
+        },
+        {
+          "t": "p",
+          "x": "混合グループは創造性と多様性の最良のバランスを実現した。「AIと人間を組み合わせると魔法のようなことが起きた。両方の長所を得られた」と責任著者のNori Jacobyは述べた。"
+        }
+      ]
+    },
+    "science/spring8-accelerator-preference": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+          "cap": "手法と、異なるが互換性のある二つの運用フローの図解。出典：Nature Machine Intelligence (2026)"
+        },
+        {
+          "t": "p",
+          "x": "LMU Munich の Center for Advanced Laser Applications で Dr. Andreas Döpp が率いる研究チームは日本の協力機関とともに、形式的なルールではなく一対比較からニューラルネットワークに専門家の判断を学ばせた。Döpp は「これまで専門家は自らの直感を数式に落とし込むことを求められてきた」と説明する。"
+        },
+        {
+          "t": "p",
+          "x": "SPring-8 の小型レーザープラズマ加速器で、Osaka University の物理学者 Zhan Jin が比較判断を担って試したところ、この手法は自由電子レーザー向けの電子ビームを最適化し、人手で定めた目標を上回った。目標と自らの不確実性を推定するため、報酬ハッキングも抑えられる。論文「User-aligned optimization of a compact particle accelerator」は Nature Machine Intelligence に掲載された。"
+        }
+      ]
+    },
+    "science/hku-idid-dyslexia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+          "cap": "Shelley Xiuli Tong教授と研究チーム。クレジット：The University of Hong Kong"
+        },
+        {
+          "t": "p",
+          "x": "HKUのSpeech, Language and Reading LabでShelley Xiuli Tong教授が率いる研究者らは、中国語・英語（Chinese-English）のディスレクシアを判定・支援するAIベース（AI-based）のプラットフォームI-DID（Integrated Dyslexic Interface Design）を開発した。適応型の学習ゲームはI-DID Carnivalアプリで提供される。"
+        },
+        {
+          "t": "p",
+          "x": "1,336人（子ども431人、成人905人）を対象とした検証で、リスクのある子どもは主に言語と読み書きで点数が低かったが、創造性や社会情緒的スキルでは同年代と同程度だった。中国語と英語の読みの困難はそれぞれ異なり、18種類の訓練ゲームを通じて子どもたちは着実に伸びた。"
+        }
+      ]
+    },
+    "science/anthropic-alpoge-math-verified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "今年に入ってもう100回目のように感じられるが、数学の世界は二度と元には戻らない。"
+        },
+        {
+          "t": "p",
+          "x": "先週、人工知能企業Anthropicの社員である数学者Levent Alpögeは、匿名の別の人間の研究者の協力を得て、Claudeの社内版を使って見つけた41件の新しい数学の証明についてXに投稿した。そして今回、マサチューセッツ工科大学(Massachusetts Institute of Technology)の数学者Andrew Sutherlandがこれらの証明を検証した。これらの証明は数論で最も重要な問題の多くを解決するもので、この分野を根本から変える可能性を秘めている。"
+        },
+        {
+          "t": "p",
+          "x": "「12月12日、Leventが12月7日に投稿した41件の主張のLean証明を送ってきた」とSutherlandは言う。Leanは、数学の証明の正しさを自動的に確かめるために作られたプログラミング言語だ。「現在、41件すべてを検証し終えた」"
+        },
+        {
+          "t": "p",
+          "x": "これらの証明は早くも、Anthropicとライバル企業OpenAIの間の公然たる衝突を招いている。Alpögeは実際の証明を示さずに問題を解いたと主張した。伝統的な数学界では眉をひそめられるやり方だ。その後、OpenAI社員のDan Robertsが、自社の数学チームがAlpögeの主張のいくつかと重なる結果を公開したとXで発表した。Sutherlandは検証を終え、その詳細をAlpögeのLean証明とともに個人のウェブサイトに掲載した。「これらの検証結果を公開する要点は、ほかの人が独立して確認できることにある」と彼は言う。"
+        },
+        {
+          "t": "p",
+          "x": "「十代の少年二人が互いに張り合っているように感じる」と、ハーバード大学(Harvard University)の数学者Lauren Williamsは言う。「しかも彼らは、巻き添えの被害がどうなろうと気にしていない」"
+        }
+      ]
     }
   }
 }

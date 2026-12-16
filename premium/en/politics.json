@@ -10300,6 +10300,120 @@
           "x": "The latest changes could directly impact the battle over AI models’ use of intellectual property. Multiple news organizations, including The New York Times and the Chicago Tribune, have taken tech companies to court, and the Trump administration has already defended tech firms in court, arguing it would be “problematic” to prevent AI models from using the material. Members of both parties have introduced AI copyright legislation, including bills from Sen. Maria Cantwell (D-Wash.) and Sen. Josh Hawley (R-Mo.)."
         }
       ]
+    },
+    "politics/politics-eu-quality-jobs-act": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The European Commission has proposed the Quality Jobs Act, a directive that sets rules for human-centric algorithmic management, establishes a right to disconnect, extends health and safety rules to remote work and strengthens safeguards in subcontracting chains."
+        },
+        {
+          "t": "p",
+          "x": "President Ursula von der Leyen said: \"We must harness AI, compete globally and protect workers' rights. ... It keeps people – not algorithms – in charge at work.\""
+        },
+        {
+          "t": "p",
+          "x": "Around 48 million EU workers are estimated to be subject to intensive algorithmic management. Under the proposal, algorithms may not decide whether to dismiss a worker or impose significant disciplinary measures; workers can ask employers to explain major algorithmic decisions and request a human review; and employers cannot use such tools to process workers' brain data, infer sensitive personal information, or predict how workers might behave or use their rights."
+        },
+        {
+          "t": "p",
+          "x": "The proposal now goes to the European Parliament and the Council. Once adopted, Member States will have two years to transpose it."
+        }
+      ]
+    },
+    "politics/politics-cma-whatsapp-interim": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+        },
+        {
+          "t": "p",
+          "x": "Britain's Competition and Markets Authority has ordered Meta to stop blocking rival AI agents from WhatsApp immediately and amend its terms within five working days, imposing interim measures less than a week after opening an investigation into whether Meta is abusing its dominant position."
+        },
+        {
+          "t": "p",
+          "x": "At the heart of the probe is Muse, Meta's AI agent launched in the UK last month. \"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp,\" said CMA chief executive Sarah Cardell."
+        },
+        {
+          "t": "p",
+          "x": "Meta must rewrite its WhatsApp Business Platform terms so third-party AI assistants and agents can message users with UK (+44) numbers, offer terms and pricing at least as favorable as those other businesses had on December 8, and let returning providers tell users they're back. Non-compliance could bring fines of up to 5 percent of worldwide turnover."
+        },
+        {
+          "t": "p",
+          "x": "The CMA has yet to establish whether Meta has broken UK competition law; the orders aim to prevent damage to the fledgling AI agent market meanwhile."
+        }
+      ]
+    },
+    "politics/politics-openai-agency-pitch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+          "cap": "Sam Altman (right) talks with White House Chief of Staff Stephen Miller and Katie Miller during the G20 dinner at Mar-a-Lago Club on Monday night. Photo: Jonathan Ernst/Reuters"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI CEO Sam Altman and President Greg Brockman are in Washington to pitch Congress and the Trump administration on a new AI-focused federal agency that would work alongside a companion international body, Axios reports. Altman unveiled the proposal to world leaders at the G20 summit in Doral."
+        },
+        {
+          "t": "p",
+          "x": "\"AI should advance only as fast as people can control it,\" said Chris Lehane, OpenAI's chief global affairs officer, describing a federal agency with a dual mandate: protecting people from serious harms and ensuring everyone can benefit."
+        },
+        {
+          "t": "p",
+          "x": "According to Lehane, the federal agency would set \"clear limits on the capabilities of the most powerful AI systems, with safety checkpoints for advancing beyond them,\" inspect AI development directly or through independent experts, and require companies that can't meet its standards to \"address the risks before moving ahead.\" OpenAI says it will also work with California and other states."
+        }
+      ]
+    },
+    "politics/politics-dc-power-tax-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
+        },
+        {
+          "t": "p",
+          "x": "Democratic lawmakers Elizabeth Warren and Lisa Blunt Rochester, along with Brad Schneider, introduced legislation Tuesday that would charge $0.10 or $0.20 per kilowatt-hour of electricity consumed by large AI data centers, as the party prepares to take control of Congress next month."
+        },
+        {
+          "t": "p",
+          "x": "The $0.10 excise tax would apply to data centers reaching at least 20 megawatts at peak energy use and the $0.20 levy to facilities hitting 500 megawatts; those below the thresholds would not face the tax. The Yale Budget Lab estimates the bill would raise more than $440 billion over 10 years."
+        },
+        {
+          "t": "p",
+          "x": "\"It's time to make AI companies pay their fair share,\" Warren wrote on X, arguing households absorb higher utility costs and job disruption. President Donald Trump retains veto power."
+        }
+      ]
+    },
+    "politics/politics-frontier-visibility-act": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
+          "cap": "Sen. Jim Banks (R-Ind.)"
+        },
+        {
+          "t": "p",
+          "x": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced a bill Monday that would strengthen the Commerce Department’s oversight of new AI models, including by giving the agency the power to temporarily halt the testing or rollout of certain models."
+        },
+        {
+          "t": "p",
+          "x": "The Frontier Model Visibility Act would require large frontier AI developers to regularly provide the federal government with information about cybersecurity, insider threats, personnel security and risk management practices, and to notify the Commerce secretary within 72 hours about “material events” posing national security risks, such as unauthorized access to model weights."
+        },
+        {
+          "t": "p",
+          "x": "Commerce could also examine models and issue temporary cease-and-desist orders halting activities deemed “likely to cause substantial harm to the national security, cybersecurity, or public safety.”"
+        },
+        {
+          "t": "p",
+          "x": "“AI is moving fast — we cannot protect against its risks if we can’t see them,” Kim said in a statement. Banks said the bill puts “strict guardrails in place to prevent bureaucratic overreach.”"
+        },
+        {
+          "t": "p",
+          "x": "The legislation would only apply to developers of closed-source AI models that brought in at least $500 million in revenue in the past year, cost more than $1 billion to train or are deemed a national security risk. Open-source models would not be covered."
+        }
+      ]
     }
   }
 }
