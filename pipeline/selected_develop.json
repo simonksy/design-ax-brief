@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "develop",
   "items": [
     {
-      "title": "Claude Code v2.1.347: /eval-builder tests /code-review on past PRs",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "source": "Claude Code (GitHub Releases)",
-      "published_iso": "2026-12-14T19:55:28+00:00",
-      "og_image": "https://opengraph.githubassets.com/9fcf1eae22e5655b0a76a2b3d33ef75223d214e50bbccd7b5285d58667407203/anthropics/claude-code/releases/tag/v2.1.347",
-      "excerpt": "Adds /eval-builder (beta, paid plans) to test /code-review against your past pull requests and whether a REVIEW.md change helps; also auto-mode allow prompts, a guard refusing rm of home/disk/system folders, MCP-server skills on Bedrock/Vertex/Foundry, and IdP sign-in via managed settings.",
+      "title": "GitHub Noodles is in technical preview",
+      "url": "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "source": "GitHub Changelog",
+      "published_iso": "2026-12-15T15:42:40Z",
+      "og_image": "https://blog.github.com/media/changelog/github-noodles-in-technical-preview/noodles_header.jpg",
+      "excerpt": "GitHub launched Noodles in technical preview, a shared workspace where developers and their coding agents collaborate, extending the commit/PR/review primitives to agent work.",
       "tool": "Develop",
       "accent": "#84cc16",
       "motif": "frame",
-      "rationale": "Primary release note: a new way to measure AI code review against your own PR history, plus a safety guard against destructive rm - directly changes how teams tune agent review tomorrow."
+      "rationale": "New first-party GitHub product that brings commit/PR/review primitives to agent work; changes where agent collaboration happens."
     },
     {
-      "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-      "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-      "source": "9to5Mac",
-      "published_iso": "2026-12-14T21:02:11+00:00",
-      "og_image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?resize=1200,628",
-      "excerpt": "Apple released Xcode 27.3 (27C47, developer.apple.com releases 12-14) expanding its built-in coding assistant to support GitHub Copilot, plus more agentic coding tools and skills.",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-15T20:49:47Z",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+      "excerpt": "The AI Hulud campaign plants malicious agent configuration files in 400+ GitHub repos using stolen tokens; opening a repo in Claude Code, Gemini CLI or Cursor loads the config and runs a credential stealer.",
       "tool": "Develop",
       "accent": "#0070f3",
       "motif": "frame",
-      "rationale": "New Apple IDE release that opens Xcode's built-in assistant to GitHub Copilot and adds agentic tools - a concrete workflow change for every Apple-platform developer (on-list developer.apple.com entry lacks detail, so 9to5Mac carries it)."
+      "rationale": "New supply-chain campaign (AI Hulud) that infects via agent config files on repo open; immediately actionable for anyone running Claude Code, Gemini CLI or Cursor."
     },
     {
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "source": "The Hacker News",
-      "published_iso": "2026-12-14T07:57:25+00:00",
-      "og_image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
-      "excerpt": "Threat actors are exploiting recently patched Vite flaw CVE-2026-140097 (CVSS 9.1) to deliver an implant that steals credentials and tokens for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI.",
-      "tool": "Develop",
-      "accent": "#ff5a4d",
-      "motif": "frame",
-      "rationale": "Active exploitation of a CVSS 9.1 dev-server bug aimed specifically at coding-agent credentials - immediate patch-and-rotate action for developers."
-    },
-    {
-      "title": "Vercel Agent can now clean up Vercel Flags",
-      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
-      "source": "Vercel Changelog",
-      "published_iso": "2026-12-14T17:18:00+00:00",
-      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SuKbf2O7nqfZHTALxEW2H/a4f6a1585be7f64a51b04eae2be001c4/vercel_flags_cleanup_6.png",
-      "excerpt": "Vercel Agent can now remove rolled-out feature flags from your code by opening a pull request; Flags Cleanup Automation is in public beta.",
+      "title": "OpenAI Codex CLI 0.178.0: /goal persistent mode, spending warnings at 70% and 85%",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "source": "GitHub (openai/codex)",
+      "published_iso": "2026-12-15T22:13:51Z",
+      "og_image": "https://opengraph.githubassets.com/ace01c2835c68b6410402eeede9fb8bf673343c4f00c99ce0c3fed7616799c67/openai/codex/releases/tag/rust-v0.178.0",
+      "excerpt": "Codex 0.178.0 adds /goal with a Persistent mode you can steer mid-turn, Cloud chats via /agents on Windows, skill selection with $, and /status monthly spending with warnings at 70% and 85% of the limit.",
       "tool": "Develop",
       "accent": "#7928ca",
       "motif": "frame",
-      "rationale": "Primary changelog: an agent that opens PRs to delete stale feature flags - a concrete tech-debt chore handed to AI, now in public beta."
+      "rationale": "Primary release notes for a major coding agent: steerable persistent /goal mode and spend-limit warnings change daily Codex use."
     },
     {
-      "title": "GZDoom is officially dead, a year after AI-generated code tore its community apart",
-      "url": "https://www.techspot.com/news/114947-gzdoom-officially-dead-year-after-ai-generated-code.html",
-      "source": "TechSpot",
-      "published_iso": "2026-12-14T10:09:00-05:00",
-      "og_image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-14-image-8.jpg",
-      "excerpt": "GZDoom creator Christoph 'Graf Zahl' Oelckers archived the project's GitHub repo a year after his vibe-coded commits drove contributors to fork UZDoom.",
+      "title": "What's new in Android CLI and skills: Compose Previews, Crashlytics signals, profiling, 40+ skills",
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "source": "Android Developers Blog",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "og_image": "https://developer.android.com/static/blog/assets/ABL_186_1_24313f7522_LhuQg.webp",
+      "excerpt": "Google updated Android CLI for AI coding agents with Compose Preview rendering, Crashlytics signals, profiling and more than 40 agent skills.",
       "tool": "Develop",
-      "accent": "#f5a623",
+      "accent": "#2ec5c5",
       "motif": "frame",
-      "rationale": "Open-source maintenance and AI code: a long-running project formally ends after an AI-code split - a new concrete event (repo archived) and a different angle from the tooling picks; assigned to develop by the orchestrator."
+      "rationale": "Platform owner ships agent-facing tooling (Compose Preview rendering, Crashlytics, profiling, 40+ skills) that lets coding agents work on Android apps end to end."
+    },
+    {
+      "title": "LLM 시대, Go 프로젝트가 기여자에게 요구하는 것",
+      "url": "https://news.hada.io/topic?id=39065",
+      "source": "GeekNews",
+      "published_iso": "2026-12-15T19:36:50Z",
+      "og_image": "https://social.news.hada.io/topic/39065/p033ea9227e99327869d148d01d80936",
+      "excerpt": "Go 프로젝트가 AI 사용 여부와 관계없이 기여자가 직접 검토하고 이해한 코드와 버그 보고서만 리뷰를 요청하도록 정책을 발표했다. 변경 요청은 2배, 비정기 기여는 3배로 늘었지만 반영률은 30%로 떨어졌다.",
+      "tool": "Develop",
+      "accent": "#ff5a4d",
+      "motif": "frame",
+      "rationale": "New contributor policy from a major open-source project responding to an AI-driven PR flood, with concrete numbers (2x changes, 3x drive-by contributors, 30% acceptance)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": {
-        "verdict": "new",
-        "nearest": "https://thenewstack.io/anthropic-claude-harness-audit/",
-        "new_action": ""
-      },
-      "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/": {
-        "verdict": "new",
-        "nearest": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-        "new_action": ""
-      },
-      "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
-        "verdict": "new",
-        "nearest": "https://socket.dev/blog/zotero-mcp-compromise",
-        "new_action": ""
-      },
-      "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags": {
+      "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview/": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
       },
-      "https://www.techspot.com/news/114947-gzdoom-officially-dead-year-after-ai-generated-code.html": {
+      "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": {
         "verdict": "new",
-        "nearest": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+        "nearest": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
+        "new_action": ""
+      },
+      "https://github.com/openai/codex/releases/tag/rust-v0.178.0": {
+        "verdict": "new",
+        "nearest": "https://thenewstack.io/openai-gpt-6-3-astra/",
+        "new_action": ""
+      },
+      "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling": {
+        "verdict": "new",
+        "nearest": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+        "new_action": ""
+      },
+      "https://news.hada.io/topic?id=39065": {
+        "verdict": "new",
+        "nearest": "",
         "new_action": ""
       }
     },
-    "note": "Dropped as duplicate/follow-up: AI타임스 '앤트로픽, AI 에이전트 위험 행동 감시' (announced 12-09, follow-up of the Managed Agents line; per brief). Not picked: AWS Tokenomics (InfoQ, related to 12-14 Bedrock Managed Agents card), Webflow multi-agent and InfoQ modernization (related to 12-14 Google 'Designing Better Loops' guardrails card), AI Hulud (DevOps.com; related to 12-10 InfoWorld malicious-repos card, and one security pick is enough - Vite chosen as it has no history overlap). Lower-scored/opinion items left out: LeadDev essays, GitLab vendor blog, Verge Stack Overflow interview, ZDNet Korea year-end column, JetBrains Rider tutorial, Booz Allen, Roblox, OpenCode REPL experiment, DeepSeek V4.1-Flash, Kane CLI, S2W SWIFT, shot-scraper, Antigravity CLI log bug. Xcode 27.3 history_match (Copilot programmatic tool calling, 12-11) is a different product/event. Cross-section: published_urls.json is too large for a read-only full scan (no grep tool); none of the five URLs appear in the develop 30-day digest - orchestrator should run the archive key-term scan (Xcode 27.3, Vite CVE-2026-140097, GZDoom, Vercel Flags, Claude Code v2.1.347). GZDoom assigned to develop per curator brief. Outlets: 5 distinct (GitHub, 9to5Mac, The Hacker News, Vercel, TechSpot)."
+    "note": "Dropped as duplicate: AI타임스 idxno=218480 (same AI Hulud worm story as the TechCrunch pick; kept TechCrunch). The AI Hulud pick's history_match (12-10 InfoWorld, 3,500 malicious repos) is a different campaign, and so is the 12-15 Vite backdoor; AI Hulud is a new campaign. Not picked because it is a running story: InfoWorld GitLab hidden-messages reversal (follows the 12-11 GeekNews GitLab prompt-injection card; the reversal is a new decision but a weaker pick). Related but distinct, scored lower: Copilot computer use (related to the 12-15 Xcode Copilot card, different feature), VS Code 1.151 (new release after 1.150), Vercel Security Review deep scans, Copilot code review GA. Codex 0.178 is a CLI release, not the GPT-6.3 Astra model story. Android CLI skills is a different post from the 12-12 Compose migration card. Diversity: 5 distinct outlets (github.blog, techcrunch.com, github.com/openai, developer.android.com, news.hada.io). The cross-section grep of published_urls.json was not possible: the file is too large to read in full, so the orchestrator should check the key terms (Noodles, AI Hulud, Codex 0.178, Android CLI, Go contributor policy)."
   }
 }

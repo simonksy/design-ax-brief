@@ -8786,6 +8786,127 @@
           "x": "The operations are labelled beta. A new audience starts in PROCESSING and cannot be targeted until it is ACTIVE; each audience takes one country code that cannot change after creation. Deletion is permanent: \"Not all audience types can be deleted, so check the deletable field first.\" Amazon has not published rate limits, minimum audience sizes or a general availability date."
         }
       ]
+    },
+    "marketing/merchant-center-image-autofix": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Starting Jan. 14, Google will turn on automatic image improvements for Merchant Center accounts notified by email. It will try to improve qualifying low-resolution images ahead of the 500 x 500 pixel minimum image size requirement coming into effect on Jan. 31, changes made “without altering your products’ appearance.”"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+          "cap": "Menachem Ani’s post showing Google’s email about automatic image improvements starting January 14 and the January 31, 2027 image size deadline."
+        },
+        {
+          "t": "p",
+          "x": "With the setting enabled, Merchant Center will strip out any promotional overlay, such as text, a watermark or a logo, and upscale the image if it is smaller than the minimum required dimensions. The process “does not generate new scenes or creative elements.” Upscaling is “rolling out gradually.”"
+        },
+        {
+          "t": "p",
+          "x": "Some images can’t be automatically enhanced, so merchants “must update any remaining images that don’t meet the size requirements manually by January 31, 2027.” The setting is on the Automations tab under Products. For merchants whose accounts got the email, it’s now a question of opting out, rather than opting in."
+        }
+      ]
+    },
+    "marketing/kochava-mcp-tiktok-agentic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+          "cap": "Kochava's MCP in TikTok's Agentic Hub gives AI 19 tools to edit postbacks and attribution windows"
+        },
+        {
+          "t": "p",
+          "x": "Kochava has listed its \"Kochava for Advertisers\" MCP server, announced December 11, 2026, in TikTok's Agentic Hub, a TikTok for Business marketplace for AI tools for advertisers. AI assistants such as Claude, Cursor and GitHub Copilot can read attribution and lifetime value data and, once a team allows it, change campaigns, trackers, postbacks, attribution windows and SmartLinks."
+        },
+        {
+          "t": "p",
+          "x": "Kochava's GitHub README lists 50 tools: 31 read-only and 19 that write or delete data. The hub listing shows 44 tools. Free App Analytics includes 30 days of data retention and can be set up from inside a chat, with an API key returned in the conversation."
+        },
+        {
+          "t": "p",
+          "x": "Kochava recommends starting with analysis, then adding \"human-in-the-loop approval gates placed wherever you want them.\" Its documentation describes no approval step on Kochava's side, and neither document mentions a log of agent changes. \"Advertisers shouldn't have to choose between using AI and keeping their data secure,\" said Jason Hicks, GM of Advertiser Solutions."
+        }
+      ]
+    },
+    "marketing/salesforce-in-claude-ga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+          "cap": "Anthropic and Salesforce logos on a light blue background."
+        },
+        {
+          "t": "p",
+          "x": "Today, Salesforce in Claude is generally available and expanding beyond sales with new prebuilt skills for marketing, commerce, and revenue teams. At BACA Systems, more than half of employees are already using Salesforce in Claude, while at Legora, more than 50% of sales opportunities are created and updated in Claude with Salesforce."
+        },
+        {
+          "t": "p",
+          "x": "Marketing skills let marketers take campaigns from planning through launch in Claude – building audiences, creating and personalizing content for review, and tracking performance, grounded in Salesforce customer data. Revenue skills manage quotes, orders and approvals in natural language; Commerce skills support B2B buyers, from buyer-specific pricing to checking out with purchase order numbers."
+        },
+        {
+          "t": "p",
+          "x": "With Agent Identity, each registered agent has its own identity, accountable owner, and scoped access; Agent Tracing (Beta) shows the individual tool calls an agent makes. Prebuilt artifact templates on AgentExchange turn live CRM data into dashboards and executive reports."
+        },
+        {
+          "t": "p",
+          "x": "It is generally available now for Claude Team and Enterprise plans. Each set of skills requires a Salesforce product license and works within existing Salesforce permissions."
+        }
+      ]
+    },
+    "marketing/kakaopay-meta-muse-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+          "cap": "Image: generative AI"
+        },
+        {
+          "t": "p",
+          "x": "KakaoPay is linking its payment service to Muse, Meta's personal artificial intelligence (AI) agent. The move extends its payment touchpoints beyond online shopping malls and offline stores to AI agents. Among domestic payment services, KakaoPay is the only one linked to Muse as an official payment method."
+        },
+        {
+          "t": "p",
+          "x": "Muse is an AI agent that launched its domestic service on the 10th. Going beyond simple question-and-answer, it carries out users' everyday tasks such as web searches, reservations and shopping. In the Muse app, users can browse and order products conversationally and then pay with KakaoPay without switching to an external payment app."
+        },
+        {
+          "t": "p",
+          "x": "When AI agents handle product search, comparison and ordering, consumers can complete purchases without visiting a shopping mall directly. For payment providers, this means integration with AI platforms is becoming as important as securing merchants. As product purchases and service bookings through AI agents take off, new payment transaction volume is expected to follow."
+        }
+      ]
+    },
+    "marketing/gemini-shopping-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+          "cap": "Image Credits: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google is launching yet another AI agent, called Gemini agent, and this time it is trying to take on Instinct and Muse. The idea is to provide a single conversation thread that can forward context from previous messages."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent will live in a new “Agent” tab and connect to Google apps like Calendar, Gmail, and Drive. Through these connections and other personal context, the agent can research products, monitor products, place an order through Universal Commerce Protocol (UCP), and go through email."
+        },
+        {
+          "t": "p",
+          "x": "It will also be able to call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks — capabilities pulled from new voice models released by Google. A new connector for Google Messages on Android in the U.S. lets it pull details from texts and draft replies."
+        },
+        {
+          "t": "p",
+          "x": "Google is also adding features to Gemini Live in more than 70 languages; users can show it a video feed and ask about items in it or build a shopping list. The agent keeps working when a user locks their phone."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, with more countries planned next year."
+        }
+      ]
     }
   }
 }

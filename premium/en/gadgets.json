@@ -16590,6 +16590,151 @@
           "x": "A Samsung Electronics official explained, “It is less about monetization and more about responding to third parties' commercial use of the API and to tighter regulation.”"
         }
       ]
+    },
+    "gadgets/fujifilm-vibecoded-firmware-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0%2C0.18679950186799%2C100%2C99.626400996264&w=2400",
+          "cap": "Fujifilm GFX100RF"
+        },
+        {
+          "t": "p",
+          "x": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than “Genuine Software” on its digital cameras may “cause damage” to the device or void its warranty."
+        },
+        {
+          "t": "p",
+          "x": "“Please note that we have not verified, and will not verify, the content, operation, or safety of any third-party software or tools, other than the software officially provided by Fujifilm Corporation,” Fujifilm said in its notice. It said unauthorized firmware can corrupt or lose photo and video data, block official updates, stop cameras from starting up or operating normally, and cause unspecified “permanent damage.”"
+        },
+        {
+          "t": "p",
+          "x": "DPReview reported in November that “many of the latest cameras” have had their firmware hacked “in the past month or two,” pointing to the rapidly growing capabilities and availability of AI tools. Fujifilm’s notice follows a similar statement from Ricoh earlier this month. While camera companies aren’t addressing vibe-coding specifically, they’re making the point that they don’t approve of unauthorized tinkering."
+        }
+      ]
+    },
+    "gadgets/tuesday-labs-cute-home-robot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated-e1797361289837.jpg?w=1024",
+          "cap": "Tuesday Labs' Voxel robot."
+        },
+        {
+          "t": "p",
+          "x": "Tuesday Labs has built a small humanoid, named Voxel, that it’s positioning as a domestic assistant. Its first job will be tidying your home — but it’s not ready to do that kind of work yet. What Voxel can do, and what CEO Ros Shinkle has prioritized, is charm people: dancing, offering fist bumps, looking downright quizzical. Tuesday hired a Pixar animator to develop the robot’s motions."
+        },
+        {
+          "t": "p",
+          "x": "Shinkle learned as an engineer at Boston Dynamics that people relating to robots was inevitable — “a decision made by evolution long before we were here.” At Tuesday Labs, she decided to lean into that reality."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2429-rotated-e1797361385625.jpg?w=668",
+          "cap": "Tuesday Labs' CEO Ros Shinkle with her robot, Voxel."
+        },
+        {
+          "t": "p",
+          "x": "Home robots are not yet very capable: Figure AI’s best in-home task, making a bed, was completed just 67% of the time. Shinkle is confident that investment in models across frontier labs will deliver the software, pointing to Generalist AI, Nvidia’s latest GR00T models and OpenAI’s Astra models. Tuesday wants to build the right evaluations to make that software work in the field; beta tests start in employee homes in the middle of next year."
+        },
+        {
+          "t": "p",
+          "x": "Right now, that means paying $20,000 for a Voxel robot to be delivered in 2028."
+        }
+      ]
+    },
+    "gadgets/superheat-gpu-water-heater": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6.png",
+          "cap": "the Superheat I2C personal AI server"
+        },
+        {
+          "t": "p",
+          "x": "Superheat — a company that previously promised to heat users' water with the heat generated from mining Bitcoin — now wants to put AI servers in homes and use the heat generated from inference to deliver hot water. Its prototype I2C water heater will come with two RTX 4090 GPUs and 50 gallons of tank storage that will keep water at temperatures up to 60 °C."
+        },
+        {
+          "t": "p",
+          "x": "The I2C can work as a personal AI server for running your own local AI models, or be rented out to cloud inference customers through a Superheat marketplace that matches compute to buyers."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/8msbNCb4nQvkcKBBjULmqG.png",
+          "cap": "How the Superheat I2C works"
+        },
+        {
+          "t": "p",
+          "x": "Superheat estimates a monthly rental payment of $799, along with a $4000 refundable deposit. Users are expected to earn up to $600 a month from renting out the server, but the company says income is variable and \"net costs may be higher.\" The spec list includes a Ryzen 9 9950X3D CPU, 128GB of RAM, and 6.5 TB of NVMe storage. The big question is whether there will be enough cloud inference demand to hit those earnings. Interested customers can learn more about the I2C at CES 2027."
+        }
+      ]
+    },
+    "gadgets/kandao-focus-gimbal-webcam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1-1280x720.jpg",
+          "cap": "Kandao Focus 4K AI webcam on its two axis gimbal"
+        },
+        {
+          "t": "p",
+          "x": "KanDao launched the Focus and Focus SE today, two 4K webcams that sit on a two axis gimbal instead of a fixed clip. The Focus costs $139 on Amazon and adds motorized AI tracking, while the Focus SE sells for $119 and keeps the same camera on a gimbal that isn’t motorized."
+        },
+        {
+          "t": "p",
+          "x": "Both models use the same 1/1.5 inch CMOS sensor behind an F/1.6 lens. Video tops out at 4K and 30 frames per second, while the 1080p and 720p modes run at up to 60 frames per second, with phase detection autofocus."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-ai-tracking-presenter.jpg",
+          "cap": "Presenter walking in front of a whiteboard while the Kandao Focus tracks him"
+        },
+        {
+          "t": "p",
+          "x": "AI tracking is the feature that separates the two models, and only the $139 Focus has it. Its motorized two axis gimbal follows the presenter in real time. Three hand gestures control the camera: an open palm toggles tracking, an L shape zooms in or out, and a V shape finds a whiteboard. Whiteboard Mode detects the board on its own, locks onto the writing and zooms in."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-deskview-mode.jpg",
+          "cap": "Kandao Focus tilted down in Deskview Mode"
+        },
+        {
+          "t": "p",
+          "x": "Deskview Mode tilts the camera down toward the desk, and rotating either camera 90 degrees records 4K vertical video with no cropping. Privacy Mode puts the webcam on standby, mutes the microphone and tilts the lens 90 degrees toward the desk."
+        }
+      ]
+    },
+    "gadgets/homepod-mini2-siri-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Alongside iOS 27.3, iPadOS 27.3, and macOS 27.3, Apple today released HomePod Software 27.3 for the HomePod and HomePod mini."
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+          "cap": "HomePod mini 2"
+        },
+        {
+          "t": "p",
+          "x": "HomePod Software 27.3 adds Siri AI to the HomePod mini 2. When the speaker is set up with a compatible iPhone or iPad, Siri AI on HomePod mini 2 can use broad world knowledge and personal context to help users \"get more done every day.\""
+        },
+        {
+          "t": "p",
+          "x": "Siri AI on the HomePod mini 2 supports natural conversations, detailed answers, and improved smart home control."
+        },
+        {
+          "t": "p",
+          "x": "Since the HomePod mini 2 only has 2GB of RAM, it relies on a paired iOS device with Apple Intelligence support to process Siri AI personal requests. Siri AI is limited to the HomePod mini 2 and won't be coming to older devices."
+        },
+        {
+          "t": "p",
+          "x": "Apple's release notes describe personal context understanding drawn from an Apple Intelligence-enabled iPhone, broad world knowledge, natural-language music and podcast discovery, and control of multiple smart home accessories and scenes in a single request. Siri AI on HomePod mini 2 is available in English, French, Japanese, Korean, Portuguese, and Spanish. Daily usage limits apply for some Apple Intelligence and Siri AI features."
+        },
+        {
+          "t": "p",
+          "x": "HomePod software can be installed through the Home app on the iPhone, iPad, or Mac via Home Settings > Software Update, or automatically if automatic updates are on."
+        }
+      ]
     }
   }
 }

@@ -1,29 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "medicine",
-  "media": [
-    {
-      "id": "medicine-doctor-ai-clones",
-      "type": "image",
-      "src": "pipeline/media/medicine-doctor-ai-clones.jpg"
-    },
-    {
-      "id": "parkland-ai-drift-fingerprint",
-      "type": "image",
-      "src": "pipeline/media/parkland-ai-drift-fingerprint.jpg"
-    },
-    {
-      "id": "coreline-neurocad-billing",
-      "type": "image",
-      "src": "pipeline/media/coreline-neurocad-billing.png"
-    },
-    {
-      "id": "pacs-ai-six-sites",
-      "type": "svg"
-    },
-    {
-      "id": "breast-pathology-genai-variance",
-      "type": "svg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"medicine","media":[
+{"id":"cms-ai-priorauth-sixmonth","type":"image","src":"pipeline/media/cms-ai-priorauth-sixmonth.jpg"},
+{"id":"rhythmai-star-artemis","type":"image","src":"pipeline/media/rhythmai-star-artemis.jpg"},
+{"id":"abridge-desktop-dictation","type":"image","src":"pipeline/media/abridge-desktop-dictation.jpg"},
+{"id":"severance-ai-ambulance-seoul","type":"image","src":"pipeline/media/severance-ai-ambulance-seoul.jpg"},
+{"id":"dexis-dtxstudio-ai510k","type":"svg"}
+]}

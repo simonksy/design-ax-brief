@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-15",
-  "section": "movies",
-  "media": [
-    {
-      "id": "hbomax-turkey-spongeworthy-ai-films",
-      "type": "image",
-      "src": "pipeline/media/hbomax-turkey-spongeworthy-ai-films.jpg"
-    },
-    {
-      "id": "movies-kocca-genai-adoption-survey",
-      "type": "image",
-      "src": "pipeline/media/movies-kocca-genai-adoption-survey.jpg"
-    },
-    {
-      "id": "vizrt-agentic-graphics-pilot",
-      "type": "image",
-      "src": "pipeline/media/vizrt-agentic-graphics-pilot.jpg"
-    },
-    {
-      "id": "sensetime-realita-avatar-model",
-      "type": "video",
-      "src": "pipeline/media/sensetime-realita-avatar-model.mp4",
-      "poster": "pipeline/media/sensetime-realita-avatar-model.jpg"
-    },
-    {
-      "id": "pentera-big-game-ai-ad-challenge",
-      "type": "image",
-      "src": "pipeline/media/pentera-big-game-ai-ad-challenge.jpg"
-    }
-  ]
+ "date": "2026-12-16",
+ "section": "movies",
+ "media": [
+  {
+   "id": "kling45-preview-draftmode",
+   "type": "image",
+   "src": "pipeline/media/kling45-preview-draftmode.png"
+  },
+  {
+   "id": "google-flow-agent-preview",
+   "type": "video",
+   "src": "pipeline/media/google-flow-agent-preview.mp4",
+   "poster": "pipeline/media/google-flow-agent-preview.jpg"
+  },
+  {
+   "id": "mr-unknown-ai-faith-film",
+   "type": "video",
+   "src": "pipeline/media/mr-unknown-ai-faith-film.mp4",
+   "poster": "pipeline/media/mr-unknown-ai-faith-film.jpg"
+  },
+  {
+   "id": "urun-ltx-steerable-video",
+   "type": "image",
+   "src": "pipeline/media/urun-ltx-steerable-video.jpg"
+  },
+  {
+   "id": "mai-festival-sardinia-shorts",
+   "type": "image",
+   "src": "pipeline/media/mai-festival-sardinia-shorts.jpg"
+  }
+ ]
 }

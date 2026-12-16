@@ -1,52 +1,61 @@
 {
   "section": "design",
-  "now_iso": "2026-12-14T22:54:53Z",
+  "now_iso": "2026-12-16T00:06:20Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Workflow Lab: From existing code to editable designs with MCP",
-      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "title": "9 updates that change how you work with the Figma agent",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
       "source": "Figma Blog",
       "category": "figma",
-      "published_iso": "2026-12-14T20:21:00.000Z",
-      "excerpt": "An engineer uses Figma's MCP server to pull an existing app's live UI into Figma as editable designs, then guides Codex through an onboarding redesign that round-trips back to code.",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format"
+      "published_iso": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Figma ships nine updates to its canvas agent, including video reference for animation, making it a better collaborator on the canvas. Note: Figma deprioritized after 12-15 Figma cards; agent-feature batch is new.",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "Discover connectors in the Community",
-      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
-      "source": "Figma Release Notes",
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "source": "Figma Blog",
       "category": "figma",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "excerpt": "Figma Community now lists featured connectors that feed customer research, product data, tickets and PRs into the Figma agent across Design, FigJam, Slides, Specs and Make, and push updates back out. (Release note is date-only; time from Atom feed.)",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+      "published_iso": "2026-12-15T15:05:00.000Z",
+      "excerpt": "Figma brings its collaborative canvas into ChatGPT; FigJam, Specs and Slides now work in ChatGPT so teams can explore, edit and build on ideas there. Check cross-section dup with develop.",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/a3132270e9106e9ca55c12ce3d52628e2b5290a7-3262x1836.png?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "Make your own phone widgets with Claude",
-      "url": "https://claude.com/blog/make-widgets",
-      "source": "Claude",
+      "title": "How we brought code to the Figma platform",
+      "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+      "source": "Figma Blog",
       "category": "figma",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "excerpt": "Claude can now build custom Home Screen widgets for iPhone, iPad and Android from a text prompt, in beta on Pro, Max and Ultra plans: prompt-to-UI generation landing on the phone home screen. (Page is date-only; Engadget/9to5Mac covered it 12-14 ~18:00-21:00 UTC.)",
-      "og_image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og"
+      "published_iso": "2026-12-15T16:02:00.000Z",
+      "excerpt": "Figma engineering explains the new infrastructure that brings design and code together on the canvas and what it learned along the way. (Engineering essay; lower news value.)",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
     },
     {
-      "title": "Your agent can code the page. UI UX Pro Max teaches it to design the page first",
-      "url": "https://dev.to/ryan2027/your-agent-can-code-the-page-ui-ux-pro-max-teaches-it-to-design-the-page-first-1dp",
-      "source": "DEV Community",
-      "category": "figma",
-      "published_iso": "2026-12-14T16:41:47Z",
-      "excerpt": "A walkthrough of UI UX Pro Max, an agent skill that makes coding agents choose a style, palette, type pairing and layout pattern before writing a landing page. Same author as the Hallmark skill already carded, so treat it as a follow-up.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu7mzl156cud67z5ekper.png"
+      "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "source": "Vercel",
+      "category": "render",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "excerpt": "QuiverAI's Arrow 2.5 and Arrow 2.5 Telos vector/SVG generation models are callable free through December 18 on Vercel AI Gateway with one API key.",
+      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png"
     },
     {
-      "title": "How to Give an AI-Built App a Design System",
-      "url": "https://dev.to/alichherawalla/how-to-give-an-ai-built-app-a-design-system-3m1h",
-      "source": "DEV Community",
-      "category": "tokens",
-      "published_iso": "2026-12-13T09:57:18Z",
-      "excerpt": "Write one set of colours, type, spacing and components where the AI builder reads it, build every screen from it, and one change updates the whole app.",
-      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyjpd9mc4r7b9cfgdh3o.png"
+      "title": "Human-in-the-loop AI needs more than an “Approve” button",
+      "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-15T23:04:51Z",
+      "excerpt": "A designer argues permission prompts in AI agents create an illusion of oversight (Claude Code users approve 97% of requests) and shows how design can turn it into real control. (Date from RSS pubDate; page Cloudflare-blocked.)",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png"
+    },
+    {
+      "title": "GTA 6 and what AI doesn’t design",
+      "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675",
+      "source": "UX Collective",
+      "category": "workflow",
+      "published_iso": "2026-12-15T23:04:40Z",
+      "excerpt": "Using GTA 6's world as a case, a designer argues that AI tooling is not why design is good and lays out the craft decisions AI does not make. (Opinion; RSS date.)",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif"
     },
     {
       "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
@@ -54,116 +63,125 @@
       "source": "UX Collective",
       "category": "workflow",
       "published_iso": "2026-12-14T21:16:06Z",
-      "excerpt": "A conference report from Design Matters Tokyo 2026 on how designers are working with AI. (Body is behind Cloudflare; date taken from the RSS pubDate. Needs an enrichment fetch.)",
+      "excerpt": "A conference report from Design Matters Tokyo 2026, where almost every talk came back to AI in the design process. (RSS date; body not verified.)",
       "og_image": "https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg"
     },
     {
-      "title": "Figma to Code: Figma MCP vs. Code Connect vs. Supernova",
-      "url": "https://www.supernova.io/blog/figma-to-code-design-system-mcp",
-      "source": "Supernova",
-      "category": "tokens",
-      "published_iso": "2026-12-14T00:00:00.000Z",
-      "excerpt": "Supernova audited Figma-to-code setups using raw Figma MCP, Code Connect and Supernova MCP, counting off-token literals, missing components and contract drift in the generated code. Vendor benchmark of its own product.",
-      "og_image": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png"
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "source": "The Decoder",
+      "category": "render",
+      "published_iso": "2026-12-15T17:31:38+00:00",
+      "excerpt": "Kling 4.5 Preview generates 3-45 second clips in a single pass with lip-synced dialogue in dozens of languages, stereo music and sound effects. (Off-list: no on-list coverage; check movies dup.)",
+      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png"
     },
     {
-      "title": "AI-Ready Design System: 4 Levels and 5 Key Decisions",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google",
+      "category": "render",
+      "published_iso": "2026-12-15T18:00:00Z",
+      "excerpt": "Google Flow's agent enters experimental preview for AI Ultra, turning briefs into finished multi-shot videos in one workspace. (Off-list vendor; page shows date only, time from RSS; check movies dup.)",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "category": "render",
+      "published_iso": "2026-12-15T00:00:00.792Z",
+      "excerpt": "Hugging Face releases Diffusers.js, running image, video and music diffusion models locally in the browser. (Off-list vendor.)",
+      "og_image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
+    },
+    {
+      "title": "ZibraGDS 1.0 tackles the handoff between Houdini and Unreal Engine",
+      "url": "https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/",
+      "source": "80 Level",
+      "category": "render",
+      "published_iso": "2026-12-14T19:28:00+00:00",
+      "excerpt": "Zibra AI's first LTS release brings neural geometry compression into Houdini, stores rigid-body destruction more efficiently and adds a new format for studios. (AI angle is compression; marginal; check games dup.)",
+      "og_image": "https://cdn.80.lv/api/upload/meta/51441/images/6b1c38164c052/contain_1200x630.jpg"
+    },
+    {
+      "title": "Encube launches Bezier AI to accelerate design",
+      "url": "https://develop3d.com/ai/encube-bezier-ai-launches-to-spot-design-issues-before-production/",
+      "source": "DEVELOP3D",
+      "category": "cad",
+      "published_iso": "2026-12-15T12:11:30+00:00",
+      "excerpt": "Encube's Bezier is an AI agent built to understand physics and help product designers spot design and manufacturing issues before production.",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-AI-Encube-launch-2026.jpg"
+    },
+    {
+      "title": "Aircad brings generic CAD to browsers",
+      "url": "https://develop3d.com/cad/aircad-brings-generic-cad-to-browsers/",
+      "source": "DEVELOP3D",
+      "category": "cad",
+      "published_iso": "2026-12-15T15:37:40+00:00",
+      "excerpt": "Aircad's browser CAD combines drafting, modelling, version comparison and AI-driven commands in one platform. (Earlier aecmag Aircad piece already published; check overlap.)",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Aircad-AI-faucet.jpg"
+    },
+    {
+      "title": "AI-Ready Design System: 4 levels and 5 key decisions",
       "url": "https://www.eleken.co/blog-posts/ai-ready-design-system",
       "source": "Eleken",
       "category": "tokens",
-      "published_iso": "2026-12-14T09:14:00Z",
-      "excerpt": "Eleken sets out four maturity levels for making a design system readable by AI builders, plus five decisions on tokens, component docs and rules. Agency guide. (Page shows date only; time from RSS.)",
+      "published_iso": "2026-12-14T09:14:35Z",
+      "excerpt": "Eleken lays out four maturity levels and five decisions for making a design system that AI coding tools can read and build products from correctly. (Page shows Dec 14; time from RSS.)",
       "og_image": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb015c57da96d1e5a63f3_cover.webp"
     },
     {
-      "title": "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
-      "url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
-      "source": "Higgsfield",
-      "category": "render",
-      "published_iso": "2026-12-14T14:05:00.000Z",
-      "excerpt": "Kuaishou's Kling 4.5 Preview generates multi-shot videos up to 45 seconds long with native audio in one pass, plus a cheap 480p Draft mode for iteration. Kling's own release went out on MediaOutreach the same day (financialcontent.com, 12-14 15:20 UTC).",
-      "og_image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/eace7d397a5daec26680e720e0f97196120b6744-2327x1309.png"
+      "title": "How to Give an AI-Built App a Design System",
+      "url": "https://dev.to/alichherawalla/how-to-give-an-ai-built-app-a-design-system-3m1h",
+      "source": "DEV Community",
+      "category": "tokens",
+      "published_iso": "2026-12-13T09:57:18Z",
+      "excerpt": "Write one set of colors, type, spacing and components where your AI tool reads it, build every screen from it, and one change updates the whole app.",
+      "og_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyjpd9mc4r7b9cfgdh3o.png"
     },
     {
-      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-      "source": "The Decoder",
-      "category": "render",
-      "published_iso": "2026-12-14T18:11:14+00:00",
-      "excerpt": "Seed3D 3.0 turns up to six images into 3D objects with 4K geometry and 8K textures, offers five precision levels from design sketch to 3D print, and splits objects into separable parts.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png"
-    },
-    {
-      "title": "Touch: How to Make a 3D Film with GPT 6.3 Astra",
-      "url": "https://www.krea.ai/blog/touch",
-      "source": "Krea",
-      "category": "render",
-      "published_iso": "2026-12-13T16:00:00.000Z",
-      "excerpt": "Krea shows how GPT-6.3 Astra inside Krea Agent produced a cloth simulation, a 12-second 3D film and an interactive browser hand, with prompts and source code included.",
-      "og_image": "https://s.krea.ai/blog-posts/touch/Stills/Cover.jpg"
-    },
-    {
-      "title": "ChatGPT can now fake the entire process of creating a piece of art, but artists can spot it",
-      "url": "https://www.techradar.com/ai-platforms-assistants/a-real-artist-would-have-erased-and-redrawn-that-hand-at-least-six-times-chatgpt-can-now-fake-the-entire-process-of-drawing-a-picture-but-artists-arent-fooled",
-      "source": "TechRadar",
-      "category": "render",
-      "published_iso": "2026-12-14T16:34:29Z",
-      "excerpt": "ChatGPT can now generate fake drawing timelapses that mimic an artist's process, and artists are already pointing out the telltale signs. (Off-list outlet: a creative-AI capability with no on-list coverage found.)",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/Tq2jEJjN7ZFAN72CiF9z9m-1920-80.jpg"
-    },
-    {
-      "title": "Tech Reviews: Autodesk's 3ds Max '27, PhotoCraft, ONYX AI Matte",
-      "url": "https://www.animationmagazine.net/2026/12/tech-reviews-autodesks-3ds-max-27-photocraft-onyx-ai-matte/",
-      "source": "Animation Magazine",
-      "category": "render",
-      "published_iso": "2026-12-13T22:53:12+00:00",
-      "excerpt": "Monthly reviews of 3ds Max 2027, the open-source Photoshop alternative PhotoCraft, and ONYX AI Matte, an AI matting/roto tool. (Off-list; a review roundup, and AI is only one of three items.)",
-      "og_image": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Autodesk-3ds-max.jpg"
-    },
-    {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "source": "The Decoder",
+      "title": "How to Make Viral Shorts with Higgsfield MCP and Claude",
+      "url": "https://www.mindstudio.ai/blog/higgsfield-mcp-claude-viral-shorts-howto",
+      "source": "MindStudio",
       "category": "workflow",
-      "published_iso": "2026-12-14T20:08:32+00:00",
-      "excerpt": "Skydive gives the ChatGPT macOS app much faster computer use: it watches a live screen feed instead of single screenshots and can operate desktop software by voice. A general agent, but it relates to the 'computer-use agent in creative apps' keyword. Check develop/gadgets for duplicates.",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png"
+      "published_iso": "2026-12-15T00:00:00.000Z",
+      "excerpt": "A step-by-step look at connecting Higgsfield to Claude via MCP to repurpose footage, clone viral formats and build faceless reels. (How-to; check movies dup.)",
+      "og_image": "https://i.mscdn.ai/o/X7LmAgytByAzydLZ/a/vr8USgDvSGLCh23R/_published/generated-images/479d2d90-a247-4ba1-82bb-3fcc3e4a21a2.jpg?fm=auto&w=1200&h=630&fit=crop"
     },
     {
-      "title": "I fear for the future of Adobe and Canva, and here's why",
-      "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
+      "title": "오픈AI 스카이다이브, 맥 화면에 클릭할 곳을 표시하는 새 인터페이스",
+      "url": "https://designcompass.org/2026/12/16/openai-skydive-mac-interface/",
+      "source": "디자인 나침반",
+      "category": "workflow",
+      "published_iso": "2026-12-16T00:00:00+00:00",
+      "excerpt": "Asked how to use a layer mask, OpenAI Skydive circles where to click in the app you have open on your Mac; you can also direct next steps by voice or text while it watches the screen. (Off-list Korean design outlet; Skydive launched 12-14; check develop/gadgets dup.)",
+      "og_image": "https://designcompass.org/wp-content/uploads/2026/12/Skydive-on-Mac-1-web-thumbnail.jpg"
+    },
+    {
+      "title": "Iconic music festival's anti-AI logo sparks fierce debate",
+      "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
       "source": "Creative Bloq",
       "category": "workflow",
-      "published_iso": "2026-12-12T11:10:36Z",
-      "excerpt": "As Adobe and Canva plug their tools into ChatGPT, Claude and Copilot, Creative Bloq asks whether designers will eventually stop opening the apps at all. Opinion piece.",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg"
+      "published_iso": "2026-12-15T08:00:00Z",
+      "excerpt": "A historic music festival's deliberately anti-AI logo has gone viral; critics mock it but the design has already made its point. (Check music dup.)",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/QGNJPv6g4S3cLBHisRZnBY-2000-80.jpg"
     },
     {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "source": "Google",
-      "category": "workflow",
-      "published_iso": "2026-12-14T17:00:00Z",
-      "excerpt": "Google adds agentic capabilities to Gemini Live globally at no cost and launches a Gemini agent in select countries, including Korea. General assistant with a weak design hook; Gemini 4 Live was already carded elsewhere. (Page is date-only; time from RSS.)",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png"
+      "title": "Use video reference when animating with the Figma agent",
+      "url": "https://www.youtube.com/watch?v=cl7ZxdG6AUc",
+      "source": "Figma",
+      "category": "social",
+      "published_iso": "2026-12-15T13:44:57-08:00",
+      "excerpt": "Drag a video reference onto the canvas and prompt the Figma agent to animate from it. (Same story as Figma's 9-updates post; Figma deprioritized.)",
+      "og_image": "https://i.ytimg.com/vi/cl7ZxdG6AUc/maxresdefault.jpg"
     },
     {
-      "title": "카카오, 구글 AI 안경서 카카오톡 쓴다...음성 답장·페이스톡 지원",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218400",
-      "source": "AI타임스",
-      "category": "vr",
-      "published_iso": "2026-12-14T11:40:13+09:00",
-      "excerpt": "Kakao is bringing parts of KakaoTalk to Google's Android XR 'Intelligent Eyewear': voice replies, message read-outs and FaceTalk view sharing on AI glasses, a glanceable voice-first UI. Check gadgets for duplicates.",
-      "og_image": "https://cdn.aitimes.com/news/photo/202612/218400_222992_4311.jpg"
-    },
-    {
-      "title": "Mapbox Powers Hands-Free Cycling Navigation on Meta Ray-Ban Display Glasses",
-      "url": "https://geoawesome.com/mapbox-powers-hands-free-cycling-navigation-on-meta-ray-ban-display-glasses/",
-      "source": "Geoawesome",
-      "category": "vr",
-      "published_iso": "2026-12-13T12:02:46+00:00",
-      "excerpt": "Mapbox and Meta project turn-by-turn cycling routes onto the Ray-Ban Display lens using AI: a heads-up navigation UI for smart glasses. (Off-list; no on-list XR design item found.)",
-      "og_image": "https://geoawesome.com/wp-content/uploads/2026/12/F_images2.png"
+      "title": "A lesson in creating product mockups",
+      "url": "https://www.youtube.com/watch?v=IQO_0zzUIck",
+      "source": "Adobe Creative Cloud",
+      "category": "social",
+      "published_iso": "2026-12-15T12:15:34-08:00",
+      "excerpt": "Designer Annika Hansteen-Izora helps a student build a Photoshop product mockup using Remove Background and Firefly-powered Harmonize to unify color and lighting.",
+      "og_image": "https://i.ytimg.com/vi/IQO_0zzUIck/maxresdefault.jpg"
     },
     {
       "title": "SaaS is officially dead...1 prompt to make your own app stack",
@@ -171,7 +189,7 @@
       "source": "AI Jason",
       "category": "social",
       "published_iso": "2026-12-14T03:14:17-08:00",
-      "excerpt": "AI Jason demos EveryApp, an open-source repo for spinning up a personal app stack from a single prompt (vibe-coded prompt-to-app). YouTube uploadDate is from the watch page.",
+      "excerpt": "AI Jason walks through EveryApp, building a personal app stack from a single prompt with vibe-coding tools. (Weak design hook; check develop dup.)",
       "og_image": "https://i.ytimg.com/vi/gLwz6-wDPt0/maxresdefault.jpg"
     }
   ]

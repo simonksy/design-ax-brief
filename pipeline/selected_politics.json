@@ -1,96 +1,106 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "politics",
   "items": [
     {
+      "rank": 1,
+      "title": "Doral Declaration: G20 leaders' statement adopts 'Super Intelligence (SI)' language, backs sector-specific, risk-based approaches",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "source": "The White House",
+      "published_iso": "2026-12-15T19:34:10+00:00",
+      "og_image": "https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg",
+      "excerpt": "The G20 Miami leaders' declaration, published by the White House, refers to AI as 'Super Intelligence (SI)' (with a footnote that some countries call it AI), backs 'policy frameworks and sector-specific, risk-based approaches' to deployment and flags SI cybersecurity risks; Korean reports note binding global AI regulation was left out.",
+      "category": "politics",
       "tool": "Politics",
       "accent": "#3b6bff",
       "motif": "cube",
-      "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
-      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
-      "source": "The Hill",
-      "published_iso": "2026-12-14T18:45:53+00:00",
-      "og_image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=900",
-      "excerpt": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced the Frontier Model Visibility Act, requiring large frontier AI developers to report risks (72-hour clock per other coverage) and letting Commerce temporarily halt testing or rollout of certain models. Time from The Hill's own RSS feed; article page bot-blocked (PerimeterX).",
-      "rationale": "New bipartisan Senate bill that would add risk reporting for frontier developers and give Commerce power to pause testing or rollout. This is a separate filing from the House reporting bill carded 11-28."
+      "rationale": "Primary text of the G20 leaders' declaration: it sets sector-specific, risk-based AI governance as the shared baseline and leaves out binding global rules."
     },
     {
-      "tool": "Politics",
-      "accent": "#7928ca",
-      "motif": "cube",
-      "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
-      "url": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
-      "source": "The Hill",
-      "published_iso": "2026-12-14T20:03:56+00:00",
-      "og_image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=900",
-      "excerpt": "Sen. Josh Hawley introduced the No AI Chips to China Act on Monday, barring U.S. AI chip exports and investment in Chinese AI amid the Nvidia/Megaspeed smuggling allegations (different from his 12-10 data-center moratorium bill). Time from The Hill RSS; page bot-blocked.",
-      "rationale": "New Senate bill that would bar U.S. AI chip exports and investment in Chinese AI outright. It is a separate filing from Hawley's 12-10 data-center moratorium bill and from the NDAA/MATCH Act provisions carded earlier."
-    },
-    {
-      "tool": "Politics",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "title": "TTA, '고영향 AI' 첫 시범인증…민간 주도 안전·신뢰 검증 본격화",
-      "url": "https://www.etnews.com/20261214000332",
-      "source": "전자신문",
-      "published_iso": "2026-12-14T16:51:24+09:00",
-      "og_image": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg",
-      "excerpt": "TTA's AI Reliability Alliance (with MSIT and the AI Safety Institute) awarded the first pilot certifications applying the AI Basic Act's five high-impact AI duties to six services (KakaoBank loan screening, hiring, health, energy, etc.) during the law's one-year grace period.",
-      "rationale": "First pilot certifications under the AI Basic Act's high-impact AI duties, awarded to six named services. It shows builders in practice what compliance looks like during the grace period."
-    },
-    {
-      "tool": "Politics",
-      "accent": "#ff5a4d",
-      "motif": "cube",
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "source": "WIRED",
-      "published_iso": "2026-12-14T12:00:00Z",
-      "og_image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/191:100/w_1280,c_limit/111226-magatard-forbidden-studios-memes.jpg",
-      "excerpt": "WIRED traces a viral AI-video account mocking MAGA supporters, shared across left and right, to Forbidden Clothes, a far-right merch brand - AI synthetic political media and its hidden operators.",
-      "rationale": "Covers the elections and public-opinion axis. WIRED reports who operates a viral synthetic political-video account that is shared across the spectrum; the copy should attribute the findings to WIRED and avoid partisan framing."
-    },
-    {
+      "rank": 2,
+      "title": "Commission proposes Quality Jobs Act: human review of algorithmic decisions, ban on processing workers' brain data",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
+      "source": "European Commission",
+      "published_iso": "2026-12-14T23:00:00+00:00",
+      "og_image": "https://ec.europa.eu/commission/presscorner/static/sm_ec_logo_big.jpg",
+      "excerpt": "The Commission formally proposed the Quality Jobs Act, setting rules for 'human-centric algorithmic management': workers can demand explanations and human review of major algorithmic decisions, and employers may not use such tools to process brain data or infer sensitive traits. Rapporteur reports lighter sanctions (warnings) could still be imposed purely algorithmically.",
+      "category": "politics",
       "tool": "Politics",
       "accent": "#0070f3",
       "motif": "cube",
-      "title": "김재섭 의원, AI 에이전트 시범운영 특례 도입하는 「개인정보 보호법」 개정안 대표발의",
-      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158251",
-      "source": "베이비뉴스",
-      "published_iso": "2026-12-14T13:35:10+09:00",
-      "og_image": "https://www.ibabynews.com/img/og/158251_0219a0ef.jpg",
-      "excerpt": "Rep. Kim Jae-seop filed a Personal Information Protection Act amendment creating a pilot-operation special exemption for AI agents that read email, schedule and pay on users' behalf. OFF-LIST exception: no allowed-domain outlet carried the bill.",
-      "rationale": "A new bill filed in the National Assembly that would create a pilot-operation exemption in the privacy law for AI agents acting on users' behalf. The story is about AI agents throughout. It is a separate legislative filing from the PIPC enforcement-decree AI exemption carded 11-25."
+      "rationale": "The formal legislative proposal, replacing the 12-09 leak-stage report, gives HR and workforce-AI builders binding obligations on explanation, human review and a brain-data ban."
+    },
+    {
+      "rank": 3,
+      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "source": "The Register",
+      "published_iso": "2026-12-15T13:29:00+00:00",
+      "og_image": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "Coverage of the CMA's interim order: Meta faces heavy fines if it keeps rival AI agents locked out of WhatsApp while the investigation runs (alternate source for the gov.uk release).",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "rationale": "This is a new regulatory decision, an interim order, rather than more reporting on the 12-10 probe. AI-agent makers get WhatsApp access back while the investigation runs."
+    },
+    {
+      "rank": 4,
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "source": "Axios",
+      "published_iso": "2026-12-15T11:22:33+00:00",
+      "og_image": "https://images.axios.com/IpfpEWr4NeFHYSUa-ZCL9MY7jw4=/0x0:2760x1552/1920x1080/2026/12/15/1797295825608.png?w=3840",
+      "excerpt": "Altman and Brockman took to Washington a proposal for a new AI-focused federal agency with a companion international body, which would set capability limits with safety checkpoints and inspect AI development directly or via independent experts.",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "rationale": "A frontier lab's own proposal for a licensing-style federal agency and international body with capability limits and inspections (attributed to OpenAI)."
+    },
+    {
+      "rank": 5,
+      "title": "Democratic senators introduce bill to tax AI data centers on power usage",
+      "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html",
+      "source": "Yahoo Finance",
+      "published_iso": "2026-12-15T21:59:28+00:00",
+      "og_image": "https://s.yimg.com/lo/mysterio/api/be10b323200ad8f66466b10742b0ad1cf6f362f84329f164e2fec71a90100285/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58",
+      "excerpt": "Sens. Elizabeth Warren and Lisa Blunt Rochester introduced a tiered electricity tax on large AI data centers.",
+      "category": "politics",
+      "tool": "Politics",
+      "accent": "#2ec5c5",
+      "motif": "cube",
+      "rationale": "A newly introduced bill that would price AI compute by power draw. It is distinct from the Hawley moratorium (12-10) and the Trump offshore-tax threat (11-22)."
     }
   ],
   "dedup": {
     "checks": {
-      "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/": {
+      "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
         "verdict": "new",
-        "nearest": "https://www.tokenpost.com/news/regulation/62603",
+        "nearest": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
         "new_action": ""
       },
-      "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/": {
+      "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807": {
+        "verdict": "follow-up",
+        "nearest": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
+        "new_action": "Commission formally adopted and published the Quality Jobs Act legislative proposal (IP/26/2807); the 12-09 card reported the plan at leak/draft stage."
+      },
+      "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672": {
+        "verdict": "follow-up",
+        "nearest": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "new_action": "CMA issued interim measures ordering Meta to restore rival AI agents' access to WhatsApp pending the investigation (new decision; 12-10 card was only the probe launch)."
+      },
+      "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies": {
         "verdict": "new",
-        "nearest": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+        "nearest": "https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567",
         "new_action": ""
       },
-      "https://www.etnews.com/20261214000332": {
+      "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html": {
         "verdict": "new",
-        "nearest": "https://www.etnews.com/20261209000326",
-        "new_action": ""
-      },
-      "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": {
-        "verdict": "new",
-        "nearest": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt",
-        "new_action": ""
-      },
-      "https://www.ibabynews.com/news/articleView.html?idxno=158251": {
-        "verdict": "new",
-        "nearest": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12663",
+        "nearest": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
         "new_action": ""
       }
     },
-    "note": "Post-enrichment swap (orchestrator): the 디지털투데이 BIS quantum/semiconductor export-control rule (https://www.digitaltoday.co.kr/news/articleView.html?idxno=722418) was removed. The enrichment fetch found it is about backside-power chip tech and quantum equipment, with AI mentioned only once in passing, so it fails the AI-centrality test. Replacement: 베이비뉴스 Kim Jae-seop PIPA amendment, which creates an AI-agent pilot exemption. It is a new legislative filing. Its history_match is the 11-25 PIPC enforcement-decree notice (nearest), but that was a separate government decree rather than this National Assembly bill, so the verdict is new. It is an off-list outlet, allowed as an exception because no allowed-domain outlet carried the bill. Other remaining options were rejected: Ars Spirit Airlines data sale (advocacy only, no ruling), ZDNet Korea PIPC-CEO meeting (a meeting only), Yonhap NASA/DOE AI hacking (an incident with no policy action), POLITICO Stubb/Merz and Burnham (statements only), The Register DeepSeek/Huawei (a company release note). Excluded per brief: Meta Project Vellum (books only), '모두의 AI' Yonhap/The Decoder (already the 12-14 marketing card https://www.mk.co.kr/news/it/12233047), and three follow-ups with no new action: etnews exam-cheating, POLITICO Dutch PM vs MATCH Act, and Yonhap Trump chip remark. Earlier curation: CMA WhatsApp order was removed by story_dedup as a repeat of the 12-10 card. Outlet spread: The Hill x2, 전자신문, WIRED, 베이비뉴스, so 4 distinct outlets with at most 2 per outlet."
+    "note": "Dropped as duplicates or non-new follow-ups: The Decoder 'Anthropic rejects UK Parliament's second request' (running METR-report story from 11-29; a company refusal, not a new parliamentary decision); Axios House Dems letter to Jeffries (draft letter supporting the Slotkin select committee published 11-23; not a filing); The Decoder 'Nvidia halts shipments of four chips' (same running story as 11-19 'Nvidia isn't selling any more AI chips to China', company action); VOA EU-US contact on Nvidia chips (reactive statement on the running diversion story); The Register UK PM warning (speech/commentary, continues 12-01 Burnham 'tipping point'). gov.uk CMA interim-order release was auto-dropped by story_dedup as a near-repeat of the 12-10 probe launch, but an interim order is a new decision, so it is kept via The Register version (primary unavailable in pool; enrichment may swap the url to https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp if preferred; that url is not published). Not picked (score/diversity): Yonhap US Congress request for AI-chip export-licence exception records (strong geopolitics backup #1), CBC Canada CSE cyber threat assessment (backup #2), Taipei Times Taiwan AI guidelines, etnews joint OpenAI/Anthropic/Meta threat report on Russian recruitment, Yonhap Korea cyber-AI budget (budget-line follow-up on 12-04), WXYZ Michigan AG v. Meta (AI incidental to scam-ads suit). Cross-section: marketing today did not take the CMA/WhatsApp order (its note defers it to politics); no pick overlaps Salesforce-in-Claude, Kakaopay/Muse or Google AI Max; copyright-office story (12-14) not in pool. Could not exact-grep published_urls.json (Read-only agent); the orchestrator should scan for 'Doral', 'Quality Jobs Act', 'WhatsApp', 'data center tax'."
   }
 }

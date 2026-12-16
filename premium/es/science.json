@@ -14822,6 +14822,110 @@
           "x": "Ambos resultados sugieren que revisar las predicciones de la AI junto con pistas científicas permite distinguir con más precisión cómo se unen las moléculas pequeñas y los anticuerpos a sus dianas. Predecir de antemano el modo de unión ayuda a seleccionar los candidatos a fármaco que se validarán en el laboratorio y a reducir el ensayo y error en las primeras fases del desarrollo de medicamentos. Galux, que Seok cofundó en 2020, desarrolla tecnología de diseño de proteínas de precisión con AI y lleva a cabo investigaciones conjuntas con farmacéuticas de Corea y del extranjero."
         }
       ]
+    },
+    "science/denario-cosmology-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+          "cap": "IA y humano. Crédito: Tara Winstead en Pexels"
+        },
+        {
+          "t": "p",
+          "x": "Un equipo del Cavendish Laboratory de la University of Cambridge y del Infosys-Cambridge AI Centre, junto con ENS Paris, utilizó Denario, un sistema de IA multiagente (multi-agent), para encabezar una de las tres clasificaciones del FAIR Universe Weak Lensing Uncertainty Challenge, celebrado dentro de NeurIPS en diciembre de 2025."
+        },
+        {
+          "t": "p",
+          "x": "Denario divide los problemas en tareas más pequeñas y revisa sus propios resultados; a su módulo de análisis, CMBagent, se le entregaron las soluciones y puntuaciones previas del equipo y se le pidió mejorarlas. Las mejores propuestas surgieron de una iteración frecuente human-AI (entre humanos e IA), con las personas dirigiendo el proceso y juzgando qué enfoques eran plausibles."
+        },
+        {
+          "t": "p",
+          "x": "El autor principal, Thomas Borrett, y el colíder Boris Bolliet subrayan la importancia de formar a los investigadores jóvenes para que hagan buenas preguntas. El artículo, 'Agent-driven discovery of a competitive weak lensing inference pipeline', se publicó en Communications AI & Computing."
+        }
+      ]
+    },
+    "science/cornell-ai-writing-networks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+          "cap": "Humanos e IA trabajando juntos podrían abrir posibilidades creativas que ninguno alcanza por separado. Crédito: AI/ScienceDaily.com"
+        },
+        {
+          "t": "p",
+          "x": "Una nueva investigación dirigida por Cornell University, 'Hybrid Human-AI Societies Balance Creativity and Diversity', publicada en PNAS, reclutó a 879 participantes para grupos solo humanos (human-only), solo de IA (AI-only) y mixtos, que seleccionaron y revisaron repetidamente relatos breves a lo largo de 25 rondas. Los agentes de IA funcionaban con GPT-4o de OpenAI, con pruebas complementarias en Claude de Anthropic."
+        },
+        {
+          "t": "p",
+          "x": "Cerca de 600 participantes adicionales calificaron como más creativas las revisiones generadas por IA (AI-generated). Los agentes de IA solían transformar el escenario, con frecuencia hacia el espacio exterior, mientras que los humanos conservaban los elementos centrales del relato. Pero las historias de las redes AI-only evolucionaron en direcciones similares y fueron menos diversas que las de las redes human-only."
+        },
+        {
+          "t": "p",
+          "x": "Los grupos mixtos lograron el mejor equilibrio entre creatividad y diversidad. \"Ocurrió algo mágico cuando juntamos a la IA y a los humanos: obtuvimos lo mejor de ambos\", dijo el autor principal Nori Jacoby."
+        }
+      ]
+    },
+    "science/spring8-accelerator-preference": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+          "cap": "Ilustración del método y de sus dos flujos operativos, distintos pero compatibles. Crédito: Nature Machine Intelligence (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores dirigidos por el Dr. Andreas Döpp, del Center for Advanced Laser Applications de LMU Munich, junto con socios en Japón, hicieron que una red neuronal aprendiera el criterio experto a partir de comparaciones por pares en lugar de reglas formales. \"Hasta ahora se esperaba que los expertos tradujeran su intuición en fórmulas\", explica Döpp."
+        },
+        {
+          "t": "p",
+          "x": "Probado en un acelerador láser-plasma compacto en SPring-8, con el físico de Osaka University Zhan Jin aportando las comparaciones, el método optimizó haces de electrones para un láser de electrones libres y superó los objetivos definidos a mano. Como estima los objetivos y su propia incertidumbre, reduce el reward hacking. El artículo, 'User-aligned optimization of a compact particle accelerator', aparece en Nature Machine Intelligence."
+        }
+      ]
+    },
+    "science/hku-idid-dyslexia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+          "cap": "La profesora Shelley Xiuli Tong y su equipo. Crédito: The University of Hong Kong"
+        },
+        {
+          "t": "p",
+          "x": "Investigadores dirigidos por la profesora Shelley Xiuli Tong, del Speech, Language and Reading Lab de HKU, desarrollaron I-DID (Integrated Dyslexic Interface Design), una plataforma AI-based (basada en IA) para detectar y apoyar la dislexia Chinese-English (chino-inglés), con juegos de aprendizaje adaptativos ofrecidos a través de la app I-DID Carnival."
+        },
+        {
+          "t": "p",
+          "x": "Las pruebas con 1,336 participantes (431 niños y 905 adultos) mostraron que los niños en riesgo puntuaban más bajo sobre todo en lenguaje y lectoescritura, pero de forma similar a sus pares en creatividad y habilidades socioemocionales. Las dificultades de lectura en chino y en inglés eran distintas, y a lo largo de 18 juegos de entrenamiento los niños mejoraron de forma constante."
+        }
+      ]
+    },
+    "science/anthropic-alpoge-math-verified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "Por lo que parece ya la vez número 100 este año, el mundo de las matemáticas nunca volverá a ser el mismo."
+        },
+        {
+          "t": "p",
+          "x": "La semana pasada, el matemático Levent Alpöge, empleado de la empresa de inteligencia artificial Anthropic, publicó en X un mensaje sobre 41 nuevas demostraciones matemáticas que había encontrado con una versión interna de Claude y la ayuda de otro investigador humano anónimo. Ahora Andrew Sutherland, matemático del Massachusetts Institute of Technology, ha verificado las demostraciones, que resuelven muchos de los problemas más importantes de la teoría de números y podrían transformar por completo la disciplina."
+        },
+        {
+          "t": "p",
+          "x": "“El 12 de diciembre Levent me envió demostraciones en Lean de las 41 afirmaciones que publicó el 7 de diciembre”, dice Sutherland, en referencia al lenguaje de programación Lean, creado para comprobar automáticamente la corrección de una demostración matemática. “Ya he verificado las 41”."
+        },
+        {
+          "t": "p",
+          "x": "Las demostraciones ya han provocado un choque público entre Anthropic y su empresa rival, OpenAI. Alpöge afirmó haber resuelto los problemas sin aportar ninguna demostración real, una práctica mal vista en los círculos matemáticos tradicionales. Después, Dan Roberts, empleado de OpenAI, anunció en X que el equipo de matemáticas de su empresa había publicado resultados que coincidían con varias de las afirmaciones de Alpöge. Sutherland completó la verificación y publicó los detalles, junto con las demostraciones en Lean de Alpöge, en su sitio web personal. “Lo esencial de publicar estas verificaciones es que otros puedan confirmarlas de forma independiente”, afirma."
+        },
+        {
+          "t": "p",
+          "x": "“Parecen dos adolescentes intentando superarse el uno al otro”, dice Lauren Williams, matemática de Harvard University. “Y no les importa cuál sea el daño colateral”."
+        }
+      ]
     }
   }
 }

@@ -19205,6 +19205,128 @@
           "x": "처리는 클라우드 렌더링 서비스가 아니라 사용자 컴퓨터에서 로컬로 돈다. VAELIS 가격은 12월 20일까지 $99, 12월 31일까지 $149, 2027년 1월 1일부터는 $199다. 14일 무료 체험도 있다."
         }
       ]
+    },
+    "music/elevenlabs-dubbing-v25-sing": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ElevenLabs가 오늘 Eleven Dubbing v2.5를 내놓는다. 원래 화자의 감정과 연기를 살려, 더빙한 목소리가 자연스럽고 원본에 충실하게 들리도록 만든 모델이다. 회사가 아는 한 노래까지 하는 더빙 모델은 이번이 처음이다. Dubbing v2.5는 90개가 넘는 언어에서도 화자를 알아볼 수 있게 유지한다. 출시 시점부터 Vimeo, monday.com, eToro가 쓴다."
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+          "cap": "Dubbing v2.5 평가"
+        },
+        {
+          "t": "p",
+          "x": "내부 평가 결과 Eleven Dubbing v2보다 단어 오류율은 60%, 더빙되지 않은 구간은 64%, 중복 보이스오버는 96%, 원어 억양 유출은 51% 줄었다."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5는 음악을 직접 다룬다. full-mix 오디오나 영상 파일을 넣으면 스템 분리나 보컬 분리를 거치지 않고 현지화된 보컬이 담긴 풀 믹스가 나온다. 팝, 힙합, 록, 컨트리, R&B 어디서든 전달력을 지키고, 리듬과 음정이 그대로라 더빙한 보컬이 음악과 어긋나지 않는다. Vimeo의 AI 리드 Alessandro Pedrani는 \"Dubbing v2.5는 노래하는 동안 음정이 완벽하게 맞는다\"고 말했다."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5는 오늘부터 ElevenCreative, ElevenAPI, ElevenMusic에서 쓸 수 있다."
+        }
+      ]
+    },
+    "music/pnk-audio-korean-instruments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+          "cap": "대한민국 국기"
+        },
+        {
+          "t": "p",
+          "x": "한국 스타트업 PNK Audio가 AI를 색다르게 쓴다. 전 세계 프로듀서가 쓸 수 있는 한국 전통 악기의 가상 버전을 만든다."
+        },
+        {
+          "t": "p",
+          "x": "Chosun Biz 보도에 따르면 회사는 가야금, 해금, 장구 등을 연주하는 음악가들을 녹음해 그 소리로 가상 버전을 만든다."
+        }
+      ]
+    },
+    "music/abramus-brazil-ai-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+          "cap": "창작 부문(creative-sector) 단체들이 낸 공개서한은 브라질 AI 법안의 저작권 보호 문제를 다룬다."
+        },
+        {
+          "t": "p",
+          "x": "Abramus와 Autvis가 다른 창작 부문 단체 37곳과 함께 브라질 의원들에게 PL nº 2338/2023에서 저작권과 저작인접권을 보호하라고 촉구했다. 브라질의 인공지능 규제 체계를 마련하는 법안이다. 이들은 공개서한에서 생성형 AI 시스템을 학습시키고 활용할 때 보호 저작물을 어떻게 쓸지 정한 규칙을 요구했다."
+        },
+        {
+          "t": "p",
+          "x": "연방 하원의원들에게 보낸 서한이 요구하는 보호 장치는 세 가지다. 보호 저작물을 쓰기 전 사전 라이선스, 각 AI 제품이나 서비스에 쓰인 콘텐츠의 실질적 투명성, 직접 협상이나 집중 관리로 이뤄지는 권리자 공정 보상이다."
+        },
+        {
+          "t": "p",
+          "x": "서명 단체들은 생성형 AI 시스템의 개발자와 이용자가 자신들의 어떤 저작물을 썼는지 권리자가 알아야 하고, 그 사용을 제한할 수도 있어야 한다고 말한다. 옵트아웃(opt-out) 장치를 둔다면 적용 대상 콘텐츠와 사용 유형을 명시해야 한다는 입장이다. 서한은 브라질 연방 헌법 제5조 XXVII와 베른 협약을 인용하며, 보호 장치가 분명해지면 저작권 소송이 줄어든다고 주장한다. 단체들은 창작 산업이 브라질 GDP의 약 3%를 차지한다고 밝혔다."
+        }
+      ]
+    },
+    "music/billboard-artist-identity-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+          "cap": "Market Opener"
+        },
+        {
+          "t": "p",
+          "x": "AI 시대에 아티스트의 이름, 이미지, 초상, 목소리 권리는 어느 때보다 값지다. 그 돈은 누구 몫일까. 올해 초 Taylor Swift, Lionel Richie, Matthew McConaughey는 자기 목소리를 상표로 등록하는 신청을 시작했다."
+        },
+        {
+          "t": "p",
+          "x": "전문가들은 이름·이미지·초상·목소리(NILV) 권리 시장이 AI 라이선스 계약과 Eleven Labs 같은 음성 기업 덕분에 수십억 달러 규모(multibillion-dollar) 산업으로 불어나고 있다고 본다. Vermillio 창업자/CEO Dan Neely는 초상 사용이 2028년까지 \"$100 billion\" 규모 사업이 되리라고 주장한다."
+        },
+        {
+          "t": "p",
+          "x": "Spotify, Udio, KLAY, Suno 등은 아티스트의 이름과 목소리를 쓰는 AI 제품을 준비 중이다. 그런데 아티스트는 마스터와 퍼블리싱 권리를 넘긴 뒤에도 이 권리만은 쥐고 있는 경우가 많다. 참여할지 빠질지는 그들이 정한다. 이제 일부 카탈로그 거래에 NILV 권리가 들어가면서 가격이 오르고 있다."
+        },
+        {
+          "t": "p",
+          "x": "문제는 따로 있다. AI 딥페이크가 라이선스를 받은 음성 계약보다 훨씬 흔하고, NILV 권리는 주 차원에서만 보호된다. RIAA 회장/CEO Mitch Glazier는 연방 차원의 NO FAKES Act 통과를 밀고 있지만, 이 법안은 처음 발의되고 세 해가 지나도록 통과되지 못했다."
+        }
+      ]
+    },
+    "music/suno-v61-wild": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1은 오늘부터 구독자에게 풀린다. 커뮤니티 피드백에서 나온 개선점을 구체적으로 반영했다. 바탕이 된 v6는 Suno가 업계 파트너 WMG, BMG, Believe와 함께 개발하는 모델 세대다."
+        },
+        {
+          "t": "p",
+          "x": "v6를 두고 가장 많이 나온 불만은 먹먹한 음질과, 곡이 길어질수록 음질이 떨어지는 문제였다. 새 모델은 음질을 고르게 유지하는 쪽으로 조정됐다. 보컬은 깨끗해지고 여러 언어에서 발음이 더 정확해졌다. 악기 소리는 더 선명하고 힘 있어졌으며, 품질이 곡 처음부터 끝까지 유지되고 보컬과 악기 사이 스템 번짐도 줄었다."
+        },
+        {
+          "t": "p",
+          "x": "v6.1은 길고 자세한 프롬프트를 더 잘 따른다. MIDI 컨디셔닝도 개선돼 프롬프트로 지정한 멜로디나 악보에 한층 가깝게 맞춘다. 대괄호 안에 넣는 프로덕션 큐에도 더 잘 반응해 듀엣 만들기가 한결 수월해졌다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1-wild는 예측 가능성을 조금 내주고 폭을 넓혔다. v6-wild의 다채로운 악기 구성과 톤, 음색은 그대로 살리면서 생성할 때마다 멜로디도 더 다양하게 내놓고, 비주류 장르에도 강하다. 펑크 곡에는 거친 보컬이 붙고 미니멀한 실험 트랙은 악기 사이 여백을 그대로 지킨다."
+        }
+      ]
     }
   }
 }

@@ -19265,6 +19265,110 @@
           "x": "두 성과는 AI 예측 결과를 과학적 단서와 함께 검토하면 저분자와 항체의 표적 결합 방식을 더 정확히 가려낼 수 있음을 시사한다. 결합 방식을 미리 예측하면 실험으로 검증할 약물 후보를 선별하고 신약 개발 초기 시행착오를 줄이는 데 도움이 된다. 석 교수가 2020년 공동 창업한 갤럭스는 AI 정밀 단백질 설계 기술을 개발하며 국내외 제약사와 공동 연구를 진행하고 있다."
         }
       ]
+    },
+    "science/denario-cosmology-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+          "cap": "AI와 인간. 사진: Tara Winstead, Pexels 제공"
+        },
+        {
+          "t": "p",
+          "x": "University of Cambridge의 Cavendish Laboratory와 Infosys-Cambridge AI Centre 연구팀은 ENS Paris와 손잡고 멀티에이전트(multi-agent) AI 시스템 Denario를 써서 FAIR Universe Weak Lensing Uncertainty Challenge 순위표 세 개 가운데 하나에서 정상에 올랐다. 대회는 2025년 12월 NeurIPS의 일환으로 열렸다."
+        },
+        {
+          "t": "p",
+          "x": "Denario는 문제를 작은 과제로 쪼개고 결과를 스스로 점검한다. 연구팀은 분석 모듈 CMBagent에 팀의 이전 풀이와 점수를 넣어 주고 더 낫게 고치도록 했다. 최고 성적은 인간과 AI가 자주 주고받은 반복 작업(human-AI iteration)에서 나왔다. 과정을 이끌고 어느 접근이 타당한지 가린 건 사람이었다."
+        },
+        {
+          "t": "p",
+          "x": "주저자 Thomas Borrett와 공동 책임자 Boris Bolliet는 젊은 연구자에게 좋은 질문을 던지는 법을 가르치는 일이 중요하다고 강조한다. 논문 'Agent-driven discovery of a competitive weak lensing inference pipeline'은 Communications AI & Computing에 실렸다."
+        }
+      ]
+    },
+    "science/cornell-ai-writing-networks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+          "cap": "인간과 AI가 함께 일하면 어느 한쪽만으로는 닿지 못하는 창의적 가능성이 열릴 수 있다. 사진: AI/ScienceDaily.com"
+        },
+        {
+          "t": "p",
+          "x": "Cornell University가 이끈 새 연구 'Hybrid Human-AI Societies Balance Creativity and Diversity'(PNAS)는 참가자 879명을 모아 인간만(human-only), AI만(AI-only), 둘을 섞은 집단을 꾸렸다. 각 집단은 25라운드에 걸쳐 짧은 이야기를 고르고 고쳐 쓰기를 되풀이했다. AI 에이전트는 OpenAI의 GPT-4o로 돌렸고 Anthropic의 Claude로 보조 실험도 했다."
+        },
+        {
+          "t": "p",
+          "x": "따로 모은 참가자 약 600명은 AI가 만든(AI-generated) 수정본을 더 창의적이라고 봤다. AI 에이전트는 배경을 자주 바꿨고 무대를 우주로 옮기는 일도 잦았다. 사람은 이야기의 핵심 요소를 지켰다. 다만 AI-only 네트워크의 이야기는 비슷한 쪽으로 흘러 human-only 네트워크보다 다양성이 떨어졌다."
+        },
+        {
+          "t": "p",
+          "x": "창의성과 다양성의 균형은 혼합 집단이 가장 잘 잡았다. 교신저자 Nori Jacoby는 \"AI와 인간을 함께 두자 마법 같은 일이 일어났다. 양쪽의 장점을 모두 얻었다\"고 말했다."
+        }
+      ]
+    },
+    "science/spring8-accelerator-preference": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+          "cap": "방법과 서로 다르지만 호환되는 두 가지 운용 흐름을 보여주는 그림. 출처: Nature Machine Intelligence (2026)"
+        },
+        {
+          "t": "p",
+          "x": "LMU Munich의 Center for Advanced Laser Applications에서 Dr. Andreas Döpp가 이끈 연구진은 일본 협력 기관과 함께 신경망이 공식 규칙이 아니라 쌍별 비교로 전문가의 판단을 익히게 했다. Döpp는 \"지금까지 전문가들은 자신의 직관을 수식으로 옮겨야 했다\"고 말한다."
+        },
+        {
+          "t": "p",
+          "x": "시험은 SPring-8의 소형 레이저플라스마 가속기에서 했고, 비교 판단은 Osaka University 물리학자 Zhan Jin이 맡았다. 이 방법은 자유전자레이저용 전자빔을 최적화해 사람이 직접 정한 목표보다 나은 결과를 냈다. 목표와 자기 불확실성을 함께 추정하니 보상 해킹도 덜하다. 논문 'User-aligned optimization of a compact particle accelerator'는 Nature Machine Intelligence에 실렸다."
+        }
+      ]
+    },
+    "science/hku-idid-dyslexia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+          "cap": "Shelley Xiuli Tong 교수와 연구팀. 사진: The University of Hong Kong"
+        },
+        {
+          "t": "p",
+          "x": "HKU Speech, Language and Reading Lab의 Shelley Xiuli Tong 교수 연구진이 중국어-영어(Chinese-English) 난독증을 선별하고 지원하는 AI 기반(AI-based) 플랫폼 I-DID(Integrated Dyslexic Interface Design)를 만들었다. 적응형 학습 게임은 I-DID Carnival 앱에 담겼다."
+        },
+        {
+          "t": "p",
+          "x": "참가자 1,336명(아동 431명, 성인 905명)을 시험한 결과 위험군 아동은 주로 언어와 읽기·쓰기 점수가 낮았다. 창의성과 사회·정서 기술은 또래와 다르지 않았다. 중국어와 영어의 읽기 어려움은 서로 구별됐고, 아이들은 18개 훈련 게임 전반에서 꾸준히 나아졌다."
+        }
+      ]
+    },
+    "science/anthropic-alpoge-math-verified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "올해만 벌써 100번째쯤 하는 말 같지만, 수학계는 이제 예전으로 돌아가지 못한다."
+        },
+        {
+          "t": "p",
+          "x": "지난주 인공지능 기업 Anthropic 직원이자 수학자인 Levent Alpöge가 X에 글을 올렸다. 익명의 다른 인간 연구자와 함께 Claude 내부 버전으로 찾아낸 새 수학 증명 41개에 관한 글이었다. 이 증명들을 이제 매사추세츠공과대학(Massachusetts Institute of Technology) 수학자 Andrew Sutherland가 검증했다. 정수론에서 손꼽히는 중요한 문제 다수를 푸는 결과로, 분야 전체를 바꿔 놓을 수도 있다."
+        },
+        {
+          "t": "p",
+          "x": "“12월 12일 Levent가 12월 7일에 올린 41개 주장의 Lean 증명을 보내왔습니다.” Sutherland의 말이다. Lean은 수학 증명이 맞는지 자동으로 검사하려고 만든 프로그래밍 언어다. “이제 41개를 모두 검증했습니다.”"
+        },
+        {
+          "t": "p",
+          "x": "이 증명들을 두고 Anthropic과 경쟁사 OpenAI는 벌써 공개적으로 부딪쳤다. Alpöge는 실제 증명을 내놓지 않은 채 문제를 풀었다고 주장했다. 전통 수학계가 탐탁지 않게 여기는 관행이다. 그러자 OpenAI 직원 Dan Roberts가 자사 수학팀이 Alpöge의 주장 여럿과 겹치는 결과를 공개했다고 X에 밝혔다. Sutherland는 검증을 마친 뒤 세부 내용을 Alpöge의 Lean 증명과 함께 개인 웹사이트에 올렸다. “이 검증 결과를 올리는 핵심은 다른 사람들이 독립적으로 확인할 수 있게 하는 데 있습니다.” 그의 설명이다."
+        },
+        {
+          "t": "p",
+          "x": "하버드대학교(Harvard University) 수학자 Lauren Williams는 “사춘기 소년 둘이 서로 이기려고 다투는 것 같습니다”라며 “그로 인한 부수적 피해가 어떻든 신경 쓰지 않습니다”라고 꼬집었다."
+        }
+      ]
     }
   }
 }

@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "science",
   "cards": [
     {
-      "id": "anthropic-alpoge-math-verified",
+      "id": "polymathic-fake-universes",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Anthropic의 수학\n결과, 독립 검증 통과",
-      "body": "Alpoge가 Claude로 낸 정수론 결과 수십 건을 외부 수학자가 확인했다.",
-      "mini_headline": "Anthropic 수학 결과 검증",
+      "headline": "가짜 우주에서 시험한\nAI의 과학적 창의성",
+      "body": "LLMs 16종 가운데 Claude Opus 4.7이 우주 22개의 절반을 풀었다.",
+      "mini_headline": "가짜 우주를 탐사한 AI 모델",
       "tool": "Science",
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+      "source": "Tech Xplore (Simons Foundation)",
+      "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
       "accent": "#2ec5c5",
       "motif": "sphere",
       "full": {
@@ -19,197 +19,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+            "cap": "DiscoverPhysics 벤치마크 파이프라인 구성도. 출처: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
           },
           {
             "t": "p",
-            "x": "올해만 벌써 100번째쯤 하는 말 같지만, 수학계는 이제 예전으로 돌아가지 못한다."
+            "x": "Simons Foundation 산하 Flatiron Institute와 New York University 연구진이 Princeton University 박사과정생 Lindsay Smith, Matt Wiemann, Polymathic AI 이니셔티브와 함께 대형 언어 모델 16종을 시험했다. 무대는 물리 법칙을 바꿔 놓은 모의 우주 22개. 모델은 실험을 직접 설계하고 돌려서 그 법칙을 찾아내야 했다."
           },
           {
             "t": "p",
-            "x": "지난주 인공지능 기업 Anthropic 직원이자 수학자인 Levent Alpöge가 X에 글을 올렸다. 익명의 다른 인간 연구자와 함께 Claude 내부 버전으로 찾아낸 새 수학 증명 41개에 관한 글이었다. 이 증명들을 이제 매사추세츠공과대학(Massachusetts Institute of Technology) 수학자 Andrew Sutherland가 검증했다. 정수론에서 손꼽히는 중요한 문제 다수를 푸는 결과로, 분야 전체를 바꿔 놓을 수도 있다."
+            "x": "가장 성적이 좋은 Claude Opus 4.7도 세계의 절반만 풀었고, 첫 시도에 맞힌 비율은 26%에 그쳤다. 두 번째 자리는 여덟 개 세계를 푼 OpenAI의 GPT-5.5가 차지했다. 많은 LLMs가 팽창하는 우주에서 막혔고 암흑물질이나 여분 차원 앞에서는 더 고전했다."
           },
           {
             "t": "p",
-            "x": "“12월 12일 Levent가 12월 7일에 올린 41개 주장의 Lean 증명을 보내왔습니다.” Sutherland의 말이다. Lean은 수학 증명이 맞는지 자동으로 검사하려고 만든 프로그래밍 언어다. “이제 41개를 모두 검증했습니다.”"
-          },
-          {
-            "t": "p",
-            "x": "이 증명들을 두고 Anthropic과 경쟁사 OpenAI는 벌써 공개적으로 부딪쳤다. Alpöge는 실제 증명을 내놓지 않은 채 문제를 풀었다고 주장했다. 전통 수학계가 탐탁지 않게 여기는 관행이다. 그러자 OpenAI 직원 Dan Roberts가 자사 수학팀이 Alpöge의 주장 여럿과 겹치는 결과를 공개했다고 X에 밝혔다. Sutherland는 검증을 마친 뒤 세부 내용을 Alpöge의 Lean 증명과 함께 개인 웹사이트에 올렸다. “이 검증 결과를 올리는 핵심은 다른 사람들이 독립적으로 확인할 수 있게 하는 데 있습니다.” 그의 설명이다."
-          },
-          {
-            "t": "p",
-            "x": "하버드대학교(Harvard University) 수학자 Lauren Williams는 “사춘기 소년 둘이 서로 이기려고 다투는 것 같습니다”라며 “그로 인한 부수적 피해가 어떻든 신경 쓰지 않습니다”라고 꼬집었다."
+            "x": "확장 테스트에서는 Claude Fable 5와 두 번째 성적의 Claude Opus 5.5가 세계의 사분의 삼 가까이를 통과했다. 그래도 여분 차원과 암흑물질은 여전히 벽이었다. 약한 모델은 반대 증거가 나와도 가설을 놓지 않았고, 강한 모델은 자기 생각을 반증할 실험을 짰다. 연구는 arXiv 프리프린트로 공개됐고 Sydney에서 열린 NeurIPS 2026에서 발표됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Anthropic math results\npass an independent check",
-          "body": "An outside mathematician confirmed the logic behind dozens of number-theory results Alpoge produced with Claude.",
-          "mini_headline": "Anthropic math results verified",
+          "headline": "AI models probe fake universes\nto test scientific creativity",
+          "body": "Of 16 LLMs tested, Claude Opus 4.7 solved half of 22 simulated universes, but extra dimensions proved especially hard.",
+          "mini_headline": "AI models probe fake universes",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "Schematic of the DiscoverPhysics benchmarking pipeline. Credit: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "For what feels like the 100th time this year, the math world will never be the same."
+                "x": "Researchers from the Simons Foundation's Flatiron Institute and New York University, with Princeton University doctoral students Lindsay Smith and Matt Wiemann and the Polymathic AI initiative, tested 16 large language models on 22 simulated universes with altered physical laws. The models had to work out those laws by designing and running experiments."
               },
               {
                 "t": "p",
-                "x": "Last week mathematician Levent Alpöge, an employee of the artificial intelligence company Anthropic, posted on X about 41 new math proofs he had found using an internal version of Claude with the help of another anonymous human researcher. Now Andrew Sutherland, a mathematician at the Massachusetts Institute of Technology, has verified the proofs, which resolve many of the most important problems in number theory and have the potential to completely transform the subject."
+                "x": "Even the best performer of this batch, Claude Opus 4.7, succeeded with only half of the worlds (and only 26% on its first try); OpenAI's GPT-5.5 came in second with eight worlds solved. An expanding universe stumped many of the LLMs, and dark matter or extra dimensions proved even more challenging."
               },
               {
                 "t": "p",
-                "x": "“On December 12 Levent sent me Lean proofs of the 41 claims he posted on December 7,” Sutherland says, referring to the Lean programming language that was built to automatically check a mathematical proof’s correctness. “I have now verified all 41.”"
-              },
-              {
-                "t": "p",
-                "x": "The proofs have already led to a public clash between Anthropic and its rival company, OpenAI. Alpöge claimed to have solved the problems without providing any actual proof—a practice frowned upon within traditional math circles. Then OpenAI employee Dan Roberts announced on X that his company’s math team had released results that overlapped with a number of Alpöge’s claims. Sutherland completed the verification and posted the details, along with Alpöge's Lean proofs, on his personal website. “The key point of posting these verifications is that others can independently confirm them,” he says."
-              },
-              {
-                "t": "p",
-                "x": "“This feels like two teenage boys trying to one-up each other,” says Lauren Williams, a mathematician at Harvard University. “And they don’t care what the collateral damage is.”"
+                "x": "In an expanded test, Claude Fable 5 and second-place Claude Opus 5.5 each passed nearly three-fourths of the worlds, but still struggled with extra dimensions or dark matter. Weaker models clung to hypotheses despite contrary evidence, while stronger ones designed tests to refute their own ideas. The work, a preprint on arXiv, was presented at NeurIPS 2026 in Sydney."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Anthropic의 수학\n결과, 독립 검증 통과",
-          "body": "Alpoge가 Claude로 낸 정수론 결과 수십 건을 외부 수학자가 확인했다.",
-          "mini_headline": "Anthropic 수학 결과 검증",
+          "headline": "가짜 우주에서 시험한\nAI의 과학적 창의성",
+          "body": "LLMs 16종 가운데 Claude Opus 4.7이 우주 22개의 절반을 풀었다.",
+          "mini_headline": "가짜 우주를 탐사한 AI 모델",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics 벤치마크 파이프라인 구성도. 출처: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "올해만 벌써 100번째쯤 하는 말 같지만, 수학계는 이제 예전으로 돌아가지 못한다."
+                "x": "Simons Foundation 산하 Flatiron Institute와 New York University 연구진이 Princeton University 박사과정생 Lindsay Smith, Matt Wiemann, Polymathic AI 이니셔티브와 함께 대형 언어 모델 16종을 시험했다. 무대는 물리 법칙을 바꿔 놓은 모의 우주 22개. 모델은 실험을 직접 설계하고 돌려서 그 법칙을 찾아내야 했다."
               },
               {
                 "t": "p",
-                "x": "지난주 인공지능 기업 Anthropic 직원이자 수학자인 Levent Alpöge가 X에 글을 올렸다. 익명의 다른 인간 연구자와 함께 Claude 내부 버전으로 찾아낸 새 수학 증명 41개에 관한 글이었다. 이 증명들을 이제 매사추세츠공과대학(Massachusetts Institute of Technology) 수학자 Andrew Sutherland가 검증했다. 정수론에서 손꼽히는 중요한 문제 다수를 푸는 결과로, 분야 전체를 바꿔 놓을 수도 있다."
+                "x": "가장 성적이 좋은 Claude Opus 4.7도 세계의 절반만 풀었고, 첫 시도에 맞힌 비율은 26%에 그쳤다. 두 번째 자리는 여덟 개 세계를 푼 OpenAI의 GPT-5.5가 차지했다. 많은 LLMs가 팽창하는 우주에서 막혔고 암흑물질이나 여분 차원 앞에서는 더 고전했다."
               },
               {
                 "t": "p",
-                "x": "“12월 12일 Levent가 12월 7일에 올린 41개 주장의 Lean 증명을 보내왔습니다.” Sutherland의 말이다. Lean은 수학 증명이 맞는지 자동으로 검사하려고 만든 프로그래밍 언어다. “이제 41개를 모두 검증했습니다.”"
-              },
-              {
-                "t": "p",
-                "x": "이 증명들을 두고 Anthropic과 경쟁사 OpenAI는 벌써 공개적으로 부딪쳤다. Alpöge는 실제 증명을 내놓지 않은 채 문제를 풀었다고 주장했다. 전통 수학계가 탐탁지 않게 여기는 관행이다. 그러자 OpenAI 직원 Dan Roberts가 자사 수학팀이 Alpöge의 주장 여럿과 겹치는 결과를 공개했다고 X에 밝혔다. Sutherland는 검증을 마친 뒤 세부 내용을 Alpöge의 Lean 증명과 함께 개인 웹사이트에 올렸다. “이 검증 결과를 올리는 핵심은 다른 사람들이 독립적으로 확인할 수 있게 하는 데 있습니다.” 그의 설명이다."
-              },
-              {
-                "t": "p",
-                "x": "하버드대학교(Harvard University) 수학자 Lauren Williams는 “사춘기 소년 둘이 서로 이기려고 다투는 것 같습니다”라며 “그로 인한 부수적 피해가 어떻든 신경 쓰지 않습니다”라고 꼬집었다."
+                "x": "확장 테스트에서는 Claude Fable 5와 두 번째 성적의 Claude Opus 5.5가 세계의 사분의 삼 가까이를 통과했다. 그래도 여분 차원과 암흑물질은 여전히 벽이었다. 약한 모델은 반대 증거가 나와도 가설을 놓지 않았고, 강한 모델은 자기 생각을 반증할 실험을 짰다. 연구는 arXiv 프리프린트로 공개됐고 Sydney에서 열린 NeurIPS 2026에서 발표됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Anthropicの数学成果\n独立検証を通過",
-          "body": "外部の数学者が、AlpogeがClaudeで導いた数十件の数論結果の論理を確認した。",
-          "mini_headline": "Anthropicの数学成果を検証",
+          "headline": "AIモデル、偽の宇宙で\n科学的創造性を試す",
+          "body": "検証した16のLLMsのうち、Claude Opus 4.7が模擬宇宙22個の半分を解いた。",
+          "mini_headline": "AIモデル、偽の宇宙を探る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics ベンチマークのパイプライン概略図。出典：arXiv (2026)。DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "今年に入ってもう100回目のように感じられるが、数学の世界は二度と元には戻らない。"
+                "x": "Simons Foundation の Flatiron Institute と New York University の研究者は、Princeton University の博士課程生 Lindsay Smith、Matt Wiemann、そして Polymathic AI イニシアチブとともに、物理法則を書き換えた22の模擬宇宙で16の大規模言語モデルを試した。モデルは自ら実験を設計・実行し、その法則を突き止める必要があった。"
               },
               {
                 "t": "p",
-                "x": "先週、人工知能企業Anthropicの社員である数学者Levent Alpögeは、匿名の別の人間の研究者の協力を得て、Claudeの社内版を使って見つけた41件の新しい数学の証明についてXに投稿した。そして今回、マサチューセッツ工科大学(Massachusetts Institute of Technology)の数学者Andrew Sutherlandがこれらの証明を検証した。これらの証明は数論で最も重要な問題の多くを解決するもので、この分野を根本から変える可能性を秘めている。"
+                "x": "今回の最高成績だった Claude Opus 4.7 でさえ解けたのは世界の半分にとどまり、初回の成功率は26%だった。OpenAI の GPT-5.5 は八つの世界を解いて二番手となった。膨張する宇宙には多くの LLMs がつまずき、暗黒物質や余剰次元はさらに難しかった。"
               },
               {
                 "t": "p",
-                "x": "「12月12日、Leventが12月7日に投稿した41件の主張のLean証明を送ってきた」とSutherlandは言う。Leanは、数学の証明の正しさを自動的に確かめるために作られたプログラミング言語だ。「現在、41件すべてを検証し終えた」"
-              },
-              {
-                "t": "p",
-                "x": "これらの証明は早くも、Anthropicとライバル企業OpenAIの間の公然たる衝突を招いている。Alpögeは実際の証明を示さずに問題を解いたと主張した。伝統的な数学界では眉をひそめられるやり方だ。その後、OpenAI社員のDan Robertsが、自社の数学チームがAlpögeの主張のいくつかと重なる結果を公開したとXで発表した。Sutherlandは検証を終え、その詳細をAlpögeのLean証明とともに個人のウェブサイトに掲載した。「これらの検証結果を公開する要点は、ほかの人が独立して確認できることにある」と彼は言う。"
-              },
-              {
-                "t": "p",
-                "x": "「十代の少年二人が互いに張り合っているように感じる」と、ハーバード大学(Harvard University)の数学者Lauren Williamsは言う。「しかも彼らは、巻き添えの被害がどうなろうと気にしていない」"
+                "x": "拡張テストでは Claude Fable 5 と二番手の Claude Opus 5.5 がそれぞれ世界の四分の三近くを通過したが、余剰次元や暗黒物質には依然として苦戦した。弱いモデルは反証があっても仮説に固執し、強いモデルは自らの考えを否定するための検証を設計した。arXiv のプレプリントとして公開されたこの研究は、Sydney で開かれた NeurIPS 2026 で発表された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Anthropic数学成果\n通过独立验证",
-          "body": "一位外部数学家确认了Alpoge借助Claude得出的数十项数论结果的逻辑。",
-          "mini_headline": "Anthropic数学成果获验证",
+          "headline": "AI模型探索假宇宙\n检验科学创造力",
+          "body": "在测试的16个LLMs中，Claude Opus 4.7解出22个模拟宇宙的一半。",
+          "mini_headline": "AI模型探索假宇宙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics 基准测试流程示意图。来源：arXiv (2026)。DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "今年以来仿佛已是第100次，数学界将再也不会和从前一样。"
+                "x": "来自 Simons Foundation 旗下 Flatiron Institute 和 New York University 的研究人员，与 Princeton University 博士生 Lindsay Smith、Matt Wiemann 以及 Polymathic AI 项目合作，在22个物理定律被改动的模拟宇宙中测试了16个大语言模型。模型必须自行设计并开展实验，找出这些定律。"
               },
               {
                 "t": "p",
-                "x": "上周，人工智能公司Anthropic的员工、数学家Levent Alpöge在X上发布了41项新的数学证明，这些证明是他在另一位匿名人类研究者的协助下，借助Claude的内部版本发现的。如今，麻省理工学院（Massachusetts Institute of Technology）数学家Andrew Sutherland已验证了这些证明。它们解决了数论中许多最重要的问题，有可能彻底改变这一学科。"
+                "x": "即便是本轮表现最好的 Claude Opus 4.7，也只解出一半的世界（首次尝试成功率仅为26%）；OpenAI 的 GPT-5.5 解出八个世界，位居第二。膨胀宇宙难住了许多 LLMs，暗物质或额外维度则更具挑战。"
               },
               {
                 "t": "p",
-                "x": "“12月12日，Levent把他12月7日发布的41项论断的Lean证明发给了我，”Sutherland说。Lean是一种专为自动检查数学证明正确性而构建的编程语言。“现在41项我已全部验证。”"
-              },
-              {
-                "t": "p",
-                "x": "这些证明已引发Anthropic与其竞争对手OpenAI之间的公开交锋。Alpöge声称已解决这些问题，却没有给出任何实际证明——这在传统数学圈里并不受欢迎。随后，OpenAI员工Dan Roberts在X上宣布，其公司的数学团队已发布与Alpöge多项论断相重叠的结果。Sutherland完成验证后，将细节连同Alpöge的Lean证明一并发布在个人网站上。“公布这些验证的关键在于，其他人可以独立确认它们，”他说。"
-              },
-              {
-                "t": "p",
-                "x": "“这感觉就像两个十几岁的男孩在互相较劲，”哈佛大学（Harvard University）数学家Lauren Williams说，“而且他们根本不在乎会造成什么附带损害。”"
+                "x": "在扩展测试中，Claude Fable 5 和位居第二的 Claude Opus 5.5 各自通过了近四分之三的世界，但在额外维度或暗物质上仍然吃力。较弱的模型即使面对相反证据也固守假设，较强的模型则会设计实验来反驳自己的想法。这项研究以预印本形式发布于 arXiv，并在 Sydney 举行的 NeurIPS 2026 上发表。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las matemáticas de Anthropic\npasan una revisión independiente",
-          "body": "Un matemático externo confirmó la lógica de decenas de resultados de teoría de números que Alpoge obtuvo con Claude.",
-          "mini_headline": "Verifican los resultados matemáticos de Anthropic",
+          "headline": "Modelos de IA exploran universos\nfalsos para medir la creatividad",
+          "body": "Entre 16 LLMs, Claude Opus 4.7 resolvió la mitad de 22 universos simulados, y le costaron las dimensiones extra.",
+          "mini_headline": "La IA explora universos falsos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "Esquema del proceso de evaluación DiscoverPhysics. Crédito: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "Por lo que parece ya la vez número 100 este año, el mundo de las matemáticas nunca volverá a ser el mismo."
+                "x": "Investigadores del Flatiron Institute de la Simons Foundation y de la New York University, junto con los doctorandos de Princeton University Lindsay Smith y Matt Wiemann y la iniciativa Polymathic AI, probaron 16 grandes modelos de lenguaje en 22 universos simulados con leyes físicas alteradas. Los modelos debían descubrir esas leyes diseñando y ejecutando experimentos."
               },
               {
                 "t": "p",
-                "x": "La semana pasada, el matemático Levent Alpöge, empleado de la empresa de inteligencia artificial Anthropic, publicó en X un mensaje sobre 41 nuevas demostraciones matemáticas que había encontrado con una versión interna de Claude y la ayuda de otro investigador humano anónimo. Ahora Andrew Sutherland, matemático del Massachusetts Institute of Technology, ha verificado las demostraciones, que resuelven muchos de los problemas más importantes de la teoría de números y podrían transformar por completo la disciplina."
+                "x": "Incluso el mejor de este grupo, Claude Opus 4.7, solo resolvió la mitad de los mundos (y apenas el 26% en su primer intento); GPT-5.5 de OpenAI quedó segundo con ocho mundos resueltos. Un universo en expansión desconcertó a muchos de los LLMs, y la materia oscura o las dimensiones extra resultaron aún más difíciles."
               },
               {
                 "t": "p",
-                "x": "“El 12 de diciembre Levent me envió demostraciones en Lean de las 41 afirmaciones que publicó el 7 de diciembre”, dice Sutherland, en referencia al lenguaje de programación Lean, creado para comprobar automáticamente la corrección de una demostración matemática. “Ya he verificado las 41”."
-              },
-              {
-                "t": "p",
-                "x": "Las demostraciones ya han provocado un choque público entre Anthropic y su empresa rival, OpenAI. Alpöge afirmó haber resuelto los problemas sin aportar ninguna demostración real, una práctica mal vista en los círculos matemáticos tradicionales. Después, Dan Roberts, empleado de OpenAI, anunció en X que el equipo de matemáticas de su empresa había publicado resultados que coincidían con varias de las afirmaciones de Alpöge. Sutherland completó la verificación y publicó los detalles, junto con las demostraciones en Lean de Alpöge, en su sitio web personal. “Lo esencial de publicar estas verificaciones es que otros puedan confirmarlas de forma independiente”, afirma."
-              },
-              {
-                "t": "p",
-                "x": "“Parecen dos adolescentes intentando superarse el uno al otro”, dice Lauren Williams, matemática de Harvard University. “Y no les importa cuál sea el daño colateral”."
+                "x": "En una prueba ampliada, Claude Fable 5 y Claude Opus 5.5, en segundo lugar, superaron cada uno casi tres cuartas partes de los mundos, pero aún tuvieron dificultades con las dimensiones extra o la materia oscura. Los modelos más débiles se aferraron a sus hipótesis pese a las pruebas en contra, mientras que los más fuertes diseñaron pruebas para refutar sus propias ideas. El trabajo, una prepublicación en arXiv, se presentó en NeurIPS 2026 en Sydney."
               }
             ]
           }
@@ -217,137 +175,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Anthropic의 수학\n결과, 독립 검증 통과",
-          "body": "외부 수학자가 Alpoge가 Claude로 낸 정수론 결과 수십 건을 확인했다.",
-          "mini_headline": "Anthropic 수학 결과 검증",
+          "headline": "AI 모델, 가짜 우주서\n과학적 창의성 검증",
+          "body": "LLMs 16종 중 Claude Opus 4.7이 우주 22개 중 절반을 풀었다.",
+          "mini_headline": "AI 모델, 가짜 우주를 탐사하다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics 벤치마크 파이프라인 구성도. 출처: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "올해 들어 벌써 100번째쯤 되는 듯하지만, 수학계는 다시는 예전과 같지 않을 것이다."
+                "x": "Simons Foundation 산하 Flatiron Institute와 New York University 연구진은 Princeton University 박사과정생 Lindsay Smith, Matt Wiemann, 그리고 Polymathic AI 이니셔티브와 함께 대형 언어 모델 16종을 물리 법칙이 바뀐 모의 우주 22개에서 시험했다. 모델은 실험을 직접 설계하고 실행해 그 법칙을 알아내야 했다."
               },
               {
                 "t": "p",
-                "x": "지난주 인공지능 기업 Anthropic의 직원인 수학자 Levent Alpöge는 익명의 다른 인간 연구자의 도움을 받아 Claude 내부 버전으로 찾아낸 새로운 수학 증명 41개에 관해 X에 글을 올렸다. 이제 매사추세츠공과대학(Massachusetts Institute of Technology)의 수학자 Andrew Sutherland가 이 증명들을 검증했다. 이 증명들은 정수론에서 가장 중요한 문제 다수를 해결하며, 이 분야를 완전히 바꿔 놓을 잠재력을 지닌다."
+                "x": "이번 실험에서 가장 성적이 좋았던 Claude Opus 4.7도 세계의 절반만 풀었고 첫 시도 성공률은 26%에 그쳤다. OpenAI의 GPT-5.5는 여덟 개 세계를 풀어 두 번째에 올랐다. 팽창하는 우주에서 많은 LLMs가 막혔고, 암흑물질이나 여분 차원은 더 어려운 과제였다."
               },
               {
                 "t": "p",
-                "x": "“12월 12일 Levent가 12월 7일에 올린 41개 주장의 Lean 증명을 보내왔습니다.” Sutherland의 말이다. Lean은 수학 증명이 올바른지 자동으로 검사하도록 만든 프로그래밍 언어다. “이제 41개를 모두 검증했습니다.”"
-              },
-              {
-                "t": "p",
-                "x": "이 증명들은 이미 Anthropic과 경쟁사 OpenAI 사이의 공개적인 충돌로 이어졌다. Alpöge는 실제 증명을 제시하지 않은 채 문제를 풀었다고 주장했는데, 전통적인 수학계에서는 탐탁지 않게 여기는 관행이다. 이어 OpenAI 직원 Dan Roberts는 자사 수학팀이 Alpöge의 주장 여럿과 겹치는 결과를 공개했다고 X에 밝혔다. Sutherland는 검증을 마치고 세부 내용을 Alpöge의 Lean 증명과 함께 개인 웹사이트에 올렸다. 그는 “이 검증 결과를 올리는 핵심은 다른 사람들이 독립적으로 확인할 수 있게 하는 데 있습니다”라고 말한다."
-              },
-              {
-                "t": "p",
-                "x": "하버드대학교(Harvard University) 수학자 Lauren Williams는 “사춘기 소년 둘이 서로 이기려고 다투는 것 같습니다”라며 “그로 인한 부수적 피해가 어떻든 신경 쓰지 않습니다”라고 말한다."
+                "x": "확장 테스트에서는 Claude Fable 5와 두 번째 성적의 Claude Opus 5.5가 각각 세계의 사분의 삼 가까이를 통과했지만, 여분 차원이나 암흑물질에서는 여전히 고전했다. 약한 모델은 반대 증거가 나와도 가설을 고수했고, 강한 모델은 자기 생각을 반증할 실험을 설계했다. arXiv 프리프린트로 공개된 이 연구는 Sydney에서 열린 NeurIPS 2026에서 발표됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Anthropicの数学成果\n独立検証を通過",
-          "body": "外部の数学者が、AlpogeがClaudeで導いた数十件の数論結果の論理を確認した。",
-          "mini_headline": "Anthropicの数学成果を検証",
+          "headline": "AIモデル、偽の宇宙で\n科学的創造性を試す",
+          "body": "検証した16のLLMsのうち、Claude Opus 4.7が模擬宇宙22個の半分を解いた。",
+          "mini_headline": "AIモデル、偽の宇宙を探る",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics ベンチマークのパイプライン概略図。出典：arXiv (2026)。DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "今年に入ってもう100回目のように感じられるが、数学の世界は二度と元には戻らない。"
+                "x": "Simons Foundation の Flatiron Institute と New York University の研究者は、Princeton University の博士課程生 Lindsay Smith、Matt Wiemann、そして Polymathic AI イニシアチブとともに、物理法則を書き換えた22の模擬宇宙で16の大規模言語モデルを試した。モデルは自ら実験を設計・実行し、その法則を突き止める必要があった。"
               },
               {
                 "t": "p",
-                "x": "先週、人工知能企業Anthropicの社員である数学者Levent Alpögeは、匿名の別の人間の研究者の協力を得て、Claudeの社内版を使って見つけた41件の新しい数学の証明についてXに投稿した。そして今回、マサチューセッツ工科大学(Massachusetts Institute of Technology)の数学者Andrew Sutherlandがこれらの証明を検証した。これらの証明は数論で最も重要な問題の多くを解決するもので、この分野を根本から変える可能性を秘めている。"
+                "x": "今回の最高成績だった Claude Opus 4.7 でさえ解けたのは世界の半分にとどまり、初回の成功率は26%だった。OpenAI の GPT-5.5 は八つの世界を解いて二番手となった。膨張する宇宙には多くの LLMs がつまずき、暗黒物質や余剰次元はさらに難しかった。"
               },
               {
                 "t": "p",
-                "x": "「12月12日、Leventが12月7日に投稿した41件の主張のLean証明を送ってきた」とSutherlandは言う。Leanは、数学の証明の正しさを自動的に確かめるために作られたプログラミング言語だ。「現在、41件すべてを検証し終えた」"
-              },
-              {
-                "t": "p",
-                "x": "これらの証明は早くも、Anthropicとライバル企業OpenAIの間の公然たる衝突を招いている。Alpögeは実際の証明を示さずに問題を解いたと主張した。伝統的な数学界では眉をひそめられるやり方だ。その後、OpenAI社員のDan Robertsが、自社の数学チームがAlpögeの主張のいくつかと重なる結果を公開したとXで発表した。Sutherlandは検証を終え、その詳細をAlpögeのLean証明とともに個人のウェブサイトに掲載した。「これらの検証結果を公開する要点は、ほかの人が独立して確認できることにある」と彼は言う。"
-              },
-              {
-                "t": "p",
-                "x": "「十代の少年二人が互いに張り合っているように感じる」と、ハーバード大学(Harvard University)の数学者Lauren Williamsは言う。「しかも彼らは、巻き添えの被害がどうなろうと気にしていない」"
+                "x": "拡張テストでは Claude Fable 5 と二番手の Claude Opus 5.5 がそれぞれ世界の四分の三近くを通過したが、余剰次元や暗黒物質には依然として苦戦した。弱いモデルは反証があっても仮説に固執し、強いモデルは自らの考えを否定するための検証を設計した。arXiv のプレプリントとして公開されたこの研究は、Sydney で開かれた NeurIPS 2026 で発表された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Anthropic数学成果\n通过独立验证",
-          "body": "一位外部数学家确认了Alpoge借助Claude得出的数十项数论结果的逻辑。",
-          "mini_headline": "Anthropic数学成果获验证",
+          "headline": "AI模型探索假宇宙\n检验科学创造力",
+          "body": "在测试的16个LLMs中，Claude Opus 4.7解出22个模拟宇宙的一半。",
+          "mini_headline": "AI模型探索假宇宙",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "DiscoverPhysics 基准测试流程示意图。来源：arXiv (2026)。DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "今年以来仿佛已是第100次，数学界将再也不会和从前一样。"
+                "x": "来自 Simons Foundation 旗下 Flatiron Institute 和 New York University 的研究人员，与 Princeton University 博士生 Lindsay Smith、Matt Wiemann 以及 Polymathic AI 项目合作，在22个物理定律被改动的模拟宇宙中测试了16个大语言模型。模型必须自行设计并开展实验，找出这些定律。"
               },
               {
                 "t": "p",
-                "x": "上周，人工智能公司Anthropic的员工、数学家Levent Alpöge在X上发布了41项新的数学证明，这些证明是他在另一位匿名人类研究者的协助下，借助Claude的内部版本发现的。如今，麻省理工学院（Massachusetts Institute of Technology）数学家Andrew Sutherland已验证了这些证明。它们解决了数论中许多最重要的问题，有可能彻底改变这一学科。"
+                "x": "即便是本轮表现最好的 Claude Opus 4.7，也只解出一半的世界（首次尝试成功率仅为26%）；OpenAI 的 GPT-5.5 解出八个世界，位居第二。膨胀宇宙难住了许多 LLMs，暗物质或额外维度则更具挑战。"
               },
               {
                 "t": "p",
-                "x": "“12月12日，Levent把他12月7日发布的41项论断的Lean证明发给了我，”Sutherland说。Lean是一种专为自动检查数学证明正确性而构建的编程语言。“现在41项我已全部验证。”"
-              },
-              {
-                "t": "p",
-                "x": "这些证明已引发Anthropic与其竞争对手OpenAI之间的公开交锋。Alpöge声称已解决这些问题，却没有给出任何实际证明——这在传统数学圈里并不受欢迎。随后，OpenAI员工Dan Roberts在X上宣布，其公司的数学团队已发布与Alpöge多项论断相重叠的结果。Sutherland完成验证后，将细节连同Alpöge的Lean证明一并发布在个人网站上。“公布这些验证的关键在于，其他人可以独立确认它们，”他说。"
-              },
-              {
-                "t": "p",
-                "x": "“这感觉就像两个十几岁的男孩在互相较劲，”哈佛大学（Harvard University）数学家Lauren Williams说，“而且他们根本不在乎会造成什么附带损害。”"
+                "x": "在扩展测试中，Claude Fable 5 和位居第二的 Claude Opus 5.5 各自通过了近四分之三的世界，但在额外维度或暗物质上仍然吃力。较弱的模型即使面对相反证据也固守假设，较强的模型则会设计实验来反驳自己的想法。这项研究以预印本形式发布于 arXiv，并在 Sydney 举行的 NeurIPS 2026 上发表。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Las matemáticas de Anthropic\npasan una revisión independiente",
-          "body": "Un matemático externo confirmó la lógica de decenas de resultados de teoría de números que Alpoge obtuvo con Claude.",
-          "mini_headline": "Verifican los resultados matemáticos de Anthropic",
+          "headline": "Modelos de IA exploran universos\nfalsos para medir la creatividad",
+          "body": "Entre 16 LLMs, Claude Opus 4.7 resolvió la mitad de 22 universos simulados, y le costaron las dimensiones extra.",
+          "mini_headline": "La IA explora universos falsos",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+                "cap": "Esquema del proceso de evaluación DiscoverPhysics. Crédito: arXiv (2026). DOI: 10.48550/arxiv.2605.26087"
               },
               {
                 "t": "p",
-                "x": "Por lo que parece ya la vez número 100 este año, el mundo de las matemáticas nunca volverá a ser el mismo."
+                "x": "Investigadores del Flatiron Institute de la Simons Foundation y de la New York University, junto con los doctorandos de Princeton University Lindsay Smith y Matt Wiemann y la iniciativa Polymathic AI, probaron 16 grandes modelos de lenguaje en 22 universos simulados con leyes físicas alteradas. Los modelos debían descubrir esas leyes diseñando y ejecutando experimentos."
               },
               {
                 "t": "p",
-                "x": "La semana pasada, el matemático Levent Alpöge, empleado de la empresa de inteligencia artificial Anthropic, publicó en X un mensaje sobre 41 nuevas demostraciones matemáticas que había encontrado con una versión interna de Claude y la ayuda de otro investigador humano anónimo. Ahora Andrew Sutherland, matemático del Massachusetts Institute of Technology, ha verificado las demostraciones, que resuelven muchos de los problemas más importantes de la teoría de números y podrían transformar por completo la disciplina."
+                "x": "Incluso el mejor de este grupo, Claude Opus 4.7, solo resolvió la mitad de los mundos (y apenas el 26% en su primer intento); GPT-5.5 de OpenAI quedó segundo con ocho mundos resueltos. Un universo en expansión desconcertó a muchos de los LLMs, y la materia oscura o las dimensiones extra resultaron aún más difíciles."
               },
               {
                 "t": "p",
-                "x": "“El 12 de diciembre Levent me envió demostraciones en Lean de las 41 afirmaciones que publicó el 7 de diciembre”, dice Sutherland, en referencia al lenguaje de programación Lean, creado para comprobar automáticamente la corrección de una demostración matemática. “Ya he verificado las 41”."
-              },
-              {
-                "t": "p",
-                "x": "Las demostraciones ya han provocado un choque público entre Anthropic y su empresa rival, OpenAI. Alpöge afirmó haber resuelto los problemas sin aportar ninguna demostración real, una práctica mal vista en los círculos matemáticos tradicionales. Después, Dan Roberts, empleado de OpenAI, anunció en X que el equipo de matemáticas de su empresa había publicado resultados que coincidían con varias de las afirmaciones de Alpöge. Sutherland completó la verificación y publicó los detalles, junto con las demostraciones en Lean de Alpöge, en su sitio web personal. “Lo esencial de publicar estas verificaciones es que otros puedan confirmarlas de forma independiente”, afirma."
-              },
-              {
-                "t": "p",
-                "x": "“Parecen dos adolescentes intentando superarse el uno al otro”, dice Lauren Williams, matemática de Harvard University. “Y no les importa cuál sea el daño colateral”."
+                "x": "En una prueba ampliada, Claude Fable 5 y Claude Opus 5.5, en segundo lugar, superaron cada uno casi tres cuartas partes de los mundos, pero aún tuvieron dificultades con las dimensiones extra o la materia oscura. Los modelos más débiles se aferraron a sus hipótesis pese a las pruebas en contra, mientras que los más fuertes diseñaron pruebas para refutar sus propias ideas. El trabajo, una prepublicación en arXiv, se presentó en NeurIPS 2026 en Sydney."
               }
             ]
           }
@@ -355,539 +285,15 @@
       }
     },
     {
-      "id": "harvard-impedancemimic-biomechanics",
+      "id": "denario-cosmology-agents",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI, 움직임 뒤에\n숨은 힘을 읽다",
-      "body": "Harvard ImpedanceMimic은 관절 강성을 익혀 지면반력까지 재현한다.",
-      "mini_headline": "AI가 추론한 움직임의 힘",
+      "headline": "우주론 대회 정상 오른\n멀티에이전트 AI",
+      "body": "AI 에이전트 Denario의 우주론 분석이 NeurIPS 대회 정상에 섰다.",
+      "mini_headline": "우주론 대회 정상 오른 멀티에이전트 AI",
       "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-            "cap": "ImpedanceMimic은 실제 동작과 지면반력 기록으로 여섯 가지 동작의 관절 강성과 감쇠를 학습한다. Credit: arXiv (2026)"
-          },
-          {
-            "t": "p",
-            "x": "Harvard 연구진 Matthias Jammot과 Gizem Özdil이 시뮬레이션 속 인체를 제어하는 AI 시스템 ImpedanceMimic을 내놓았다. 동작 모방 제어기 대부분은 위치와 방향만 맞춘다. ImpedanceMimic은 목표 동작에 맞춰 관절 강성과 감쇠를 조정하고, 참가자들이 포스 플레이트 위에서 움직일 때 기록한 지면반력까지 맞춘다."
-          },
-          {
-            "t": "p",
-            "x": "이런 힘을 재려면 보통 “값비싼 포스 플레이트를 갖춘 실험실이 필요하다.” “우리 방식은 움직임만으로 그 힘을 추정한다.” 걷기, 달리기, 점프, 사이드스텝, 런지, 서 있기 등 여섯 가지 동작 모두에서 이 시스템은 비교 대상 제어기보다 동작과 지면반력을 더 정확하게 재현했다. 여섯 과제 중 다섯 가지로 학습한 뒤 여섯 번째 과제를 추가 학습 없이 해냈고, 시뮬레이션 속 Unitree G1 휴머노이드 로봇에도 추가 학습 없이 그대로 옮겨 적용했다."
-          },
-          {
-            "t": "p",
-            "x": "저자들이 꼽는 쓰임새는 로봇 조작, 경기 영상으로 선수가 받는 힘 추정, 고령자 이동 능력 원격 모니터링 등이다. arXiv에 공개된 논문은 NeurIPS 2026의 Sim2Science 워크숍과 Physical World Model 워크숍에 채택됐고, PhysWorldAI 워크숍에서는 Best Paper Award(최우수 논문상)를 받았다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "AI infers the hidden forces\nbehind human movement",
-          "body": "Harvard's ImpedanceMimic learns joint stiffness and damping to reproduce ground reaction forces without force plates.",
-          "mini_headline": "AI infers forces of movement",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic uses real-life motion and ground-force recordings to learn joint stiffness and damping for six types of movements. Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvard researchers Matthias Jammot and Gizem Özdil built ImpedanceMimic, an AI system that controls simulated human bodies. Most motion-imitation controllers match only positions and orientations; ImpedanceMimic adjusts the desired motion along with joint stiffness and damping, and matches the ground reaction forces recorded while participants moved on force plates."
-              },
-              {
-                "t": "p",
-                "x": "Measuring those forces normally means “you need a lab equipped with expensive force plates.” “Our approach estimates those forces from movement alone.” Across six movements — walking, running, jumping, sidestepping, lunging and standing — it proved more accurate overall at reproducing both motion and ground forces than comparison controllers. Trained on five of the six tasks, it performed the sixth without further training, and it transferred to a simulated Unitree G1 humanoid robot without additional training."
-              },
-              {
-                "t": "p",
-                "x": "The authors see uses in robotic manipulation, estimating forces on athletes from game footage, and remote mobility monitoring for older adults. The paper, posted on arXiv, was accepted to the Sim2Science and Physical World Model workshops at NeurIPS 2026 and won a Best Paper Award at the PhysWorldAI workshop."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "AI, 움직임 뒤에\n숨은 힘을 읽다",
-          "body": "Harvard ImpedanceMimic은 관절 강성을 익혀 지면반력까지 재현한다.",
-          "mini_headline": "AI가 추론한 움직임의 힘",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic은 실제 동작과 지면반력 기록으로 여섯 가지 동작의 관절 강성과 감쇠를 학습한다. Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvard 연구진 Matthias Jammot과 Gizem Özdil이 시뮬레이션 속 인체를 제어하는 AI 시스템 ImpedanceMimic을 내놓았다. 동작 모방 제어기 대부분은 위치와 방향만 맞춘다. ImpedanceMimic은 목표 동작에 맞춰 관절 강성과 감쇠를 조정하고, 참가자들이 포스 플레이트 위에서 움직일 때 기록한 지면반력까지 맞춘다."
-              },
-              {
-                "t": "p",
-                "x": "이런 힘을 재려면 보통 “값비싼 포스 플레이트를 갖춘 실험실이 필요하다.” “우리 방식은 움직임만으로 그 힘을 추정한다.” 걷기, 달리기, 점프, 사이드스텝, 런지, 서 있기 등 여섯 가지 동작 모두에서 이 시스템은 비교 대상 제어기보다 동작과 지면반력을 더 정확하게 재현했다. 여섯 과제 중 다섯 가지로 학습한 뒤 여섯 번째 과제를 추가 학습 없이 해냈고, 시뮬레이션 속 Unitree G1 휴머노이드 로봇에도 추가 학습 없이 그대로 옮겨 적용했다."
-              },
-              {
-                "t": "p",
-                "x": "저자들이 꼽는 쓰임새는 로봇 조작, 경기 영상으로 선수가 받는 힘 추정, 고령자 이동 능력 원격 모니터링 등이다. arXiv에 공개된 논문은 NeurIPS 2026의 Sim2Science 워크숍과 Physical World Model 워크숍에 채택됐고, PhysWorldAI 워크숍에서는 Best Paper Award(최우수 논문상)를 받았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIが推定する\n人の動きの隠れた力",
-          "body": "HarvardのImpedanceMimicは関節の剛性と減衰を学び、床反力を再現する。",
-          "mini_headline": "AIが動きの力を推定",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimicは実際の動きと床反力の記録を用い、六つの動作について関節の剛性と減衰を学習する。Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvardの研究者Matthias JammotとGizem Özdilは、シミュレーション上の人体を制御するAIシステムImpedanceMimicを開発した。動作模倣コントローラーの多くは位置と向きしか合わせないが、ImpedanceMimicは目標動作に加えて関節の剛性と減衰を調整し、参加者がフォースプレート上で動いた際に記録された床反力にも合わせる。"
-              },
-              {
-                "t": "p",
-                "x": "こうした力を測るには通常、「高価なフォースプレートを備えた実験室が必要になる」。「私たちの手法は動きだけからその力を推定する」。歩行、走行、跳躍、サイドステップ、ランジ、立位という六つの動作全体で、比較対象のコントローラーより動作と床反力の両方を総じて正確に再現した。六つの課題のうち五つで学習させると、追加学習なしで六つ目の課題をこなし、シミュレーション上のUnitree G1人型ロボットにも追加学習なしで移行できた。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、ロボットによる物体操作、試合映像からの選手にかかる力の推定、高齢者の移動能力の遠隔モニタリングなどへの応用を見込む。arXivで公開された論文は、NeurIPS 2026のSim2ScienceワークショップとPhysical World Modelワークショップに採択され、PhysWorldAIワークショップでBest Paper Award(最優秀論文賞)を受賞した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI推断人体运动\n背后的隐藏力量",
-          "body": "Harvard的ImpedanceMimic学习关节刚度与阻尼，无需测力板重现地面反力。",
-          "mini_headline": "AI推断运动中的力",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic利用真实动作与地面反作用力记录，学习六类动作的关节刚度与阻尼。Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvard研究人员Matthias Jammot和Gizem Özdil开发了ImpedanceMimic，这是一套控制模拟人体的AI系统。大多数动作模仿控制器只匹配位置和朝向；ImpedanceMimic则在调整目标动作的同时调整关节刚度与阻尼，并匹配参与者在测力板上运动时记录的地面反作用力。"
-              },
-              {
-                "t": "p",
-                "x": "测量这些力通常意味着“需要一间配备昂贵测力板的实验室”。“我们的方法仅凭动作就能估算这些力。”在行走、跑步、跳跃、侧步、弓步和站立六种动作中，它在重现动作和地面反作用力两方面总体上都比对照控制器更准确。在六项任务中的五项上训练后，它无需进一步训练即可完成第六项，并且无需额外训练就能迁移到模拟的Unitree G1人形机器人上。"
-              },
-              {
-                "t": "p",
-                "x": "作者认为它可用于机器人操作、根据比赛录像估算运动员所受的力，以及老年人行动能力的远程监测。这篇论文发布在arXiv上，已被NeurIPS 2026的Sim2Science和Physical World Model研讨会接收，并在PhysWorldAI研讨会上获得Best Paper Award（最佳论文奖）。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI deduce las fuerzas ocultas\ndel movimiento humano",
-          "body": "ImpedanceMimic, de Harvard, aprende la rigidez articular y reproduce las fuerzas del suelo sin plataformas de fuerza.",
-          "mini_headline": "La AI infiere las fuerzas del movimiento",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic usa grabaciones reales de movimiento y de fuerzas del suelo para aprender la rigidez y la amortiguación articulares en seis tipos de movimientos. Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores de Harvard Matthias Jammot y Gizem Özdil crearon ImpedanceMimic, un sistema de AI que controla cuerpos humanos simulados. La mayoría de los controladores de imitación de movimiento solo igualan posiciones y orientaciones; ImpedanceMimic ajusta el movimiento deseado junto con la rigidez y la amortiguación de las articulaciones, y reproduce las fuerzas de reacción del suelo registradas mientras los participantes se movían sobre plataformas de fuerza."
-              },
-              {
-                "t": "p",
-                "x": "Medir esas fuerzas suele implicar que “se necesita un laboratorio equipado con costosas plataformas de fuerza”. “Nuestro enfoque estima esas fuerzas solo a partir del movimiento”. En seis movimientos —caminar, correr, saltar, desplazamiento lateral, zancada y estar de pie— resultó en conjunto más preciso que los controladores de comparación al reproducir tanto el movimiento como las fuerzas del suelo. Entrenado en cinco de las seis tareas, realizó la sexta sin más entrenamiento, y se transfirió a un robot humanoide Unitree G1 simulado sin entrenamiento adicional."
-              },
-              {
-                "t": "p",
-                "x": "Los autores ven aplicaciones en la manipulación robótica, la estimación de las fuerzas que soportan los deportistas a partir de grabaciones de partidos y el seguimiento remoto de la movilidad de personas mayores. El artículo, publicado en arXiv, fue aceptado en los talleres Sim2Science y Physical World Model de NeurIPS 2026 y ganó un Best Paper Award en el taller PhysWorldAI."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "AI, 사람 움직임 뒤\n숨은 힘을 추론하다",
-          "body": "Harvard ImpedanceMimic은 관절 강성을 배워 지면반력을 재현한다.",
-          "mini_headline": "AI가 추론한 움직임의 힘",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic은 실제 동작과 지면반력 기록을 바탕으로 여섯 가지 동작의 관절 강성과 감쇠를 학습한다. Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvard 연구진 Matthias Jammot과 Gizem Özdil은 시뮬레이션 속 인체를 제어하는 AI 시스템 ImpedanceMimic을 만들었다. 대부분의 동작 모방 제어기는 위치와 방향만 맞추지만, ImpedanceMimic은 목표 동작과 함께 관절 강성과 감쇠를 조정하고, 참가자들이 포스 플레이트 위에서 움직일 때 기록한 지면반력까지 맞춘다."
-              },
-              {
-                "t": "p",
-                "x": "이런 힘을 측정하려면 보통 “값비싼 포스 플레이트를 갖춘 실험실이 필요하다.” “우리 방식은 움직임만으로 그 힘을 추정한다.” 걷기, 달리기, 점프, 사이드스텝, 런지, 서 있기 등 여섯 가지 동작 전반에서 이 시스템은 비교 대상 제어기보다 동작과 지면반력을 모두 더 정확하게 재현했다. 여섯 과제 중 다섯 가지로 학습한 뒤 여섯 번째 과제를 추가 학습 없이 수행했고, 시뮬레이션 속 Unitree G1 휴머노이드 로봇에도 추가 학습 없이 옮겨 적용했다."
-              },
-              {
-                "t": "p",
-                "x": "저자들은 로봇 조작, 경기 영상을 통한 선수가 받는 힘 추정, 고령자 이동 능력 원격 모니터링 등에 쓰일 수 있다고 본다. arXiv에 공개된 이 논문은 NeurIPS 2026의 Sim2Science 워크숍과 Physical World Model 워크숍에 채택됐고, PhysWorldAI 워크숍에서 Best Paper Award(최우수 논문상)를 받았다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIが推定する\n人の動きの隠れた力",
-          "body": "HarvardのImpedanceMimicは関節の剛性と減衰を学び、床反力を再現する。",
-          "mini_headline": "AIが動きの力を推定",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimicは実際の動きと床反力の記録を用い、六つの動作について関節の剛性と減衰を学習する。Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvardの研究者Matthias JammotとGizem Özdilは、シミュレーション上の人体を制御するAIシステムImpedanceMimicを開発した。動作模倣コントローラーの多くは位置と向きしか合わせないが、ImpedanceMimicは目標動作に加えて関節の剛性と減衰を調整し、参加者がフォースプレート上で動いた際に記録された床反力にも合わせる。"
-              },
-              {
-                "t": "p",
-                "x": "こうした力を測るには通常、「高価なフォースプレートを備えた実験室が必要になる」。「私たちの手法は動きだけからその力を推定する」。歩行、走行、跳躍、サイドステップ、ランジ、立位という六つの動作全体で、比較対象のコントローラーより動作と床反力の両方を総じて正確に再現した。六つの課題のうち五つで学習させると、追加学習なしで六つ目の課題をこなし、シミュレーション上のUnitree G1人型ロボットにも追加学習なしで移行できた。"
-              },
-              {
-                "t": "p",
-                "x": "著者らは、ロボットによる物体操作、試合映像からの選手にかかる力の推定、高齢者の移動能力の遠隔モニタリングなどへの応用を見込む。arXivで公開された論文は、NeurIPS 2026のSim2ScienceワークショップとPhysical World Modelワークショップに採択され、PhysWorldAIワークショップでBest Paper Award(最優秀論文賞)を受賞した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI推断人体运动\n背后的隐藏力量",
-          "body": "Harvard的ImpedanceMimic学习关节刚度与阻尼，无需测力板重现地面反力。",
-          "mini_headline": "AI推断运动中的力",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic利用真实动作与地面反作用力记录，学习六类动作的关节刚度与阻尼。Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Harvard研究人员Matthias Jammot和Gizem Özdil开发了ImpedanceMimic，这是一套控制模拟人体的AI系统。大多数动作模仿控制器只匹配位置和朝向；ImpedanceMimic则在调整目标动作的同时调整关节刚度与阻尼，并匹配参与者在测力板上运动时记录的地面反作用力。"
-              },
-              {
-                "t": "p",
-                "x": "测量这些力通常意味着“需要一间配备昂贵测力板的实验室”。“我们的方法仅凭动作就能估算这些力。”在行走、跑步、跳跃、侧步、弓步和站立六种动作中，它在重现动作和地面反作用力两方面总体上都比对照控制器更准确。在六项任务中的五项上训练后，它无需进一步训练即可完成第六项，并且无需额外训练就能迁移到模拟的Unitree G1人形机器人上。"
-              },
-              {
-                "t": "p",
-                "x": "作者认为它可用于机器人操作、根据比赛录像估算运动员所受的力，以及老年人行动能力的远程监测。这篇论文发布在arXiv上，已被NeurIPS 2026的Sim2Science和Physical World Model研讨会接收，并在PhysWorldAI研讨会上获得Best Paper Award（最佳论文奖）。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La AI deduce las fuerzas ocultas\ndel movimiento humano",
-          "body": "ImpedanceMimic, de Harvard, aprende la rigidez articular y reproduce las fuerzas del suelo sin plataformas de fuerza.",
-          "mini_headline": "La AI infiere las fuerzas del movimiento",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-                "cap": "ImpedanceMimic usa grabaciones reales de movimiento y de fuerzas del suelo para aprender la rigidez y la amortiguación articulares en seis tipos de movimientos. Credit: arXiv (2026)"
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores de Harvard Matthias Jammot y Gizem Özdil crearon ImpedanceMimic, un sistema de AI que controla cuerpos humanos simulados. La mayoría de los controladores de imitación de movimiento solo igualan posiciones y orientaciones; ImpedanceMimic ajusta el movimiento deseado junto con la rigidez y la amortiguación de las articulaciones, y reproduce las fuerzas de reacción del suelo registradas mientras los participantes se movían sobre plataformas de fuerza."
-              },
-              {
-                "t": "p",
-                "x": "Medir esas fuerzas suele implicar que “se necesita un laboratorio equipado con costosas plataformas de fuerza”. “Nuestro enfoque estima esas fuerzas solo a partir del movimiento”. En seis movimientos —caminar, correr, saltar, desplazamiento lateral, zancada y estar de pie— resultó en conjunto más preciso que los controladores de comparación al reproducir tanto el movimiento como las fuerzas del suelo. Entrenado en cinco de las seis tareas, realizó la sexta sin más entrenamiento, y se transfirió a un robot humanoide Unitree G1 simulado sin entrenamiento adicional."
-              },
-              {
-                "t": "p",
-                "x": "Los autores ven aplicaciones en la manipulación robótica, la estimación de las fuerzas que soportan los deportistas a partir de grabaciones de partidos y el seguimiento remoto de la movilidad de personas mayores. El artículo, publicado en arXiv, fue aceptado en los talleres Sim2Science y Physical World Model de NeurIPS 2026 y ganó un Best Paper Award en el taller PhysWorldAI."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "boise-tempo-morse-benchmark",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Morse 부호로 잰\n스파이킹 AI의 타이밍",
-      "body": "Boise State TEMPO서 스파이킹망이 Morse 26자 75.7% 맞혔다.",
-      "mini_headline": "Morse 부호로 시험한 스파이킹 AI",
-      "tool": "Science",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-            "cap": "분당 18단어 속도로 보낸 실제 아마추어 무선 Morse 녹음의 원본·필터링·분할 상태. TEMPO의 사람 타이밍 매개변수를 보정하는 데 썼다. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-          },
-          {
-            "t": "p",
-            "x": "Boise State University 연구진 Lucas S. Hindman과 Kurtis D. Cantley 교수가 공개 벤치마크 TEMPO(Temporal Encoding Morse Protocol for Operators)를 만들었다. 스파이킹 신경망이 정말 타이밍을 활용하는지 시험하는 도구다. Morse 부호를 바탕으로, 무선 통신사들이 “fist”라고 부르는 사람 송신자 고유의 자연스러운 타이밍 변동을 모델링한다. Morse 요소 하나하나는 1밀리초 시간 단위에서 점 또는 대시 채널의 스파이크 하나가 된다. 연구팀은 그 분포를 다양한 속도와 키잉 방식이 담긴 실제 녹음 44건의 측정값에 맞췄다."
-          },
-          {
-            "t": "p",
-            "x": "개념 증명용 다중 시간척도 스파이킹 네트워크는 26자 분류에서 정확도 75.7%를 기록했고, 이 수치가 앞으로 나올 아키텍처의 공개 기준선이 됐다. 스파이크 수는 그대로 두고 순서만 무작위로 섞자 정확도가 떨어졌다. 타이밍 없이는 풀 수 없는 과제라는 게 드러난 셈이다. 깨끗한 신호로만 학습한 네트워크도 심한 잡음 속에서 우연 수준을 크게 웃돌았다. TEMPO로 학습한 모델이 실제 뉴로모픽 하드웨어에서도 통하는지는 아직 검증하지 않았다. 연구 결과는 Neuromorphic Computing and Engineering에 실렸다."
-          }
-        ]
-      },
-      "text": {
-        "en": {
-          "headline": "A Morse code benchmark tests\nspiking AI's sense of timing",
-          "body": "On Boise State's TEMPO benchmark, a multi-timescale spiking network reached 75.7% accuracy on 26 Morse letters.",
-          "mini_headline": "Morse code tests spiking AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "A real amateur radio Morse recording at 18 words per minute — raw, filtered and segmented — used to calibrate TEMPO's human-timing parameters. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State University researchers Lucas S. Hindman and Professor Kurtis D. Cantley created TEMPO (Temporal Encoding Morse Protocol for Operators), an open benchmark that tests whether spiking neural networks actually use timing. It is built on Morse code and models the natural timing variability of human operators, a signature that radio operators call a “fist.” Each Morse element becomes a single spike on a dot or dash channel with a 1-millisecond time base, and the team fitted their distributions to measurements from 44 real recordings spanning diverse speeds and keying styles."
-              },
-              {
-                "t": "p",
-                "x": "A proof-of-concept multi-timescale spiking network reached 75.7% accuracy on 26-letter classification, which now stands as an open baseline for future architectures. Randomizing the order of spikes while keeping the spike counts the same dropped accuracy, showing the task requires timing, and a network trained only on clean signals performed well above chance under severe noise. Whether models trained on TEMPO transfer to physical neuromorphic hardware has not yet been tested. The study appears in Neuromorphic Computing and Engineering."
-              }
-            ]
-          }
-        },
-        "ko": {
-          "headline": "Morse 부호로 잰\n스파이킹 AI의 타이밍",
-          "body": "Boise State TEMPO서 스파이킹망이 Morse 26자 75.7% 맞혔다.",
-          "mini_headline": "Morse 부호로 시험한 스파이킹 AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "분당 18단어 속도로 보낸 실제 아마추어 무선 Morse 녹음의 원본·필터링·분할 상태. TEMPO의 사람 타이밍 매개변수를 보정하는 데 썼다. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State University 연구진 Lucas S. Hindman과 Kurtis D. Cantley 교수가 공개 벤치마크 TEMPO(Temporal Encoding Morse Protocol for Operators)를 만들었다. 스파이킹 신경망이 정말 타이밍을 활용하는지 시험하는 도구다. Morse 부호를 바탕으로, 무선 통신사들이 “fist”라고 부르는 사람 송신자 고유의 자연스러운 타이밍 변동을 모델링한다. Morse 요소 하나하나는 1밀리초 시간 단위에서 점 또는 대시 채널의 스파이크 하나가 된다. 연구팀은 그 분포를 다양한 속도와 키잉 방식이 담긴 실제 녹음 44건의 측정값에 맞췄다."
-              },
-              {
-                "t": "p",
-                "x": "개념 증명용 다중 시간척도 스파이킹 네트워크는 26자 분류에서 정확도 75.7%를 기록했고, 이 수치가 앞으로 나올 아키텍처의 공개 기준선이 됐다. 스파이크 수는 그대로 두고 순서만 무작위로 섞자 정확도가 떨어졌다. 타이밍 없이는 풀 수 없는 과제라는 게 드러난 셈이다. 깨끗한 신호로만 학습한 네트워크도 심한 잡음 속에서 우연 수준을 크게 웃돌았다. TEMPO로 학습한 모델이 실제 뉴로모픽 하드웨어에서도 통하는지는 아직 검증하지 않았다. 연구 결과는 Neuromorphic Computing and Engineering에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Morse符号で測る\nスパイキングAIの時間感覚",
-          "body": "Boise StateのTEMPOで、Morse 26文字の分類精度が75.7%に達した。",
-          "mini_headline": "Morse符号でスパイキングAIを試す",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "毎分18語の実際のアマチュア無線のMorse録音(生データ、フィルタ処理後、セグメント化後)。TEMPOの人間のタイミングパラメーターの較正に使われた。Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State Universityの研究者Lucas S. HindmanとKurtis D. Cantley教授は、スパイキングニューラルネットワークが実際にタイミングを利用しているかを試す公開ベンチマークTEMPO(Temporal Encoding Morse Protocol for Operators)を作成した。Morse符号を土台に、人間のオペレーターが持つ自然なタイミングのばらつき、つまり無線通信士が「fist」と呼ぶ癖をモデル化している。各Morse要素は、1ミリ秒の時間刻みで短点チャネルまたは長点チャネル上の単一スパイクとなり、研究チームはさまざまな速度と打鍵スタイルにわたる44件の実録音から得た測定値にその分布を当てはめた。"
-              },
-              {
-                "t": "p",
-                "x": "概念実証として作られた多時間スケールのスパイキングネットワークは、26文字の分類で75.7%の精度に達し、これが今後のアーキテクチャに向けた公開ベースラインとなっている。スパイク数を保ったままスパイクの順序をランダムにすると精度が下がり、この課題にタイミングが必要であることが示された。また、きれいな信号だけで学習したネットワークも、強いノイズ下で偶然の水準を大きく上回る性能を示した。TEMPOで学習したモデルが物理的なニューロモルフィックハードウェアに移行できるかは、まだ検証されていない。研究はNeuromorphic Computing and Engineeringに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Morse电码基准测试\n检验脉冲AI的时序感知",
-          "body": "Boise State的TEMPO上，脉冲网络识别26个Morse字母准确率达75.7%。",
-          "mini_headline": "用Morse电码检验脉冲AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "一段每分钟18个单词的真实业余无线电Morse录音（原始、滤波及分段后），用于校准TEMPO的人类计时参数。Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State University研究人员Lucas S. Hindman与Kurtis D. Cantley教授创建了TEMPO（Temporal Encoding Morse Protocol for Operators），这是一个开放基准，用于检验脉冲神经网络是否真正利用了时间信息。它以Morse电码为基础，模拟人类报务员天然的计时差异，即无线电操作员所说的“fist”。每个Morse元素在1毫秒的时间基准下，成为点或划通道上的单个脉冲；团队依据44段涵盖不同速度和按键风格的真实录音的测量数据，拟合了这些分布。"
-              },
-              {
-                "t": "p",
-                "x": "一个概念验证用的多时间尺度脉冲网络在26个字母的分类上达到75.7%的准确率，如今已成为未来架构的公开基线。在保持脉冲数量不变的情况下打乱脉冲顺序，准确率随之下降，表明该任务需要时间信息；而仅用干净信号训练的网络在强噪声下的表现也远高于随机水平。在TEMPO上训练的模型能否迁移到实体神经形态硬件上，尚未经过测试。该研究发表于Neuromorphic Computing and Engineering。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El código Morse pone a prueba\nel tiempo de la AI de impulsos",
-          "body": "En el benchmark TEMPO de Boise State, una red de impulsos alcanzó un 75.7% de precisión con 26 letras Morse.",
-          "mini_headline": "El código Morse pone a prueba la AI de impulsos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "Una grabación real de Morse de radioaficionado a 18 palabras por minuto (en bruto, filtrada y segmentada), usada para calibrar los parámetros de temporización humana de TEMPO. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores de Boise State University Lucas S. Hindman y el profesor Kurtis D. Cantley crearon TEMPO (Temporal Encoding Morse Protocol for Operators), un benchmark abierto que comprueba si las redes neuronales de impulsos usan realmente la temporización. Se basa en el código Morse y modela la variabilidad temporal natural de los operadores humanos, una firma que los radiooperadores llaman “fist”. Cada elemento Morse se convierte en un único impulso en un canal de punto o de raya con una base de tiempo de 1 milisegundo, y el equipo ajustó sus distribuciones a mediciones de 44 grabaciones reales que abarcan velocidades y estilos de manipulación diversos."
-              },
-              {
-                "t": "p",
-                "x": "Una red de impulsos multiescala temporal, creada como prueba de concepto, alcanzó un 75.7% de precisión en la clasificación de 26 letras, que ahora sirve como referencia abierta para futuras arquitecturas. Aleatorizar el orden de los impulsos manteniendo su número redujo la precisión, lo que demuestra que la tarea requiere temporización, y una red entrenada solo con señales limpias rindió muy por encima del azar bajo ruido intenso. Aún no se ha probado si los modelos entrenados con TEMPO se transfieren a hardware neuromórfico físico. El estudio se publica en Neuromorphic Computing and Engineering."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "ko": {
-          "headline": "Morse 부호 벤치마크로\n스파이킹 AI 타이밍 시험",
-          "body": "Boise State TEMPO서 스파이킹망이 Morse 26자 75.7% 맞혔다.",
-          "mini_headline": "Morse 부호로 시험한 스파이킹 AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "분당 18단어 속도의 실제 아마추어 무선 Morse 녹음으로, 원본·필터링·분할 상태를 보여 준다. TEMPO의 사람 타이밍 매개변수를 보정하는 데 쓰였다. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State University 연구진 Lucas S. Hindman과 Kurtis D. Cantley 교수는 스파이킹 신경망이 실제로 타이밍을 활용하는지 시험하는 공개 벤치마크 TEMPO(Temporal Encoding Morse Protocol for Operators)를 만들었다. Morse 부호를 바탕으로 사람 송신자의 자연스러운 타이밍 변동, 곧 무선 통신사들이 “fist”라고 부르는 고유한 특징을 모델링한다. 각 Morse 요소는 1밀리초 시간 단위에서 점 또는 대시 채널의 스파이크 하나가 되며, 연구팀은 다양한 속도와 키잉 방식을 아우르는 실제 녹음 44건의 측정값에 그 분포를 맞췄다."
-              },
-              {
-                "t": "p",
-                "x": "개념 증명용 다중 시간척도 스파이킹 네트워크는 26자 분류에서 75.7%의 정확도를 기록했고, 이 수치는 이제 향후 아키텍처를 위한 공개 기준선이 됐다. 스파이크 수는 그대로 두고 순서만 무작위로 섞자 정확도가 떨어져 이 과제에 타이밍이 필요하다는 점이 드러났고, 깨끗한 신호로만 학습한 네트워크도 심한 잡음 속에서 우연 수준을 크게 웃도는 성능을 보였다. TEMPO로 학습한 모델이 실제 뉴로모픽 하드웨어로 옮겨 가는지는 아직 검증하지 않았다. 연구 결과는 Neuromorphic Computing and Engineering에 실렸다."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "Morse符号で測る\nスパイキングAIの時間感覚",
-          "body": "Boise StateのTEMPOで、Morse 26文字の分類精度が75.7%に達した。",
-          "mini_headline": "Morse符号でスパイキングAIを試す",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "毎分18語の実際のアマチュア無線のMorse録音(生データ、フィルタ処理後、セグメント化後)。TEMPOの人間のタイミングパラメーターの較正に使われた。Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State Universityの研究者Lucas S. HindmanとKurtis D. Cantley教授は、スパイキングニューラルネットワークが実際にタイミングを利用しているかを試す公開ベンチマークTEMPO(Temporal Encoding Morse Protocol for Operators)を作成した。Morse符号を土台に、人間のオペレーターが持つ自然なタイミングのばらつき、つまり無線通信士が「fist」と呼ぶ癖をモデル化している。各Morse要素は、1ミリ秒の時間刻みで短点チャネルまたは長点チャネル上の単一スパイクとなり、研究チームはさまざまな速度と打鍵スタイルにわたる44件の実録音から得た測定値にその分布を当てはめた。"
-              },
-              {
-                "t": "p",
-                "x": "概念実証として作られた多時間スケールのスパイキングネットワークは、26文字の分類で75.7%の精度に達し、これが今後のアーキテクチャに向けた公開ベースラインとなっている。スパイク数を保ったままスパイクの順序をランダムにすると精度が下がり、この課題にタイミングが必要であることが示された。また、きれいな信号だけで学習したネットワークも、強いノイズ下で偶然の水準を大きく上回る性能を示した。TEMPOで学習したモデルが物理的なニューロモルフィックハードウェアに移行できるかは、まだ検証されていない。研究はNeuromorphic Computing and Engineeringに掲載された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "Morse电码基准测试\n检验脉冲AI的时序感知",
-          "body": "Boise State的TEMPO上，脉冲网络识别26个Morse字母准确率达75.7%。",
-          "mini_headline": "用Morse电码检验脉冲AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "一段每分钟18个单词的真实业余无线电Morse录音（原始、滤波及分段后），用于校准TEMPO的人类计时参数。Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Boise State University研究人员Lucas S. Hindman与Kurtis D. Cantley教授创建了TEMPO（Temporal Encoding Morse Protocol for Operators），这是一个开放基准，用于检验脉冲神经网络是否真正利用了时间信息。它以Morse电码为基础，模拟人类报务员天然的计时差异，即无线电操作员所说的“fist”。每个Morse元素在1毫秒的时间基准下，成为点或划通道上的单个脉冲；团队依据44段涵盖不同速度和按键风格的真实录音的测量数据，拟合了这些分布。"
-              },
-              {
-                "t": "p",
-                "x": "一个概念验证用的多时间尺度脉冲网络在26个字母的分类上达到75.7%的准确率，如今已成为未来架构的公开基线。在保持脉冲数量不变的情况下打乱脉冲顺序，准确率随之下降，表明该任务需要时间信息；而仅用干净信号训练的网络在强噪声下的表现也远高于随机水平。在TEMPO上训练的模型能否迁移到实体神经形态硬件上，尚未经过测试。该研究发表于Neuromorphic Computing and Engineering。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "El código Morse pone a prueba\nel tiempo de la AI de impulsos",
-          "body": "En el benchmark TEMPO de Boise State, una red de impulsos alcanzó un 75.7% de precisión con 26 letras Morse.",
-          "mini_headline": "El código Morse pone a prueba la AI de impulsos",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-                "cap": "Una grabación real de Morse de radioaficionado a 18 palabras por minuto (en bruto, filtrada y segmentada), usada para calibrar los parámetros de temporización humana de TEMPO. Credit: Lucas Hindman and Kurtis Cantley, Ph.D."
-              },
-              {
-                "t": "p",
-                "x": "Los investigadores de Boise State University Lucas S. Hindman y el profesor Kurtis D. Cantley crearon TEMPO (Temporal Encoding Morse Protocol for Operators), un benchmark abierto que comprueba si las redes neuronales de impulsos usan realmente la temporización. Se basa en el código Morse y modela la variabilidad temporal natural de los operadores humanos, una firma que los radiooperadores llaman “fist”. Cada elemento Morse se convierte en un único impulso en un canal de punto o de raya con una base de tiempo de 1 milisegundo, y el equipo ajustó sus distribuciones a mediciones de 44 grabaciones reales que abarcan velocidades y estilos de manipulación diversos."
-              },
-              {
-                "t": "p",
-                "x": "Una red de impulsos multiescala temporal, creada como prueba de concepto, alcanzó un 75.7% de precisión en la clasificación de 26 letras, que ahora sirve como referencia abierta para futuras arquitecturas. Aleatorizar el orden de los impulsos manteniendo su número redujo la precisión, lo que demuestra que la tarea requiere temporización, y una red entrenada solo con señales limpias rindió muy por encima del azar bajo ruido intenso. Aún no se ha probado si los modelos entrenados con TEMPO se transfieren a hardware neuromórfico físico. El estudio se publica en Neuromorphic Computing and Engineering."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "quanta-alquraishi-after-alphafold",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "단백질 접힘 전문가가 본\nAlphaFold 후 과학",
-      "body": "AI가 난제를 푼 뒤 과학이 갈 길을 Mohammed AlQuraishi가 짚는다.",
-      "mini_headline": "AlphaFold 이후의 과학",
-      "tool": "Science",
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
       "accent": "#7928ca",
       "motif": "sphere",
       "full": {
@@ -895,209 +301,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-            "cap": "2020년 AI가 단백질 접힘 문제를 낡은 과제로 만들었을 때, Mohammed AlQuraishi는 바로 그 문제의 전문가였다. Karen Dias for Quanta Magazine"
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+            "cap": "AI와 인간. 사진: Tara Winstead, Pexels 제공"
           },
           {
             "t": "p",
-            "x": "Mohammed AlQuraishi는 경력 대부분을 Columbia University에서 단백질 접힘 문제에 쏟은, 이 분야 세계 최고 전문가 가운데 한 명이었다. 그런데 DeepMind의 AlphaFold에 이어 예측 정확도 90%를 넘긴 AlphaFold2가 나오면서 문제는 사실상 풀렸다. 2026년에는 수학자들 차례였다. AI 기업들이 오래 묵은 미해결 문제의 증명을 내놓으며 큰 주목을 받았다."
+            "x": "University of Cambridge의 Cavendish Laboratory와 Infosys-Cambridge AI Centre 연구팀은 ENS Paris와 손잡고 멀티에이전트(multi-agent) AI 시스템 Denario를 써서 FAIR Universe Weak Lensing Uncertainty Challenge 순위표 세 개 가운데 하나에서 정상에 올랐다. 대회는 2025년 12월 NeurIPS의 일환으로 열렸다."
           },
           {
             "t": "p",
-            "x": "수학자들에게 그가 건네는 말은 이렇다. “맞서 싸워 봐야 소용없습니다. 이것이 새로운 세상이라는 걸 깨달아야 합니다.” 그가 보기에 과학은 둘로 갈라진다. 한쪽에서는 에이전트가 사람이 해석할 수도, 못 할 수도 있는 해법을 내놓고, 다른 쪽에서는 모델이 결과를 “사람이 이해할 수 있는 서사”로 다듬는다."
-          },
-          {
-            "t": "img",
-            "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-            "cap": "“모든 것이 너무나 빨라졌습니다.” AlQuraishi의 말이다. Karen Dias for Quanta Magazine"
+            "x": "Denario는 문제를 작은 과제로 쪼개고 결과를 스스로 점검한다. 연구팀은 분석 모듈 CMBagent에 팀의 이전 풀이와 점수를 넣어 주고 더 낫게 고치도록 했다. 최고 성적은 인간과 AI가 자주 주고받은 반복 작업(human-AI iteration)에서 나왔다. 과정을 이끌고 어느 접근이 타당한지 가린 건 사람이었다."
           },
           {
             "t": "p",
-            "x": "그의 연구실은 이제 후생동물 세포 하나를 통째로 시뮬레이션하려 한다. “2050년 목표일 거라고 생각했습니다. 지금은 아마 2035년 목표가 아닐까 싶습니다.” 생물학은 더 오래 걸릴 수도 있다. “정리나 기호가 아니라 원자를 다루기 때문입니다. … 쥐 한 마리가 자라는 데 여섯 달이 걸립니다.”"
-          },
-          {
-            "t": "p",
-            "x": "문제를 푸는 일과 이해하는 일이 갈라지고 있다는 게 그의 진단이다. “중요한 건 여정이었는데, 이제는 오로지 목적지가 전부입니다.” 이해는 “LLM이 일종의 소화 과정을 거쳐 서사를 만들어 내는” 식으로 찾아올지 모른다. “… 그리고 어쩌면 우리는 그걸 과학이라고 부르겠지요.”"
+            "x": "주저자 Thomas Borrett와 공동 책임자 Boris Bolliet는 젊은 연구자에게 좋은 질문을 던지는 법을 가르치는 일이 중요하다고 강조한다. 논문 'Agent-driven discovery of a competitive weak lensing inference pipeline'은 Communications AI & Computing에 실렸다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "A protein-folding expert\non science after AlphaFold",
-          "body": "Mohammed AlQuraishi weighs interpretability and doing science once AI solves a field's core problem.",
-          "mini_headline": "Science after AlphaFold",
+          "headline": "Multi-agent AI builds a winning\ncosmology pipeline",
+          "body": "Denario's AI agents built a weak-lensing cosmology pipeline that took first place on a NeurIPS challenge leaderboard.",
+          "mini_headline": "Multi-agent AI wins at cosmology",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishi was an expert on the protein-folding problem when AI made it obsolete in 2020. Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AI and human. Credit: Tara Winstead from Pexels"
               },
               {
                 "t": "p",
-                "x": "For most of his career, Mohammed AlQuraishi was one of the world’s leading experts on the protein-folding problem at Columbia University. DeepMind’s AlphaFold, and then AlphaFold2 with predictions over 90% accurate, left the problem all but solved. In 2026, it was the mathematicians’ turn, as AI companies produced highly publicized proofs of long-standing open problems."
+                "x": "A team from the University of Cambridge's Cavendish Laboratory and the Infosys-Cambridge AI Centre, with ENS Paris, used Denario, a multi-agent AI system, to top one of three leaderboards in the FAIR Universe Weak Lensing Uncertainty Challenge, held as part of NeurIPS in December 2025."
               },
               {
                 "t": "p",
-                "x": "His message to mathematicians: “There’s no point fighting it. One has to realize this is the new world.” He expects science to bifurcate: agents building solutions that may or may not be human-interpretable, and models distilling results into “a narrative that a human can understand.”"
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“Everything has accelerated so much,” AlQuraishi said. Karen Dias for Quanta Magazine"
+                "x": "Denario breaks problems into smaller tasks and checks its own outputs; its analysis module, CMBagent, was given the team's previous solutions and scores and asked to improve them. The best entries came from frequent human-AI iteration, with humans driving the process and judging which approaches were plausible."
               },
               {
                 "t": "p",
-                "x": "His lab now aims to simulate an entire metazoan cell. “I thought it would be a 2050 goal. Now I think it’s maybe a 2035 goal.” Biology may take longer “by virtue of the fact that we’re dealing with atoms rather than theorems or symbols. … A mouse takes six months to grow.”"
-              },
-              {
-                "t": "p",
-                "x": "He sees a decoupling of problem-solving from understanding: “The journey was what mattered, and now it’s all about the destination.” Understanding may come as “some sort of digestion by an LLM to create a narrative … And maybe we call that science.”"
+                "x": "Lead author Thomas Borrett and co-lead Boris Bolliet stress training young researchers to ask good questions. The paper, 'Agent-driven discovery of a competitive weak lensing inference pipeline', is published in Communications AI & Computing."
               }
             ]
           }
         },
         "ko": {
-          "headline": "단백질 접힘 전문가가 본\nAlphaFold 후 과학",
-          "body": "AI가 난제를 푼 뒤 과학이 갈 길을 Mohammed AlQuraishi가 짚는다.",
-          "mini_headline": "AlphaFold 이후의 과학",
+          "headline": "우주론 대회 정상 오른\n멀티에이전트 AI",
+          "body": "AI 에이전트 Denario의 우주론 분석이 NeurIPS 대회 정상에 섰다.",
+          "mini_headline": "우주론 대회 정상 오른 멀티에이전트 AI",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "2020년 AI가 단백질 접힘 문제를 낡은 과제로 만들었을 때, Mohammed AlQuraishi는 바로 그 문제의 전문가였다. Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AI와 인간. 사진: Tara Winstead, Pexels 제공"
               },
               {
                 "t": "p",
-                "x": "Mohammed AlQuraishi는 경력 대부분을 Columbia University에서 단백질 접힘 문제에 쏟은, 이 분야 세계 최고 전문가 가운데 한 명이었다. 그런데 DeepMind의 AlphaFold에 이어 예측 정확도 90%를 넘긴 AlphaFold2가 나오면서 문제는 사실상 풀렸다. 2026년에는 수학자들 차례였다. AI 기업들이 오래 묵은 미해결 문제의 증명을 내놓으며 큰 주목을 받았다."
+                "x": "University of Cambridge의 Cavendish Laboratory와 Infosys-Cambridge AI Centre 연구팀은 ENS Paris와 손잡고 멀티에이전트(multi-agent) AI 시스템 Denario를 써서 FAIR Universe Weak Lensing Uncertainty Challenge 순위표 세 개 가운데 하나에서 정상에 올랐다. 대회는 2025년 12월 NeurIPS의 일환으로 열렸다."
               },
               {
                 "t": "p",
-                "x": "수학자들에게 그가 건네는 말은 이렇다. “맞서 싸워 봐야 소용없습니다. 이것이 새로운 세상이라는 걸 깨달아야 합니다.” 그가 보기에 과학은 둘로 갈라진다. 한쪽에서는 에이전트가 사람이 해석할 수도, 못 할 수도 있는 해법을 내놓고, 다른 쪽에서는 모델이 결과를 “사람이 이해할 수 있는 서사”로 다듬는다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“모든 것이 너무나 빨라졌습니다.” AlQuraishi의 말이다. Karen Dias for Quanta Magazine"
+                "x": "Denario는 문제를 작은 과제로 쪼개고 결과를 스스로 점검한다. 연구팀은 분석 모듈 CMBagent에 팀의 이전 풀이와 점수를 넣어 주고 더 낫게 고치도록 했다. 최고 성적은 인간과 AI가 자주 주고받은 반복 작업(human-AI iteration)에서 나왔다. 과정을 이끌고 어느 접근이 타당한지 가린 건 사람이었다."
               },
               {
                 "t": "p",
-                "x": "그의 연구실은 이제 후생동물 세포 하나를 통째로 시뮬레이션하려 한다. “2050년 목표일 거라고 생각했습니다. 지금은 아마 2035년 목표가 아닐까 싶습니다.” 생물학은 더 오래 걸릴 수도 있다. “정리나 기호가 아니라 원자를 다루기 때문입니다. … 쥐 한 마리가 자라는 데 여섯 달이 걸립니다.”"
-              },
-              {
-                "t": "p",
-                "x": "문제를 푸는 일과 이해하는 일이 갈라지고 있다는 게 그의 진단이다. “중요한 건 여정이었는데, 이제는 오로지 목적지가 전부입니다.” 이해는 “LLM이 일종의 소화 과정을 거쳐 서사를 만들어 내는” 식으로 찾아올지 모른다. “… 그리고 어쩌면 우리는 그걸 과학이라고 부르겠지요.”"
+                "x": "주저자 Thomas Borrett와 공동 책임자 Boris Bolliet는 젊은 연구자에게 좋은 질문을 던지는 법을 가르치는 일이 중요하다고 강조한다. 논문 'Agent-driven discovery of a competitive weak lensing inference pipeline'은 Communications AI & Computing에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "タンパク質構造の専門家が語る\nAlphaFold後の科学",
-          "body": "Mohammed AlQuraishiは、AIが難題を解いた後の科学と解釈性を問う。",
-          "mini_headline": "AlphaFold後の科学",
+          "headline": "マルチエージェントAIが\n宇宙論解析で首位に",
+          "body": "DenarioのAIエージェントの宇宙論解析がNeurIPS課題で首位に立った。",
+          "mini_headline": "マルチエージェントAIが宇宙論で首位",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishiは、2020年にAIがタンパク質フォールディング問題を過去のものにした当時、その専門家だった。Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AIと人間。クレジット：Tara Winstead（Pexels）"
               },
               {
                 "t": "p",
-                "x": "Mohammed AlQuraishiはキャリアの大半を通じて、Columbia Universityでタンパク質フォールディング問題に取り組む世界有数の専門家だった。DeepMindのAlphaFold、そして90%超の精度で予測するAlphaFold2によって、この問題はほぼ解決された。2026年には数学者の番が来た。AI企業が長年の未解決問題の証明を次々と打ち出し、大きな話題を呼んだのだ。"
+                "x": "University of CambridgeのCavendish LaboratoryとInfosys-Cambridge AI Centreのチームは、ENS Parisとともにマルチエージェント（multi-agent）AIシステムDenarioを用い、2025年12月にNeurIPSの一環として開かれたFAIR Universe Weak Lensing Uncertainty Challengeで、三つあるリーダーボードの一つで首位に立った。"
               },
               {
                 "t": "p",
-                "x": "数学者へのメッセージはこうだ。「抗っても意味がない。これが新しい世界だと認めるしかない」。彼は科学が二つに分かれると見る。人間が解釈できるとは限らない解をエージェントが構築する流れと、モデルが結果を「人間が理解できる物語」へと凝縮する流れだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "「あらゆることが大きく加速した」とAlQuraishiは語った。Karen Dias for Quanta Magazine"
+                "x": "Denarioは問題を小さなタスクに分け、自らの出力を点検する。分析モジュールCMBagentにはチームの過去の解法とスコアを与え、改善を求めた。最良の提出は人間とAIの頻繁な反復（human-AI iteration）から生まれ、プロセスを主導し、どの手法が妥当かを判断したのは人間だった。"
               },
               {
                 "t": "p",
-                "x": "彼の研究室はいま、後生動物の細胞まるごと一つのシミュレーションを目指している。「2050年の目標だと思っていた。今は2035年くらいの目標かもしれないと思う」。生物学はもっと時間がかかるかもしれない。「定理や記号ではなく原子を扱っているからだ。……マウスが育つには六か月かかる」"
-              },
-              {
-                "t": "p",
-                "x": "彼は、問題解決と理解が切り離されつつあると見ている。「大事なのは道のりだったが、今はすべてが目的地次第だ」。理解は「LLMによる一種の消化を経て物語を生み出すもの……そしてそれを科学と呼ぶのかもしれない」という形で訪れるのかもしれない。"
+                "x": "筆頭著者のThomas Borrettと共同責任者のBoris Bollietは、若手研究者に良い問いを立てる訓練を施すことの重要性を強調する。論文「Agent-driven discovery of a competitive weak lensing inference pipeline」はCommunications AI & Computingに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "蛋白质折叠专家谈\nAlphaFold之后的科学",
-          "body": "Mohammed AlQuraishi探讨AI解决领域核心问题后，可解释性与科研的走向。",
-          "mini_headline": "AlphaFold之后的科学",
+          "headline": "多智能体AI搭建\n宇宙学流程夺冠",
+          "body": "Denario的AI智能体搭建的弱引力透镜宇宙学流程登上NeurIPS挑战赛排行榜首位。",
+          "mini_headline": "多智能体AI在宇宙学竞赛夺冠",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "2020年AI让蛋白质折叠问题成为过去时，Mohammed AlQuraishi正是该问题的专家。Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AI与人类。图片来源：Tara Winstead，Pexels"
               },
               {
                 "t": "p",
-                "x": "在职业生涯的大部分时间里，Mohammed AlQuraishi一直是Columbia University研究蛋白质折叠问题的全球顶尖专家之一。DeepMind的AlphaFold，以及随后预测准确率超过90%的AlphaFold2，让这一问题几乎得到解决。2026年轮到了数学家：AI公司拿出了备受瞩目的证明，攻克了长期悬而未决的难题。"
+                "x": "来自University of Cambridge的Cavendish Laboratory和Infosys-Cambridge AI Centre的团队与ENS Paris合作，利用多智能体（multi-agent）AI系统Denario，在2025年12月作为NeurIPS一部分举办的FAIR Universe Weak Lensing Uncertainty Challenge中，登上三个排行榜之一的榜首。"
               },
               {
                 "t": "p",
-                "x": "他给数学家的忠告是：“抗拒毫无意义。必须认识到这就是新世界。”他预计科学将一分为二：智能体构建出未必能被人类理解的解法，而模型则把结果提炼成“人类能够理解的叙事”。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“一切都加速得太多了，”AlQuraishi说。Karen Dias for Quanta Magazine"
+                "x": "Denario将问题拆分为更小的任务并自行检查输出；其分析模块CMBagent获得团队此前的方案和得分，并被要求加以改进。最佳提交来自频繁的人机迭代（human-AI iteration），由人类主导流程并判断哪些方法可行。"
               },
               {
                 "t": "p",
-                "x": "他的实验室如今的目标是模拟一个完整的后生动物细胞。“我原以为那是2050年的目标。现在我觉得也许是2035年的目标。”生物学可能需要更长时间，“因为我们处理的是原子，而不是定理或符号。……一只小鼠要长六个月。”"
-              },
-              {
-                "t": "p",
-                "x": "他看到问题求解与理解正在脱钩：“过去重要的是过程，如今一切都只看终点。”理解或许会以“由LLM进行某种消化来生成叙事”的形式出现，“……也许我们会把那称为科学。”"
+                "x": "第一作者Thomas Borrett和共同负责人Boris Bolliet强调要培养年轻研究者提出好问题。论文《Agent-driven discovery of a competitive weak lensing inference pipeline》发表于Communications AI & Computing。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un experto en plegamiento sobre\nla ciencia después de AlphaFold",
-          "body": "Mohammed AlQuraishi analiza la ciencia y la interpretabilidad cuando la AI resuelve el reto central de un campo.",
-          "mini_headline": "La ciencia después de AlphaFold",
+          "headline": "Una IA multiagente crea un\nflujo cosmológico ganador",
+          "body": "Los agentes de IA de Denario crearon un flujo cosmológico de lente débil que lideró un reto de NeurIPS.",
+          "mini_headline": "Una IA multiagente gana en cosmología",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishi era experto en el problema del plegamiento de proteínas cuando la AI lo volvió obsoleto en 2020. Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "IA y humano. Crédito: Tara Winstead en Pexels"
               },
               {
                 "t": "p",
-                "x": "Durante la mayor parte de su carrera, Mohammed AlQuraishi fue uno de los principales expertos mundiales en el problema del plegamiento de proteínas en Columbia University. AlphaFold, de DeepMind, y después AlphaFold2, con predicciones de más del 90% de precisión, dejaron el problema prácticamente resuelto. En 2026 les llegó el turno a los matemáticos, cuando empresas de AI presentaron, con gran repercusión, demostraciones de problemas abiertos desde hacía mucho tiempo."
+                "x": "Un equipo del Cavendish Laboratory de la University of Cambridge y del Infosys-Cambridge AI Centre, junto con ENS Paris, utilizó Denario, un sistema de IA multiagente (multi-agent), para encabezar una de las tres clasificaciones del FAIR Universe Weak Lensing Uncertainty Challenge, celebrado dentro de NeurIPS en diciembre de 2025."
               },
               {
                 "t": "p",
-                "x": "Su mensaje a los matemáticos: “No tiene sentido resistirse. Hay que darse cuenta de que este es el nuevo mundo”. Prevé que la ciencia se bifurque: agentes que construyen soluciones que pueden ser o no interpretables por humanos, y modelos que destilan los resultados en “un relato que un humano pueda entender”."
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“Todo se ha acelerado muchísimo”, dijo AlQuraishi. Karen Dias for Quanta Magazine"
+                "x": "Denario divide los problemas en tareas más pequeñas y revisa sus propios resultados; a su módulo de análisis, CMBagent, se le entregaron las soluciones y puntuaciones previas del equipo y se le pidió mejorarlas. Las mejores propuestas surgieron de una iteración frecuente human-AI (entre humanos e IA), con las personas dirigiendo el proceso y juzgando qué enfoques eran plausibles."
               },
               {
                 "t": "p",
-                "x": "Su laboratorio aspira ahora a simular una célula completa de metazoo. “Pensaba que sería un objetivo para 2050. Ahora creo que quizá sea un objetivo para 2035”. La biología podría tardar más “por el hecho de que trabajamos con átomos y no con teoremas o símbolos. … Un ratón tarda seis meses en crecer”."
-              },
-              {
-                "t": "p",
-                "x": "Observa una separación entre resolver problemas y comprenderlos: “Lo que importaba era el camino, y ahora todo gira en torno al destino”. La comprensión podría llegar como “una especie de digestión por parte de un LLM para crear un relato … Y quizá a eso lo llamemos ciencia”."
+                "x": "El autor principal, Thomas Borrett, y el colíder Boris Bolliet subrayan la importancia de formar a los investigadores jóvenes para que hagan buenas preguntas. El artículo, 'Agent-driven discovery of a competitive weak lensing inference pipeline', se publicó en Communications AI & Computing."
               }
             ]
           }
@@ -1105,145 +457,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "단백질 접힘 전문가가 본\nAlphaFold 후 과학",
-          "body": "Mohammed AlQuraishi는 AI가 난제를 푼 뒤 과학과 해석을 짚는다.",
-          "mini_headline": "AlphaFold 이후의 과학",
+          "headline": "멀티에이전트 AI,\n우주론 대회 정상에 서다",
+          "body": "Denario AI 에이전트의 우주론 분석이 NeurIPS 대회 정상에 올랐다.",
+          "mini_headline": "멀티에이전트 AI, 우주론 대회 정상",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishi는 2020년 AI가 단백질 접힘 문제를 낡은 과제로 만들 당시 이 문제의 전문가였다. Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AI와 인간. 사진: Tara Winstead, Pexels 제공"
               },
               {
                 "t": "p",
-                "x": "Mohammed AlQuraishi는 경력 대부분 동안 Columbia University에서 단백질 접힘 문제를 다룬 세계 최고 전문가 중 한 명이었다. DeepMind의 AlphaFold, 이어 예측 정확도 90%를 넘긴 AlphaFold2가 나오면서 이 문제는 사실상 해결됐다. 2026년에는 수학자들 차례였다. AI 기업들이 오래된 미해결 문제의 증명을 내놓아 큰 주목을 받았다."
+                "x": "University of Cambridge의 Cavendish Laboratory와 Infosys-Cambridge AI Centre 연구팀은 ENS Paris와 함께 멀티에이전트(multi-agent) AI 시스템 Denario를 활용해, 2025년 12월 NeurIPS의 일환으로 열린 FAIR Universe Weak Lensing Uncertainty Challenge의 세 개 순위표 가운데 하나에서 정상에 올랐다."
               },
               {
                 "t": "p",
-                "x": "그가 수학자들에게 전하는 메시지는 이렇다. “맞서 싸워 봐야 소용없습니다. 이것이 새로운 세상이라는 걸 깨달아야 합니다.” 그는 과학이 둘로 갈라질 것으로 본다. 한쪽에서는 에이전트가 사람이 해석할 수도, 없을 수도 있는 해법을 만들고, 다른 쪽에서는 모델이 결과를 “사람이 이해할 수 있는 서사”로 정제한다."
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“모든 것이 너무나 빨라졌습니다.” AlQuraishi의 말이다. Karen Dias for Quanta Magazine"
+                "x": "Denario는 문제를 작은 과제로 나누고 스스로 결과를 점검한다. 분석 모듈 CMBagent에는 팀의 이전 풀이와 점수를 주고 이를 개선하도록 했다. 최고 성적은 인간과 AI가 자주 주고받은 반복 작업(human-AI iteration)에서 나왔으며, 과정을 이끌고 어떤 접근이 타당한지 판단한 것은 사람이었다."
               },
               {
                 "t": "p",
-                "x": "그의 연구실은 이제 후생동물 세포 하나 전체를 시뮬레이션하는 것을 목표로 한다. “2050년 목표일 거라고 생각했습니다. 지금은 아마 2035년 목표가 아닐까 싶습니다.” 생물학은 더 오래 걸릴 수 있다. “정리나 기호가 아니라 원자를 다루기 때문입니다. … 쥐 한 마리가 자라는 데 여섯 달이 걸립니다.”"
-              },
-              {
-                "t": "p",
-                "x": "그는 문제 해결과 이해가 분리되고 있다고 본다. “중요한 건 여정이었는데, 이제는 오로지 목적지가 전부입니다.” 이해는 “LLM이 일종의 소화 과정을 거쳐 서사를 만들어 내는” 방식으로 찾아올 수 있다. “… 그리고 어쩌면 우리는 그걸 과학이라고 부르겠지요.”"
+                "x": "주저자 Thomas Borrett와 공동 책임자 Boris Bolliet는 젊은 연구자들이 좋은 질문을 던지도록 훈련하는 일이 중요하다고 강조한다. 논문 'Agent-driven discovery of a competitive weak lensing inference pipeline'은 Communications AI & Computing에 실렸다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "タンパク質構造の専門家が語る\nAlphaFold後の科学",
-          "body": "Mohammed AlQuraishiは、AIが難題を解いた後の科学と解釈性を問う。",
-          "mini_headline": "AlphaFold後の科学",
+          "headline": "マルチエージェントAIが\n宇宙論解析で首位に",
+          "body": "DenarioのAIエージェントの宇宙論解析がNeurIPS課題で首位に立った。",
+          "mini_headline": "マルチエージェントAIが宇宙論で首位",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishiは、2020年にAIがタンパク質フォールディング問題を過去のものにした当時、その専門家だった。Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AIと人間。クレジット：Tara Winstead（Pexels）"
               },
               {
                 "t": "p",
-                "x": "Mohammed AlQuraishiはキャリアの大半を通じて、Columbia Universityでタンパク質フォールディング問題に取り組む世界有数の専門家だった。DeepMindのAlphaFold、そして90%超の精度で予測するAlphaFold2によって、この問題はほぼ解決された。2026年には数学者の番が来た。AI企業が長年の未解決問題の証明を次々と打ち出し、大きな話題を呼んだのだ。"
+                "x": "University of CambridgeのCavendish LaboratoryとInfosys-Cambridge AI Centreのチームは、ENS Parisとともにマルチエージェント（multi-agent）AIシステムDenarioを用い、2025年12月にNeurIPSの一環として開かれたFAIR Universe Weak Lensing Uncertainty Challengeで、三つあるリーダーボードの一つで首位に立った。"
               },
               {
                 "t": "p",
-                "x": "数学者へのメッセージはこうだ。「抗っても意味がない。これが新しい世界だと認めるしかない」。彼は科学が二つに分かれると見る。人間が解釈できるとは限らない解をエージェントが構築する流れと、モデルが結果を「人間が理解できる物語」へと凝縮する流れだ。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "「あらゆることが大きく加速した」とAlQuraishiは語った。Karen Dias for Quanta Magazine"
+                "x": "Denarioは問題を小さなタスクに分け、自らの出力を点検する。分析モジュールCMBagentにはチームの過去の解法とスコアを与え、改善を求めた。最良の提出は人間とAIの頻繁な反復（human-AI iteration）から生まれ、プロセスを主導し、どの手法が妥当かを判断したのは人間だった。"
               },
               {
                 "t": "p",
-                "x": "彼の研究室はいま、後生動物の細胞まるごと一つのシミュレーションを目指している。「2050年の目標だと思っていた。今は2035年くらいの目標かもしれないと思う」。生物学はもっと時間がかかるかもしれない。「定理や記号ではなく原子を扱っているからだ。……マウスが育つには六か月かかる」"
-              },
-              {
-                "t": "p",
-                "x": "彼は、問題解決と理解が切り離されつつあると見ている。「大事なのは道のりだったが、今はすべてが目的地次第だ」。理解は「LLMによる一種の消化を経て物語を生み出すもの……そしてそれを科学と呼ぶのかもしれない」という形で訪れるのかもしれない。"
+                "x": "筆頭著者のThomas Borrettと共同責任者のBoris Bollietは、若手研究者に良い問いを立てる訓練を施すことの重要性を強調する。論文「Agent-driven discovery of a competitive weak lensing inference pipeline」はCommunications AI & Computingに掲載された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "蛋白质折叠专家谈\nAlphaFold之后的科学",
-          "body": "Mohammed AlQuraishi探讨AI解决领域核心问题后，可解释性与科研的走向。",
-          "mini_headline": "AlphaFold之后的科学",
+          "headline": "多智能体AI搭建\n宇宙学流程夺冠",
+          "body": "Denario的AI智能体搭建的弱引力透镜宇宙学流程登上NeurIPS挑战赛排行榜首位。",
+          "mini_headline": "多智能体AI在宇宙学竞赛夺冠",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "2020年AI让蛋白质折叠问题成为过去时，Mohammed AlQuraishi正是该问题的专家。Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "AI与人类。图片来源：Tara Winstead，Pexels"
               },
               {
                 "t": "p",
-                "x": "在职业生涯的大部分时间里，Mohammed AlQuraishi一直是Columbia University研究蛋白质折叠问题的全球顶尖专家之一。DeepMind的AlphaFold，以及随后预测准确率超过90%的AlphaFold2，让这一问题几乎得到解决。2026年轮到了数学家：AI公司拿出了备受瞩目的证明，攻克了长期悬而未决的难题。"
+                "x": "来自University of Cambridge的Cavendish Laboratory和Infosys-Cambridge AI Centre的团队与ENS Paris合作，利用多智能体（multi-agent）AI系统Denario，在2025年12月作为NeurIPS一部分举办的FAIR Universe Weak Lensing Uncertainty Challenge中，登上三个排行榜之一的榜首。"
               },
               {
                 "t": "p",
-                "x": "他给数学家的忠告是：“抗拒毫无意义。必须认识到这就是新世界。”他预计科学将一分为二：智能体构建出未必能被人类理解的解法，而模型则把结果提炼成“人类能够理解的叙事”。"
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“一切都加速得太多了，”AlQuraishi说。Karen Dias for Quanta Magazine"
+                "x": "Denario将问题拆分为更小的任务并自行检查输出；其分析模块CMBagent获得团队此前的方案和得分，并被要求加以改进。最佳提交来自频繁的人机迭代（human-AI iteration），由人类主导流程并判断哪些方法可行。"
               },
               {
                 "t": "p",
-                "x": "他的实验室如今的目标是模拟一个完整的后生动物细胞。“我原以为那是2050年的目标。现在我觉得也许是2035年的目标。”生物学可能需要更长时间，“因为我们处理的是原子，而不是定理或符号。……一只小鼠要长六个月。”"
-              },
-              {
-                "t": "p",
-                "x": "他看到问题求解与理解正在脱钩：“过去重要的是过程，如今一切都只看终点。”理解或许会以“由LLM进行某种消化来生成叙事”的形式出现，“……也许我们会把那称为科学。”"
+                "x": "第一作者Thomas Borrett和共同负责人Boris Bolliet强调要培养年轻研究者提出好问题。论文《Agent-driven discovery of a competitive weak lensing inference pipeline》发表于Communications AI & Computing。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Un experto en plegamiento sobre\nla ciencia después de AlphaFold",
-          "body": "Mohammed AlQuraishi analiza la ciencia y la interpretabilidad cuando la AI resuelve el reto central de un campo.",
-          "mini_headline": "La ciencia después de AlphaFold",
+          "headline": "Una IA multiagente crea un\nflujo cosmológico ganador",
+          "body": "Los agentes de IA de Denario crearon un flujo cosmológico de lente débil que lideró un reto de NeurIPS.",
+          "mini_headline": "Una IA multiagente gana en cosmología",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Lede-scaled.webp",
-                "cap": "Mohammed AlQuraishi era experto en el problema del plegamiento de proteínas cuando la AI lo volvió obsoleto en 2020. Karen Dias for Quanta Magazine"
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+                "cap": "IA y humano. Crédito: Tara Winstead en Pexels"
               },
               {
                 "t": "p",
-                "x": "Durante la mayor parte de su carrera, Mohammed AlQuraishi fue uno de los principales expertos mundiales en el problema del plegamiento de proteínas en Columbia University. AlphaFold, de DeepMind, y después AlphaFold2, con predicciones de más del 90% de precisión, dejaron el problema prácticamente resuelto. En 2026 les llegó el turno a los matemáticos, cuando empresas de AI presentaron, con gran repercusión, demostraciones de problemas abiertos desde hacía mucho tiempo."
+                "x": "Un equipo del Cavendish Laboratory de la University of Cambridge y del Infosys-Cambridge AI Centre, junto con ENS Paris, utilizó Denario, un sistema de IA multiagente (multi-agent), para encabezar una de las tres clasificaciones del FAIR Universe Weak Lensing Uncertainty Challenge, celebrado dentro de NeurIPS en diciembre de 2025."
               },
               {
                 "t": "p",
-                "x": "Su mensaje a los matemáticos: “No tiene sentido resistirse. Hay que darse cuenta de que este es el nuevo mundo”. Prevé que la ciencia se bifurque: agentes que construyen soluciones que pueden ser o no interpretables por humanos, y modelos que destilan los resultados en “un relato que un humano pueda entender”."
-              },
-              {
-                "t": "img",
-                "src": "https://www.quantamagazine.org/wp-content/uploads/2026/12/1-M-Alquaraishi-cr.Karen-Dias-Vertical-scaled.webp",
-                "cap": "“Todo se ha acelerado muchísimo”, dijo AlQuraishi. Karen Dias for Quanta Magazine"
+                "x": "Denario divide los problemas en tareas más pequeñas y revisa sus propios resultados; a su módulo de análisis, CMBagent, se le entregaron las soluciones y puntuaciones previas del equipo y se le pidió mejorarlas. Las mejores propuestas surgieron de una iteración frecuente human-AI (entre humanos e IA), con las personas dirigiendo el proceso y juzgando qué enfoques eran plausibles."
               },
               {
                 "t": "p",
-                "x": "Su laboratorio aspira ahora a simular una célula completa de metazoo. “Pensaba que sería un objetivo para 2050. Ahora creo que quizá sea un objetivo para 2035”. La biología podría tardar más “por el hecho de que trabajamos con átomos y no con teoremas o símbolos. … Un ratón tarda seis meses en crecer”."
-              },
-              {
-                "t": "p",
-                "x": "Observa una separación entre resolver problemas y comprenderlos: “Lo que importaba era el camino, y ahora todo gira en torno al destino”. La comprensión podría llegar como “una especie de digestión por parte de un LLM para crear un relato … Y quizá a eso lo llamemos ciencia”."
+                "x": "El autor principal, Thomas Borrett, y el colíder Boris Bolliet subrayan la importancia de formar a los investigadores jóvenes para que hagan buenas preguntas. El artículo, 'Agent-driven discovery of a competitive weak lensing inference pipeline', se publicó en Communications AI & Computing."
               }
             ]
           }
@@ -1251,147 +567,171 @@
       }
     },
     {
-      "id": "chemworld-caco3-ion-pairing",
+      "id": "cornell-ai-writing-networks",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "머신러닝이 밝힌\n물속 이온이 짝짓는 법",
-      "body": "양자화학으로 학습한 모델이 물속 탄산칼슘 이온 짝짓기를 실험에 가깝게 맞혔다.",
-      "mini_headline": "ML로 본 물속 이온 짝짓기",
+      "headline": "AI가 고친 글은 창의적\n혼자 두면 다양성 잃어",
+      "body": "PNAS 연구에서 AI 수정본은 더 창의적이었으나 AI끼리 쓴 이야기는 닮아갔다.",
+      "mini_headline": "AI끼리 쓰면 다양성 잃는다",
       "tool": "Science",
-      "source": "Chemistry World",
-      "url": "https://www.chemistryworld.com/news/marrying-quantum-chemistry-with-machine-learning-reveals-how-ions-interact-in-water/4024623.article",
-      "accent": "#eb367f",
+      "source": "ScienceDaily (Cornell University)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "accent": "#f5a623",
       "motif": "sphere",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-            "cap": "© BSIP/Getty Images"
+            "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+            "cap": "인간과 AI가 함께 일하면 어느 한쪽만으로는 닿지 못하는 창의적 가능성이 열릴 수 있다. 사진: AI/ScienceDaily.com"
           },
           {
             "t": "p",
-            "x": "물속 탄산칼슘이 어떻게 움직이는지 모델이 내놓은 예측은 실험 결과와 거의 맞아떨어졌다."
+            "x": "Cornell University가 이끈 새 연구 'Hybrid Human-AI Societies Balance Creativity and Diversity'(PNAS)는 참가자 879명을 모아 인간만(human-only), AI만(AI-only), 둘을 섞은 집단을 꾸렸다. 각 집단은 25라운드에 걸쳐 짧은 이야기를 고르고 고쳐 쓰기를 되풀이했다. AI 에이전트는 OpenAI의 GPT-4o로 돌렸고 Anthropic의 Claude로 보조 실험도 했다."
           },
           {
             "t": "p",
-            "x": "과학자들은 머신러닝과 양자화학을 결합하면 물속에서 이온이 어떻게 상호작용하고 짝을 이루는지 이제 더 정확하게 예측할 수 있다고 말한다. 이온은 산호초 형성부터 에너지 저장 기술 개발까지 여러 과정에 빠지지 않는 만큼, 그 움직임을 이해하는 일이 중요하다."
+            "x": "따로 모은 참가자 약 600명은 AI가 만든(AI-generated) 수정본을 더 창의적이라고 봤다. AI 에이전트는 배경을 자주 바꿨고 무대를 우주로 옮기는 일도 잦았다. 사람은 이야기의 핵심 요소를 지켰다. 다만 AI-only 네트워크의 이야기는 비슷한 쪽으로 흘러 human-only 네트워크보다 다양성이 떨어졌다."
+          },
+          {
+            "t": "p",
+            "x": "창의성과 다양성의 균형은 혼합 집단이 가장 잘 잡았다. 교신저자 Nori Jacoby는 \"AI와 인간을 함께 두자 마법 같은 일이 일어났다. 양쪽의 장점을 모두 얻었다\"고 말했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Machine learning reveals\nhow ions pair in water",
-          "body": "A quantum-chemistry-trained model predicts how calcium carbonate ions pair in water, closely matching experiment.",
-          "mini_headline": "ML shows how ions pair in water",
+          "headline": "AI rewrites rate more creative\nbut lose diversity on their own",
+          "body": "In Cornell's PNAS study, AI revisions were rated more creative, but AI-only networks converged on similar stories.",
+          "mini_headline": "AI writing loses diversity alone",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "Humans and AI working together may unlock creative possibilities that neither can achieve alone. Credit: AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "Model’s predictions of calcium carbonate’s behaviour in water closely matched experimental results."
+                "x": "New research led by Cornell University, 'Hybrid Human-AI Societies Balance Creativity and Diversity' in PNAS, recruited 879 participants for human-only, AI-only and mixed groups that repeatedly selected and revised short stories across 25 rounds. AI agents ran on OpenAI's GPT-4o, with supplementary tests on Anthropic's Claude."
               },
               {
                 "t": "p",
-                "x": "Combining machine learning with quantum chemistry, scientists say they can now more accurately predict how ions interact and form pairs in water. Understanding this is important because ions are essential to processes ranging from the formation of coral reefs to the development of energy storage technologies."
+                "x": "Nearly 600 additional participants rated AI-generated revisions as more creative. AI agents often transformed the setting, frequently into outer space, while humans kept the story's central elements. But stories across AI-only networks developed in similar directions and were less diverse than those of human-only networks."
+              },
+              {
+                "t": "p",
+                "x": "The mixed groups achieved the best balance of creativity and diversity. \"Something magical happened when we put AI and humans together: We got the best of both,\" said senior author Nori Jacoby."
               }
             ]
           }
         },
         "ko": {
-          "headline": "머신러닝이 밝힌\n물속 이온이 짝짓는 법",
-          "body": "양자화학으로 학습한 모델이 물속 탄산칼슘 이온 짝짓기를 실험에 가깝게 맞혔다.",
-          "mini_headline": "ML로 본 물속 이온 짝짓기",
+          "headline": "AI가 고친 글은 창의적\n혼자 두면 다양성 잃어",
+          "body": "PNAS 연구에서 AI 수정본은 더 창의적이었으나 AI끼리 쓴 이야기는 닮아갔다.",
+          "mini_headline": "AI끼리 쓰면 다양성 잃는다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "인간과 AI가 함께 일하면 어느 한쪽만으로는 닿지 못하는 창의적 가능성이 열릴 수 있다. 사진: AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "물속 탄산칼슘이 어떻게 움직이는지 모델이 내놓은 예측은 실험 결과와 거의 맞아떨어졌다."
+                "x": "Cornell University가 이끈 새 연구 'Hybrid Human-AI Societies Balance Creativity and Diversity'(PNAS)는 참가자 879명을 모아 인간만(human-only), AI만(AI-only), 둘을 섞은 집단을 꾸렸다. 각 집단은 25라운드에 걸쳐 짧은 이야기를 고르고 고쳐 쓰기를 되풀이했다. AI 에이전트는 OpenAI의 GPT-4o로 돌렸고 Anthropic의 Claude로 보조 실험도 했다."
               },
               {
                 "t": "p",
-                "x": "과학자들은 머신러닝과 양자화학을 결합하면 물속에서 이온이 어떻게 상호작용하고 짝을 이루는지 이제 더 정확하게 예측할 수 있다고 말한다. 이온은 산호초 형성부터 에너지 저장 기술 개발까지 여러 과정에 빠지지 않는 만큼, 그 움직임을 이해하는 일이 중요하다."
+                "x": "따로 모은 참가자 약 600명은 AI가 만든(AI-generated) 수정본을 더 창의적이라고 봤다. AI 에이전트는 배경을 자주 바꿨고 무대를 우주로 옮기는 일도 잦았다. 사람은 이야기의 핵심 요소를 지켰다. 다만 AI-only 네트워크의 이야기는 비슷한 쪽으로 흘러 human-only 네트워크보다 다양성이 떨어졌다."
+              },
+              {
+                "t": "p",
+                "x": "창의성과 다양성의 균형은 혼합 집단이 가장 잘 잡았다. 교신저자 Nori Jacoby는 \"AI와 인간을 함께 두자 마법 같은 일이 일어났다. 양쪽의 장점을 모두 얻었다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が解き明かす\n水中のイオン対形成",
-          "body": "量子化学で学習したモデルが、水中の炭酸カルシウムのイオン対形成を実験に近い精度で予測する。",
-          "mini_headline": "MLで見る水中のイオン対",
+          "headline": "AIの書き直しは創造的\nだが単独では多様性を失う",
+          "body": "CornellのPNAS研究でAIの改稿は創造的と評価されたが、AI同士では物語が似通った。",
+          "mini_headline": "AIだけで書くと多様性が失われる",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "人間とAIが協働すれば、どちらか単独では実現できない創造的可能性が開けるかもしれない。クレジット：AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "水中での炭酸カルシウムの振る舞いについて、モデルの予測は実験結果とよく一致した。"
+                "x": "Cornell Universityが主導し、PNASに掲載された新研究「Hybrid Human-AI Societies Balance Creativity and Diversity」は、879人の参加者を募り、人間のみ（human-only）、AIのみ（AI-only）、混合のグループで、25ラウンドにわたり短い物語の選択と書き直しを繰り返させた。AIエージェントはOpenAIのGPT-4oで動かし、AnthropicのClaudeでも補足実験を行った。"
               },
               {
                 "t": "p",
-                "x": "科学者らは、機械学習と量子化学を組み合わせることで、水中でイオンがどのように相互作用し対を形成するかを、より正確に予測できるようになったとしている。イオンはサンゴ礁の形成からエネルギー貯蔵技術の開発に至るまで、さまざまなプロセスに欠かせないため、その理解は重要だ。"
+                "x": "さらに約600人の参加者が、AIが生成した（AI-generated）改稿をより創造的だと評価した。AIエージェントは舞台設定を変えることが多く、しばしば宇宙空間に移したのに対し、人間は物語の中心要素を保った。だがAI-onlyネットワークの物語は似た方向へ展開し、human-onlyネットワークより多様性が低かった。"
+              },
+              {
+                "t": "p",
+                "x": "混合グループは創造性と多様性の最良のバランスを実現した。「AIと人間を組み合わせると魔法のようなことが起きた。両方の長所を得られた」と責任著者のNori Jacobyは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习揭示\n离子在水中如何配对",
-          "body": "一个基于量子化学训练的模型预测了碳酸钙离子在水中的配对方式，与实验高度吻合。",
-          "mini_headline": "ML揭示水中离子如何配对",
+          "headline": "AI改写被评更具创意\n独自运行却失去多样性",
+          "body": "Cornell的PNAS研究中AI改写被评为更具创意，但AI-only网络的故事趋于雷同。",
+          "mini_headline": "AI独自写作会失去多样性",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "人类与AI协作或能开启任何一方单独无法实现的创意可能。图片来源：AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "模型对碳酸钙在水中行为的预测与实验结果高度吻合。"
+                "x": "由Cornell University主导、发表于PNAS的新研究《Hybrid Human-AI Societies Balance Creativity and Diversity》招募了879名参与者，组成纯人类（human-only）、纯AI（AI-only）和混合小组，在25轮中反复挑选并改写短篇故事。AI智能体基于OpenAI的GPT-4o运行，并用Anthropic的Claude做了补充测试。"
               },
               {
                 "t": "p",
-                "x": "科学家表示，将机器学习与量子化学相结合后，他们如今能更准确地预测离子在水中如何相互作用并形成离子对。理解这一点很重要，因为从珊瑚礁的形成到储能技术的开发，离子在诸多过程中都不可或缺。"
+                "x": "另有近600名参与者认为AI生成（AI-generated）的改写更具创意。AI智能体常常改变故事背景，且多次将其移到外太空，而人类则保留了故事的核心元素。但AI-only网络中的故事朝相似方向发展，多样性低于human-only网络。"
+              },
+              {
+                "t": "p",
+                "x": "混合小组在创意与多样性之间取得了最佳平衡。资深作者Nori Jacoby表示：“当我们把AI和人类放在一起时，神奇的事情发生了：我们得到了两者的优点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje automático revela\nel emparejamiento iónico en agua",
-          "body": "Un modelo entrenado con química cuántica predice con acierto cómo se emparejan los iones de carbonato cálcico en agua.",
-          "mini_headline": "El ML muestra cómo se emparejan los iones en agua",
+          "headline": "Reescrituras de IA: creativas,\npero solas pierden diversidad",
+          "body": "En el estudio de Cornell, la IA pareció más creativa, pero las redes AI-only convergieron en historias similares.",
+          "mini_headline": "La escritura de IA pierde diversidad sola",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "Humanos e IA trabajando juntos podrían abrir posibilidades creativas que ninguno alcanza por separado. Crédito: AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "Las predicciones del modelo sobre el comportamiento del carbonato de calcio en agua coincidieron estrechamente con los resultados experimentales."
+                "x": "Una nueva investigación dirigida por Cornell University, 'Hybrid Human-AI Societies Balance Creativity and Diversity', publicada en PNAS, reclutó a 879 participantes para grupos solo humanos (human-only), solo de IA (AI-only) y mixtos, que seleccionaron y revisaron repetidamente relatos breves a lo largo de 25 rondas. Los agentes de IA funcionaban con GPT-4o de OpenAI, con pruebas complementarias en Claude de Anthropic."
               },
               {
                 "t": "p",
-                "x": "Al combinar el aprendizaje automático con la química cuántica, los científicos afirman que ahora pueden predecir con mayor precisión cómo interactúan los iones y forman pares en el agua. Entenderlo es importante porque los iones son esenciales en procesos que van desde la formación de arrecifes de coral hasta el desarrollo de tecnologías de almacenamiento de energía."
+                "x": "Cerca de 600 participantes adicionales calificaron como más creativas las revisiones generadas por IA (AI-generated). Los agentes de IA solían transformar el escenario, con frecuencia hacia el espacio exterior, mientras que los humanos conservaban los elementos centrales del relato. Pero las historias de las redes AI-only evolucionaron en direcciones similares y fueron menos diversas que las de las redes human-only."
+              },
+              {
+                "t": "p",
+                "x": "Los grupos mixtos lograron el mejor equilibrio entre creatividad y diversidad. \"Ocurrió algo mágico cuando juntamos a la IA y a los humanos: obtuvimos lo mejor de ambos\", dijo el autor principal Nori Jacoby."
               }
             ]
           }
@@ -1399,93 +739,593 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "머신러닝이 밝힌\n물속 이온이 짝짓는 법",
-          "body": "양자화학으로 학습한 모델이 물속 탄산칼슘 이온의 짝짓기를 실험과 가깝게 예측했다.",
-          "mini_headline": "ML로 본 물속 이온 짝짓기",
+          "headline": "AI가 고친 글은 창의적\n혼자 두면 다양성 잃어",
+          "body": "PNAS 연구에서 AI 수정본은 더 창의적이었지만 AI끼리는 이야기가 닮아갔다.",
+          "mini_headline": "AI끼리 쓰면 다양성 잃는다",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "인간과 AI가 함께 일하면 어느 한쪽만으로는 이룰 수 없는 창의적 가능성이 열릴 수 있다. 사진: AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "물속 탄산칼슘의 거동에 대한 모델의 예측은 실험 결과와 거의 일치했다."
+                "x": "Cornell University가 이끈 새 연구 'Hybrid Human-AI Societies Balance Creativity and Diversity'(PNAS)는 879명의 참가자를 모집해 인간만(human-only), AI만(AI-only), 혼합으로 이뤄진 집단을 꾸렸고, 이들은 25라운드에 걸쳐 짧은 이야기를 반복해 고르고 고쳐 썼다. AI 에이전트는 OpenAI의 GPT-4o로 구동했고, Anthropic의 Claude로 보조 실험도 했다."
               },
               {
                 "t": "p",
-                "x": "과학자들은 머신러닝과 양자화학을 결합해 물속에서 이온이 어떻게 상호작용하고 짝을 이루는지 이제 더 정확하게 예측할 수 있다고 말한다. 이온은 산호초 형성부터 에너지 저장 기술 개발에 이르는 여러 과정에 꼭 필요하기 때문에, 이를 이해하는 일이 중요하다."
+                "x": "약 600명의 추가 참가자는 AI가 생성한(AI-generated) 수정본을 더 창의적이라고 평가했다. AI 에이전트는 배경을 자주 바꿨고 우주로 옮기는 경우가 많았지만, 사람은 이야기의 핵심 요소를 지켰다. 그러나 AI-only 네트워크의 이야기들은 비슷한 방향으로 전개돼 human-only 네트워크보다 다양성이 떨어졌다."
+              },
+              {
+                "t": "p",
+                "x": "혼합 집단은 창의성과 다양성 사이에서 가장 좋은 균형을 이뤘다. 교신저자 Nori Jacoby는 \"AI와 인간을 함께 두자 마법 같은 일이 일어났다. 양쪽의 장점을 모두 얻었다\"고 말했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "機械学習が解き明かす\n水中のイオン対形成",
-          "body": "量子化学で学習したモデルが、水中の炭酸カルシウムのイオン対形成を実験に近い精度で予測する。",
-          "mini_headline": "MLで見る水中のイオン対",
+          "headline": "AIの書き直しは創造的\nだが単独では多様性を失う",
+          "body": "CornellのPNAS研究でAIの改稿は創造的と評価されたが、AI同士では物語が似通った。",
+          "mini_headline": "AIだけで書くと多様性が失われる",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "人間とAIが協働すれば、どちらか単独では実現できない創造的可能性が開けるかもしれない。クレジット：AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "水中での炭酸カルシウムの振る舞いについて、モデルの予測は実験結果とよく一致した。"
+                "x": "Cornell Universityが主導し、PNASに掲載された新研究「Hybrid Human-AI Societies Balance Creativity and Diversity」は、879人の参加者を募り、人間のみ（human-only）、AIのみ（AI-only）、混合のグループで、25ラウンドにわたり短い物語の選択と書き直しを繰り返させた。AIエージェントはOpenAIのGPT-4oで動かし、AnthropicのClaudeでも補足実験を行った。"
               },
               {
                 "t": "p",
-                "x": "科学者らは、機械学習と量子化学を組み合わせることで、水中でイオンがどのように相互作用し対を形成するかを、より正確に予測できるようになったとしている。イオンはサンゴ礁の形成からエネルギー貯蔵技術の開発に至るまで、さまざまなプロセスに欠かせないため、その理解は重要だ。"
+                "x": "さらに約600人の参加者が、AIが生成した（AI-generated）改稿をより創造的だと評価した。AIエージェントは舞台設定を変えることが多く、しばしば宇宙空間に移したのに対し、人間は物語の中心要素を保った。だがAI-onlyネットワークの物語は似た方向へ展開し、human-onlyネットワークより多様性が低かった。"
+              },
+              {
+                "t": "p",
+                "x": "混合グループは創造性と多様性の最良のバランスを実現した。「AIと人間を組み合わせると魔法のようなことが起きた。両方の長所を得られた」と責任著者のNori Jacobyは述べた。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "机器学习揭示\n离子在水中如何配对",
-          "body": "一个基于量子化学训练的模型预测了碳酸钙离子在水中的配对方式，与实验高度吻合。",
-          "mini_headline": "ML揭示水中离子如何配对",
+          "headline": "AI改写被评更具创意\n独自运行却失去多样性",
+          "body": "Cornell的PNAS研究中AI改写被评为更具创意，但AI-only网络的故事趋于雷同。",
+          "mini_headline": "AI独自写作会失去多样性",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "人类与AI协作或能开启任何一方单独无法实现的创意可能。图片来源：AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "模型对碳酸钙在水中行为的预测与实验结果高度吻合。"
+                "x": "由Cornell University主导、发表于PNAS的新研究《Hybrid Human-AI Societies Balance Creativity and Diversity》招募了879名参与者，组成纯人类（human-only）、纯AI（AI-only）和混合小组，在25轮中反复挑选并改写短篇故事。AI智能体基于OpenAI的GPT-4o运行，并用Anthropic的Claude做了补充测试。"
               },
               {
                 "t": "p",
-                "x": "科学家表示，将机器学习与量子化学相结合后，他们如今能更准确地预测离子在水中如何相互作用并形成离子对。理解这一点很重要，因为从珊瑚礁的形成到储能技术的开发，离子在诸多过程中都不可或缺。"
+                "x": "另有近600名参与者认为AI生成（AI-generated）的改写更具创意。AI智能体常常改变故事背景，且多次将其移到外太空，而人类则保留了故事的核心元素。但AI-only网络中的故事朝相似方向发展，多样性低于human-only网络。"
+              },
+              {
+                "t": "p",
+                "x": "混合小组在创意与多样性之间取得了最佳平衡。资深作者Nori Jacoby表示：“当我们把AI和人类放在一起时，神奇的事情发生了：我们得到了两者的优点。”"
               }
             ]
           }
         },
         "es": {
-          "headline": "El aprendizaje automático revela\nel emparejamiento iónico en agua",
-          "body": "Un modelo entrenado con química cuántica predice con acierto cómo se emparejan los iones de carbonato cálcico en agua.",
-          "mini_headline": "El ML muestra cómo se emparejan los iones en agua",
+          "headline": "Reescrituras de IA: creativas,\npero solas pierden diversidad",
+          "body": "En el estudio de Cornell, la IA pareció más creativa, pero las redes AI-only convergieron en historias similares.",
+          "mini_headline": "La escritura de IA pierde diversidad sola",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-                "cap": "© BSIP/Getty Images"
+                "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+                "cap": "Humanos e IA trabajando juntos podrían abrir posibilidades creativas que ninguno alcanza por separado. Crédito: AI/ScienceDaily.com"
               },
               {
                 "t": "p",
-                "x": "Las predicciones del modelo sobre el comportamiento del carbonato de calcio en agua coincidieron estrechamente con los resultados experimentales."
+                "x": "Una nueva investigación dirigida por Cornell University, 'Hybrid Human-AI Societies Balance Creativity and Diversity', publicada en PNAS, reclutó a 879 participantes para grupos solo humanos (human-only), solo de IA (AI-only) y mixtos, que seleccionaron y revisaron repetidamente relatos breves a lo largo de 25 rondas. Los agentes de IA funcionaban con GPT-4o de OpenAI, con pruebas complementarias en Claude de Anthropic."
               },
               {
                 "t": "p",
-                "x": "Al combinar el aprendizaje automático con la química cuántica, los científicos afirman que ahora pueden predecir con mayor precisión cómo interactúan los iones y forman pares en el agua. Entenderlo es importante porque los iones son esenciales en procesos que van desde la formación de arrecifes de coral hasta el desarrollo de tecnologías de almacenamiento de energía."
+                "x": "Cerca de 600 participantes adicionales calificaron como más creativas las revisiones generadas por IA (AI-generated). Los agentes de IA solían transformar el escenario, con frecuencia hacia el espacio exterior, mientras que los humanos conservaban los elementos centrales del relato. Pero las historias de las redes AI-only evolucionaron en direcciones similares y fueron menos diversas que las de las redes human-only."
+              },
+              {
+                "t": "p",
+                "x": "Los grupos mixtos lograron el mejor equilibrio entre creatividad y diversidad. \"Ocurrió algo mágico cuando juntamos a la IA y a los humanos: obtuvimos lo mejor de ambos\", dijo el autor principal Nori Jacoby."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "spring8-accelerator-preference",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "전문가 스와이프 배워\nAI가 입자가속기 조정",
+      "body": "전문가 비교를 익힌 신경망이 레이저플라스마 가속기를 맞춰 수작업 목표를 넘었다.",
+      "mini_headline": "전문가 스와이프로 가속기를 조정",
+      "tool": "Science",
+      "source": "Tech Xplore",
+      "url": "https://techxplore.com/news/2026-12-swipe-dont-machines-expert-intuition.html",
+      "accent": "#0070f3",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+            "cap": "방법과 서로 다르지만 호환되는 두 가지 운용 흐름을 보여주는 그림. 출처: Nature Machine Intelligence (2026)"
+          },
+          {
+            "t": "p",
+            "x": "LMU Munich의 Center for Advanced Laser Applications에서 Dr. Andreas Döpp가 이끈 연구진은 일본 협력 기관과 함께 신경망이 공식 규칙이 아니라 쌍별 비교로 전문가의 판단을 익히게 했다. Döpp는 \"지금까지 전문가들은 자신의 직관을 수식으로 옮겨야 했다\"고 말한다."
+          },
+          {
+            "t": "p",
+            "x": "시험은 SPring-8의 소형 레이저플라스마 가속기에서 했고, 비교 판단은 Osaka University 물리학자 Zhan Jin이 맡았다. 이 방법은 자유전자레이저용 전자빔을 최적화해 사람이 직접 정한 목표보다 나은 결과를 냈다. 목표와 자기 불확실성을 함께 추정하니 보상 해킹도 덜하다. 논문 'User-aligned optimization of a compact particle accelerator'는 Nature Machine Intelligence에 실렸다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Expert swipes teach AI to tune\na particle accelerator",
+          "body": "Trained on an expert's pairwise choices, a network tuned a laser-plasma accelerator, beating hand-built objectives.",
+          "mini_headline": "Expert swipes tune an accelerator",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "Illustration of the method and its two distinct but compatible operational flows. Credit: Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "Researchers led by Dr. Andreas Döpp at LMU Munich's Center for Advanced Laser Applications, with partners in Japan, let a neural network learn expert judgment from pairwise comparisons instead of formal rules. \"Until now, experts have been expected to cast their intuition into formulas,\" Döpp explains."
+              },
+              {
+                "t": "p",
+                "x": "Tested on a compact laser-plasma accelerator at SPring-8, with Osaka University physicist Zhan Jin providing the comparisons, the approach optimized electron beams for a free-electron laser and outperformed hand-defined targets. Because it estimates goals and its own uncertainty, it reduces reward hacking. The paper, 'User-aligned optimization of a compact particle accelerator', appears in Nature Machine Intelligence."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "전문가 스와이프 배워\nAI가 입자가속기 조정",
+          "body": "전문가 비교를 익힌 신경망이 레이저플라스마 가속기를 맞춰 수작업 목표를 넘었다.",
+          "mini_headline": "전문가 스와이프로 가속기를 조정",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "방법과 서로 다르지만 호환되는 두 가지 운용 흐름을 보여주는 그림. 출처: Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "LMU Munich의 Center for Advanced Laser Applications에서 Dr. Andreas Döpp가 이끈 연구진은 일본 협력 기관과 함께 신경망이 공식 규칙이 아니라 쌍별 비교로 전문가의 판단을 익히게 했다. Döpp는 \"지금까지 전문가들은 자신의 직관을 수식으로 옮겨야 했다\"고 말한다."
+              },
+              {
+                "t": "p",
+                "x": "시험은 SPring-8의 소형 레이저플라스마 가속기에서 했고, 비교 판단은 Osaka University 물리학자 Zhan Jin이 맡았다. 이 방법은 자유전자레이저용 전자빔을 최적화해 사람이 직접 정한 목표보다 나은 결과를 냈다. 목표와 자기 불확실성을 함께 추정하니 보상 해킹도 덜하다. 논문 'User-aligned optimization of a compact particle accelerator'는 Nature Machine Intelligence에 실렸다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "専門家のスワイプで\nAIが加速器を調整",
+          "body": "専門家の対比較を学んだネットワークがレーザープラズマ加速器を調整し、手製の目標を上回った。",
+          "mini_headline": "専門家のスワイプで加速器を調整",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "手法と、異なるが互換性のある二つの運用フローの図解。出典：Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "LMU Munich の Center for Advanced Laser Applications で Dr. Andreas Döpp が率いる研究チームは日本の協力機関とともに、形式的なルールではなく一対比較からニューラルネットワークに専門家の判断を学ばせた。Döpp は「これまで専門家は自らの直感を数式に落とし込むことを求められてきた」と説明する。"
+              },
+              {
+                "t": "p",
+                "x": "SPring-8 の小型レーザープラズマ加速器で、Osaka University の物理学者 Zhan Jin が比較判断を担って試したところ、この手法は自由電子レーザー向けの電子ビームを最適化し、人手で定めた目標を上回った。目標と自らの不確実性を推定するため、報酬ハッキングも抑えられる。論文「User-aligned optimization of a compact particle accelerator」は Nature Machine Intelligence に掲載された。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "专家滑动选择\n教AI调校粒子加速器",
+          "body": "神经网络学习专家的成对选择后调校激光等离子体加速器，表现优于人工设定的目标。",
+          "mini_headline": "专家滑动选择调校加速器",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "该方法及其两种不同但相互兼容的运行流程示意图。来源：Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "由 LMU Munich 的 Center for Advanced Laser Applications 的 Dr. Andreas Döpp 领导的研究人员与日本合作伙伴一起，让神经网络通过成对比较而非正式规则来学习专家的判断。Döpp 解释说：“过去，人们一直期望专家把自己的直觉写成公式。”"
+              },
+              {
+                "t": "p",
+                "x": "该方法在 SPring-8 的一台紧凑型激光等离子体加速器上进行了测试，由 Osaka University 物理学家 Zhan Jin 提供比较判断。它为自由电子激光优化了电子束，表现优于人工设定的目标。由于它会估计目标及自身的不确定性，因此能减少奖励投机。论文《User-aligned optimization of a compact particle accelerator》发表于 Nature Machine Intelligence。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un experto, con gestos, enseña\na la IA a afinar un acelerador",
+          "body": "Con elecciones por pares de un experto, una red ajustó un acelerador láser-plasma y superó objetivos manuales.",
+          "mini_headline": "Gestos de experto afinan un acelerador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "Ilustración del método y de sus dos flujos operativos, distintos pero compatibles. Crédito: Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores dirigidos por el Dr. Andreas Döpp, del Center for Advanced Laser Applications de LMU Munich, junto con socios en Japón, hicieron que una red neuronal aprendiera el criterio experto a partir de comparaciones por pares en lugar de reglas formales. \"Hasta ahora se esperaba que los expertos tradujeran su intuición en fórmulas\", explica Döpp."
+              },
+              {
+                "t": "p",
+                "x": "Probado en un acelerador láser-plasma compacto en SPring-8, con el físico de Osaka University Zhan Jin aportando las comparaciones, el método optimizó haces de electrones para un láser de electrones libres y superó los objetivos definidos a mano. Como estima los objetivos y su propia incertidumbre, reduce el reward hacking. El artículo, 'User-aligned optimization of a compact particle accelerator', aparece en Nature Machine Intelligence."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "전문가의 스와이프로\nAI가 입자가속기 조정",
+          "body": "전문가 비교를 익힌 신경망이 레이저플라스마 가속기를 조정해 수작업 목표를 앞섰다.",
+          "mini_headline": "전문가 스와이프로 가속기를 조정",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "방법과 서로 다르지만 호환되는 두 가지 운용 흐름을 보여주는 그림. 출처: Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "LMU Munich의 Center for Advanced Laser Applications에서 Dr. Andreas Döpp가 이끈 연구진은 일본 협력 기관과 함께, 신경망이 공식 규칙 대신 쌍별 비교를 통해 전문가의 판단을 배우도록 했다. Döpp는 \"지금까지 전문가들은 자신의 직관을 수식으로 옮겨야 했다\"고 설명한다."
+              },
+              {
+                "t": "p",
+                "x": "SPring-8의 소형 레이저플라스마 가속기에서 Osaka University 물리학자 Zhan Jin이 비교 판단을 제공한 가운데 진행한 시험에서, 이 방법은 자유전자레이저용 전자빔을 최적화했고 사람이 직접 정한 목표보다 나은 결과를 냈다. 목표와 자체 불확실성을 함께 추정하기 때문에 보상 해킹도 줄인다. 논문 'User-aligned optimization of a compact particle accelerator'는 Nature Machine Intelligence에 실렸다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "専門家のスワイプで\nAIが加速器を調整",
+          "body": "専門家の対比較を学んだネットワークがレーザープラズマ加速器を調整し、手製の目標を上回った。",
+          "mini_headline": "専門家のスワイプで加速器を調整",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "手法と、異なるが互換性のある二つの運用フローの図解。出典：Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "LMU Munich の Center for Advanced Laser Applications で Dr. Andreas Döpp が率いる研究チームは日本の協力機関とともに、形式的なルールではなく一対比較からニューラルネットワークに専門家の判断を学ばせた。Döpp は「これまで専門家は自らの直感を数式に落とし込むことを求められてきた」と説明する。"
+              },
+              {
+                "t": "p",
+                "x": "SPring-8 の小型レーザープラズマ加速器で、Osaka University の物理学者 Zhan Jin が比較判断を担って試したところ、この手法は自由電子レーザー向けの電子ビームを最適化し、人手で定めた目標を上回った。目標と自らの不確実性を推定するため、報酬ハッキングも抑えられる。論文「User-aligned optimization of a compact particle accelerator」は Nature Machine Intelligence に掲載された。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "专家滑动选择\n教AI调校粒子加速器",
+          "body": "神经网络学习专家的成对选择后调校激光等离子体加速器，表现优于人工设定的目标。",
+          "mini_headline": "专家滑动选择调校加速器",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "该方法及其两种不同但相互兼容的运行流程示意图。来源：Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "由 LMU Munich 的 Center for Advanced Laser Applications 的 Dr. Andreas Döpp 领导的研究人员与日本合作伙伴一起，让神经网络通过成对比较而非正式规则来学习专家的判断。Döpp 解释说：“过去，人们一直期望专家把自己的直觉写成公式。”"
+              },
+              {
+                "t": "p",
+                "x": "该方法在 SPring-8 的一台紧凑型激光等离子体加速器上进行了测试，由 Osaka University 物理学家 Zhan Jin 提供比较判断。它为自由电子激光优化了电子束，表现优于人工设定的目标。由于它会估计目标及自身的不确定性，因此能减少奖励投机。论文《User-aligned optimization of a compact particle accelerator》发表于 Nature Machine Intelligence。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Un experto, con gestos, enseña\na la IA a afinar un acelerador",
+          "body": "Con elecciones por pares de un experto, una red ajustó un acelerador láser-plasma y superó objetivos manuales.",
+          "mini_headline": "Gestos de experto afinan un acelerador",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+                "cap": "Ilustración del método y de sus dos flujos operativos, distintos pero compatibles. Crédito: Nature Machine Intelligence (2026)"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores dirigidos por el Dr. Andreas Döpp, del Center for Advanced Laser Applications de LMU Munich, junto con socios en Japón, hicieron que una red neuronal aprendiera el criterio experto a partir de comparaciones por pares en lugar de reglas formales. \"Hasta ahora se esperaba que los expertos tradujeran su intuición en fórmulas\", explica Döpp."
+              },
+              {
+                "t": "p",
+                "x": "Probado en un acelerador láser-plasma compacto en SPring-8, con el físico de Osaka University Zhan Jin aportando las comparaciones, el método optimizó haces de electrones para un láser de electrones libres y superó los objetivos definidos a mano. Como estima los objetivos y su propia incertidumbre, reduce el reward hacking. El artículo, 'User-aligned optimization of a compact particle accelerator', aparece en Nature Machine Intelligence."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "hku-idid-dyslexia",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI가 이중언어 난독증\n가려내고 게임도 추천",
+      "body": "HKU I-DID는 1,336명 시험을 거쳐 중영 난독증을 가려내고 게임을 맞춘다.",
+      "mini_headline": "이중언어 난독증 가려내는 AI",
+      "tool": "Science",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-powered-tool-chineseenglish-dyslexia.html",
+      "accent": "#eb367f",
+      "motif": "sphere",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+            "cap": "Shelley Xiuli Tong 교수와 연구팀. 사진: The University of Hong Kong"
+          },
+          {
+            "t": "p",
+            "x": "HKU Speech, Language and Reading Lab의 Shelley Xiuli Tong 교수 연구진이 중국어-영어(Chinese-English) 난독증을 선별하고 지원하는 AI 기반(AI-based) 플랫폼 I-DID(Integrated Dyslexic Interface Design)를 만들었다. 적응형 학습 게임은 I-DID Carnival 앱에 담겼다."
+          },
+          {
+            "t": "p",
+            "x": "참가자 1,336명(아동 431명, 성인 905명)을 시험한 결과 위험군 아동은 주로 언어와 읽기·쓰기 점수가 낮았다. 창의성과 사회·정서 기술은 또래와 다르지 않았다. 중국어와 영어의 읽기 어려움은 서로 구별됐고, 아이들은 18개 훈련 게임 전반에서 꾸준히 나아졌다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "AI tool screens for bilingual\ndyslexia and suggests games",
+          "body": "HKU's I-DID, tested on 1,336 people, screens for Chinese-English dyslexia and matches learning games to each child.",
+          "mini_headline": "AI screens for bilingual dyslexia",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Professor Shelley Xiuli Tong and her team. Credit: The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "Researchers led by Professor Shelley Xiuli Tong at HKU's Speech, Language and Reading Lab developed I-DID (Integrated Dyslexic Interface Design), an AI-based platform for screening and supporting Chinese-English dyslexia, with adaptive learning games delivered through the I-DID Carnival app."
+              },
+              {
+                "t": "p",
+                "x": "Testing with 1,336 participants (431 children and 905 adults) found at-risk children scored lower mainly on language and literacy but similarly to peers in creativity and social-emotional skills. Chinese and English reading difficulties were distinct, and across 18 training games children improved steadily."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "AI가 이중언어 난독증\n가려내고 게임도 추천",
+          "body": "HKU I-DID는 1,336명 시험을 거쳐 중영 난독증을 가려내고 게임을 맞춘다.",
+          "mini_headline": "이중언어 난독증 가려내는 AI",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong 교수와 연구팀. 사진: The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKU Speech, Language and Reading Lab의 Shelley Xiuli Tong 교수 연구진이 중국어-영어(Chinese-English) 난독증을 선별하고 지원하는 AI 기반(AI-based) 플랫폼 I-DID(Integrated Dyslexic Interface Design)를 만들었다. 적응형 학습 게임은 I-DID Carnival 앱에 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "참가자 1,336명(아동 431명, 성인 905명)을 시험한 결과 위험군 아동은 주로 언어와 읽기·쓰기 점수가 낮았다. 창의성과 사회·정서 기술은 또래와 다르지 않았다. 중국어와 영어의 읽기 어려움은 서로 구별됐고, 아이들은 18개 훈련 게임 전반에서 꾸준히 나아졌다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIが二言語ディスレクシア\nを判定、ゲームも提案",
+          "body": "1,336人で検証したHKUのI-DIDは中英ディスレクシアを判定し学習ゲームを選ぶ。",
+          "mini_headline": "AIが二言語のディスレクシアを判定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong教授と研究チーム。クレジット：The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKUのSpeech, Language and Reading LabでShelley Xiuli Tong教授が率いる研究者らは、中国語・英語（Chinese-English）のディスレクシアを判定・支援するAIベース（AI-based）のプラットフォームI-DID（Integrated Dyslexic Interface Design）を開発した。適応型の学習ゲームはI-DID Carnivalアプリで提供される。"
+              },
+              {
+                "t": "p",
+                "x": "1,336人（子ども431人、成人905人）を対象とした検証で、リスクのある子どもは主に言語と読み書きで点数が低かったが、創造性や社会情緒的スキルでは同年代と同程度だった。中国語と英語の読みの困難はそれぞれ異なり、18種類の訓練ゲームを通じて子どもたちは着実に伸びた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI工具筛查双语阅读障碍\n并推荐学习游戏",
+          "body": "HKU的I-DID经1,336人测试，可筛查中英阅读障碍并为每个孩子匹配学习游戏。",
+          "mini_headline": "AI筛查双语阅读障碍",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong教授及其团队。图片来源：The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKU Speech, Language and Reading Lab的Shelley Xiuli Tong教授带领研究人员开发了I-DID（Integrated Dyslexic Interface Design），这是一个用于筛查和支持中英（Chinese-English）阅读障碍的AI-based（基于AI）平台，并通过I-DID Carnival应用提供自适应学习游戏。"
+              },
+              {
+                "t": "p",
+                "x": "对1,336名参与者（431名儿童和905名成人）的测试发现，高风险儿童主要在语言和读写方面得分较低，而在创造力和社会情感技能上与同龄人相近。中文与英文的阅读困难各不相同，在18款训练游戏中，儿童持续进步。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Una IA detecta la dislexia\nbilingüe y propone juegos",
+          "body": "I-DID, de HKU, probado con 1,336 personas, detecta la dislexia chino-inglés y asigna juegos a cada niño.",
+          "mini_headline": "Una IA detecta la dislexia bilingüe",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "La profesora Shelley Xiuli Tong y su equipo. Crédito: The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores dirigidos por la profesora Shelley Xiuli Tong, del Speech, Language and Reading Lab de HKU, desarrollaron I-DID (Integrated Dyslexic Interface Design), una plataforma AI-based (basada en IA) para detectar y apoyar la dislexia Chinese-English (chino-inglés), con juegos de aprendizaje adaptativos ofrecidos a través de la app I-DID Carnival."
+              },
+              {
+                "t": "p",
+                "x": "Las pruebas con 1,336 participantes (431 niños y 905 adultos) mostraron que los niños en riesgo puntuaban más bajo sobre todo en lenguaje y lectoescritura, pero de forma similar a sus pares en creatividad y habilidades socioemocionales. Las dificultades de lectura en chino y en inglés eran distintas, y a lo largo de 18 juegos de entrenamiento los niños mejoraron de forma constante."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "AI가 이중언어 난독증\n가려내고 게임 추천",
+          "body": "HKU I-DID는 1,336명 시험을 거쳐 중영 난독증을 가리고 게임을 맞춘다.",
+          "mini_headline": "AI, 이중언어 난독증 선별",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong 교수와 연구팀. 사진: The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKU Speech, Language and Reading Lab의 Shelley Xiuli Tong 교수가 이끄는 연구진은 중국어-영어(Chinese-English) 난독증을 선별하고 지원하는 AI 기반(AI-based) 플랫폼 I-DID(Integrated Dyslexic Interface Design)를 개발했으며, 적응형 학습 게임은 I-DID Carnival 앱으로 제공된다."
+              },
+              {
+                "t": "p",
+                "x": "참가자 1,336명(아동 431명, 성인 905명)을 대상으로 한 시험에서 위험군 아동은 주로 언어와 읽기·쓰기 능력 점수가 낮았지만, 창의성과 사회·정서 기술은 또래와 비슷했다. 중국어와 영어의 읽기 어려움은 서로 구별됐고, 아이들은 18개 훈련 게임 전반에서 꾸준히 향상됐다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "AIが二言語ディスレクシア\nを判定、ゲームも提案",
+          "body": "1,336人で検証したHKUのI-DIDは中英ディスレクシアを判定し学習ゲームを選ぶ。",
+          "mini_headline": "AIが二言語のディスレクシアを判定",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong教授と研究チーム。クレジット：The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKUのSpeech, Language and Reading LabでShelley Xiuli Tong教授が率いる研究者らは、中国語・英語（Chinese-English）のディスレクシアを判定・支援するAIベース（AI-based）のプラットフォームI-DID（Integrated Dyslexic Interface Design）を開発した。適応型の学習ゲームはI-DID Carnivalアプリで提供される。"
+              },
+              {
+                "t": "p",
+                "x": "1,336人（子ども431人、成人905人）を対象とした検証で、リスクのある子どもは主に言語と読み書きで点数が低かったが、創造性や社会情緒的スキルでは同年代と同程度だった。中国語と英語の読みの困難はそれぞれ異なり、18種類の訓練ゲームを通じて子どもたちは着実に伸びた。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "AI工具筛查双语阅读障碍\n并推荐学习游戏",
+          "body": "HKU的I-DID经1,336人测试，可筛查中英阅读障碍并为每个孩子匹配学习游戏。",
+          "mini_headline": "AI筛查双语阅读障碍",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "Shelley Xiuli Tong教授及其团队。图片来源：The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "HKU Speech, Language and Reading Lab的Shelley Xiuli Tong教授带领研究人员开发了I-DID（Integrated Dyslexic Interface Design），这是一个用于筛查和支持中英（Chinese-English）阅读障碍的AI-based（基于AI）平台，并通过I-DID Carnival应用提供自适应学习游戏。"
+              },
+              {
+                "t": "p",
+                "x": "对1,336名参与者（431名儿童和905名成人）的测试发现，高风险儿童主要在语言和读写方面得分较低，而在创造力和社会情感技能上与同龄人相近。中文与英文的阅读困难各不相同，在18款训练游戏中，儿童持续进步。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Una IA detecta la dislexia\nbilingüe y propone juegos",
+          "body": "I-DID, de HKU, probado con 1,336 personas, detecta la dislexia chino-inglés y asigna juegos a cada niño.",
+          "mini_headline": "Una IA detecta la dislexia bilingüe",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+                "cap": "La profesora Shelley Xiuli Tong y su equipo. Crédito: The University of Hong Kong"
+              },
+              {
+                "t": "p",
+                "x": "Investigadores dirigidos por la profesora Shelley Xiuli Tong, del Speech, Language and Reading Lab de HKU, desarrollaron I-DID (Integrated Dyslexic Interface Design), una plataforma AI-based (basada en IA) para detectar y apoyar la dislexia Chinese-English (chino-inglés), con juegos de aprendizaje adaptativos ofrecidos a través de la app I-DID Carnival."
+              },
+              {
+                "t": "p",
+                "x": "Las pruebas con 1,336 participantes (431 niños y 905 adultos) mostraron que los niños en riesgo puntuaban más bajo sobre todo en lenguaje y lectoescritura, pero de forma similar a sus pares en creatividad y habilidades socioemocionales. Las dificultades de lectura en chino y en inglés eran distintas, y a lo largo de 18 juegos de entrenamiento los niños mejoraron de forma constante."
               }
             ]
           }

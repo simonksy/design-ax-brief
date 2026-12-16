@@ -7941,6 +7941,166 @@
           "x": "Google afirma que la mayor lección es que el impacto clínico duradero depende tanto de las alianzas a largo plazo como de la tecnología novedosa, y destaca sus modelos abiertos MedGemma, descargados más de 10 millones de veces."
         }
       ]
+    },
+    "medicine/rhythmai-star-artemis": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rhythm AI, empresa de tecnología médica que desarrolla software de mapeo con IA (AI-powered) para electrofisiólogos (EPs) que tratan la fibrilación auricular (AF), anunció hoy que la Administración de Alimentos y Medicamentos de Estados Unidos (U.S. FDA) otorgó la autorización 510(k) a la última versión (1.9) del STAR Mapping System, que se comercializa como STAR Artemis."
+        },
+        {
+          "t": "p",
+          "x": "STAR Artemis ayuda a los EPs a localizar los impulsores de la AF interpretando mapas anatómicos y eléctricos 3D de las aurículas, con datos de electrogramas intracardíacos multipolares registrados durante la AF. Uno de cada tres pacientes se somete a una nueva ablación por AF. El sistema es compatible con el EnSite X EP System de Abbott y el CARTO 3 System de Johnson & Johnson."
+        },
+        {
+          "t": "p",
+          "x": "Fast Mapping: cuando el ritmo está más organizado, el tiempo de adquisición puede reducirse a tan solo 3 segundos frente a los 30 segundos predeterminados. RPA Grouping: el sistema busca patrones de activación STARburst y los marca automáticamente en el mapa."
+        },
+        {
+          "t": "img",
+          "src": "https://mmx.prnewswire.com/media/MS2053565/Rhythm-AI-RPA-Grouping-automatically-marks-STARburst-patterns-on-the-map.jpg?id=OA3130237&p=publish",
+          "cap": "RPA Grouping marca automáticamente los patrones STARburst en el mapa"
+        },
+        {
+          "t": "p",
+          "x": "\"Lo que distingue a STAR Artemis es su transparencia. No rellena lo que no ha registrado\", afirmó Devi Nair, MD, de St. Bernards Healthcare. Ya está en marcha un lanzamiento limitado, con planes de una implantación más amplia en Estados Unidos (US) en 2027."
+        }
+      ]
+    },
+    "medicine/abridge-desktop-dictation": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-905898428.jpg?VersionId=WNix4kP_AhTcMDUiqSDBuz.9SDJXpm3d",
+          "cap": "Con este paso, Abridge puede competir más directamente con los proveedores consolidados de dictado médico, y los sistemas de salud pueden unificar varias herramientas de tecnología clínica. (PeopleImages/GettyImages)"
+        },
+        {
+          "t": "p",
+          "x": "La plataforma de IA clínica Abridge lanzó una nueva experiencia de escritorio que reúne en una sola plataforma el dictado médico tradicional, las notas clínicas generadas por IA (AI-generated) y un asistente clínico con IA (AI-powered)."
+        },
+        {
+          "t": "p",
+          "x": "Los médicos pueden dictar directamente en los campos de la historia clínica electrónica (EHR) y en otras aplicaciones de escritorio con los micrófonos de mano habituales, comandos de voz y plantillas reutilizables, y pueden usar Abridge Assistant para hacer preguntas clínicas y recibir respuestas basadas en la evidencia según el contexto del paciente."
+        },
+        {
+          "t": "p",
+          "x": "Abridge desarrolló la tecnología junto con socios del sector sanitario como WVU Medicine y abrió una lista de espera para un acceso más amplio. \"La conversión de voz a texto (Speech-to-text) es una forma muy eficiente de incorporar pequeños fragmentos de texto al flujo de trabajo clínico, y de hecho complementa muy bien los aspectos ambientales del flujo de trabajo\", dijo Reid Conant, M.D., ejecutivo médico sénior de Abridge."
+        },
+        {
+          "t": "p",
+          "x": "Abridge afirma que más de 300 sistemas de salud de Estados Unidos (U.S.), que representan a 250 millones de pacientes, han adoptado su herramienta de inteligencia clínica Abridge Assistant desde abril de 2026."
+        }
+      ]
+    },
+    "medicine/severance-ai-ambulance-seoul": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Un sistema en el que la inteligencia artificial (IA) registra las conversaciones en el lugar mientras los paramédicos atienden al paciente, predice su gravedad y llega a recomendar un hospital de traslado adecuado se aplicará en ambulancias reales."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.docdocdoc.co.kr/news/photo/202612/3045473_3049629_3715.jpg",
+          "cap": "Profesor Jang Hyuk-jae, del Departamento de Cardiología del Hospital Cardiovascular Severance"
+        },
+        {
+          "t": "p",
+          "x": "El equipo del profesor Jang Hyuk-jae, del Departamento de Cardiología del Hospital Severance, informó el día 15 que la 'plataforma inteligente de apoyo a la actividad de emergencias', desarrollada como proyecto de investigación y desarrollo (R&D) de la Agencia Nacional de Bomberos, comenzará las pruebas de campo en emergencias del noroeste de Seúl. Las pruebas se prolongarán hasta el 31 de diciembre de 2027."
+        },
+        {
+          "t": "p",
+          "x": "Para aumentar la supervivencia de los pacientes de emergencia, es necesario evaluar con rapidez su estado en el lugar y trasladarlos a un centro médico adecuado. Sin embargo, los paramédicos deben atender al paciente, evaluar su estado, redactar el registro de actividad de emergencia y elegir el hospital de traslado al mismo tiempo."
+        },
+        {
+          "t": "p",
+          "x": "El equipo desarrolló la plataforma de apoyo a la actividad de emergencias basada en IA para reducir la carga de trabajo de los paramédicos y facilitar la transmisión de información entre el lugar de la emergencia y los centros médicos."
+        },
+        {
+          "t": "p",
+          "x": "En la fase 1 del estudio, el equipo desarrolló 10 modelos de IA, entre ellos una IA que reconoce la voz de los paramédicos y la convierte en información de emergencia, una IA que predice el deterioro del paciente y una IA que evalúa su estado mediante cámaras dentro de la ambulancia."
+        },
+        {
+          "t": "p",
+          "x": "En esta fase 2, 6 de esas funciones de IA, entre ellas el reconocimiento de voz especializado en emergencias (STT), la transcripción y el resumen automáticos del registro de actividad de emergencia, la predicción según el sistema de clasificación prehospitalaria de gravedad del paciente de emergencia (Pre-KTAS), la guía de tratamiento adecuado y la selección del hospital de traslado óptimo, se integran en los terminales que ya usan los paramédicos y se validan sobre el terreno."
+        },
+        {
+          "t": "p",
+          "x": "La plataforma convierte la voz de los paramédicos en texto y resume los puntos clave para ayudar a redactar el registro de actividad de emergencia. También predice el nivel Pre-KTAS a partir del estado del paciente y recomienda un hospital de traslado adecuado para apoyar el criterio de los paramédicos en el lugar."
+        },
+        {
+          "t": "p",
+          "x": "Otra característica es que las funciones de IA se integran en los terminales que los paramédicos ya utilizaban, sin añadir equipos adicionales. Se tuvo en cuenta la aplicabilidad sobre el terreno para que puedan aprovechar la IA sin cambiar de forma significativa su manera de trabajar."
+        },
+        {
+          "t": "p",
+          "x": "En las pruebas participan 8 equipos de ambulancias de las estaciones de bomberos de Mapo, Seodaemun y Eunpyeong, en el noroeste de Seúl, y 3 centros médicos: el Hospital Chunggu Sungsim, el Hospital Eunpyeong St. Mary's y el Hospital Dongshin."
+        },
+        {
+          "t": "p",
+          "x": "El equipo operará la plataforma en emergencias reales para verificar cuánto reduce la carga de redactar el registro de actividad, la precisión de la transmisión de información del paciente, la utilidad de las funciones de IA y la estabilidad del sistema."
+        },
+        {
+          "t": "p",
+          "x": "También perfeccionará las funciones con las opiniones de paramédicos y personal médico, y reforzará la conexión de información entre ambulancias y centros médicos."
+        },
+        {
+          "t": "p",
+          "x": "El equipo ya realizó en 2021 pruebas de campo de una tecnología similar con más de 2.500 actuaciones de emergencia en 14 puntos de Seúl durante unos 4 meses. Prevé aprovechar la experiencia y los datos acumulados entonces para probar y mejorar la nueva plataforma."
+        },
+        {
+          "t": "p",
+          "x": "\"Estas pruebas son un proceso para comprobar con qué eficacia la tecnología de IA desarrollada puede apoyar el trabajo y la toma de decisiones de los paramédicos en emergencias reales\", dijo el profesor Jang. \"El objetivo final es aumentar la supervivencia de los pacientes transmitiendo su estado al personal médico con rapidez y precisión y apoyando su traslado a un centro médico adecuado\"."
+        },
+        {
+          "t": "p",
+          "x": "La investigación se lleva a cabo como el proyecto de I+D de la Agencia Nacional de Bomberos 'Desarrollo y demostración de una plataforma inteligente de apoyo a la actividad de emergencias con conexión integrada de información del lugar de emergencia (PULSE)', dirigido por la Universidad Yonsei."
+        }
+      ]
+    },
+    "medicine/dexis-dtxstudio-ai510k": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "La última autorización de la FDA incorpora a las imágenes panorámicas de DTX Studio la identificación dental, la segmentación anatómica y la detección de restauraciones con IA (AI-powered)."
+        },
+        {
+          "t": "p",
+          "x": "DEXIS, líder mundial en imagen dental, escaneo intraoral y software de diagnóstico, anunció que recibió la autorización 510(k) de la Administración de Alimentos y Medicamentos de Estados Unidos (U.S. FDA) para Panoramic AI Findings en DTX Studio. Prevista como parte de la próxima actualización de DTX Studio Clinic a principios de 2027, la nueva función con IA ayudará a los clínicos a comunicarse con los pacientes durante la revisión de imágenes panorámicas mediante segmentación automatizada, identificación dental y detección de restauraciones."
+        },
+        {
+          "t": "p",
+          "x": "La nueva función de IA autorizada analiza imágenes panorámicas para segmentar estructuras anatómicas, identificar y numerar cada diente, detectar puntos de referencia anatómicos como los nervios mandibulares, e identificar y clasificar restauraciones y tratamientos existentes. Los clínicos también pueden generar automáticamente una imagen panorámica 2D a partir de un escaneo CBCT y aplicarle el análisis de IA."
+        },
+        {
+          "t": "p",
+          "x": "La autorización llega tras la reciente presentación de Endo Module, el primer módulo de endodoncia con IA para DTX Studio Clinic. DEXIS mostrará Panoramic AI Findings en el CDS Midwinter Meeting y en IDS."
+        }
+      ]
+    },
+    "medicine/medicine-doctor-ai-clones": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+          "cap": "Una fotoilustración muestra a un médico escribiendo una receta junto a numerosos clones de sí mismo sobre un fondo digital."
+        },
+        {
+          "t": "p",
+          "x": "Las farmacéuticas pagan cada año miles de millones de dólares a los médicos por estudios de mercado, y una ola de startups apuesta a que, en su lugar, pagarán por entrevistar a clones de AI de esos médicos. Las startups entrevistan a los médicos para conocer cómo toman decisiones y luego entrenan modelos de AI diseñados para responder tal como lo haría cada médico; las farmacéuticas pagan por consultar a los clones sobre todo tipo de temas, desde los tratamientos oncológicos preferidos hasta los hábitos de prescripción de GLP-1s."
+        },
+        {
+          "t": "p",
+          "x": "Brox ha incorporado a más de 1,000 médicos, sobre todo oncólogos, que pueden ganar unos $3,000 cada uno por entrenar un clon, y dermatólogos. Entre sus clientes figura Pfizer y cobra $2 millones al año por su nivel de acceso más alto. Brian Michel, nefrólogo de New Jersey, ganó unos $400 por su primera llamada y unos $700 hasta ahora."
+        },
+        {
+          "t": "p",
+          "x": "Olivier Toubia, profesor de Columbia Business School, creó 2,000 gemelos digitales y comprobó que sus respuestas no eran mucho más precisas que las de un modelo general de AI alimentado con datos demográficos básicos. \"Fue un poco decepcionante\", afirma. Hamish Brocklebank, CEO de Brox, asegura que sus clones tienen una tasa de acierto del 87%, frente al 48% de un modelo genérico de AI de referencia."
+        },
+        {
+          "t": "p",
+          "x": "Toubia cree que incluso clones de peor rendimiento podrían popularizarse: \"Creo que algunas personas están sometidas a tanta presión para hacer algo que les permita demostrar que son 'AI-forward'\"."
+        }
+      ]
     }
   }
 }

@@ -16185,6 +16185,151 @@
           "x": "サムスン電子の関係者は「収益化が目的というよりも、外部事業者による商業的なAPI利用と規制強化に対応するためだ」と説明した。"
         }
       ]
+    },
+    "gadgets/fujifilm-vibecoded-firmware-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0%2C0.18679950186799%2C100%2C99.626400996264&w=2400",
+          "cap": "Fujifilm GFX100RF"
+        },
+        {
+          "t": "p",
+          "x": "手軽なAIコーディングツールの登場で、カスタムカメラファームウェアの人気は爆発的に高まったが、Fujifilmは写真家にこの流れに乗らないよう呼びかけている。月曜日に出した声明で、Fujifilmは自社のデジタルカメラで仕様を変更したり、「Genuine Software」(純正ソフトウェア)以外をインストールしたりすると、機器に「損傷を与える」おそれや保証が無効になるおそれがあると警告した。"
+        },
+        {
+          "t": "p",
+          "x": "Fujifilmは告知の中で「Fujifilm Corporationが公式に提供するソフトウェア以外のサードパーティー製ソフトウェアやツールについて、その内容、動作、安全性を当社は検証しておらず、今後も検証しないことにご注意ください」と述べた。非正規のファームウェアは写真や動画のデータを破損・消失させ、公式アップデートを妨げ、カメラが起動しない、あるいは正常に動作しない状態を招き、具体的には明かされていない「恒久的な損傷」を引き起こしうるという。"
+        },
+        {
+          "t": "p",
+          "x": "DPReviewは11月、「最新カメラの多く」のファームウェアが「ここ一、二か月で」ハッキングされたと報じ、AIツールの急速な性能向上と普及を背景に挙げた。Fujifilmの告知は、今月初めにRicohが出した同様の声明に続くものだ。カメラメーカー各社はバイブコーディングに直接触れてはいないが、非正規の改造を認めないという姿勢を明確にしている。"
+        }
+      ]
+    },
+    "gadgets/tuesday-labs-cute-home-robot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated-e1797361289837.jpg?w=1024",
+          "cap": "Tuesday LabsのロボットVoxel。"
+        },
+        {
+          "t": "p",
+          "x": "Tuesday Labsは、家庭用アシスタントと位置づける小型ヒューマノイド「Voxel」を開発した。最初の仕事は家の片付けになる予定だが、まだその段階には至っていない。いまVoxelにできること、そしてCEOのRos Shinkle氏が優先してきたのは、人を魅了することだ。踊り、グータッチを差し出し、いかにも不思議そうな表情を見せる。Tuesdayはロボットの動きを作り込むため、Pixarのアニメーターを雇った。"
+        },
+        {
+          "t": "p",
+          "x": "Shinkle氏はBoston Dynamicsのエンジニア時代に、人がロボットに共感するのは避けられないと学んだ。それは「私たちが存在するはるか前に進化が下した決定」だという。Tuesday Labsで、彼女はその現実を積極的に生かすことにした。"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2429-rotated-e1797361385625.jpg?w=668",
+          "cap": "Tuesday LabsのCEO、Ros Shinkle氏とロボットVoxel。"
+        },
+        {
+          "t": "p",
+          "x": "家庭用ロボットの能力はまだ高くない。Figure AIが家庭内で最も得意とするベッドメイキングでさえ、成功率は67%にとどまった。Shinkle氏は、フロンティアラボ各社によるモデルへの投資がソフトウェアをもたらすと確信しており、Generalist AI、Nvidiaの最新GR00Tモデル、OpenAIのAstraモデルを例に挙げる。Tuesdayはそのソフトウェアを現場で機能させるための適切な評価手法を整えたい考えで、ベータテストは来年半ばに社員の自宅で始まる。"
+        },
+        {
+          "t": "p",
+          "x": "現時点では、2028年に届けられるVoxelロボットに$20,000を支払うことになる。"
+        }
+      ]
+    },
+    "gadgets/superheat-gpu-water-heater": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6.png",
+          "cap": "Superheat I2C 個人向けAIサーバー"
+        },
+        {
+          "t": "p",
+          "x": "以前はBitcoinの採掘で生じる熱で利用者の水を温めると約束していたSuperheatが、今度は家庭にAIサーバーを置き、推論で生じる熱で給湯しようとしている。試作機のI2C給湯器はRTX 4090 GPUsを二基と50ガロンの貯湯タンクを備え、水を最高60 °Cに保つ。"
+        },
+        {
+          "t": "p",
+          "x": "I2Cは自前のローカルAIモデルを動かす個人向けAIサーバーとして使えるほか、計算資源と買い手を結びつけるSuperheatのマーケットプレイスを通じて、クラウド推論の顧客に貸し出すこともできる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/8msbNCb4nQvkcKBBjULmqG.png",
+          "cap": "Superheat I2Cの仕組み"
+        },
+        {
+          "t": "p",
+          "x": "Superheatが見込む月額レンタル料は$799で、返金可能な保証金$4000が別途かかる。利用者はサーバーの貸し出しで月最大$600を稼げる見込みだが、同社は収入は変動し「実質コストが上回る可能性がある」としている。仕様にはRyzen 9 9950X3D CPU、128GB のRAM、6.5 TB のNVMeストレージが含まれる。最大の問題は、その収益に届くだけのクラウド推論需要があるかどうかだ。関心のある人はCES 2027でI2Cについて詳しく知ることができる。"
+        }
+      ]
+    },
+    "gadgets/kandao-focus-gimbal-webcam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1-1280x720.jpg",
+          "cap": "二軸ジンバルに載ったKandao Focus 4K AI webcam"
+        },
+        {
+          "t": "p",
+          "x": "KanDaoは本日、Focusと Focus SEを発表した。固定クリップではなく二軸ジンバルに載る4K ウェブカメラ二機種だ。Focusは Amazonで$139、電動のAI追尾を加える。Focus SEは$119で、同じカメラを電動ではないジンバルに載せる。"
+        },
+        {
+          "t": "p",
+          "x": "両モデルとも、F/1.6レンズの奥に同じ1/1.5インチのCMOSセンサーを備える。動画は最大で4K かつ毎秒30フレームで、1080pと720pのモードは最大毎秒60フレームで動作し、位相差オートフォーカスを備える。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-ai-tracking-presenter.jpg",
+          "cap": "Kandao Focusに追尾されながらホワイトボードの前を歩く発表者"
+        },
+        {
+          "t": "p",
+          "x": "二つのモデルを分けるのはAI追尾で、$139のFocusだけが備える。電動の二軸ジンバルが発表者をリアルタイムで追う。カメラは三つのハンドジェスチャーで操作できる。開いた手のひらで追尾を切り替え、L字でズームイン・アウトし、V字でホワイトボードを探す。Whiteboard Modeはボードを自動で検出し、書かれた内容を捉えてズームインする。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-deskview-mode.jpg",
+          "cap": "Deskview Modeで下を向いたKandao Focus"
+        },
+        {
+          "t": "p",
+          "x": "Deskview Modeはカメラを机の方へ下向きに傾ける。どちらのカメラも90度回転させれば、クロップなしで4K の縦動画を撮れる。Privacy Modeはウェブカメラを待機状態にしてマイクをミュートし、レンズを机側へ90度傾ける。"
+        }
+      ]
+    },
+    "gadgets/homepod-mini2-siri-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AppleはiOS 27.3、iPadOS 27.3、macOS 27.3とあわせて、HomePodとHomePod mini向けのHomePod Software 27.3を本日リリースした。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+          "cap": "HomePod mini 2"
+        },
+        {
+          "t": "p",
+          "x": "HomePod Software 27.3はHomePod mini 2にSiri AIを追加する。対応するiPhoneまたはiPadでスピーカーを設定すると、HomePod mini 2のSiri AIは幅広い世界の知識と個人のコンテキストを生かし、ユーザーが「毎日もっと多くのことをこなせる」よう手助けする。"
+        },
+        {
+          "t": "p",
+          "x": "HomePod mini 2のSiri AIは、自然な会話、詳しい回答、向上したスマートホーム操作に対応する。"
+        },
+        {
+          "t": "p",
+          "x": "HomePod mini 2のRAMは2GBしかないため、Siri AIの個人的なリクエストの処理は、Apple Intelligenceに対応したペアリング済みのiOSデバイスに任せる。Siri AIはHomePod mini 2に限られ、旧機種には提供されない。"
+        },
+        {
+          "t": "p",
+          "x": "Appleのリリースノートには、Apple Intelligenceを有効にしたiPhoneから得る個人のコンテキストの理解、幅広い世界の知識、自然言語による音楽とポッドキャストの検索、一度のリクエストで複数のスマートホームアクセサリやシーンを操作する機能が挙げられている。HomePod mini 2のSiri AIは英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語で利用できる。一部のApple IntelligenceとSiri AIの機能には一日あたりの利用上限がある。"
+        },
+        {
+          "t": "p",
+          "x": "HomePodソフトウェアは、iPhone、iPad、MacのHomeアプリで「ホーム設定」>「ソフトウェアアップデート」からインストールできる。自動アップデートをオンにしていれば自動でインストールされる。"
+        }
+      ]
     }
   }
 }

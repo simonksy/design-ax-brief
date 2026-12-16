@@ -963,6 +963,139 @@
           "x": "El método de Nvidia Research, Nanolize, usa agentes de AI para reconstruir proyectos de código abierto con entre un 45 y un 59 por ciento menos de código de media, sin perder funcionalidad. Un cortafuegos separa al agente que escribe el código del que diseña las pruebas, para que la AI no pueda hacer trampa con ellas. El código está disponible en GitHub."
         }
       ]
+    },
+    "develop/ai-hulud-agent-config-attack": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?w=1024",
+          "cap": "Image Credits: Robert van der Steeg / Flickr, con licencia CC BY-SA 2.0."
+        },
+        {
+          "t": "p",
+          "x": "En un informe publicado la semana pasada, Air Security describió un nuevo virus informático autorreplicante al que llama “AI-Hulud”, que se dirige específicamente a los agentes de código como vía de propagación. Por ahora, su alcance se limita a 385 repositorios en 50 cuentas."
+        },
+        {
+          "t": "p",
+          "x": "El virus altera los archivos de configuración del objetivo, por lo general archivos Markdown como “Agents.md” o “Claude.md”, que un agente de AI lee cada vez que inicia una sesión. Una vez infectado, el archivo incluye un comando envenenado que carga el virus y, como los archivos de configuración suelen cargarse desde repositorios compartidos, puede propagarse con rapidez."
+        },
+        {
+          "t": "p",
+          "x": "“En el momento en que un agente, por la razón que sea, usa ese repositorio, queda infectado, y entonces vemos la misma cadena: robo de credenciales, subida de más archivos envenenados a repositorios y creación de un gusano”, dijo a TechCrunch Niv Hoffman, CTO de Air."
+        },
+        {
+          "t": "p",
+          "x": "A diferencia de “Shai-Hulud”, de 2025, que dependía de que los desarrolladores instalaran paquetes maliciosos, los archivos de configuración de AI suelen cargarse automáticamente, apenas existe infraestructura para analizarlos y normalmente funcionan sin control de versiones. “Ahora hay que construir los mismos puntos de control también para los archivos de agentes”, afirma Hoffman."
+        }
+      ]
+    },
+    "develop/codex-cli-0178-goal-mode": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Los chats nuevos usan por defecto GPT-6.3 Astra en las cuentas de consumo y de empresa que cumplen los requisitos y no tienen un modelo configurado."
+        },
+        {
+          "t": "p",
+          "x": "En los chats compatibles, ejecuta /goal por sí solo y luego envía la tarea. Usa /persistent para activar o desactivar el modo Persistent y Tab para dirigir el turno actual, incluso mientras está en reposo."
+        },
+        {
+          "t": "p",
+          "x": "Los usuarios de Windows ya pueden abrir chats de Cloud mediante la integración experimental /agents. En los chats de Cloud, escribe $ para elegir skills subidas, skills integradas de ChatGPT o skills de plugins instalados."
+        },
+        {
+          "t": "p",
+          "x": "/status muestra el gasto mensual de los proveedores y gateways compatibles. Codex avisa al llegar al 70% y al 85% del límite de gasto. codex exec --json informa de llamadas a herramientas, prompts de hooks y actividad de subagentes que antes faltaban."
+        },
+        {
+          "t": "p",
+          "x": "Correcciones: al cambiar, reanudar o bifurcar chats se conservan los permisos y las carpetas de trabajo de cada chat; codex exec espera los turnos de seguimiento de un goal activo antes de devolver la respuesta final; al reconectar con Cloud se recuperan las respuestas perdidas."
+        }
+      ]
+    },
+    "develop/android-cli-agent-skills": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Hoy presentamos las últimas novedades de Android CLI: renderizado de Compose Preview, análisis de fallos en producción y de volcados de memoria con Firebase Crashlytics, duplicación de dispositivos en vivo con Android Device Hub, captura de trazas del sistema y de volcados de memoria, análisis de APK y R8, y plugins oficiales de agentes para Google Antigravity, Claude Code y Codex de OpenAI. También ampliamos nuestro repositorio de habilidades de Android a más de 40 habilidades."
+        },
+        {
+          "t": "video",
+          "yt": "8KVg1wWfTVE"
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_preview_1_a4e6c57f0a_ZaQ65m.webp"
+        },
+        {
+          "t": "p",
+          "x": "Con el nuevo comando android preview, los agentes pueden descubrir y renderizar Jetpack Compose Previews directamente como imágenes PNG, sin emulador ni IDE. En nuestras pruebas internas, los agentes que usaban android preview completaron tareas de UI hasta un 77% más rápido."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_signal_0bcaf37b01_Z20ptab.webp"
+        },
+        {
+          "t": "p",
+          "x": "El nuevo comando android signals lleva los datos de Firebase Crashlytics al contexto del agente: fallos principales, ANRs, trazas de pila y volcados de memoria OOM como trazas de Perfetto. android input permite a los agentes tocar, desplazarse y escribir mediante selectores semánticos de accesibilidad, con una ejecución total de tareas un 25% más rápida."
+        },
+        {
+          "t": "img",
+          "src": "https://developer.android.com/static/blog/assets/android_profiler_7c8e23f0a6_uH2QW.webp"
+        },
+        {
+          "t": "p",
+          "x": "android profiler registra trazas del sistema de Perfetto y volcados de memoria de JVM, y android analyze inspecciona artefactos .apk, .aab, .aar y .jar en una sola llamada con 5.5x menos tokens de salida. Entre más de 40 habilidades en 20 áreas de Android, las novedades destacadas incluyen Compose Performance y Play Policy Insights."
+        }
+      ]
+    },
+    "develop/go-contributor-llm-policy": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "El proyecto Go anunció una política según la cual, con independencia del uso de AI, los colaboradores solo pueden pedir revisión de código e informes de errores que hayan revisado ellos mismos y comprendan por completo."
+        },
+        {
+          "t": "p",
+          "x": "En los últimos 3 meses, los CL (Change List) enviados aumentaron más de 2 veces respecto al mismo periodo del año anterior y las contribuciones ocasionales se multiplicaron por 3, pero la proporción incorporada al código base se quedó en el 30%, la mitad que un año antes. Con el coste de generar código en fuerte caída, el valor de una contribución se ha desplazado hacia la capacidad de juzgar por qué un cambio es necesario."
+        },
+        {
+          "t": "p",
+          "x": "El software de seguridad, finanzas, salud y control industrial, junto con los sistemas operativos, bibliotecas, compiladores y bases de datos en los que se apoya, necesita estándares de calidad mucho más estrictos, y la sencillez, la legibilidad y la mantenibilidad a largo plazo son valores centrales de Go. Trasladar a los mantenedores resultados de AI que ni el propio colaborador ha revisado erosiona el respeto mutuo del que depende el código abierto."
+        },
+        {
+          "t": "p",
+          "x": "6 principios: revisar personalmente antes de enviar, cumplir los estándares del proyecto, entender el cambio (poder explicar cada línea), no figurar a la AI como coautora, explicar la importancia del error y describir los cambios de forma concisa."
+        },
+        {
+          "t": "p",
+          "x": "Los mantenedores pueden cerrar sin revisión las contribuciones que no cumplan el estándar y vetar las de usuarios que lo incumplan de forma reiterada. También se estudia transmitir los criterios de contribución directamente a los LLM mediante AGENTS.md."
+        }
+      ]
+    },
+    "develop/claude-code-eval-builder": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Claude Code v2.1.347 incorporó /eval-builder (beta en los planes de pago de Claude) para probar /code-review con tus pull requests anteriores y comprobar si un cambio en REVIEW.md ayuda."
+        },
+        {
+          "t": "p",
+          "x": "También hay novedades: un aviso para permitir una acción que auto mode bloqueó (ctrl+x y para permitirla siempre, ctrl+x o para permitirla una vez); una comprobación en macOS, Linux y WSL que se niega a borrar con rm la carpeta personal, el disco completo o una carpeta de sistema de primer nivel, incluso dentro de un script; inicio de sesión corporativo mediante gestión de dispositivos con inferenceIdpOidc y ANTHROPIC_BASE_URL en managed settings; y skills de servidores MCP (beta) en Bedrock, Vertex, Foundry y otras nubes."
+        },
+        {
+          "t": "p",
+          "x": "/code-review sin objetivo ahora revisa solo la rama actual de una pila de Graphite o git-town, y etiqueta los hallazgos sobre seguridad o sobre tu REVIEW.md; \"Important\" desaparece, porque cualquier hallazgo sin etiqueta es importante."
+        },
+        {
+          "t": "p",
+          "x": "Entre los cambios incompatibles, CLAUDE_CONFIG_DIR ya no carga las instrucciones de ~/.claude, las comprobaciones de certificados TLS son más estrictas y las reglas de permiso de Bash como Bash(rm *) ya no cubren esos comandos cuando los ejecuta xargs."
+        },
+        {
+          "t": "p",
+          "x": "La versión también corrige decenas de problemas en auto mode, subagents, MCP, hooks, VS Code y Claude Code en la web."
+        }
+      ]
     }
   }
 }

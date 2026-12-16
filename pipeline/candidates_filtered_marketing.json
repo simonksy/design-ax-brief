@@ -1,243 +1,257 @@
 {
   "section": "marketing",
-  "now_iso": "2026-12-14T22:54:53Z",
+  "now_iso": "2026-12-16T00:06:20Z",
   "window_hours": 72,
   "items": [
     {
-      "title": "Meta's Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
-      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+      "title": "ChatGPT's advertisers keep arriving. Half of them don't stay",
+      "url": "https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/",
+      "source": "PPC Land",
+      "published_iso": "2026-12-15T04:40:28+01:00",
+      "excerpt": "Similarweb counts 181,040 advertiser names in ChatGPT Ads since March, but about half churn within a month and US weekly advertisers have sat near 12,500 since mid-September.",
+      "og_image": "https://ppc.land/content/images/2026/12/similarweb-chatgpt-ads-181040-advertisers-half-churn-monthly-revolving-door-tally-counter.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.156,
+        "date": "2026-11-28",
+        "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
+        "title": "Businesses stay liable for what their AI agents tell shoppers, ACCC says",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data",
+      "url": "https://ppc.land/kochavas-mcp-in-tiktoks-agentic-hub-has-19-tools-that-let-ai-change-data/",
+      "source": "PPC Land",
+      "published_iso": "2026-12-15T22:45:00+01:00",
+      "excerpt": "App advertisers can open a free Kochava measurement account inside an AI chat via TikTok's Agentic Hub; agents get write access to postbacks and attribution windows, raising questions about who approves changes.",
+      "og_image": "https://ppc.land/content/images/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.16,
+        "date": "2026-11-22",
+        "url": "https://digiday.com/media/openai-rewrites-chatgpt-business-hub-terms-after-legal-language-raises-concerns/",
+        "title": "OpenAI rewrites ChatGPT Business Hub terms after legal language raises concerns",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Google puts checkout inside US YouTube ads, on phones and TVs",
+      "url": "https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/",
+      "source": "PPC Land",
+      "published_iso": "2026-12-15T22:54:13+01:00",
+      "excerpt": "Demand Gen and Performance Max ads can now sell straight from Merchant Center feeds with Google Pay checkout inside YouTube across the US, on the Universal Commerce Protocol that also powers Gemini/AI Mode checkout; Shopify adds Canada and Australia. Follow-up to 12-11 UCP-in-YouTube coverage (US rollout is new).",
+      "og_image": "https://ppc.land/content/images/2026/12/google-youtube-ads-ucp-checkout-google-pay-ctv-console-tv-hands-out-blender.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.368,
+        "date": "2026-12-11",
+        "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+        "title": "UCP checkout expands to YouTube Ads and more platforms",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Dow Jones tests ChatGPT ads to reach new audiences",
+      "url": "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/",
+      "source": "Digiday",
+      "published_iso": "2026-12-15T05:01:00+00:00",
+      "excerpt": "Dow Jones is testing paid ads on ChatGPT as publishers turn to paid audience acquisition to offset declining search traffic.",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2025/10/ai-identity-digiday.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "People Inc. is turning its publisher authority into an AI visibility business",
+      "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/",
+      "source": "Digiday",
+      "published_iso": "2026-12-15T05:01:00+00:00",
+      "excerpt": "People Inc. has been quietly scaling a business that sells brands its expertise in improving visibility across AI answer engines. (AEO-leaning; low priority.)",
+      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2025/01/money-lock-digiday.webp",
+      "category": "marketing"
+    },
+    {
+      "title": "Google Ads Rolls Out Four AI Max Updates This Week",
+      "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
+      "source": "Search Engine Roundtable",
+      "published_iso": "2026-12-15T12:35:00-05:00",
+      "excerpt": "Google Ads Liaison Ginny Marvin announced four AI Max features rolling out this week, including campaign filters for AI Max/text customization and a banner recommending the Final URL suffix when Final URL expansion is on.",
+      "og_image": "https://images.seroundtable.com/adsliaison-ai-max-news-PdSCDehJ.png",
+      "category": "marketing"
+    },
+    {
+      "title": "Microsoft Advertising Asks Why Do You Want To See Copilot Ads Metrics Broken Out",
+      "url": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html",
+      "source": "Search Engine Roundtable",
+      "published_iso": "2026-12-15T07:51:00-05:00",
+      "excerpt": "Microsoft Ads Liaison Navah Hopkins asked advertisers how separate Copilot Ads metrics would help; neither Google Ads nor Microsoft Advertising currently breaks out ad performance inside AI experiences like Copilot or AI Mode.",
+      "og_image": "https://images.seroundtable.com/microsoft-logo-glow-DzdMkEwT.jpg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.222,
+        "date": "2026-11-28",
+        "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
+        "title": "Microsoft Advertising ads in Bing AI Mode getting harder to see",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Google Will Turn On Image Fixes In Merchant Center Accounts",
+      "url": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
+      "source": "Search Engine Journal",
+      "published_iso": "2026-12-15T18:20:04+00:00",
+      "excerpt": "From Jan. 14 Google will auto-enable image improvements that upscale low-resolution product images and remove promotional overlays, ahead of a 500x500 minimum for Shopping/YouTube from Jan. 31.",
+      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg",
+      "category": "marketing"
+    },
+    {
+      "title": "Lovesac says AI chatbots told shoppers to wait until Black Friday. Sales took a hit.",
+      "url": "https://www.businessinsider.com/lovesac-q3-sales-hit-ai-black-friday-discount-advice-2026-12",
+      "source": "Business Insider",
+      "published_iso": "2026-12-15T18:26:39+00:00",
+      "excerpt": "Lovesac said AI chatbots helped drag down its third-quarter sales by telling shoppers to hold out for a 40% Black Friday sale.",
+      "og_image": "https://i.insider.com/6b2172b72c53415359496c76?width=1200&format=jpeg",
+      "category": "marketing",
+      "history_match": {
+        "score": 0.229,
+        "date": "2026-11-27",
+        "url": "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/",
+        "title": "In Graphic Detail: How shoppers are adopting AI for product research ahead of Black Friday",
+        "band": "related"
+      }
+    },
+    {
+      "title": "75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It.",
+      "url": "https://www.adweek.com/commerce/75-of-marketers-say-ai-agents-will-reshape-shopping-by-2028-only-4-have-built-for-it/",
       "source": "ADWEEK",
+      "published_iso": "2026-12-15T10:39:43-05:00",
+      "excerpt": "A NewtonX survey of 250 marketing leaders for ADWEEK finds most expect agents to favor big brands, while agentic commerce barely makes their 2027 priority lists.",
+      "og_image": "https://static-www.adweek.com/wp-content/uploads/2025/11/agentic-commerce-chatbots-shop-2025.jpg?w=600&h=315&crop=1",
       "category": "marketing",
-      "published_iso": "2026-12-14T05:00:28-05:00",
-      "excerpt": "In November, Art of Tea logged nearly 2,500 organic conversions from Meta's Muse agent, about 1,000 more from paid ads and its first 15 purchases inside the agent; ChatGPT drove 267. Brand-level conversion data comparing assistants as sales/ad surfaces.",
-      "og_image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2306666495.jpg?w=600&h=315&crop=1"
+      "history_match": {
+        "score": 0.189,
+        "date": "2026-12-02",
+        "url": "https://ppc.land/clutch-69-of-marketers-budget-to-show-up-inside-ai-assistants-in-2027/",
+        "title": "Clutch: 69% of marketers budget to show up inside AI assistants in 2027",
+        "band": "related"
+      }
     },
     {
-      "title": "AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta's Message-Based Marketing Dreams Reality?",
-      "url": "https://www.adexchanger.com/daily-news-roundup/monday-14122026/",
+      "title": "When Ads Enter The Chat",
+      "url": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat/",
       "source": "AdExchanger",
-      "category": "marketing",
-      "published_iso": "2026-12-14T05:03:45+00:00",
-      "excerpt": "Instinct expects a 20-30% fee on agent-booked transactions while Meta removes rival assistants from WhatsApp and pushes Muse; Meta's Nicola Mendelsohn says CMOs lean heavily into messaging-app marketing. Also notes a PMax update. (Daily roundup format.)",
-      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/01/agentic-programmatic-comic-featured-1.jpeg"
+      "published_iso": "2026-12-15T06:00:59+00:00",
+      "excerpt": "Podcast: adMarketplace CPO Sam Cox on refocusing the 25-year-old search ad network on placing ads in AI chats (Opera's Aria, Dupe, Sezzle), arguing even non-commercial chatbot conversations turn into shopping moments.",
+      "og_image": "https://www.adexchanger.com/wp-content/uploads/2026/03/Sam-Cox-adMarketplace.jpg",
+      "category": "marketing"
     },
     {
-      "title": "Search shrinkflation is setting in, and Google is still the one cashing in",
-      "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/",
-      "source": "Digiday",
+      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "source": "Salesforce",
+      "published_iso": "2026-12-15T22:02:01+00:00",
+      "excerpt": "Salesforce in Claude is now GA for marketing, revenue and commerce teams: run campaigns, manage quotes and serve B2B buyers directly in Claude, grounded in live Salesforce data and existing permissions.",
+      "og_image": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
       "category": "marketing",
-      "published_iso": "2026-12-14T05:01:00+00:00",
-      "excerpt": "Google paid-click growth slowed to 8% in Q3 while CPCs keep rising; agencies say AI answers and limited ad space in AI Overviews squeeze advertisers, with PMax absorbing more spend.",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/03/video-search-ai-digiday.jpg"
-    },
-    {
-      "title": "AI is giving in-house marketing teams a bigger role – and agency fees are paying the price",
-      "url": "https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/",
-      "source": "Digiday",
-      "category": "marketing",
-      "published_iso": "2026-12-14T05:01:00+00:00",
-      "excerpt": "Lower AI costs let CMOs unwind agency retainers and redirect budgets to media buys and specialized in-house hires. (Borderline: agency-economics trend.)",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2024/12/inhousing-digiday.jpg"
-    },
-    {
-      "title": "Agencies race to stay ahead of demand for AI visibility creator marketing fixes",
-      "url": "https://digiday.com/marketing/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/",
-      "source": "Digiday",
-      "category": "marketing",
-      "published_iso": "2026-12-14T05:01:00+00:00",
-      "excerpt": "Agencies like Publicis build departments to influence AI agents via paid influencer/creator marketing. (Same event as Marketing Dive Le CLIC item; GEO-adjacent.)",
-      "og_image": "https://digiday.com/wp-content/uploads/sites/3/2026/04/zero-click-digiday.jpg",
       "history_match": {
-        "score": 0.155,
-        "date": "2026-11-29",
-        "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
-        "title": "Brands race to systematize how to know what makes creator content worth paying for",
+        "score": 0.253,
+        "date": "2026-12-03",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
         "band": "related"
       }
     },
     {
-      "title": "Publicis' new practice takes on fusion of earned influence, AI search",
-      "url": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
-      "source": "Marketing Dive",
-      "category": "marketing",
-      "published_iso": "2026-12-14T16:10:00Z",
-      "excerpt": "Publicis launches Le CLIC, an extension of Le Truc drawing on Epsilon and Influential, to combine creator/earned influence with AI-search visibility. (Agency practice launch; GEO-adjacent.)",
-      "og_image": null
-    },
-    {
-      "title": "Google AI Mode Got 2027 Ad Forecasts Mostly Right – The Misses Matter For PPC Budgets",
-      "url": "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-12-14T20:00:37+00:00",
-      "excerpt": "Traces 2026/27 forecasts: IAB nudged paid search down to 8.1% while ads inside AI-generated answers are expected to more than double in 2027 (WPP Media); Google's AI answers earn less per query than classic SERPs. Contributor analysis.",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ppc-ad-budget.webp"
-    },
-    {
-      "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
-      "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
-      "source": "Search Engine Journal",
-      "category": "marketing",
-      "published_iso": "2026-12-14T13:00:14+00:00",
-      "excerpt": "In a controlled test GA4 counted only 6 of 24 AI-assistant clicks as AI traffic and filed 18 as direct/other - an attribution gap for AI-referred commerce. (Measurement, no paid placement; may fail marketing note.)",
-      "og_image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/tracking-gaps.webp",
-      "history_match": {
-        "score": 0.158,
-        "date": "2026-12-08",
-        "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
-        "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property",
-        "band": "related"
-      }
-    },
-    {
-      "title": "AI Shopping Hosts Are Coming for the Influencer Economy",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
-      "source": "PYMNTS",
-      "category": "marketing",
-      "published_iso": "2026-12-14T20:46:18+00:00",
-      "excerpt": "Perfect raised $70M for AI-generated personalized shopping videos; 70,000+ JD.com merchants use AI shopping hosts at one-tenth the cost of human presenters; Baidu cut digital-human costs ~80%.",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/AI-influencers-China-1.jpeg"
-    },
-    {
-      "title": "New York City Bans Surveillance Pricing With $1,000 Fine Per Violation",
-      "url": "https://www.pymnts.com/legal/2026/new-york-city-bans-surveillance-pricing-with-1000-fine-per-violation/",
-      "source": "PYMNTS",
-      "category": "marketing",
-      "published_iso": "2026-12-14T20:34:05+00:00",
-      "excerpt": "NYC law (effective Dec 12) bars companies from using personal data and algorithms to set individualized prices; DCWP can fine $1,000 per consumer or transaction. (Algorithmic pricing; AI not explicit in headline.)",
-      "og_image": "https://www.pymnts.com/wp-content/uploads/2026/12/New-York-City-pricing.jpeg"
-    },
-    {
-      "title": "Google's new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "source": "TechCrunch",
+      "published_iso": "2026-12-15T12:41:58+00:00",
+      "excerpt": "The CMA issued interim directions requiring Meta to let rival AI agents such as Instinct operate on WhatsApp while its investigation continues, after Meta cut them off in favor of Muse.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
       "category": "marketing",
-      "published_iso": "2026-12-14T17:00:00+00:00",
-      "excerpt": "Gemini agent (US, Canada, Australia, South Korea) can research and monitor products, place orders via Universal Commerce Protocol and call businesses for availability/pricing. (Agentic commerce; no ad component; likely gadgets/develop cross-section.)",
-      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
       "history_match": {
-        "score": 0.235,
-        "date": "2026-11-30",
-        "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
-        "title": "Google adds the UK, Canada and Australia to its AI checkout terms",
+        "score": 0.195,
+        "date": "2026-12-15",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "title": "Google's new Gemini agent takes on Muse and Instinct",
         "band": "related"
       }
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch",
+      "published_iso": "2026-12-15T14:00:00+00:00",
+      "excerpt": "YC-backed Freebuff runs an ad-supported AI assistant/vibe-coding app (agent 'Buffy') with 1 million users and a $7.5M annual run rate. Funding-framed; ad-funded AI app model is the hook.",
+      "og_image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
+      "category": "marketing"
+    },
+    {
+      "title": "Debenhams rolls out AI try-on across its entire fashion range in Google Cloud deal",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/debenhams-rolls-out-ai-try-on-across-its-entire-fashion-range-in-google-cloud-deal/",
+      "source": "Retail Gazette",
+      "published_iso": "2026-12-15T10:09:20+00:00",
+      "excerpt": "Debenhams Group launched virtual try-on for every fashion item across its brands in a multi-year Google Cloud deal; a separate AI shopping assistant is now live on its site and app.",
+      "og_image": "https://www.retailgazette.co.uk/wp-content/uploads/2021/06/3C6Rj7yg.jpg",
+      "category": "marketing"
     },
     {
       "title": "NRF increases focus on agentic commerce public policy",
       "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
       "source": "Retail Dive",
-      "category": "marketing",
-      "published_iso": "2026-12-14T16:53:00Z",
-      "excerpt": "NRF created a new initiative convening retail executives to develop public-policy recommendations on agentic commerce.",
-      "og_image": null
+      "published_iso": "2026-12-14T16:53:00+00:00",
+      "excerpt": "NRF and PwC launched the NRF Trusted Agentic Commerce Initiative to convene retail executives and develop policy recommendations on agentic commerce covering cybersecurity, liability, fraud, customer experience and payments.",
+      "og_image": "https://imgproxy.divecdn.com/q2DZY9XnbU708JOmH_YbVNBdY6rwQndwIeE8aRYxr58/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjEzMTc5NDY4LmpwZw==.webp",
+      "category": "marketing"
     },
     {
-      "title": "Amazon's AI makes more ad decisions. Its change log can't say who made them",
-      "url": "https://ppc.land/amazons-ai-makes-more-ad-decisions-its-change-log-cant-say-who-made-them/",
-      "source": "PPC Land",
-      "category": "marketing",
-      "published_iso": "2026-12-13T21:01:00Z",
-      "excerpt": "Amazon Ads shifts audiences, bids, formats and deal selection to automation and an approval-gated AI agent, but its change history covers only two search ad products for 90 days and doesn't identify who (person, agency, tool or Amazon) made a change.",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/amazon-ads-agent-change-history-no-audit-trail-white-glove-hand.gif",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-12-14",
-        "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
-        "title": "Amazon lets AI agents create and delete advertising audiences",
-        "band": "related"
-      }
-    },
-    {
-      "title": "Dingell bill would let people sue platforms over AI clones of real doctors",
-      "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/",
-      "source": "PPC Land",
-      "category": "marketing",
-      "published_iso": "2026-12-14T22:05:00Z",
-      "excerpt": "The Stop Medical Deepfakes Act (H.R. 11337) targets AI replicas of licensed physicians used to sell medical products; platforms must label and remove them, FTC enforces, and harmed people can sue platforms. (Possible politics cross-section.)",
-      "og_image": "https://ppc.land/content/images/size/w2000/2026/12/dingell-stop-medical-deepfakes-act-hr-11337-ai-doctor-clone-ventriloquist-dummy-real-physician.jpg"
-    },
-    {
-      "title": "인스타 AI 계정 17배 '껑충'…AI 인플루언서 확산에 마케팅 시장 재편",
-      "url": "https://www.etnews.com/20261214000514",
+      "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
+      "url": "https://www.etnews.com/20261215000399",
       "source": "전자신문",
-      "category": "marketing",
-      "published_iso": "2026-12-14T19:32:05+09:00",
-      "excerpt": "피처링 분석 결과 11월 인스타그램 'AI 라벨' 계정 수가 6월 대비 17배, AI 라벨 콘텐츠 발행량은 전년 동월 대비 3.7배 증가. 국내 AI 기업은 광고 제작·캠페인 기획·실시간 판매 방송으로 사업 확대.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.1ea23685eb874efc943f36117e66a562_P1.png"
+      "published_iso": "2026-12-15T16:46:47+09:00",
+      "excerpt": "카카오페이가 메타의 개인용 AI 에이전트 '뮤즈'에 국내 결제수단으로 연동돼, 뮤즈에서 상품을 추천받고 카카오페이로 결제까지 할 수 있게 된다(최종 결제 승인은 이용자). AI 에이전트로 결제 접점을 확대하는 첫 국내 사례.",
+      "og_image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+      "category": "marketing"
     },
     {
-      "title": "“손님보다 손님의 AI가 먼저 온다”…카카오의 답은 ‘단골’",
-      "url": "https://byline.network/2026/12/14_kakao/",
-      "source": "바이라인네트워크",
-      "category": "marketing",
-      "published_iso": "2026-12-14T13:50:41+09:00",
-      "excerpt": "카카오는 카카오톡 채널 친구 기반 사업자-고객 관계(재구매·재방문)에 AI를 접목해 사업자가 매장 운영·고객 응대를 AI에 맡기도록 한다는 계획. 12월 16일 에이전틱 커머스 공개 전 프리뷰 성격.",
-      "og_image": "https://cdn.byline.network/wp-content/uploads/2026/12/IMG_6718-1.jpg"
+      "title": "검색부터 예약·구매까지…네이버, AI에이전트 '버드' 공식 출시",
+      "url": "https://www.yna.co.kr/view/AKR20261216034900017",
+      "source": "연합뉴스",
+      "published_iso": "2026-12-16T08:50:58+09:00",
+      "excerpt": "네이버가 정보 탐색부터 상품 구매, 식당 예약, 길찾기까지 대신 처리하는 개인형 AI 에이전트 '버드'를 16일 출시했다. 검색·쇼핑·지도·예약 생태계 연결로 메타 뮤즈·오픈AI·피클과 경쟁하며, 19세 이상 실명 회원 대상 대기 신청·초대 방식으로 확대.",
+      "og_image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216034900017_01_i_P4.jpg",
+      "category": "marketing"
     },
     {
-      "title": "John Lewis becomes first UK retailer to offer sponsored agent within ChatGPT",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/",
-      "source": "Retail Gazette",
-      "category": "marketing",
-      "published_iso": "2026-12-14T14:20:22+00:00",
-      "excerpt": "In an initial test, shoppers who see a John Lewis ad in ChatGPT can tap 'start chat' to talk to the retailer's AI gifting agent before clicking through to buy; John Lewis is also testing its own on-site assistant. (Off-list domain: no allowed outlet carried it.)",
-      "og_image": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/jl-my-John-lewis-on-app.jpg",
-      "history_match": {
-        "score": 0.152,
-        "date": "2026-11-29",
-        "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
-        "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
-        "band": "related"
-      }
+      "title": "구글 검색 방문자 7명 중 1명은 AI 답변 보고 왔다… 클릭률 낮지만 전환율은 높아",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30072",
+      "source": "매드타임스(MADTimes)",
+      "published_iso": "2026-12-15T10:41:00+09:00",
+      "excerpt": "엘리펀트컴퍼니 사례집: AI 답변 내 링크 클릭률 1.6%로 구글 검색 평균(2.7%)의 60% 수준이지만, AI 검색 유입 고객의 전환율은 오가닉 검색의 1.4배, 광고의 2.3배. (AEO 성격; 낮은 우선순위)",
+      "og_image": "https://www.madtimes.co.kr/news/thumbnail/202612/30072_74170_3439_v150.jpg",
+      "category": "marketing"
     },
     {
-      "title": "Muse is failing to hold user attention",
-      "url": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
-      "source": "Social Media Today",
-      "category": "marketing",
-      "published_iso": "2026-12-13T23:23:27Z",
-      "excerpt": "Sensor Tower data: usage of Meta's Muse agent drops off for most people three weeks after download - relevant to Muse as an ad/commerce surface. (Weak: usage data, no ad mechanics.)",
-      "og_image": null
+      "title": "[Tech Insight] \"퍼스널 AI 에이전트, 아직 지속 가능한 사업 모델 없다\"...왜?",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722878",
+      "source": "디지털투데이",
+      "published_iso": "2026-12-16T07:45:10+09:00",
+      "excerpt": "메타 출신 에이전틱 커머스 창업가 비그네시 스리다르는 뮤즈·인스팅트 등 퍼스널 AI 에이전트가 고비용 구조로 거래 수수료·광고 외 지속 가능한 수익 모델이 없다고 지적. (분석/의견 성격)",
+      "og_image": "https://cdn.digitaltoday.co.kr/news/photo/202612/722878_669988_4327.png",
+      "category": "marketing"
     }
   ],
   "dedup": {
     "dropped": 0,
-    "kept": 18,
+    "kept": 20,
     "against_days": 5
   },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 5,
+    "review": 8,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-15",
-      "title": "Amazon caps its automated DVA+ campaigns at 20 products",
-      "url": "https://ppc.land/amazon-caps-its-automated-dva-campaigns-at-20-products/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "AI-derived audience insights hurt results: What the numbers say",
-      "url": "https://www.marketingdive.com/news/ai-derived-audience-insights-hurt-results-what-the-numbers-say/874565/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "New Data: Holiday Shoppers Will Rely on Agents. Retailers Must Be Ready.",
-      "url": "https://www.salesforce.com/news/stories/ai-first-holiday/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Pinterest adds holiday shopping tools",
-      "url": "https://www.socialmediatoday.com/news/pinterest-adds-holiday-shopping-tools/874575/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Amazon has a plan to index the world's online shopping data",
-      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
-    },
     {
       "date": "2026-11-16",
       "title": "AI is turning ad tech into a fight for the brain behind the buy",
@@ -952,6 +966,31 @@
       "date": "2026-12-14",
       "title": "AI 쓸수록 마일리지 쌓여 쇼핑몰 등서 활용할수도",
       "url": "https://www.mk.co.kr/news/it/12233047"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Search shrinkflation is setting in, and Google is still the one cashing in",
+      "url": "https://digiday.com/marketing/search-shrinkflation-is-setting-in-and-google-is-still-the-one-cashing-in/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Dingell bill would let people sue platforms over AI clones of real doctors",
+      "url": "https://ppc.land/dingell-bill-would-let-people-sue-platforms-over-ai-clones-of-real-doctors/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Meta's Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
+      "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "John Lewis becomes first UK retailer to offer sponsored agent within ChatGPT",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sponsored-agent-chatgpt/"
     }
   ]
 }

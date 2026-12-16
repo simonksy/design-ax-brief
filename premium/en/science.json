@@ -15072,6 +15072,110 @@
           "x": "The two results suggest that reviewing AI predictions alongside scientific clues can more accurately identify how small molecules and antibodies bind to their targets. Predicting binding modes in advance helps select drug candidates for experimental validation and reduce trial and error in the early stages of drug development. Galux, which Seok co-founded in 2020, develops AI precision protein design technology and conducts joint research with pharmaceutical companies in Korea and abroad."
         }
       ]
+    },
+    "science/denario-cosmology-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+          "cap": "AI and human. Credit: Tara Winstead from Pexels"
+        },
+        {
+          "t": "p",
+          "x": "A team from the University of Cambridge's Cavendish Laboratory and the Infosys-Cambridge AI Centre, with ENS Paris, used Denario, a multi-agent AI system, to top one of three leaderboards in the FAIR Universe Weak Lensing Uncertainty Challenge, held as part of NeurIPS in December 2025."
+        },
+        {
+          "t": "p",
+          "x": "Denario breaks problems into smaller tasks and checks its own outputs; its analysis module, CMBagent, was given the team's previous solutions and scores and asked to improve them. The best entries came from frequent human-AI iteration, with humans driving the process and judging which approaches were plausible."
+        },
+        {
+          "t": "p",
+          "x": "Lead author Thomas Borrett and co-lead Boris Bolliet stress training young researchers to ask good questions. The paper, 'Agent-driven discovery of a competitive weak lensing inference pipeline', is published in Communications AI & Computing."
+        }
+      ]
+    },
+    "science/cornell-ai-writing-networks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+          "cap": "Humans and AI working together may unlock creative possibilities that neither can achieve alone. Credit: AI/ScienceDaily.com"
+        },
+        {
+          "t": "p",
+          "x": "New research led by Cornell University, 'Hybrid Human-AI Societies Balance Creativity and Diversity' in PNAS, recruited 879 participants for human-only, AI-only and mixed groups that repeatedly selected and revised short stories across 25 rounds. AI agents ran on OpenAI's GPT-4o, with supplementary tests on Anthropic's Claude."
+        },
+        {
+          "t": "p",
+          "x": "Nearly 600 additional participants rated AI-generated revisions as more creative. AI agents often transformed the setting, frequently into outer space, while humans kept the story's central elements. But stories across AI-only networks developed in similar directions and were less diverse than those of human-only networks."
+        },
+        {
+          "t": "p",
+          "x": "The mixed groups achieved the best balance of creativity and diversity. \"Something magical happened when we put AI and humans together: We got the best of both,\" said senior author Nori Jacoby."
+        }
+      ]
+    },
+    "science/spring8-accelerator-preference": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+          "cap": "Illustration of the method and its two distinct but compatible operational flows. Credit: Nature Machine Intelligence (2026)"
+        },
+        {
+          "t": "p",
+          "x": "Researchers led by Dr. Andreas Döpp at LMU Munich's Center for Advanced Laser Applications, with partners in Japan, let a neural network learn expert judgment from pairwise comparisons instead of formal rules. \"Until now, experts have been expected to cast their intuition into formulas,\" Döpp explains."
+        },
+        {
+          "t": "p",
+          "x": "Tested on a compact laser-plasma accelerator at SPring-8, with Osaka University physicist Zhan Jin providing the comparisons, the approach optimized electron beams for a free-electron laser and outperformed hand-defined targets. Because it estimates goals and its own uncertainty, it reduces reward hacking. The paper, 'User-aligned optimization of a compact particle accelerator', appears in Nature Machine Intelligence."
+        }
+      ]
+    },
+    "science/hku-idid-dyslexia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+          "cap": "Professor Shelley Xiuli Tong and her team. Credit: The University of Hong Kong"
+        },
+        {
+          "t": "p",
+          "x": "Researchers led by Professor Shelley Xiuli Tong at HKU's Speech, Language and Reading Lab developed I-DID (Integrated Dyslexic Interface Design), an AI-based platform for screening and supporting Chinese-English dyslexia, with adaptive learning games delivered through the I-DID Carnival app."
+        },
+        {
+          "t": "p",
+          "x": "Testing with 1,336 participants (431 children and 905 adults) found at-risk children scored lower mainly on language and literacy but similarly to peers in creativity and social-emotional skills. Chinese and English reading difficulties were distinct, and across 18 training games children improved steadily."
+        }
+      ]
+    },
+    "science/anthropic-alpoge-math-verified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "For what feels like the 100th time this year, the math world will never be the same."
+        },
+        {
+          "t": "p",
+          "x": "Last week mathematician Levent Alpöge, an employee of the artificial intelligence company Anthropic, posted on X about 41 new math proofs he had found using an internal version of Claude with the help of another anonymous human researcher. Now Andrew Sutherland, a mathematician at the Massachusetts Institute of Technology, has verified the proofs, which resolve many of the most important problems in number theory and have the potential to completely transform the subject."
+        },
+        {
+          "t": "p",
+          "x": "“On December 12 Levent sent me Lean proofs of the 41 claims he posted on December 7,” Sutherland says, referring to the Lean programming language that was built to automatically check a mathematical proof’s correctness. “I have now verified all 41.”"
+        },
+        {
+          "t": "p",
+          "x": "The proofs have already led to a public clash between Anthropic and its rival company, OpenAI. Alpöge claimed to have solved the problems without providing any actual proof—a practice frowned upon within traditional math circles. Then OpenAI employee Dan Roberts announced on X that his company’s math team had released results that overlapped with a number of Alpöge’s claims. Sutherland completed the verification and posted the details, along with Alpöge's Lean proofs, on his personal website. “The key point of posting these verifications is that others can independently confirm them,” he says."
+        },
+        {
+          "t": "p",
+          "x": "“This feels like two teenage boys trying to one-up each other,” says Lauren Williams, a mathematician at Harvard University. “And they don’t care what the collateral damage is.”"
+        }
+      ]
     }
   }
 }

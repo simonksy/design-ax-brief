@@ -1,101 +1,106 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "design",
   "items": [
     {
+      "rank": 1,
       "tool": "Figma",
       "category": "figma",
       "accent": "#0070f3",
       "motif": "frame",
-      "title": "Workflow Lab: From existing code to editable designs with MCP",
-      "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "title": "9 updates that change how you work with the Figma agent",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
       "source": "Figma Blog",
-      "published_iso": "2026-12-14T20:21:00.000Z",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
-      "excerpt": "An engineer uses Figma's MCP server to pull an existing app's live UI into Figma as editable designs, then guides Codex through an onboarding redesign that round-trips back to code.",
-      "rationale": "Primary-source walkthrough of the code-to-Figma-to-code loop over MCP that designers can reproduce tomorrow; a different workflow from the 11-22 Specs Workflow Lab."
+      "published_iso": "2026-12-15T18:00:00.000Z",
+      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format",
+      "excerpt": "Figma ships nine updates to its canvas agent, including video reference for animation, making it a better collaborator on the canvas.",
+      "rationale": "The day's single Figma pick: a primary-source batch of nine new agent features (video reference for animation among them) that changes daily canvas work right away."
     },
     {
-      "tool": "Figma",
-      "category": "figma",
-      "accent": "#3b6bff",
-      "motif": "frame",
-      "title": "Discover connectors in the Community",
-      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
-      "source": "Figma Release Notes",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "og_image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
-      "excerpt": "Figma Community now lists featured connectors that feed customer research, product data, tickets and PRs into the Figma agent across Design, FigJam, Slides, Specs and Make, and push updates back out. (Release note is date-only; time from Atom feed.)",
-      "rationale": "New release: a connector directory for the Figma agent, so teams can pipe research, tickets and PRs into design work; second Figma pick given a distinct palette accent."
-    },
-    {
+      "rank": 2,
       "tool": "KeyShot",
       "category": "render",
       "accent": "#f5a623",
       "motif": "sphere",
-      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-      "source": "The Decoder",
-      "published_iso": "2026-12-14T18:11:14+00:00",
-      "og_image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png",
-      "excerpt": "Seed3D 3.0 turns up to six images into 3D objects with 4K geometry and 8K textures, offers five precision levels from design sketch to 3D print, and splits objects into separable parts.",
-      "rationale": "New image-to-3D model release with part separation and precision levels from sketch to print, relevant to product and 3D designers; not a repeat of the Hy3D 3.6 or Tripo cards."
+      "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "source": "Vercel",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "og_image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png",
+      "excerpt": "QuiverAI's Arrow 2.5 and Arrow 2.5 Telos vector/SVG generation models are callable free through December 18 on Vercel AI Gateway with one API key.",
+      "rationale": "Vector/SVG generation models designers can try for free until Dec 18. Concrete, time-limited and immediately usable."
     },
     {
+      "rank": 3,
       "tool": "AI Workflow",
       "category": "workflow",
       "accent": "#ff5a4d",
       "motif": "frame",
-      "title": "Make your own phone widgets with Claude",
-      "url": "https://claude.com/blog/make-widgets",
-      "source": "Claude",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "og_image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
-      "excerpt": "Claude can now build custom Home Screen widgets for iPhone, iPad and Android from a text prompt, in beta on Pro, Max and Ultra plans: prompt-to-UI generation landing on the phone home screen. (Page is date-only; Engadget/9to5Mac covered it 12-14 ~18:00-21:00 UTC.)",
-      "rationale": "New feature release: prompt-to-UI that ships real home-screen widgets, a new surface for generated interface design; distinct from the 11-22 Claude mobile redesign and 11-25 Artifacts desktop apps cards."
+      "title": "Human-in-the-loop AI needs more than an “Approve” button",
+      "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
+      "source": "UX Collective",
+      "published_iso": "2026-12-15T23:04:51Z",
+      "og_image": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png",
+      "excerpt": "A designer argues permission prompts in AI agents create an illusion of oversight (Claude Code users approve 97% of requests) and shows how design can turn it into real control.",
+      "rationale": "Practical interaction-design guidance for agent approval UX, backed by a concrete data point (97% approval rate)."
     },
     {
+      "rank": 4,
+      "tool": "Text-to-CAD",
+      "category": "cad",
+      "accent": "#7928ca",
+      "motif": "cube",
+      "title": "Encube launches Bezier AI to accelerate design",
+      "url": "https://develop3d.com/ai/encube-bezier-ai-launches-to-spot-design-issues-before-production/",
+      "source": "DEVELOP3D",
+      "published_iso": "2026-12-15T12:11:30+00:00",
+      "og_image": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-AI-Encube-launch-2026.jpg",
+      "excerpt": "Encube's Bezier is an AI agent built to understand physics and help product designers spot design and manufacturing issues before production.",
+      "rationale": "New product launch for industrial and product designers: a physics-aware agent that catches manufacturability issues early."
+    },
+    {
+      "rank": 5,
       "tool": "Design Tokens",
       "category": "tokens",
       "accent": "#2ec5c5",
       "motif": "swatch",
-      "title": "Figma to Code: Figma MCP vs. Code Connect vs. Supernova",
-      "url": "https://www.supernova.io/blog/figma-to-code-design-system-mcp",
-      "source": "Supernova",
-      "published_iso": "2026-12-14T00:00:00.000Z",
-      "og_image": "https://www.supernova.io/static/images/blog/figma-to-code-design-system-mcp/hero.png",
-      "excerpt": "Supernova audited Figma-to-code setups using raw Figma MCP, Code Connect and Supernova MCP, counting off-token literals, missing components and contract drift in the generated code. Vendor benchmark of its own product.",
-      "rationale": "Measured comparison of three design-system-to-code setups (off-token literals, missing components, drift) that helps teams choose a pipeline; vendor benchmark, so the card should attribute the numbers to Supernova."
+      "title": "AI-Ready Design System: 4 levels and 5 key decisions",
+      "url": "https://www.eleken.co/blog-posts/ai-ready-design-system",
+      "source": "Eleken",
+      "published_iso": "2026-12-14T09:14:35Z",
+      "og_image": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb015c57da96d1e5a63f3_cover.webp",
+      "excerpt": "Eleken lays out four maturity levels and five decisions for making a design system that AI coding tools can read and build products from correctly.",
+      "rationale": "Actionable framework (4 maturity levels, 5 decisions) for design-system teams preparing for AI coding tools. Different from Smashing's 12-09 documentation piece."
     }
   ],
   "dedup": {
     "checks": {
-      "https://www.figma.com/blog/workflow-lab-mcp/": {
+      "https://www.figma.com/blog/9-figma-agent-updates/": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+        "nearest": "https://www.youtube.com/watch?v=nN06-Rq774Y",
         "new_action": ""
       },
-      "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community": {
+      "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/": {
+      "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3": {
         "verdict": "new",
-        "nearest": "https://pandaily.com/tencent-hunyuan-hy3d-3-6-professional-3d-assets",
+        "nearest": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
         "new_action": ""
       },
-      "https://claude.com/blog/make-widgets": {
+      "https://develop3d.com/ai/encube-bezier-ai-launches-to-spot-design-issues-before-production/": {
         "verdict": "new",
-        "nearest": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
+        "nearest": "",
         "new_action": ""
       },
-      "https://www.supernova.io/blog/figma-to-code-design-system-mcp": {
+      "https://www.eleken.co/blog-posts/ai-ready-design-system": {
         "verdict": "new",
-        "nearest": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+        "nearest": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
         "new_action": ""
       }
     },
-    "note": "Excluded per curator_brief cross-section assignments: Kling 4.5 on Higgsfield (movies only), Google 'new Gemini agent' (marketing only), AI타임스 KakaoTalk on Google AI glasses (gadgets only), Mapbox/Ray-Ban Display navigation (device news, design skips), OpenAI Skydive (general assistant, no concrete design angle), Krea 'Touch' GPT-6.3 Astra tutorial (Astra carded 12-12 develop / 12-13 games). Dropped as low value or near-repeat: UI UX Pro Max dev.to (follow-up of a carded agent-skill theme, same author), 'How to Give an AI-Built App a Design System' dev.to (evergreen; 11-28 components card), Eleken AI-ready design system (same theme as the 12-09 Smashing AI-ready docs card), Creative Bloq Adobe/Canva column (opinion on the 12-11 Adobe connector card), Design Matters Tokyo report (body unverified, conference recap), TechRadar ChatGPT fake drawing timelapse (off-list; cut on diversity, render already covered), Animation Magazine 3ds Max/PhotoCraft/ONYX roundup (assigned to design, but a review roundup where AI is incidental), AI Jason EveryApp video (vibe-coding demo, weak design angle). No within-pool same-story clusters. Two figma.com picks (Blog + Release Notes) are different releases and stay within the 2-per-outlet cap; 4 distinct outlets. Curator could not grep across sections: the orchestrator should exact-grep published_urls.json/archive.json for 'make-widgets'/'Claude widgets' (develop/gadgets), 'Seed3D', 'workflow-lab-mcp', 'connectors in the Community', 'Supernova' before roll. The gadgets pool for today has no widget item."
+    "note": "Dropped as duplicates: Figma YouTube 'Use video reference when animating with the Figma agent' (cluster c0, same story as the 9-updates post); 'Figma plugin in ChatGPT' (same running story as the 12-04 'The Figma canvas is now in ChatGPT'; also over the one-Figma cap); DEVELOP3D 'Aircad brings generic CAD to browsers' (same product as the aecmag 12-03 Aircad card, no new release). Skipped on scope/cap: 'How we brought code to the Figma platform' (Figma cap, engineering essay); Kling 4.5 and Google Flow agent (better fit for movies); Higgsfield shorts how-to (movies-leaning, vendor how-to); OpenAI Skydive (launched 12-14, likely a develop/gadgets clash); Creative Bloq anti-AI festival logo (likely a music clash); Diffusers.js (Hugging Face developer release, likely a develop clash); ZibraGDS (AI angle marginal); AI Jason (weak design hook); GTA 6 and Design Matters Tokyo opinion pieces (UX Collective already has a pick, so the 2-per-outlet cap applies); DEV 'AI-built app design system' (same tokens theme as the Eleken pick); Adobe mockup lesson (evergreen tutorial). Cross-section check: none of the five URLs, or QuiverAI, Encube or the Eleken piece, appear in published_urls.json under design or develop."
   }
 }

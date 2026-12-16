@@ -14383,6 +14383,110 @@
           "x": "这两项成果表明，若将AI预测结果与科学线索结合起来审视，就能更准确地判别小分子和抗体与靶点的结合方式。提前预测结合方式，有助于筛选需要实验验证的药物候选物，减少新药研发早期的试错。Seok教授于2020年参与创立的Galux正在开发AI精准蛋白质设计技术，并与国内外制药企业开展合作研究。"
         }
       ]
+    },
+    "science/denario-cosmology-agents": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+          "cap": "AI与人类。图片来源：Tara Winstead，Pexels"
+        },
+        {
+          "t": "p",
+          "x": "来自University of Cambridge的Cavendish Laboratory和Infosys-Cambridge AI Centre的团队与ENS Paris合作，利用多智能体（multi-agent）AI系统Denario，在2025年12月作为NeurIPS一部分举办的FAIR Universe Weak Lensing Uncertainty Challenge中，登上三个排行榜之一的榜首。"
+        },
+        {
+          "t": "p",
+          "x": "Denario将问题拆分为更小的任务并自行检查输出；其分析模块CMBagent获得团队此前的方案和得分，并被要求加以改进。最佳提交来自频繁的人机迭代（human-AI iteration），由人类主导流程并判断哪些方法可行。"
+        },
+        {
+          "t": "p",
+          "x": "第一作者Thomas Borrett和共同负责人Boris Bolliet强调要培养年轻研究者提出好问题。论文《Agent-driven discovery of a competitive weak lensing inference pipeline》发表于Communications AI & Computing。"
+        }
+      ]
+    },
+    "science/cornell-ai-writing-networks": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp",
+          "cap": "人类与AI协作或能开启任何一方单独无法实现的创意可能。图片来源：AI/ScienceDaily.com"
+        },
+        {
+          "t": "p",
+          "x": "由Cornell University主导、发表于PNAS的新研究《Hybrid Human-AI Societies Balance Creativity and Diversity》招募了879名参与者，组成纯人类（human-only）、纯AI（AI-only）和混合小组，在25轮中反复挑选并改写短篇故事。AI智能体基于OpenAI的GPT-4o运行，并用Anthropic的Claude做了补充测试。"
+        },
+        {
+          "t": "p",
+          "x": "另有近600名参与者认为AI生成（AI-generated）的改写更具创意。AI智能体常常改变故事背景，且多次将其移到外太空，而人类则保留了故事的核心元素。但AI-only网络中的故事朝相似方向发展，多样性低于human-only网络。"
+        },
+        {
+          "t": "p",
+          "x": "混合小组在创意与多样性之间取得了最佳平衡。资深作者Nori Jacoby表示：“当我们把AI和人类放在一起时，神奇的事情发生了：我们得到了两者的优点。”"
+        }
+      ]
+    },
+    "science/spring8-accelerator-preference": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+          "cap": "该方法及其两种不同但相互兼容的运行流程示意图。来源：Nature Machine Intelligence (2026)"
+        },
+        {
+          "t": "p",
+          "x": "由 LMU Munich 的 Center for Advanced Laser Applications 的 Dr. Andreas Döpp 领导的研究人员与日本合作伙伴一起，让神经网络通过成对比较而非正式规则来学习专家的判断。Döpp 解释说：“过去，人们一直期望专家把自己的直觉写成公式。”"
+        },
+        {
+          "t": "p",
+          "x": "该方法在 SPring-8 的一台紧凑型激光等离子体加速器上进行了测试，由 Osaka University 物理学家 Zhan Jin 提供比较判断。它为自由电子激光优化了电子束，表现优于人工设定的目标。由于它会估计目标及自身的不确定性，因此能减少奖励投机。论文《User-aligned optimization of a compact particle accelerator》发表于 Nature Machine Intelligence。"
+        }
+      ]
+    },
+    "science/hku-idid-dyslexia": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+          "cap": "Shelley Xiuli Tong教授及其团队。图片来源：The University of Hong Kong"
+        },
+        {
+          "t": "p",
+          "x": "HKU Speech, Language and Reading Lab的Shelley Xiuli Tong教授带领研究人员开发了I-DID（Integrated Dyslexic Interface Design），这是一个用于筛查和支持中英（Chinese-English）阅读障碍的AI-based（基于AI）平台，并通过I-DID Carnival应用提供自适应学习游戏。"
+        },
+        {
+          "t": "p",
+          "x": "对1,336名参与者（431名儿童和905名成人）的测试发现，高风险儿童主要在语言和读写方面得分较低，而在创造力和社会情感技能上与同龄人相近。中文与英文的阅读困难各不相同，在18款训练游戏中，儿童持续进步。"
+        }
+      ]
+    },
+    "science/anthropic-alpoge-math-verified": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200"
+        },
+        {
+          "t": "p",
+          "x": "今年以来仿佛已是第100次，数学界将再也不会和从前一样。"
+        },
+        {
+          "t": "p",
+          "x": "上周，人工智能公司Anthropic的员工、数学家Levent Alpöge在X上发布了41项新的数学证明，这些证明是他在另一位匿名人类研究者的协助下，借助Claude的内部版本发现的。如今，麻省理工学院（Massachusetts Institute of Technology）数学家Andrew Sutherland已验证了这些证明。它们解决了数论中许多最重要的问题，有可能彻底改变这一学科。"
+        },
+        {
+          "t": "p",
+          "x": "“12月12日，Levent把他12月7日发布的41项论断的Lean证明发给了我，”Sutherland说。Lean是一种专为自动检查数学证明正确性而构建的编程语言。“现在41项我已全部验证。”"
+        },
+        {
+          "t": "p",
+          "x": "这些证明已引发Anthropic与其竞争对手OpenAI之间的公开交锋。Alpöge声称已解决这些问题，却没有给出任何实际证明——这在传统数学圈里并不受欢迎。随后，OpenAI员工Dan Roberts在X上宣布，其公司的数学团队已发布与Alpöge多项论断相重叠的结果。Sutherland完成验证后，将细节连同Alpöge的Lean证明一并发布在个人网站上。“公布这些验证的关键在于，其他人可以独立确认它们，”他说。"
+        },
+        {
+          "t": "p",
+          "x": "“这感觉就像两个十几岁的男孩在互相较劲，”哈佛大学（Harvard University）数学家Lauren Williams说，“而且他们根本不在乎会造成什么附带损害。”"
+        }
+      ]
     }
   }
 }

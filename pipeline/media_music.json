@@ -1,31 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "music",
-  "media": [
-    {
-      "id": "suno-v61-wild",
-      "type": "image",
-      "src": "pipeline/media/suno-v61-wild.jpg"
-    },
-    {
-      "id": "aiode-open-platform",
-      "type": "image",
-      "src": "pipeline/media/aiode-open-platform.jpg"
-    },
-    {
-      "id": "nereus-nereid-synth",
-      "type": "image",
-      "src": "pipeline/media/nereus-nereid-synth.jpg"
-    },
-    {
-      "id": "grissom-suno-tradebody-suit",
-      "type": "image",
-      "src": "pipeline/media/grissom-suno-tradebody-suit.jpg"
-    },
-    {
-      "id": "sgae-ai-licence-cancels",
-      "type": "image",
-      "src": "pipeline/media/sgae-ai-licence-cancels.jpg"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"music","media":[
+{"id":"music-lyria4-flowmusic","type":"video","src":"pipeline/media/music-lyria4-flowmusic.mp4","poster":"pipeline/media/music-lyria4-flowmusic.jpg"},
+{"id":"elevenlabs-dubbing-v25-sing","type":"video","src":"pipeline/media/elevenlabs-dubbing-v25-sing.mp4","poster":"pipeline/media/elevenlabs-dubbing-v25-sing.jpg"},
+{"id":"pnk-audio-korean-instruments","type":"image","src":"pipeline/media/pnk-audio-korean-instruments.jpg"},
+{"id":"abramus-brazil-ai-bill","type":"svg"},
+{"id":"billboard-artist-identity-ai","type":"image","src":"pipeline/media/billboard-artist-identity-ai.jpg"}
+]}

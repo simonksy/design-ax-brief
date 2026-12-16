@@ -8786,6 +8786,127 @@
           "x": "기능은 모두 베타 딱지를 달았다. 새 오디언스는 PROCESSING 상태로 출발하며 ACTIVE가 될 때까지 타기팅이 안 된다. 국가 코드는 오디언스마다 하나씩 정하는데 만든 뒤에는 못 바꾼다. 삭제는 되돌릴 수 없다. \"모든 오디언스 유형을 삭제할 수 있는 것은 아니므로 먼저 deletable 필드를 확인하라.\" Amazon은 호출 한도, 최소 오디언스 규모, 정식 출시일을 공개하지 않았다."
         }
       ]
+    },
+    "marketing/merchant-center-image-autofix": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Google은 1월 14일부터 이메일로 통보받은 Merchant Center 계정에 자동 이미지 개선 기능을 켠다. 1월 31일부터 500 x 500 픽셀 최소 이미지 크기 요건이 시행되는데, 그 전에 조건에 맞는 저해상도 이미지를 손보려는 조치다. 변경은 \"상품의 외관을 바꾸지 않고\" 이뤄진다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+          "cap": "Menachem Ani의 게시물. 1월 14일부터 시작되는 자동 이미지 개선과 2027년 1월 31일 이미지 크기 마감일을 알리는 Google 이메일이 담겨 있다."
+        },
+        {
+          "t": "p",
+          "x": "설정이 켜지면 Merchant Center는 텍스트, 워터마크, 로고 같은 홍보용 오버레이를 걷어내고 최소 요구 크기에 못 미치는 이미지는 업스케일한다. 이 과정에서 \"새로운 장면이나 크리에이티브 요소를 생성하지 않는다.\" 업스케일링은 \"점진적으로 배포되고 있다.\""
+        },
+        {
+          "t": "p",
+          "x": "자동으로 개선되지 않는 이미지도 있어서 판매자는 \"크기 요건을 충족하지 못하는 나머지 이미지를 2027년 1월 31일까지 직접 업데이트해야 한다.\" 설정은 Products 아래 Automations 탭에 있다. 이메일을 받은 계정이라면 이제 옵트인이 아니라 옵트아웃을 할지가 관건이다."
+        }
+      ]
+    },
+    "marketing/kochava-mcp-tiktok-agentic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+          "cap": "TikTok Agentic Hub에 오른 Kochava MCP는 포스트백과 어트리뷰션 기간을 고치는 도구 19개를 AI에 준다"
+        },
+        {
+          "t": "p",
+          "x": "Kochava는 2026년 12월 11일 발표한 \"Kochava for Advertisers\" MCP 서버를 TikTok Agentic Hub에 등록했다. TikTok Agentic Hub는 광고주용 AI 도구를 모아 둔 TikTok for Business 마켓플레이스다. Claude, Cursor, GitHub Copilot 같은 AI 어시스턴트가 어트리뷰션과 생애 가치 데이터를 읽어 들이고, 팀이 허용하면 캠페인, 트래커, 포스트백, 어트리뷰션 기간, SmartLinks까지 바꿀 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "Kochava의 GitHub README에 적힌 도구는 50개다. 31개는 읽기 전용이고 19개는 데이터를 쓰거나 지운다. 허브 목록에는 도구가 44개로 나온다. 무료 App Analytics는 데이터를 30일간 보존하고, 설정은 채팅 안에서 끝나며 API 키도 대화 중에 발급된다."
+        },
+        {
+          "t": "p",
+          "x": "Kochava는 분석으로 먼저 시작하고 나서 \"원하는 곳 어디에든 둘 수 있는 human-in-the-loop 승인 단계\"를 넣으라고 권한다. 그런데 문서에 Kochava 쪽 승인 절차는 없고, 에이전트 변경 기록은 두 문서 어디에도 나오지 않는다. Advertiser Solutions 총괄(GM) Jason Hicks는 \"광고주가 AI 활용과 데이터 보안 중 하나를 골라야 해서는 안 된다\"고 말했다."
+        }
+      ]
+    },
+    "marketing/salesforce-in-claude-ga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+          "cap": "연한 파란 배경에 놓인 Anthropic과 Salesforce 로고."
+        },
+        {
+          "t": "p",
+          "x": "Salesforce in Claude가 오늘 정식 출시됐다. 마케팅·커머스·매출 팀용 사전 구축 스킬이 새로 붙으면서 영업 밖으로 범위가 넓어진다. BACA Systems에서는 이미 직원 절반 이상이 Salesforce in Claude를 쓴다. Legora에서는 영업 기회의 50% 이상을 Salesforce와 연동된 Claude에서 만들고 갱신한다."
+        },
+        {
+          "t": "p",
+          "x": "Marketing 스킬을 쓰는 마케터는 Salesforce 고객 데이터로 Claude 안에서 캠페인을 기획부터 출시까지 끌고 간다. 오디언스를 짜고, 검토할 콘텐츠를 만들어 개인화하고, 성과도 추적한다. Revenue 스킬은 견적, 주문, 승인을 자연어로 관리한다. Commerce 스킬은 구매자별 가격 책정부터 구매 주문 번호를 이용한 결제까지 B2B 구매자를 돕는다."
+        },
+        {
+          "t": "p",
+          "x": "Agent Identity에 등록된 에이전트마다 고유한 ID와 책임 소유자, 범위가 정해진 접근 권한이 붙는다. Agent Tracing(Beta)으로는 에이전트의 도구 호출을 하나하나 볼 수 있다. AgentExchange의 사전 구축 아티팩트 템플릿은 실시간 CRM 데이터를 대시보드와 경영진 보고서로 바꿔 준다."
+        },
+        {
+          "t": "p",
+          "x": "Claude Team과 Enterprise 플랜에서 지금 정식으로 쓸 수 있다. 스킬 세트마다 Salesforce 제품 라이선스가 있어야 하고, 기존 Salesforce 권한 범위 안에서만 작동한다."
+        }
+      ]
+    },
+    "marketing/kakaopay-meta-muse-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+          "cap": "사진=생성형 AI"
+        },
+        {
+          "t": "p",
+          "x": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. 국내 결제 서비스 가운데 뮤즈에 공식 결제수단으로 연동되는 것은 카카오페이가 유일하다."
+        },
+        {
+          "t": "p",
+          "x": "뮤즈는 지난 10일 국내 서비스를 시작한 AI 에이전트다. 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행한다. 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤 외부 결제 앱으로 이동하지 않고 카카오페이로 결제할 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "AI 에이전트가 상품 탐색과 비교, 주문을 대신하는 환경에서는 소비자가 쇼핑몰에 직접 접속하지 않고도 구매를 완료할 수 있다. 결제사업자 입장에서도 기존 가맹점 확보뿐 아니라 AI 플랫폼과의 연동이 중요해지는 셈이다. 향후 AI 에이전트를 통한 상품 구매와 서비스 예약이 활성화되면 새로운 결제 거래액을 확보할 수 있을 것으로 전망된다."
+        }
+      ]
+    },
+    "marketing/gemini-shopping-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+          "cap": "이미지 제공: Google"
+        },
+        {
+          "t": "p",
+          "x": "Google이 AI 에이전트를 하나 더 내놓는다. 이름은 Gemini agent, 이번에 맞서려는 상대는 Instinct와 Muse다. 이전 메시지의 맥락을 그대로 이어 가는 대화 스레드 하나를 제공하겠다는 구상이다."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent는 새로 생기는 “Agent” 탭에 들어가며 Calendar, Gmail, Drive 같은 Google 앱과 연결된다. 이 연결과 그 밖의 개인 맥락을 활용해 상품을 조사·추적하고, Universal Commerce Protocol(UCP)로 주문을 넣고, 이메일도 살펴본다."
+        },
+        {
+          "t": "p",
+          "x": "사용자 대신 업체에 전화를 걸어 매장 재고를 확인하고 서비스 가격을 묻고 예약까지 잡은 뒤, 처리한 내용을 요약해 준다. Google이 새로 공개한 음성 모델에서 가져온 기능이다. U.S.(미국) Android용 Google Messages 커넥터도 새로 생겨 문자 메시지에서 정보를 끌어오고 답장 초안을 쓴다."
+        },
+        {
+          "t": "p",
+          "x": "Google은 Gemini Live에도 70개가 넘는 언어로 기능을 더한다. 영상 화면을 보여 주며 그 안의 물건을 묻거나 쇼핑 목록을 만들 수 있다. 휴대폰을 잠가도 에이전트는 작업을 이어 간다."
+        },
+        {
+          "t": "p",
+          "x": "Gemini agent는 U.S.(미국), 캐나다, 호주, 한국의 모든 사용자에게 Android, iOS, 웹, macOS, Windows로 배포된다. 내년에는 더 많은 국가로 넓힐 계획이다."
+        }
+      ]
     }
   }
 }

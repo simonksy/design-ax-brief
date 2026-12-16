@@ -1,333 +1,283 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "movies",
   "cards": [
     {
-      "id": "hbomax-turkey-spongeworthy-ai-films",
+      "id": "kling45-preview-draftmode",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "AI-generated작,\nHBO Max 세 편 확보",
-      "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 사들였다.",
-      "mini_headline": "HBO Max Turkey, AI 영화 매입",
+      "headline": "Kling 4.5 출시\nAI 영상 45초까지 늘려",
+      "body": "Kling 4.5 Preview는 45초 영상에 저가 Draft Mode를 더했다.",
+      "mini_headline": "Kling 4.5, 45초 영상까지",
       "tool": "Movies",
-      "source": "Variety",
-      "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
       "accent": "#0070f3",
       "motif": "frame",
       "full": {
-        "mode": "summary",
+        "mode": "full",
         "blocks": [
           {
             "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-            "cap": "Spongeworthy Studio 제공"
+            "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+            "cap": "Kling 4.5 Preview"
           },
           {
             "t": "p",
-            "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편을 튀르키예에서 독점 스트리밍할 권리를 따냈다. 스튜디오의 최신 장편 “A Woman Asleep”도 계약에 들어 있다. 이 작품은 2027년 현지 극장에서 먼저 개봉한 뒤 스트리밍으로 공개된다."
+            "x": "Kuaishou의 Kling AI가 월요일 Kling 4.5 Preview를 내놨다. 전 세계 구독자는 이제 영상을 한 번에 최대 45초까지 생성한다. text-to-video와 image-to-video 생성을 지원하고 Draft Mode를 새로 넣었다. 제작자는 값싼 480p 미리보기로 아이디어를 시험해 본 뒤 고른 샷만 1080p로 뽑으면 된다."
           },
           {
             "t": "p",
-            "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 처음 상영됐다. 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편이라는 소개가 붙었다. 내레이션은 감독 본인의 목소리를 학습한 AI 음성 복제가 맡았고 음악도 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 패키지에 들어갔다."
-          },
-          {
-            "t": "img",
-            "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-            "cap": "Başka Sinema 제공"
+            "x": "Kling에 따르면 이 모델은 복잡한 액션 장면과 카메라 움직임, 표정과 대사 사이의 멈춤·몸짓까지 아우르는 캐릭터 연기가 나아졌다. 샷 순서와 시점 전환, 서사 속도를 지정한 프롬프트도 따른다. Enterprise API 사용자는 Precision Mode를 골라 원래 프롬프트가 서사를 이끌게 할 수 있다."
           },
           {
             "t": "p",
-            "x": "세 번째는 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”다. 영상·사운드·음악·목소리를 전부 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람에 따르면 Spongeworthy 영화는 100곳이 넘는 전통 영화제에서 상영됐고, 차기 프로젝트는 HBO와 협의 중이다."
+            "x": "다국어 대사와 립싱크, 지역 억양·방언 지원도 넓혔고 장면 흐름에 맞춰 전개되는 음악과 효과음을 더했다. 영상 길이는 3초부터 45초까지, 화면비는 여섯 가지다. Kling 웹사이트와 Model Context Protocol로 쓸 수 있으며 기업 고객과 개발자에게는 API 접근을 연다. 회사는 자사 플랫폼이 전 세계 1억 명 이상의 사용자와 50,000곳의 기업 고객에게 서비스했다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "HBO Max Turkey licenses three\nAI-generated films",
-          "body": "HBO Max took Turkish streaming rights to three AI-generated films from studio Spongeworthy.",
-          "mini_headline": "HBO Max Turkey buys AI films",
+          "headline": "Kling 4.5 Preview stretches\nAI video to 45 seconds",
+          "body": "Kuaishou's Kling 4.5 Preview generates up to 45 seconds of video in one pass, plus a cheaper Draft Mode.",
+          "mini_headline": "Kling 4.5 reaches 45 seconds",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "Courtesy Spongeworthy Studio"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkey has picked up the exclusive local streaming rights to three English-language, AI-generated films from Istanbul-based AI studio Spongeworthy. The deal comprises the studio's latest feature, “A Woman Asleep,” set for a local theatrical release in 2027 ahead of its streaming debut."
+                "x": "Kuaishou’s Kling AI launched Kling 4.5 Preview on Monday, allowing subscribers worldwide to generate videos up to 45 seconds long in a single pass. The model supports text-to-video and image-to-video generation and introduces Draft Mode, which lets creators test ideas using lower-cost 480p previews before producing selected shots in 1080p."
               },
               {
                 "t": "p",
-                "x": "Directed by Vikki Bardot, the 80-minute film recently bowed in competition at Germany's FilmFestival Cottbus, touted as the first fully AI-generated feature to land a competition slot at an established fest. Its narration uses an AI voice clone trained on the director's own voice, and the music is AI-generated as well. Bardot's AI short “Dreamt by Another” is also part of the package."
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "Courtesy Başka Sinema"
+                "x": "Kling says the model improves complex action sequences, camera movement and character performances, including facial expressions, dialogue pauses and body language. It can follow prompts specifying shot order, perspective changes and narrative pacing. Enterprise API users can select Precision Mode to keep their original prompts in control of the narrative."
               },
               {
                 "t": "p",
-                "x": "The third title is the 2025 doc “Post Truth,” directed by Alkan Avcıoğlu and made entirely using artificial intelligence, including all visuals, sound, music and voice. “We don't submit to new AI-only festivals. We want our films judged by the same standards as any other film,” Avcıoğlu said. The duo says Spongeworthy's films have played over 100 traditional festivals, and they are in talks with HBO for upcoming projects."
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "HBO Max Turquía licencia tres\npelículas AI-generated",
-          "body": "HBO Max adquirió los derechos de streaming en Turquía de tres películas AI-generated del estudio Spongeworthy.",
-          "mini_headline": "HBO Max Turquía compra películas de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "Cortesía de Spongeworthy Studio"
-              },
-              {
-                "t": "p",
-                "x": "HBO Max Turkey adquirió los derechos exclusivos de streaming local de tres películas en inglés AI-generated del estudio de AI Spongeworthy, con sede en Estambul. El acuerdo incluye el último largometraje del estudio, “A Woman Asleep”, que se estrenará en cines locales en 2027 antes de llegar al streaming."
-              },
-              {
-                "t": "p",
-                "x": "Dirigida por Vikki Bardot, la película de 80 minutos se presentó hace poco en la competición del FilmFestival Cottbus, en Alemania, y se promocionó como el primer largometraje totalmente AI-generated en obtener un lugar en la competición de un festival consolidado. La narración usa un clon de voz de AI entrenado con la propia voz de Bardot, y la música también se generó con AI. El cortometraje de AI de Bardot “Dreamt by Another” también forma parte del paquete."
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "Cortesía de Başka Sinema"
-              },
-              {
-                "t": "p",
-                "x": "El tercer título es el documental de 2025 “Post Truth”, dirigido por Alkan Avcıoğlu y realizado por completo con inteligencia artificial, incluidos todos los elementos visuales, el sonido, la música y la voz. “No nos presentamos a los nuevos festivales AI-only. Queremos que nuestras películas se juzguen con los mismos criterios que cualquier otra película”, dijo Avcıoğlu. El dúo afirma que las películas de Spongeworthy se han proyectado en más de 100 festivales tradicionales y que está en conversaciones con HBO para próximos proyectos."
+                "x": "The release also expands multilingual dialogue, lip synchronization, regional accents and dialects, alongside music and sound effects that develop with a scene. Videos can run from three to 45 seconds across six aspect ratios. Access is available through Kling’s website and Model Context Protocol, with API access for enterprise customers and developers. The company says its platform has served more than 100 million users and 50,000 enterprise customers globally."
               }
             ]
           }
         },
         "ko": {
-          "headline": "AI-generated작,\nHBO Max 세 편 확보",
-          "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 사들였다.",
-          "mini_headline": "HBO Max Turkey, AI 영화 매입",
+          "headline": "Kling 4.5 출시\nAI 영상 45초까지 늘려",
+          "body": "Kling 4.5 Preview는 45초 영상에 저가 Draft Mode를 더했다.",
+          "mini_headline": "Kling 4.5, 45초 영상까지",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "Spongeworthy Studio 제공"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편을 튀르키예에서 독점 스트리밍할 권리를 따냈다. 스튜디오의 최신 장편 “A Woman Asleep”도 계약에 들어 있다. 이 작품은 2027년 현지 극장에서 먼저 개봉한 뒤 스트리밍으로 공개된다."
+                "x": "Kuaishou의 Kling AI가 월요일 Kling 4.5 Preview를 내놨다. 전 세계 구독자는 이제 영상을 한 번에 최대 45초까지 생성한다. text-to-video와 image-to-video 생성을 지원하고 Draft Mode를 새로 넣었다. 제작자는 값싼 480p 미리보기로 아이디어를 시험해 본 뒤 고른 샷만 1080p로 뽑으면 된다."
               },
               {
                 "t": "p",
-                "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 처음 상영됐다. 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편이라는 소개가 붙었다. 내레이션은 감독 본인의 목소리를 학습한 AI 음성 복제가 맡았고 음악도 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 패키지에 들어갔다."
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "Başka Sinema 제공"
+                "x": "Kling에 따르면 이 모델은 복잡한 액션 장면과 카메라 움직임, 표정과 대사 사이의 멈춤·몸짓까지 아우르는 캐릭터 연기가 나아졌다. 샷 순서와 시점 전환, 서사 속도를 지정한 프롬프트도 따른다. Enterprise API 사용자는 Precision Mode를 골라 원래 프롬프트가 서사를 이끌게 할 수 있다."
               },
               {
                 "t": "p",
-                "x": "세 번째는 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”다. 영상·사운드·음악·목소리를 전부 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람에 따르면 Spongeworthy 영화는 100곳이 넘는 전통 영화제에서 상영됐고, 차기 프로젝트는 HBO와 협의 중이다."
+                "x": "다국어 대사와 립싱크, 지역 억양·방언 지원도 넓혔고 장면 흐름에 맞춰 전개되는 음악과 효과음을 더했다. 영상 길이는 3초부터 45초까지, 화면비는 여섯 가지다. Kling 웹사이트와 Model Context Protocol로 쓸 수 있으며 기업 고객과 개발자에게는 API 접근을 연다. 회사는 자사 플랫폼이 전 세계 1억 명 이상의 사용자와 50,000곳의 기업 고객에게 서비스했다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-generated作品\nHBO Max、三本を獲得",
-          "body": "HBO MaxがSpongeworthyのAI-generated三本のトルコ配信権を得た。",
-          "mini_headline": "HBO Max Turkey、AI映画を獲得",
+          "headline": "Kling 4.5公開\nAI動画を45秒まで延長",
+          "body": "Kling 4.5 Previewは45秒動画を生成し、安価なDraft Modeも備える。",
+          "mini_headline": "Kling 4.5、45秒に到達",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "提供:Spongeworthy Studio"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkeyは、Istanbul-basedのAIスタジオSpongeworthyが手がけたEnglish-languageのAI-generated映画三本について、トルコ国内での独占配信権を獲得した。契約にはスタジオ最新の長編「A Woman Asleep」が含まれ、同作は配信に先立ち2027年にトルコで劇場公開される予定だ。"
+                "x": "KuaishouのKling AIは月曜日、Kling 4.5 Previewを公開し、世界中の加入者が一度に最長45秒の動画を生成できるようにした。text-to-videoとimage-to-videoの生成に対応し、新たにDraft Modeを導入した。制作者は低コストの480pプレビューでアイデアを試し、選んだショットだけを1080pで制作できる。"
               },
               {
                 "t": "p",
-                "x": "Vikki Bardotが監督した80-minuteの同作は、最近ドイツのFilmFestival Cottbusのコンペティション部門で上映され、既存の映画祭でコンペ枠を得た初の完全AI-generated長編とうたわれている。ナレーションには監督本人の声で学習させたAI音声クローンを使い、音楽もAI-generatedだ。BardotのAI短編「Dreamt by Another」もパッケージに含まれる。"
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "提供:Başka Sinema"
+                "x": "Klingによると、このモデルは複雑なアクションシーン、カメラワーク、そして表情や台詞の間、身振りを含むキャラクターの演技が向上した。ショットの順序、視点の切り替え、物語のテンポを指定するプロンプトにも従える。Enterprise APIの利用者はPrecision Modeを選び、元のプロンプトが物語を主導する状態を保てる。"
               },
               {
                 "t": "p",
-                "x": "三本目は、Alkan Avcıoğlu監督による2025年のドキュメンタリー「Post Truth」で、映像、音響、音楽、声のすべてを人工知能で制作した。Avcıoğluは「新しいAI-onlyの映画祭には出品しない。ほかのどの映画とも同じ基準で作品を評価してほしい」と語った。二人によれば、Spongeworthyの作品は100を超える従来型の映画祭で上映されており、今後の企画についてHBOと協議中だという。"
+                "x": "今回のリリースでは多言語の台詞、リップシンク、地域のアクセントや方言への対応も広がり、シーンに合わせて展開する音楽と効果音も加わった。動画の長さは3秒から45秒で、六種類のアスペクト比を選べる。KlingのウェブサイトとModel Context Protocolから利用でき、企業顧客と開発者にはAPIアクセスを提供する。同社によると、プラットフォームの利用者は世界で1億人超、企業顧客は50,000社に上る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-generated影片\nHBO Max土耳其引进三部",
-          "body": "HBO Max取得Spongeworthy三部AI-generated影片土耳其流媒体权。",
-          "mini_headline": "HBO Max Turkey购入AI电影",
+          "headline": "Kling 4.5发布\nAI视频延长至45秒",
+          "body": "Kling 4.5 Preview一次可生成45秒视频，另有低价Draft Mode。",
+          "mini_headline": "Kling 4.5可生成45秒视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "图片：Spongeworthy Studio"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkey拿下Istanbul-based AI工作室Spongeworthy三部English-language、AI-generated影片在土耳其的独家流媒体版权。其中包括该工作室最新长片《A Woman Asleep》，该片计划于2027年先在当地院线上映，再上线流媒体。"
+                "x": "Kuaishou旗下的Kling AI于周一发布Kling 4.5 Preview，全球订阅用户可一次生成最长45秒的视频。该模型支持text-to-video与image-to-video生成，并推出Draft Mode，创作者可先用成本更低的480p预览测试创意，再将选定镜头以1080p生成。"
               },
               {
                 "t": "p",
-                "x": "这部80-minute影片由Vikki Bardot执导，近期在德国FilmFestival Cottbus竞赛单元首映，被称为首部入围老牌电影节竞赛单元的完全AI-generated长片。旁白使用以导演本人声音训练的AI声音克隆，配乐同样是AI-generated。Bardot的AI短片《Dreamt by Another》也包含在这批作品中。"
+                "x": "Kling表示，该模型提升了复杂动作场面、镜头运动以及角色表演，包括面部表情、对白停顿和肢体语言。它能遵循指定镜头顺序、视角变化和叙事节奏的提示词。Enterprise API用户可选择Precision Mode，让原始提示词始终主导叙事。"
               },
+              {
+                "t": "p",
+                "x": "此次发布还扩展了多语言对白、口型同步、地区口音与方言，并加入随场景发展的音乐和音效。视频时长为3秒至45秒，支持六种画面比例。用户可通过Kling官网和Model Context Protocol使用，企业客户与开发者可通过API接入。公司称其平台已在全球服务超过1亿用户和50,000家企业客户。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Kling 4.5 Preview alarga el\nvideo con IA hasta 45 segundos",
+          "body": "Kling 4.5 Preview, de Kuaishou, genera hasta 45 segundos de video en una pasada e incluye un Draft Mode más barato.",
+          "mini_headline": "Kling 4.5 llega a 45 segundos",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "图片：Başka Sinema"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "第三部是Alkan Avcıoğlu执导的2025年纪录片《Post Truth》，画面、声音、音乐和配音全部由人工智能制作。Avcıoğlu表示：“我们不向新兴的AI-only电影节投片。我们希望自己的影片与其他任何影片接受同样标准的评判。”两人称，Spongeworthy的影片已在超过100个传统电影节上放映，并正与HBO洽谈后续项目。"
+                "x": "Kling AI, de Kuaishou, lanzó el lunes Kling 4.5 Preview, que permite a suscriptores de todo el mundo generar videos de hasta 45 segundos en una sola pasada. El modelo admite generación text-to-video e image-to-video e introduce Draft Mode, que permite a los creadores probar ideas con vistas previas en 480p de menor costo antes de producir las tomas elegidas en 1080p."
+              },
+              {
+                "t": "p",
+                "x": "Kling afirma que el modelo mejora las secuencias de acción complejas, el movimiento de cámara y la actuación de los personajes, incluidas las expresiones faciales, las pausas en los diálogos y el lenguaje corporal. Puede seguir prompts que especifiquen el orden de los planos, los cambios de perspectiva y el ritmo narrativo. Los usuarios de Enterprise API pueden elegir Precision Mode para que sus prompts originales mantengan el control de la narrativa."
+              },
+              {
+                "t": "p",
+                "x": "La versión también amplía el diálogo multilingüe, la sincronización labial, los acentos regionales y los dialectos, junto con música y efectos de sonido que evolucionan con la escena. Los videos pueden durar de tres a 45 segundos en seis relaciones de aspecto. El acceso está disponible a través del sitio web de Kling y de Model Context Protocol, con acceso por API para clientes empresariales y desarrolladores. La empresa afirma que su plataforma ha atendido a más de 100 millones de usuarios y 50,000 clientes empresariales en todo el mundo."
               }
             ]
           }
         }
       },
       "_i18n_passed": {
-        "es": {
-          "headline": "HBO Max Turquía licencia tres\npelículas AI-generated",
-          "body": "HBO Max adquirió los derechos de streaming en Turquía de tres películas AI-generated del estudio Spongeworthy.",
-          "mini_headline": "HBO Max Turquía compra películas de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "Cortesía de Spongeworthy Studio"
-              },
-              {
-                "t": "p",
-                "x": "HBO Max Turkey adquirió los derechos exclusivos de streaming local de tres películas en inglés AI-generated del estudio de AI Spongeworthy, con sede en Estambul. El acuerdo incluye el último largometraje del estudio, “A Woman Asleep”, que se estrenará en cines locales en 2027 antes de llegar al streaming."
-              },
-              {
-                "t": "p",
-                "x": "Dirigida por Vikki Bardot, la película de 80 minutos se presentó hace poco en la competición del FilmFestival Cottbus, en Alemania, y se promocionó como el primer largometraje totalmente AI-generated en obtener un lugar en la competición de un festival consolidado. La narración usa un clon de voz de AI entrenado con la propia voz de Bardot, y la música también se generó con AI. El cortometraje de AI de Bardot “Dreamt by Another” también forma parte del paquete."
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "Cortesía de Başka Sinema"
-              },
-              {
-                "t": "p",
-                "x": "El tercer título es el documental de 2025 “Post Truth”, dirigido por Alkan Avcıoğlu y realizado por completo con inteligencia artificial, incluidos todos los elementos visuales, el sonido, la música y la voz. “No nos presentamos a los nuevos festivales AI-only. Queremos que nuestras películas se juzguen con los mismos criterios que cualquier otra película”, dijo Avcıoğlu. El dúo afirma que las películas de Spongeworthy se han proyectado en más de 100 festivales tradicionales y que está en conversaciones con HBO para próximos proyectos."
-              }
-            ]
-          }
-        },
         "ko": {
-          "headline": "AI-generated작,\nHBO Max 세 편 확보",
-          "body": "HBO Max가 Spongeworthy AI-generated작 세 편을 샀다.",
-          "mini_headline": "HBO Max Turkey, AI 영화 매입",
+          "headline": "Kling 4.5 출시\nAI 영상 45초로 확장",
+          "body": "Kling 4.5 Preview는 45초 영상과 저가 Draft Mode를 갖췄다.",
+          "mini_headline": "Kling 4.5, 45초 영상까지",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "Spongeworthy Studio 제공"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편에 대한 튀르키예 내 독점 스트리밍 권리를 확보했다. 계약에는 스튜디오의 최신 장편 “A Woman Asleep”이 포함되며, 이 작품은 스트리밍 공개에 앞서 2027년 현지 극장 개봉이 예정돼 있다."
+                "x": "Kuaishou의 Kling AI는 월요일 Kling 4.5 Preview를 출시해 전 세계 구독자가 한 번에 최대 45초 길이의 영상을 생성할 수 있게 했다. 이 모델은 text-to-video와 image-to-video 생성을 지원하고 Draft Mode를 새로 도입했다. 제작자는 비용이 낮은 480p 미리보기로 아이디어를 시험한 뒤 고른 샷만 1080p로 만들 수 있다."
               },
               {
                 "t": "p",
-                "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 첫선을 보였고, 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편으로 소개됐다. 내레이션에는 감독 본인의 목소리로 학습한 AI 음성 복제가 쓰였고, 음악 역시 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 이번 패키지에 포함됐다."
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "Başka Sinema 제공"
+                "x": "Kling은 이 모델이 복잡한 액션 장면, 카메라 움직임, 그리고 표정과 대사 사이의 멈춤, 몸짓을 아우르는 캐릭터 연기를 개선했다고 밝혔다. 샷 순서, 시점 전환, 서사 속도를 지정한 프롬프트도 따를 수 있다. Enterprise API 사용자는 Precision Mode를 선택해 원래 프롬프트가 서사를 이끌도록 유지할 수 있다."
               },
               {
                 "t": "p",
-                "x": "세 번째 작품은 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”로, 영상·사운드·음악·목소리를 모두 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람은 Spongeworthy 영화가 100곳이 넘는 전통 영화제에서 상영됐으며, 차기 프로젝트를 두고 HBO와 협의 중이라고 밝혔다."
+                "x": "이번 버전은 다국어 대사, 립싱크, 지역 억양과 방언 지원을 넓혔고, 장면에 따라 전개되는 음악과 효과음도 더했다. 영상 길이는 3초부터 45초까지이며 여섯 가지 화면비를 쓸 수 있다. Kling 웹사이트와 Model Context Protocol로 이용할 수 있고, 기업 고객과 개발자에게는 API 접근을 제공한다. 회사는 자사 플랫폼이 전 세계 1억 명 이상의 사용자와 50,000곳의 기업 고객에게 서비스했다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "AI-generated作品\nHBO Max、三本を獲得",
-          "body": "HBO MaxがSpongeworthyのAI-generated三本のトルコ配信権を得た。",
-          "mini_headline": "HBO Max Turkey、AI映画を獲得",
+          "headline": "Kling 4.5公開\nAI動画を45秒まで延長",
+          "body": "Kling 4.5 Previewは45秒動画を生成し、安価なDraft Modeも備える。",
+          "mini_headline": "Kling 4.5、45秒に到達",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "提供:Spongeworthy Studio"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkeyは、Istanbul-basedのAIスタジオSpongeworthyが手がけたEnglish-languageのAI-generated映画三本について、トルコ国内での独占配信権を獲得した。契約にはスタジオ最新の長編「A Woman Asleep」が含まれ、同作は配信に先立ち2027年にトルコで劇場公開される予定だ。"
+                "x": "KuaishouのKling AIは月曜日、Kling 4.5 Previewを公開し、世界中の加入者が一度に最長45秒の動画を生成できるようにした。text-to-videoとimage-to-videoの生成に対応し、新たにDraft Modeを導入した。制作者は低コストの480pプレビューでアイデアを試し、選んだショットだけを1080pで制作できる。"
               },
               {
                 "t": "p",
-                "x": "Vikki Bardotが監督した80-minuteの同作は、最近ドイツのFilmFestival Cottbusのコンペティション部門で上映され、既存の映画祭でコンペ枠を得た初の完全AI-generated長編とうたわれている。ナレーションには監督本人の声で学習させたAI音声クローンを使い、音楽もAI-generatedだ。BardotのAI短編「Dreamt by Another」もパッケージに含まれる。"
-              },
-              {
-                "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "提供:Başka Sinema"
+                "x": "Klingによると、このモデルは複雑なアクションシーン、カメラワーク、そして表情や台詞の間、身振りを含むキャラクターの演技が向上した。ショットの順序、視点の切り替え、物語のテンポを指定するプロンプトにも従える。Enterprise APIの利用者はPrecision Modeを選び、元のプロンプトが物語を主導する状態を保てる。"
               },
               {
                 "t": "p",
-                "x": "三本目は、Alkan Avcıoğlu監督による2025年のドキュメンタリー「Post Truth」で、映像、音響、音楽、声のすべてを人工知能で制作した。Avcıoğluは「新しいAI-onlyの映画祭には出品しない。ほかのどの映画とも同じ基準で作品を評価してほしい」と語った。二人によれば、Spongeworthyの作品は100を超える従来型の映画祭で上映されており、今後の企画についてHBOと協議中だという。"
+                "x": "今回のリリースでは多言語の台詞、リップシンク、地域のアクセントや方言への対応も広がり、シーンに合わせて展開する音楽と効果音も加わった。動画の長さは3秒から45秒で、六種類のアスペクト比を選べる。KlingのウェブサイトとModel Context Protocolから利用でき、企業顧客と開発者にはAPIアクセスを提供する。同社によると、プラットフォームの利用者は世界で1億人超、企業顧客は50,000社に上る。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI-generated影片\nHBO Max土耳其引进三部",
-          "body": "HBO Max取得Spongeworthy三部AI-generated影片土耳其流媒体权。",
-          "mini_headline": "HBO Max Turkey购入AI电影",
+          "headline": "Kling 4.5发布\nAI视频延长至45秒",
+          "body": "Kling 4.5 Preview一次可生成45秒视频，另有低价Draft Mode。",
+          "mini_headline": "Kling 4.5可生成45秒视频",
           "full": {
-            "mode": "summary",
+            "mode": "full",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
-                "cap": "图片：Spongeworthy Studio"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "HBO Max Turkey拿下Istanbul-based AI工作室Spongeworthy三部English-language、AI-generated影片在土耳其的独家流媒体版权。其中包括该工作室最新长片《A Woman Asleep》，该片计划于2027年先在当地院线上映，再上线流媒体。"
+                "x": "Kuaishou旗下的Kling AI于周一发布Kling 4.5 Preview，全球订阅用户可一次生成最长45秒的视频。该模型支持text-to-video与image-to-video生成，并推出Draft Mode，创作者可先用成本更低的480p预览测试创意，再将选定镜头以1080p生成。"
               },
               {
                 "t": "p",
-                "x": "这部80-minute影片由Vikki Bardot执导，近期在德国FilmFestival Cottbus竞赛单元首映，被称为首部入围老牌电影节竞赛单元的完全AI-generated长片。旁白使用以导演本人声音训练的AI声音克隆，配乐同样是AI-generated。Bardot的AI短片《Dreamt by Another》也包含在这批作品中。"
+                "x": "Kling表示，该模型提升了复杂动作场面、镜头运动以及角色表演，包括面部表情、对白停顿和肢体语言。它能遵循指定镜头顺序、视角变化和叙事节奏的提示词。Enterprise API用户可选择Precision Mode，让原始提示词始终主导叙事。"
               },
+              {
+                "t": "p",
+                "x": "此次发布还扩展了多语言对白、口型同步、地区口音与方言，并加入随场景发展的音乐和音效。视频时长为3秒至45秒，支持六种画面比例。用户可通过Kling官网和Model Context Protocol使用，企业客户与开发者可通过API接入。公司称其平台已在全球服务超过1亿用户和50,000家企业客户。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "Kling 4.5 Preview alarga el\nvideo con IA hasta 45 segundos",
+          "body": "Kling 4.5 Preview, de Kuaishou, genera hasta 45 segundos de video en una pasada e incluye un Draft Mode más barato.",
+          "mini_headline": "Kling 4.5 llega a 45 segundos",
+          "full": {
+            "mode": "full",
+            "blocks": [
               {
                 "t": "img",
-                "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
-                "cap": "图片：Başka Sinema"
+                "src": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2000%2C1059&ssl=1",
+                "cap": "Kling 4.5 Preview"
               },
               {
                 "t": "p",
-                "x": "第三部是Alkan Avcıoğlu执导的2025年纪录片《Post Truth》，画面、声音、音乐和配音全部由人工智能制作。Avcıoğlu表示：“我们不向新兴的AI-only电影节投片。我们希望自己的影片与其他任何影片接受同样标准的评判。”两人称，Spongeworthy的影片已在超过100个传统电影节上放映，并正与HBO洽谈后续项目。"
+                "x": "Kling AI, de Kuaishou, lanzó el lunes Kling 4.5 Preview, que permite a suscriptores de todo el mundo generar videos de hasta 45 segundos en una sola pasada. El modelo admite generación text-to-video e image-to-video e introduce Draft Mode, que permite a los creadores probar ideas con vistas previas en 480p de menor costo antes de producir las tomas elegidas en 1080p."
+              },
+              {
+                "t": "p",
+                "x": "Kling afirma que el modelo mejora las secuencias de acción complejas, el movimiento de cámara y la actuación de los personajes, incluidas las expresiones faciales, las pausas en los diálogos y el lenguaje corporal. Puede seguir prompts que especifiquen el orden de los planos, los cambios de perspectiva y el ritmo narrativo. Los usuarios de Enterprise API pueden elegir Precision Mode para que sus prompts originales mantengan el control de la narrativa."
+              },
+              {
+                "t": "p",
+                "x": "La versión también amplía el diálogo multilingüe, la sincronización labial, los acentos regionales y los dialectos, junto con música y efectos de sonido que evolucionan con la escena. Los videos pueden durar de tres a 45 segundos en seis relaciones de aspecto. El acceso está disponible a través del sitio web de Kling y de Model Context Protocol, con acceso por API para clientes empresariales y desarrolladores. La empresa afirma que su plataforma ha atendido a más de 100 millones de usuarios y 50,000 clientes empresariales en todo el mundo."
               }
             ]
           }
@@ -335,15 +285,327 @@
       }
     },
     {
-      "id": "movies-kocca-genai-adoption-survey",
-      "source_lang": "ko",
+      "id": "google-flow-agent-preview",
+      "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "콘텐츠산업 생성형 AI\n도입률 45.6%로 급증",
-      "body": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다.",
-      "mini_headline": "콘텐츠 AI 도입 45.6%",
+      "headline": "Google Flow의\n에이전트가 브리프를 영상화",
+      "body": "AI Ultra 구독자용 Flow 에이전트가 브리프로 최대 60초 영상을 만든다.",
+      "mini_headline": "Flow 에이전트, 브리프로 영상 제작",
       "tool": "Movies",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261214115700005",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "accent": "#f5a623",
+      "motif": "frame",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "video",
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+          },
+          {
+            "t": "p",
+            "x": "Google AI Ultra 구독자에게 오늘, 새로 설계해 한층 강력해진 Google Flow 에이전트를 얼리 액세스로 선보인다. 이제 Flow는 최대 60초 길이의 멀티샷 영상을 기획·생성하고 음악을 입혀 편집까지 한다. 채팅 스레드 하나 안에서 창작 프로젝트를 아이디어부터 완성본까지 끌고 가는 셈이다."
+          },
+          {
+            "t": "p",
+            "x": "Flow에는 Standard와 Deep Thinking 모드가 있어 프로젝트 전반에서 더 길고 여러 단계로 된 제작을 해낸다. 원하는 내용을 평범한 말로 설명하면 Flow 에이전트가 샷 계획, 비주얼 생성, 내레이션 추가, 컷마다 음악 맞추기를 돕는다. 창작 결정은 모두 사용자가 쥔다."
+          },
+          {
+            "t": "p",
+            "x": "에이전트는 멀티샷 계획을 짜고, 사용자의 참고 이미지와 로고, 웹 검색, Google Maps로 맥락을 잡는다. 내레이션을 써서 생성하고 끊김 없는 Lyria 사운드트랙을 붙인다. 깔끔한 모션 그래픽도 만들며, 처음부터 다시 할 필요 없이 필요한 부분만 고치고 완성 컷을 16:9, 9:16, 1:1 크기로 바꿔 준다."
+          },
+          {
+            "t": "p",
+            "x": "얼리 액세스는 오늘부터 데스크톱 웹에서 대상 Google AI Ultra 구독자에게 열린다. 이들은 flow.google.com에 자동 등록되고, Settings에서 언제든 기존 Google Flow로 돌아갈 수 있다. 더 넓은 배포는 2027년 초다. 프리뷰 기간에는 에이전트 기획과 코드 실행에 추가 요금이 붙지 않는다. 이미지와 영상 생성에는 지금처럼 표준 Flow 크레딧이 든다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "Google Flow's agent turns\nbriefs into finished videos",
+          "body": "Flow's agent, in preview for AI Ultra subscribers, turns a brief into a multi-shot video of up to about 60 seconds.",
+          "mini_headline": "Flow agent builds from a brief",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Today, we're introducing a redesigned, more powerful agent in Google Flow in early access for Google AI Ultra subscribers. Flow can now plan, generate, score, and edit multi-shot videos up to 60s, taking creative projects from idea to finished asset in a continuous chat thread."
+              },
+              {
+                "t": "p",
+                "x": "With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions. Describe what you want in plain language, and your Flow agent can help plan shots, create visuals, add narration, and sync music to every cut — while keeping each creative decision in your hands."
+              },
+              {
+                "t": "p",
+                "x": "The agent can lay out a multi-shot plan, ground the context with your reference imagery, logo, web research and Google Maps, write and generate narration with a continuous Lyria soundtrack, create clean motion graphics, make targeted fixes without starting over, and resize the finished cut to 16:9, 9:16 and 1:1."
+              },
+              {
+                "t": "p",
+                "x": "Early access starts today for eligible Google AI Ultra subscribers on desktop web, who are automatically enrolled at flow.google.com and can switch back to classic Google Flow anytime in Settings, before a wider rollout in early 2027. Agent planning and code execution are included at no extra charge during the preview; generated images and videos continue to use standard Flow credits."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "Google Flow의\n에이전트가 브리프를 영상화",
+          "body": "AI Ultra 구독자용 Flow 에이전트가 브리프로 최대 60초 영상을 만든다.",
+          "mini_headline": "Flow 에이전트, 브리프로 영상 제작",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Google AI Ultra 구독자에게 오늘, 새로 설계해 한층 강력해진 Google Flow 에이전트를 얼리 액세스로 선보인다. 이제 Flow는 최대 60초 길이의 멀티샷 영상을 기획·생성하고 음악을 입혀 편집까지 한다. 채팅 스레드 하나 안에서 창작 프로젝트를 아이디어부터 완성본까지 끌고 가는 셈이다."
+              },
+              {
+                "t": "p",
+                "x": "Flow에는 Standard와 Deep Thinking 모드가 있어 프로젝트 전반에서 더 길고 여러 단계로 된 제작을 해낸다. 원하는 내용을 평범한 말로 설명하면 Flow 에이전트가 샷 계획, 비주얼 생성, 내레이션 추가, 컷마다 음악 맞추기를 돕는다. 창작 결정은 모두 사용자가 쥔다."
+              },
+              {
+                "t": "p",
+                "x": "에이전트는 멀티샷 계획을 짜고, 사용자의 참고 이미지와 로고, 웹 검색, Google Maps로 맥락을 잡는다. 내레이션을 써서 생성하고 끊김 없는 Lyria 사운드트랙을 붙인다. 깔끔한 모션 그래픽도 만들며, 처음부터 다시 할 필요 없이 필요한 부분만 고치고 완성 컷을 16:9, 9:16, 1:1 크기로 바꿔 준다."
+              },
+              {
+                "t": "p",
+                "x": "얼리 액세스는 오늘부터 데스크톱 웹에서 대상 Google AI Ultra 구독자에게 열린다. 이들은 flow.google.com에 자동 등록되고, Settings에서 언제든 기존 Google Flow로 돌아갈 수 있다. 더 넓은 배포는 2027년 초다. 프리뷰 기간에는 에이전트 기획과 코드 실행에 추가 요금이 붙지 않는다. 이미지와 영상 생성에는 지금처럼 표준 Flow 크레딧이 든다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Google Flowの\nエージェントが概要を動画に",
+          "body": "AI Ultra加入者向けプレビューのFlowエージェントは、概要から約60秒の動画を作る。",
+          "mini_headline": "Flowエージェント、概要から動画を制作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "本日、Google AI Ultra加入者向けに、再設計されより強力になったGoogle Flowのエージェントを早期アクセスとして提供する。Flowは最長60秒のマルチショット動画の企画、生成、音楽付け、編集ができるようになり、一続きのチャットスレッドの中で創作プロジェクトをアイデアから完成素材まで進められる。"
+              },
+              {
+                "t": "p",
+                "x": "StandardとDeep Thinkingのモードにより、Flowはプロジェクト全体にわたって、より長く多段階の制作をこなす。望む内容を平易な言葉で説明すれば、Flowエージェントがショットの計画、ビジュアルの作成、ナレーションの追加、カットごとの音楽の同期を手伝う。創作上の判断はすべて利用者の手に残る。"
+              },
+              {
+                "t": "p",
+                "x": "エージェントはマルチショットの計画を立て、参考画像、ロゴ、ウェブ調査、Google Mapsで文脈を固め、途切れないLyriaのサウンドトラックとともにナレーションを書いて生成できる。すっきりしたモーショングラフィックスを作り、最初からやり直さずに狙った箇所だけを修正し、完成したカットを16:9、9:16、1:1にリサイズすることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "早期アクセスは本日、デスクトップ版ウェブの対象Google AI Ultra加入者から始まる。対象者はflow.google.comで自動的に登録され、Settingsからいつでも従来のGoogle Flowに戻せる。2027年初めにはより広く展開する予定だ。プレビュー期間中、エージェントによる企画とコード実行は追加料金なしで利用でき、生成された画像と動画には引き続き通常のFlowクレジットを使う。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google Flow智能体\n把简报变成完整视频",
+          "body": "Flow智能体面向AI Ultra订阅用户预览，可将简报生成最长约60秒的多镜头视频。",
+          "mini_headline": "Flow智能体从简报生成视频",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，我们面向Google AI Ultra订阅用户以早期体验形式推出Google Flow中经过重新设计、功能更强大的智能体。Flow现在可以规划、生成、配乐并剪辑最长60秒的多镜头视频，在一个连续的聊天线程中把创意项目从构想推进到成品。"
+              },
+              {
+                "t": "p",
+                "x": "借助Standard和Deep Thinking模式，Flow能在整个项目中完成更长、多步骤的制作。用日常语言描述你的需求，Flow智能体就能帮助规划镜头、生成画面、添加旁白，并让音乐与每个剪辑点同步，同时每个创意决定都由你掌握。"
+              },
+              {
+                "t": "p",
+                "x": "该智能体可以制定多镜头方案，借助你的参考图像、标志、网络搜索和Google Maps确定背景信息，撰写并生成旁白并配上连贯的Lyria配乐，制作简洁的动态图形，无需重来即可进行针对性修改，还能将成片调整为16:9、9:16和1:1。"
+              },
+              {
+                "t": "p",
+                "x": "早期体验今天起面向桌面网页端符合条件的Google AI Ultra订阅用户开放，他们会在flow.google.com自动加入，并可随时在Settings中切换回经典版Google Flow，之后将于2027年初更大范围推出。预览期间，智能体规划和代码执行不额外收费；生成的图像和视频仍消耗标准Flow点数。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente de Google Flow\nconvierte briefs en videos",
+          "body": "El agente de Flow, en vista previa para AI Ultra, convierte un brief en un video multitoma de hasta unos 60 segundos.",
+          "mini_headline": "El agente de Flow crea desde un brief",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos un agente rediseñado y más potente en Google Flow, en acceso anticipado para suscriptores de Google AI Ultra. Flow ahora puede planificar, generar, musicalizar y editar videos multitoma de hasta 60 s, y llevar los proyectos creativos de la idea al recurso terminado en un hilo de chat continuo."
+              },
+              {
+                "t": "p",
+                "x": "Con los modos Standard y Deep Thinking, Flow trabaja en todo tu proyecto para producciones más largas y de varios pasos. Describe lo que quieres en lenguaje sencillo y tu agente de Flow puede ayudarte a planificar tomas, crear imágenes, añadir narración y sincronizar la música con cada corte, mientras cada decisión creativa sigue en tus manos."
+              },
+              {
+                "t": "p",
+                "x": "El agente puede trazar un plan multitoma, fundamentar el contexto con tus imágenes de referencia, tu logotipo, búsquedas web y Google Maps, escribir y generar narración con una banda sonora continua de Lyria, crear gráficos en movimiento limpios, hacer correcciones puntuales sin empezar de cero y redimensionar el corte final a 16:9, 9:16 y 1:1."
+              },
+              {
+                "t": "p",
+                "x": "El acceso anticipado comienza hoy para los suscriptores elegibles de Google AI Ultra en la web de escritorio, que quedan inscritos automáticamente en flow.google.com y pueden volver al Google Flow clásico en cualquier momento desde Settings, antes de un despliegue más amplio a principios de 2027. La planificación del agente y la ejecución de código se incluyen sin costo adicional durante la vista previa; las imágenes y los videos generados siguen consumiendo los créditos estándar de Flow."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "Google Flow의\n에이전트가 브리프를 영상화",
+          "body": "AI Ultra 구독자용 Flow 에이전트는 브리프로 최대 60초 영상을 만든다.",
+          "mini_headline": "Flow 에이전트, 브리프로 영상 제작",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "오늘 Google AI Ultra 구독자를 대상으로, 새롭게 설계해 더 강력해진 Google Flow 에이전트를 얼리 액세스로 선보인다. 이제 Flow는 최대 60초 길이의 멀티샷 영상을 기획하고 생성하고 음악을 입히고 편집할 수 있어, 하나로 이어지는 채팅 스레드 안에서 창작 프로젝트를 아이디어부터 완성된 결과물까지 끌고 간다."
+              },
+              {
+                "t": "p",
+                "x": "Standard와 Deep Thinking 모드를 갖춘 Flow는 프로젝트 전반에 걸쳐 더 길고 여러 단계로 이뤄진 제작을 수행한다. 원하는 내용을 평범한 말로 설명하면 Flow 에이전트가 샷 계획, 비주얼 생성, 내레이션 추가, 컷마다 음악 맞추기를 돕는다. 창작 결정은 모두 사용자 손에 남는다."
+              },
+              {
+                "t": "p",
+                "x": "에이전트는 멀티샷 계획을 세우고, 사용자의 참고 이미지와 로고, 웹 검색, Google Maps로 맥락을 잡으며, 끊김 없는 Lyria 사운드트랙과 함께 내레이션을 쓰고 생성한다. 깔끔한 모션 그래픽을 만들고, 처음부터 다시 하지 않고 필요한 부분만 고치며, 완성된 컷을 16:9, 9:16, 1:1 크기로 바꿀 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "얼리 액세스는 오늘부터 데스크톱 웹의 대상 Google AI Ultra 구독자에게 열린다. 이들은 flow.google.com에 자동으로 등록되며 Settings에서 언제든 기존 Google Flow로 돌아갈 수 있다. 더 넓은 배포는 2027년 초에 이뤄진다. 프리뷰 기간에는 에이전트 기획과 코드 실행에 추가 요금이 없으며, 생성한 이미지와 영상에는 계속 표준 Flow 크레딧이 쓰인다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "Google Flowの\nエージェントが概要を動画に",
+          "body": "AI Ultra加入者向けプレビューのFlowエージェントは、概要から約60秒の動画を作る。",
+          "mini_headline": "Flowエージェント、概要から動画を制作",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "本日、Google AI Ultra加入者向けに、再設計されより強力になったGoogle Flowのエージェントを早期アクセスとして提供する。Flowは最長60秒のマルチショット動画の企画、生成、音楽付け、編集ができるようになり、一続きのチャットスレッドの中で創作プロジェクトをアイデアから完成素材まで進められる。"
+              },
+              {
+                "t": "p",
+                "x": "StandardとDeep Thinkingのモードにより、Flowはプロジェクト全体にわたって、より長く多段階の制作をこなす。望む内容を平易な言葉で説明すれば、Flowエージェントがショットの計画、ビジュアルの作成、ナレーションの追加、カットごとの音楽の同期を手伝う。創作上の判断はすべて利用者の手に残る。"
+              },
+              {
+                "t": "p",
+                "x": "エージェントはマルチショットの計画を立て、参考画像、ロゴ、ウェブ調査、Google Mapsで文脈を固め、途切れないLyriaのサウンドトラックとともにナレーションを書いて生成できる。すっきりしたモーショングラフィックスを作り、最初からやり直さずに狙った箇所だけを修正し、完成したカットを16:9、9:16、1:1にリサイズすることもできる。"
+              },
+              {
+                "t": "p",
+                "x": "早期アクセスは本日、デスクトップ版ウェブの対象Google AI Ultra加入者から始まる。対象者はflow.google.comで自動的に登録され、Settingsからいつでも従来のGoogle Flowに戻せる。2027年初めにはより広く展開する予定だ。プレビュー期間中、エージェントによる企画とコード実行は追加料金なしで利用でき、生成された画像と動画には引き続き通常のFlowクレジットを使う。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "Google Flow智能体\n把简报变成完整视频",
+          "body": "Flow智能体面向AI Ultra订阅用户预览，可将简报生成最长约60秒的多镜头视频。",
+          "mini_headline": "Flow智能体从简报生成视频",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "今天，我们面向Google AI Ultra订阅用户以早期体验形式推出Google Flow中经过重新设计、功能更强大的智能体。Flow现在可以规划、生成、配乐并剪辑最长60秒的多镜头视频，在一个连续的聊天线程中把创意项目从构想推进到成品。"
+              },
+              {
+                "t": "p",
+                "x": "借助Standard和Deep Thinking模式，Flow能在整个项目中完成更长、多步骤的制作。用日常语言描述你的需求，Flow智能体就能帮助规划镜头、生成画面、添加旁白，并让音乐与每个剪辑点同步，同时每个创意决定都由你掌握。"
+              },
+              {
+                "t": "p",
+                "x": "该智能体可以制定多镜头方案，借助你的参考图像、标志、网络搜索和Google Maps确定背景信息，撰写并生成旁白并配上连贯的Lyria配乐，制作简洁的动态图形，无需重来即可进行针对性修改，还能将成片调整为16:9、9:16和1:1。"
+              },
+              {
+                "t": "p",
+                "x": "早期体验今天起面向桌面网页端符合条件的Google AI Ultra订阅用户开放，他们会在flow.google.com自动加入，并可随时在Settings中切换回经典版Google Flow，之后将于2027年初更大范围推出。预览期间，智能体规划和代码执行不额外收费；生成的图像和视频仍消耗标准Flow点数。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El agente de Google Flow\nconvierte briefs en videos",
+          "body": "El agente de Flow, en vista previa para AI Ultra, convierte un brief en un video multitoma de hasta unos 60 segundos.",
+          "mini_headline": "El agente de Flow crea desde un brief",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "video",
+                "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+              },
+              {
+                "t": "p",
+                "x": "Hoy presentamos un agente rediseñado y más potente en Google Flow, en acceso anticipado para suscriptores de Google AI Ultra. Flow ahora puede planificar, generar, musicalizar y editar videos multitoma de hasta 60 s, y llevar los proyectos creativos de la idea al recurso terminado en un hilo de chat continuo."
+              },
+              {
+                "t": "p",
+                "x": "Con los modos Standard y Deep Thinking, Flow trabaja en todo tu proyecto para producciones más largas y de varios pasos. Describe lo que quieres en lenguaje sencillo y tu agente de Flow puede ayudarte a planificar tomas, crear imágenes, añadir narración y sincronizar la música con cada corte, mientras cada decisión creativa sigue en tus manos."
+              },
+              {
+                "t": "p",
+                "x": "El agente puede trazar un plan multitoma, fundamentar el contexto con tus imágenes de referencia, tu logotipo, búsquedas web y Google Maps, escribir y generar narración con una banda sonora continua de Lyria, crear gráficos en movimiento limpios, hacer correcciones puntuales sin empezar de cero y redimensionar el corte final a 16:9, 9:16 y 1:1."
+              },
+              {
+                "t": "p",
+                "x": "El acceso anticipado comienza hoy para los suscriptores elegibles de Google AI Ultra en la web de escritorio, que quedan inscritos automáticamente en flow.google.com y pueden volver al Google Flow clásico en cualquier momento desde Settings, antes de un despliegue más amplio a principios de 2027. La planificación del agente y la ejecución de código se incluyen sin costo adicional durante la vista previa; las imágenes y los videos generados siguen consumiendo los créditos estándar de Flow."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mr-unknown-ai-faith-film",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "AI-realized 영화\nMr. Unknown 배급",
+      "body": "연기는 AI가, 각본·연출은 사람이 맡은 Mr. Unknown이 극장에 걸린다.",
+      "mini_headline": "Mr. Unknown, 극장 개봉으로",
+      "tool": "Movies",
+      "source": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
       "accent": "#7928ca",
       "motif": "frame",
       "full": {
@@ -351,485 +613,209 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-            "cap": "콘텐츠산업 2026 결산·2027 전망 자료집 [한국콘텐츠진흥원 제공]"
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+            "cap": "Mr. Unknown 포스터와 Dr. Sam Mayhugh"
           },
           {
             "t": "p",
-            "x": "문화체육관광부와 한국콘텐츠진흥원은 최근 공개한 '콘텐츠산업 2026 결산 2027 전망' 자료집에서 콘텐츠산업 사업체의 생성형 AI 도입률이 2024년 2분기 13.2%에서 올해 2분기 45.6%로 급증했다고 밝혔다. 두 기관은 AI 등장으로 새로운 문법과 기술을 활용해 콘텐츠를 제작하는 '네오 크리에이터'가 탄생했고 콘텐츠 생태계도 재편됐다고 진단했다."
+            "x": "Santa Monica에 본사를 둔 Lion Heart Distribution이 Mr. Unknown 북미 배급권을 따내고 2027년 2분기 극장 개봉을 준비한다. TGA Productions가 제작하고 D. Paul Thomas가 연출한 이 영화는 AI로 생성한(AI-generated) 연기자와 배경을 쓰지만, 각본과 연출, 오리지널 음악은 사람이 맡았다."
           },
           {
             "t": "p",
-            "x": "콘텐츠진흥원은 내년 전망 주제어로 '에이전트 김부장', '가능한 사랑' 등 6개를 제시했다. '에이전트 김부장'은 AI 제작 영상을 사용한 드라마 '김부장'처럼 인간과 AI가 결합해 만들어내는 콘텐츠가 늘어날 것이라는 예측이다. 콘텐츠진흥원은 \"AI 콘텐츠가 인간을 더 잘 재현할수록 표현과 관점 등의 선택과 수용에서 인간 역할이 더욱 중요해질 것\"이라고 예상했다."
+            "x": "Mr. Unknown은 학대 속에 자란 뉴욕의 고아가 조직범죄에 빠졌다가 10년을 복역하고, Dr. Sam으로 불리는 독특한 심리학자의 인도를 받는 이야기다. 최초의 AI-realized 신앙 장편으로 소개된 이 작품은 Dr. Sam Mayhugh의 2019년 저서 Harold’s Story: A Journey of Uncommon Healing에서 출발했다. AI 영상 제작은 AI 감독 겸 공동 총괄 프로듀서 Dan T. Hall이 이끈다."
+          },
+          {
+            "t": "video",
+            "yt": "F3bsBvqZgZo"
           },
           {
             "t": "p",
-            "x": "'가능한 사랑'은 관계적 상호작용을 기반으로 하는 새로운 유형의 AI 콘텐츠가 부상할 것이라는 전망으로, 콘텐츠진흥원은 \"보는 캐릭터에서 관계 맺는 캐릭터로 바뀔 것\"이라고 내다봤다. 올해 콘텐츠산업 매출은 174조4천억원, 수출액은 155억5천만 달러(약 20조5천억원)로 추산됐다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "콘텐츠산업 생성형 AI\n도입률 45.6%로 급증",
-          "body": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다.",
-          "mini_headline": "콘텐츠 AI 도입 45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "콘텐츠산업 2026 결산·2027 전망 자료집 [한국콘텐츠진흥원 제공]"
-              },
-              {
-                "t": "p",
-                "x": "문화체육관광부와 한국콘텐츠진흥원은 최근 공개한 '콘텐츠산업 2026 결산 2027 전망' 자료집에서 콘텐츠산업 사업체의 생성형 AI 도입률이 2024년 2분기 13.2%에서 올해 2분기 45.6%로 급증했다고 밝혔다. 두 기관은 AI 등장으로 새로운 문법과 기술을 활용해 콘텐츠를 제작하는 '네오 크리에이터'가 탄생했고 콘텐츠 생태계도 재편됐다고 진단했다."
-              },
-              {
-                "t": "p",
-                "x": "콘텐츠진흥원은 내년 전망 주제어로 '에이전트 김부장', '가능한 사랑' 등 6개를 제시했다. '에이전트 김부장'은 AI 제작 영상을 사용한 드라마 '김부장'처럼 인간과 AI가 결합해 만들어내는 콘텐츠가 늘어날 것이라는 예측이다. 콘텐츠진흥원은 \"AI 콘텐츠가 인간을 더 잘 재현할수록 표현과 관점 등의 선택과 수용에서 인간 역할이 더욱 중요해질 것\"이라고 예상했다."
-              },
-              {
-                "t": "p",
-                "x": "'가능한 사랑'은 관계적 상호작용을 기반으로 하는 새로운 유형의 AI 콘텐츠가 부상할 것이라는 전망으로, 콘텐츠진흥원은 \"보는 캐릭터에서 관계 맺는 캐릭터로 바뀔 것\"이라고 내다봤다. 올해 콘텐츠산업 매출은 174조4천억원, 수출액은 155억5천만 달러(약 20조5천억원)로 추산됐다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Generative AI use in content\nindustry jumps to 45.6%",
-          "body": "A Korea Creative Content Agency survey found generative AI adoption in the content industry jumped to 45.6%.",
-          "mini_headline": "Content AI adoption at 45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "Content Industry 2026 Review and 2027 Outlook report [Courtesy of the Korea Creative Content Agency]"
-              },
-              {
-                "t": "p",
-                "x": "In its recently released report 'Content Industry 2026 Review, 2027 Outlook,' the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency said generative AI adoption among content industry businesses jumped from 13.2% in Q2 2024 to 45.6% in Q2 this year. The two bodies said the arrival of AI has given rise to 'neo-creators' who make content with new grammars and technologies, and that the content ecosystem has been reshaped."
-              },
-              {
-                "t": "p",
-                "x": "The agency presented 6 keywords for next year's outlook, including 'Agent Kim Bujang' and 'Possible Love.' 'Agent Kim Bujang' predicts more content made by humans and AI together, like the drama 'Kim Bujang,' which used AI-produced footage. The agency expects that \"the better AI content reproduces humans, the more important the human role will become in choosing and accepting expression and perspective.\""
-              },
-              {
-                "t": "p",
-                "x": "'Possible Love' is the forecast that a new type of AI content based on relational interaction will emerge; the agency predicted a shift \"from characters you watch to characters you form relationships with.\" This year's content industry revenue is estimated at 174조4천억원 and exports at 155억5천만 달러 (about 20조5천억원)."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "コンテンツ産業の生成AI\n導入率45.6%に急増",
-          "body": "韓国コンテンツ振興院の調査で、コンテンツ産業の生成AI導入率が45.6%に急増した。",
-          "mini_headline": "コンテンツAI導入45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "コンテンツ産業 2026 決算・2027 展望 資料集［韓国コンテンツ振興院提供］"
-              },
-              {
-                "t": "p",
-                "x": "文化体育観光部と韓国コンテンツ振興院は、最近公開した資料集『コンテンツ産業 2026 決算 2027 展望』で、コンテンツ産業事業者の生成AI導入率が2024年第2四半期の13.2%から今年第2四半期には45.6%へ急増したと明らかにした。両機関は、AIの登場によって新たな文法と技術を使ってコンテンツを制作する「ネオクリエイター」が誕生し、コンテンツ生態系も再編されたと分析した。"
-              },
-              {
-                "t": "p",
-                "x": "振興院は来年の展望キーワードとして「エージェント・キム部長」「可能な愛」など6つを提示した。「エージェント・キム部長」は、AI制作の映像を使ったドラマ『キム部長』のように、人間とAIが組み合わさって生み出すコンテンツが増えるという予測だ。振興院は「AIコンテンツが人間をうまく再現するほど、表現や視点などの選択と受容において人間の役割がいっそう重要になるだろう」と予想した。"
-              },
-              {
-                "t": "p",
-                "x": "「可能な愛」は、関係的な相互作用を基盤とする新しいタイプのAIコンテンツが台頭するという見通しで、振興院は「見るキャラクターから関係を結ぶキャラクターへと変わるだろう」と見込んだ。今年のコンテンツ産業の売上高は174조4천억원、輸出額は155억5천만 달러（約20조5천억원）と推計された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "内容产业生成式AI\n引入率骤增至45.6%",
-          "body": "韩国内容振兴院调查显示，内容产业生成式AI引入率骤增至45.6%。",
-          "mini_headline": "内容产业AI引入率45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "《内容产业 2026 总结·2027 展望》资料集［韩国内容振兴院提供］"
-              },
-              {
-                "t": "p",
-                "x": "韩国文化体育观光部与韩国内容振兴院在近日发布的《内容产业 2026 总结 2027 展望》资料集中表示，内容产业企业的生成式AI引入率从2024年第2季度的13.2%骤增至今年第2季度的45.6%。两机构分析认为，随着AI的出现，运用新语法和新技术创作内容的“新创作者”应运而生，内容生态也随之重塑。"
-              },
-              {
-                "t": "p",
-                "x": "韩国内容振兴院提出了“特工金部长”“可能的爱”等6个明年展望关键词。“特工金部长”预测，就像使用AI制作影像的电视剧《金部长》一样，由人类与AI结合创作的内容将会增加。振兴院预计：“AI内容越能逼真地再现人类，人类在表达与视角等方面的选择和接受中所扮演的角色就越重要。”"
-              },
-              {
-                "t": "p",
-                "x": "“可能的爱”则预测基于关系互动的新型AI内容将会兴起，振兴院展望称：“角色将从供人观看转变为与人建立关系。”今年内容产业销售额估计为174조4천억원，出口额估计为155억5천만 달러（约20조5천억원）。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La adopción de AI generativa\nen contenidos sube al 45.6%",
-          "body": "Una encuesta de la Agencia de Contenidos Creativos de Corea muestra que la adopción de AI generativa subió al 45.6%.",
-          "mini_headline": "Adopción de AI en contenidos: 45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "Dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» [Cortesía de la Agencia de Contenidos Creativos de Corea]"
-              },
-              {
-                "t": "p",
-                "x": "El Ministerio de Cultura, Deportes y Turismo y la Agencia de Contenidos Creativos de Corea señalaron, en el dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» publicado recientemente, que la tasa de adopción de AI generativa entre las empresas del sector pasó del 13.2% en el Q2 de 2024 al 45.6% en el Q2 de este año. Ambas instituciones concluyeron que la llegada de la AI ha dado lugar a los «neocreadores», que producen contenidos con nuevos lenguajes y tecnologías, y que el ecosistema de contenidos se ha reorganizado."
-              },
-              {
-                "t": "p",
-                "x": "La agencia propuso 6 palabras clave para las perspectivas del próximo año, entre ellas «Agente Kim Bujang» y «Amor posible». «Agente Kim Bujang» anticipa un aumento de los contenidos creados por la combinación de humanos y AI, como la serie «Kim Bujang», que utilizó imágenes producidas con AI. La agencia prevé que «cuanto mejor reproduzca el contenido de AI a los humanos, más importante será el papel humano en la elección y la aceptación de la expresión y la perspectiva»."
-              },
-              {
-                "t": "p",
-                "x": "«Amor posible» apunta al surgimiento de un nuevo tipo de contenido de AI basado en la interacción relacional; la agencia anticipó que «se pasará de personajes que se miran a personajes con los que se establece una relación». Los ingresos de la industria de contenidos de este año se estiman en 174조4천억원 y las exportaciones en 155억5천만 달러 (unos 20조5천억원)."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Generative AI use in content\nindustry jumps to 45.6%",
-          "body": "A Korea Creative Content Agency survey found generative AI adoption in the content industry jumped to 45.6%.",
-          "mini_headline": "Content AI adoption at 45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "Content Industry 2026 Review and 2027 Outlook report [Courtesy of the Korea Creative Content Agency]"
-              },
-              {
-                "t": "p",
-                "x": "In its recently released report 'Content Industry 2026 Review, 2027 Outlook,' the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency said generative AI adoption among content industry businesses jumped from 13.2% in Q2 2024 to 45.6% in Q2 this year. The two bodies said the arrival of AI has given rise to 'neo-creators' who make content with new grammars and technologies, and that the content ecosystem has been reshaped."
-              },
-              {
-                "t": "p",
-                "x": "The agency presented 6 keywords for next year's outlook, including 'Agent Kim Bujang' and 'Possible Love.' 'Agent Kim Bujang' predicts more content made by humans and AI together, like the drama 'Kim Bujang,' which used AI-produced footage. The agency expects that \"the better AI content reproduces humans, the more important the human role will become in choosing and accepting expression and perspective.\""
-              },
-              {
-                "t": "p",
-                "x": "'Possible Love' is the forecast that a new type of AI content based on relational interaction will emerge; the agency predicted a shift \"from characters you watch to characters you form relationships with.\" This year's content industry revenue is estimated at 174조4천억원 and exports at 155억5천만 달러 (about 20조5천억원)."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "コンテンツ産業の生成AI\n導入率45.6%に急増",
-          "body": "韓国コンテンツ振興院の調査で、コンテンツ産業の生成AI導入率が45.6%に急増した。",
-          "mini_headline": "コンテンツAI導入45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "コンテンツ産業 2026 決算・2027 展望 資料集［韓国コンテンツ振興院提供］"
-              },
-              {
-                "t": "p",
-                "x": "文化体育観光部と韓国コンテンツ振興院は、最近公開した資料集『コンテンツ産業 2026 決算 2027 展望』で、コンテンツ産業事業者の生成AI導入率が2024年第2四半期の13.2%から今年第2四半期には45.6%へ急増したと明らかにした。両機関は、AIの登場によって新たな文法と技術を使ってコンテンツを制作する「ネオクリエイター」が誕生し、コンテンツ生態系も再編されたと分析した。"
-              },
-              {
-                "t": "p",
-                "x": "振興院は来年の展望キーワードとして「エージェント・キム部長」「可能な愛」など6つを提示した。「エージェント・キム部長」は、AI制作の映像を使ったドラマ『キム部長』のように、人間とAIが組み合わさって生み出すコンテンツが増えるという予測だ。振興院は「AIコンテンツが人間をうまく再現するほど、表現や視点などの選択と受容において人間の役割がいっそう重要になるだろう」と予想した。"
-              },
-              {
-                "t": "p",
-                "x": "「可能な愛」は、関係的な相互作用を基盤とする新しいタイプのAIコンテンツが台頭するという見通しで、振興院は「見るキャラクターから関係を結ぶキャラクターへと変わるだろう」と見込んだ。今年のコンテンツ産業の売上高は174조4천억원、輸出額は155억5천만 달러（約20조5천억원）と推計された。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "内容产业生成式AI\n引入率骤增至45.6%",
-          "body": "韩国内容振兴院调查显示，内容产业生成式AI引入率骤增至45.6%。",
-          "mini_headline": "内容产业AI引入率45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "《内容产业 2026 总结·2027 展望》资料集［韩国内容振兴院提供］"
-              },
-              {
-                "t": "p",
-                "x": "韩国文化体育观光部与韩国内容振兴院在近日发布的《内容产业 2026 总结 2027 展望》资料集中表示，内容产业企业的生成式AI引入率从2024年第2季度的13.2%骤增至今年第2季度的45.6%。两机构分析认为，随着AI的出现，运用新语法和新技术创作内容的“新创作者”应运而生，内容生态也随之重塑。"
-              },
-              {
-                "t": "p",
-                "x": "韩国内容振兴院提出了“特工金部长”“可能的爱”等6个明年展望关键词。“特工金部长”预测，就像使用AI制作影像的电视剧《金部长》一样，由人类与AI结合创作的内容将会增加。振兴院预计：“AI内容越能逼真地再现人类，人类在表达与视角等方面的选择和接受中所扮演的角色就越重要。”"
-              },
-              {
-                "t": "p",
-                "x": "“可能的爱”则预测基于关系互动的新型AI内容将会兴起，振兴院展望称：“角色将从供人观看转变为与人建立关系。”今年内容产业销售额估计为174조4천억원，出口额估计为155억5천만 달러（约20조5천억원）。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "La adopción de AI generativa\nen contenidos sube al 45.6%",
-          "body": "Una encuesta de la Agencia de Contenidos Creativos de Corea muestra que la adopción de AI generativa subió al 45.6%.",
-          "mini_headline": "Adopción de AI en contenidos: 45.6%",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-                "cap": "Dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» [Cortesía de la Agencia de Contenidos Creativos de Corea]"
-              },
-              {
-                "t": "p",
-                "x": "El Ministerio de Cultura, Deportes y Turismo y la Agencia de Contenidos Creativos de Corea señalaron, en el dossier «Industria de contenidos: balance de 2026 y perspectivas para 2027» publicado recientemente, que la tasa de adopción de AI generativa entre las empresas del sector pasó del 13.2% en el Q2 de 2024 al 45.6% en el Q2 de este año. Ambas instituciones concluyeron que la llegada de la AI ha dado lugar a los «neocreadores», que producen contenidos con nuevos lenguajes y tecnologías, y que el ecosistema de contenidos se ha reorganizado."
-              },
-              {
-                "t": "p",
-                "x": "La agencia propuso 6 palabras clave para las perspectivas del próximo año, entre ellas «Agente Kim Bujang» y «Amor posible». «Agente Kim Bujang» anticipa un aumento de los contenidos creados por la combinación de humanos y AI, como la serie «Kim Bujang», que utilizó imágenes producidas con AI. La agencia prevé que «cuanto mejor reproduzca el contenido de AI a los humanos, más importante será el papel humano en la elección y la aceptación de la expresión y la perspectiva»."
-              },
-              {
-                "t": "p",
-                "x": "«Amor posible» apunta al surgimiento de un nuevo tipo de contenido de AI basado en la interacción relacional; la agencia anticipó que «se pasará de personajes que se miran a personajes con los que se establece una relación». Los ingresos de la industria de contenidos de este año se estiman en 174조4천억원 y las exportaciones en 155억5천만 달러 (unos 20조5천억원)."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "vizrt-agentic-graphics-pilot",
-      "source_lang": "en",
-      "eyebrow": "AI NEWS",
-      "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
-      "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
-      "mini_headline": "Vizrt, 그래픽 에이전트 시험",
-      "tool": "Movies",
-      "source": "Broadcast",
-      "url": "https://www.broadcastnow.co.uk/tech-innovation/vizrt-reveals-agentic-ai-graphics-pilot/5223355.article",
-      "accent": "#f5a623",
-      "motif": "frame",
-      "full": {
-        "mode": "full",
-        "blocks": [
+            "x": "“각본과 연출의 비전, 음악은 사람이 만든 것입니다. AI는 그 선택을 화면에 옮기려고 우리가 쓰는 매체입니다. 감정에 대한 책임, 즉 무엇을 말하고 무엇을 보여주며 그것이 왜 중요한지는 여전히 우리 몫입니다.” Thomas의 말이다."
+          },
           {
             "t": "img",
-            "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-            "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
-          },
-          {
-            "t": "p",
-            "x": "Vizrt가 방송 그래픽에 AI 에이전트를 쓰는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여해 에이전틱 AI 도구 두 가지를 non-production 환경에서 써 본다. 기간은 10월부터 mid-January(1월 중순)까지다."
-          },
-          {
-            "t": "p",
-            "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent에 자연어로 물으면 500개가 넘는 플러그인, 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 답을 찾아 근거 출처와 함께 보여 준다."
-          },
-          {
-            "t": "p",
-            "x": "Design Agent에서도 사용자는 만들고 싶은 것을 자연어로 설명하거나 승인된 시각 레퍼런스를 건넨다. 에이전트는 이를 받아 Viz Artist와 Viz Engine에서 디자인 워크플로 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하며 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 돕는다. 결과물은 모두 계속 편집할 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "이번 시범 사업을 포함해 Vizrt의 AI-powered 솔루션은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영 중 나온 사용자 데이터는 기반 LLMs 학습에 쓰지 않는다."
-          },
-          {
-            "t": "p",
-            "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
+            "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+            "cap": "Mr. Unknown 포스터"
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Vizrt pilots AI agents\nfor broadcast graphics",
-          "body": "Vizrt is piloting a Knowledge Base Agent and a Design Agent for broadcast graphics with Sky Germany and AE Live.",
-          "mini_headline": "Vizrt tests graphics agents",
+          "headline": "AI-realized faith film\nMr. Unknown lands distribution",
+          "body": "Lion Heart Distribution will take Mr. Unknown, a film with AI performers but human writing and direction, to theaters.",
+          "mini_headline": "Mr. Unknown heads to theaters",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(Left to right) Vizrt principal product manager Niki Whittle, VP of product management Caroline Cardozo, and director of product operations Michelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. Unknown poster and Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt has launched a pilot programme testing the use of AI agents in broadcast graphics. Sky Germany and AE Live are among the companies taking part in the pilot, which sees two agentic AI tools being used in non-production environments. The pilot began in October and runs until mid-January."
+                "x": "Santa Monica-based Lion Heart Distribution has acquired North American distribution rights for Mr. Unknown and plans a theatrical release for the second quarter of 2027. Hailing from TGA Productions, director D. Paul Thomas’ movie features AI-generated performers and environments, while humans were responsible for the screenplay, direction and original musical score."
               },
               {
                 "t": "p",
-                "x": "The two agents are Knowledge Base Agent and Design Agent. Knowledge Base Agent allows users to search with natural language for information from approved Vizrt knowledge sources including more than 500 plugins and nearly 2,000 training lessons, and provides supporting sources alongside its responses."
+                "x": "Mr. Unknown centers on an abused orphan in New York who turns to organized crime and, after a decade in prison, is guided by an unconventional psychologist known as Dr. Sam. It is billed as the first AI-realized faith-based feature, inspired by Dr. Sam Mayhugh’s 2019 book Harold’s Story: A Journey of Uncommon Healing. Dan T. Hall leads the AI visual production as AI director and co-executive producer."
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "With Design Agent, natural language is used again to describe what users want to create, or provide approved visual references. The agent can then accelerate parts of the design workflow across Viz Artist and Viz Engine. It can support scene creation, reference-based graphics, animations, controls, scripting and shader exploration, while working within approved Graphic Hub and local folders. All output remains editable."
+                "x": "“The script, the directorial vision and the music are human creations. AI is the medium we are using to bring those choices to the screen. The emotional responsibility — what we say, what we show and why it matters — remains ours,” says Thomas."
               },
               {
-                "t": "p",
-                "x": "The pilot and Vizrt’s wider AI-powered solutions are developed in line with the OECD AI Principles and relevant requirements of the EU AI Act. User data from the pilot is not used to train the underlying LLMs."
-              },
-              {
-                "t": "p",
-                "x": "Cardozo said: “AI in live production can’t be one-size-fits-all. Broadcasters and production teams need the flexibility to decide where AI adds value and how it fits into their existing workflows.”"
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknown poster"
               }
             ]
           }
         },
         "ko": {
-          "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
-          "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
-          "mini_headline": "Vizrt, 그래픽 에이전트 시험",
+          "headline": "AI-realized 영화\nMr. Unknown 배급",
+          "body": "연기는 AI가, 각본·연출은 사람이 맡은 Mr. Unknown이 극장에 걸린다.",
+          "mini_headline": "Mr. Unknown, 극장 개봉으로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. Unknown 포스터와 Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt가 방송 그래픽에 AI 에이전트를 쓰는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여해 에이전틱 AI 도구 두 가지를 non-production 환경에서 써 본다. 기간은 10월부터 mid-January(1월 중순)까지다."
+                "x": "Santa Monica에 본사를 둔 Lion Heart Distribution이 Mr. Unknown 북미 배급권을 따내고 2027년 2분기 극장 개봉을 준비한다. TGA Productions가 제작하고 D. Paul Thomas가 연출한 이 영화는 AI로 생성한(AI-generated) 연기자와 배경을 쓰지만, 각본과 연출, 오리지널 음악은 사람이 맡았다."
               },
               {
                 "t": "p",
-                "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent에 자연어로 물으면 500개가 넘는 플러그인, 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 답을 찾아 근거 출처와 함께 보여 준다."
+                "x": "Mr. Unknown은 학대 속에 자란 뉴욕의 고아가 조직범죄에 빠졌다가 10년을 복역하고, Dr. Sam으로 불리는 독특한 심리학자의 인도를 받는 이야기다. 최초의 AI-realized 신앙 장편으로 소개된 이 작품은 Dr. Sam Mayhugh의 2019년 저서 Harold’s Story: A Journey of Uncommon Healing에서 출발했다. AI 영상 제작은 AI 감독 겸 공동 총괄 프로듀서 Dan T. Hall이 이끈다."
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Design Agent에서도 사용자는 만들고 싶은 것을 자연어로 설명하거나 승인된 시각 레퍼런스를 건넨다. 에이전트는 이를 받아 Viz Artist와 Viz Engine에서 디자인 워크플로 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하며 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 돕는다. 결과물은 모두 계속 편집할 수 있다."
+                "x": "“각본과 연출의 비전, 음악은 사람이 만든 것입니다. AI는 그 선택을 화면에 옮기려고 우리가 쓰는 매체입니다. 감정에 대한 책임, 즉 무엇을 말하고 무엇을 보여주며 그것이 왜 중요한지는 여전히 우리 몫입니다.” Thomas의 말이다."
               },
               {
-                "t": "p",
-                "x": "이번 시범 사업을 포함해 Vizrt의 AI-powered 솔루션은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영 중 나온 사용자 데이터는 기반 LLMs 학습에 쓰지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknown 포스터"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vizrtがグラフィック\nAIエージェントを試験",
-          "body": "VizrtがSky GermanyやAE Liveとグラフィック用AIエージェントを試す。",
-          "mini_headline": "Vizrt、グラフィックAIを試験",
+          "headline": "AI-realized映画\nMr. Unknown配給へ",
+          "body": "AIが演じ、人間が脚本と監督を担うMr. Unknownが劇場公開される。",
+          "mini_headline": "Mr. Unknown、劇場公開へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(左から)Vizrtプリンシパル・プロダクトマネージャーのNiki Whittle、プロダクトマネジメント担当VPのCaroline Cardozo、プロダクトオペレーション・ディレクターのMichelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. UnknownのポスターとDr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrtは、放送グラフィックにAIエージェントを使う試験プログラムを開始した。Sky GermanyやAE Liveなどが参加し、二つのエージェント型AIツールをnon-production環境で使う。試験は10月に始まり、mid-January(1月中旬)まで続く。"
+                "x": "Santa Monicaを拠点とするLion Heart DistributionがMr. Unknownの北米配給権を取得し、2027年第2四半期の劇場公開を予定している。TGA Productionsが手がけたD. Paul Thomas監督の本作は、AIで生成した(AI-generated)演者と背景を用いる一方、脚本、演出、オリジナル音楽は人間が担当した。"
               },
               {
                 "t": "p",
-                "x": "二つのエージェントはKnowledge Base AgentとDesign Agentだ。Knowledge Base Agentでは、500を超えるプラグインと2,000近いトレーニング講座を含む承認済みのVizrtナレッジソースから、自然言語で情報を検索できる。回答には裏付けとなる出典も示される。"
+                "x": "Mr. Unknownは、ニューヨークで虐待を受けた孤児が組織犯罪に手を染め、10年の服役を経て、Dr. Samとして知られる型破りな心理学者に導かれる物語だ。初のAI-realizedな信仰をテーマにした長編とうたわれ、Dr. Sam Mayhughの2019年の著書Harold’s Story: A Journey of Uncommon Healingに着想を得ている。Dan T. HallがAIディレクター兼共同エグゼクティブ・プロデューサーとしてAI映像制作を率いる。"
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Design Agentでも、ユーザーは作りたいものを自然言語で説明するか、承認済みのビジュアル参考資料を渡す。エージェントはそれを受けて、Viz ArtistとViz Engineにまたがるデザインワークフローの一部を加速できる。承認済みのGraphic Hubとローカルフォルダーの範囲内で動き、シーン制作、reference-basedのグラフィック、アニメーション、コントロール、スクリプト、シェーダーの検討を支援する。出力はすべて編集可能なままだ。"
+                "x": "「脚本も、監督としてのビジョンも、音楽も人間が生み出したものだ。AIは、その選択をスクリーンに映し出すために私たちが使う媒体にすぎない。感情面の責任、つまり何を語り、何を見せ、それがなぜ大切なのかは、今も私たちが負っている」とThomasは語る。"
               },
               {
-                "t": "p",
-                "x": "今回の試験とVizrtのAI-poweredソリューション全般は、OECD AI PrinciplesとEU AI Actの関連要件に沿って開発されている。試験で得たユーザーデータは、基盤となるLLMsの学習には使われない。"
-              },
-              {
-                "t": "p",
-                "x": "Cardozoは「ライブ制作におけるAIはone-size-fits-allではありえない。放送局や制作チームには、AIがどこで価値を生み、既存のワークフローにどう組み込むかを自ら決められる柔軟性が必要だ」と述べた。"
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknownのポスター"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vizrt试点广播图形\nAI智能体工具",
-          "body": "Vizrt与Sky Germany、AE Live合作试点广播图形AI智能体。",
-          "mini_headline": "Vizrt测试图形智能体",
+          "headline": "AI-realized信仰片\nMr. Unknown获发行",
+          "body": "由AI出演、真人编剧和执导的Mr. Unknown将登陆影院。",
+          "mini_headline": "Mr. Unknown将登陆影院",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "（左起）Vizrt首席产品经理Niki Whittle、产品管理VP Caroline Cardozo、产品运营总监Michelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. Unknown海报与Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt启动了一项试点计划，测试在广播图形中使用AI智能体。Sky Germany和AE Live等公司参与试点，两款智能体AI工具在non-production环境中使用。试点于10月开始，持续到mid-January（1月中旬）。"
+                "x": "总部位于Santa Monica的Lion Heart Distribution已取得Mr. Unknown的北美发行权，计划于2027年第二季度在影院上映。该片由TGA Productions出品、D. Paul Thomas执导，片中的演员与场景均为AI生成（AI-generated），而剧本、导演和原创配乐则由人类完成。"
               },
               {
                 "t": "p",
-                "x": "这两个智能体是Knowledge Base Agent和Design Agent。Knowledge Base Agent让用户用自然语言从经批准的Vizrt知识来源中检索信息，这些来源包括500多个插件和近2,000节培训课程，并在回答时附上依据来源。"
+                "x": "Mr. Unknown讲述纽约一名受虐孤儿走上有组织犯罪之路，在狱中度过十年后，受到一位人称Dr. Sam的非传统心理学家引导的故事。该片被称为首部AI-realized信仰题材长片，灵感来自Dr. Sam Mayhugh于2019年出版的著作Harold’s Story: A Journey of Uncommon Healing。Dan T. Hall以AI导演兼联合执行制片人的身份主导AI视觉制作。"
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "使用Design Agent时，用户同样以自然语言描述想要创作的内容，或提供经批准的视觉参考。智能体随后可加速Viz Artist和Viz Engine中的部分设计流程。它在经批准的Graphic Hub和本地文件夹范围内工作，可支持场景创建、reference-based图形、动画、控件、脚本编写和着色器探索。所有输出均保持可编辑。"
+                "x": "“剧本、导演构想和音乐都是人类的创作。AI是我们用来把这些选择呈现在银幕上的媒介。情感上的责任——我们说什么、展示什么以及为何重要——仍由我们承担。”Thomas说。"
               },
               {
-                "t": "p",
-                "x": "此次试点及Vizrt更广泛的AI-powered解决方案均依照OECD AI Principles和EU AI Act的相关要求开发。试点中的用户数据不会用于训练底层LLMs。"
-              },
-              {
-                "t": "p",
-                "x": "Cardozo表示：“直播制作中的AI不可能one-size-fits-all。广播机构和制作团队需要有灵活性，自行决定AI在哪些环节创造价值、如何融入现有工作流程。”"
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknown海报"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vizrt prueba agentes de IA\npara gráficos de emisión",
-          "body": "Vizrt prueba un Knowledge Base Agent y un Design Agent para gráficos de emisión con Sky Germany y AE Live.",
-          "mini_headline": "Vizrt prueba agentes gráficos",
+          "headline": "La película de fe AI-realized\nMr. Unknown logra distribución",
+          "body": "Lion Heart Distribution llevará a los cines Mr. Unknown, un filme con intérpretes de IA pero guion y dirección humanos.",
+          "mini_headline": "Mr. Unknown llega a los cines",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(De izquierda a derecha) Niki Whittle, gerente principal de producto de Vizrt; Caroline Cardozo, VP de gestión de producto; y Michelle Fernandes, directora de operaciones de producto"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Póster de Mr. Unknown y Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt ha lanzado un programa piloto que prueba el uso de agentes de IA en gráficos de emisión. Sky Germany y AE Live figuran entre las empresas que participan en el piloto, en el que se utilizan dos herramientas de IA agéntica en entornos non-production. El piloto comenzó en octubre y se extiende hasta mid-January (mediados de enero)."
+                "x": "Lion Heart Distribution, con sede en Santa Monica, adquirió los derechos de distribución en Norteamérica de Mr. Unknown y planea su estreno en cines en el segundo trimestre de 2027. Producida por TGA Productions, la película del director D. Paul Thomas presenta intérpretes y entornos generados con IA (AI-generated), mientras que el guion, la dirección y la música original estuvieron a cargo de personas."
               },
               {
                 "t": "p",
-                "x": "Los dos agentes son Knowledge Base Agent y Design Agent. Knowledge Base Agent permite buscar en lenguaje natural información de fuentes de conocimiento aprobadas de Vizrt, que incluyen más de 500 plugins y casi 2,000 lecciones de formación, y acompaña sus respuestas con las fuentes que las respaldan."
+                "x": "Mr. Unknown sigue a un huérfano maltratado de Nueva York que se adentra en el crimen organizado y, tras una década en prisión, recibe la guía de un psicólogo poco convencional conocido como Dr. Sam. Se presenta como el primer largometraje de temática religiosa AI-realized, inspirado en el libro de 2019 de Dr. Sam Mayhugh Harold’s Story: A Journey of Uncommon Healing. Dan T. Hall encabeza la producción visual con IA como director de IA y coproductor ejecutivo."
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Con Design Agent, también se usa el lenguaje natural para describir lo que se quiere crear, o se aportan referencias visuales aprobadas. El agente puede entonces acelerar partes del flujo de diseño en Viz Artist y Viz Engine. Puede apoyar la creación de escenas, gráficos reference-based, animaciones, controles, scripting y la exploración de shaders, siempre dentro de Graphic Hub y carpetas locales aprobadas. Todo el resultado sigue siendo editable."
+                "x": "“El guion, la visión de la dirección y la música son creaciones humanas. La IA es el medio que usamos para llevar esas decisiones a la pantalla. La responsabilidad emocional —lo que decimos, lo que mostramos y por qué importa— sigue siendo nuestra”, afirma Thomas."
               },
               {
-                "t": "p",
-                "x": "El piloto y las soluciones AI-powered de Vizrt en general se desarrollan de acuerdo con los OECD AI Principles y los requisitos pertinentes de la EU AI Act. Los datos de usuario del piloto no se emplean para entrenar los LLMs subyacentes."
-              },
-              {
-                "t": "p",
-                "x": "Cardozo afirmó: “La IA en la producción en directo no puede ser one-size-fits-all. Las cadenas y los equipos de producción necesitan flexibilidad para decidir dónde aporta valor la IA y cómo encaja en sus flujos de trabajo existentes”."
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Póster de Mr. Unknown"
               }
             ]
           }
@@ -837,141 +823,145 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Vizrt, 방송 그래픽용\nAI 에이전트 시범 운영",
-          "body": "Vizrt가 Sky Germany·AE Live와 AI 에이전트를 시험한다.",
-          "mini_headline": "Vizrt, 그래픽 에이전트 시험",
+          "headline": "AI-realized 영화\nMr. Unknown 배급",
+          "body": "AI가 연기하고 사람이 각본·연출을 맡은 Mr. Unknown이 극장에 걸린다.",
+          "mini_headline": "Mr. Unknown, 극장 개봉으로",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(왼쪽부터) Vizrt 수석 제품 매니저 Niki Whittle, 제품 관리 VP Caroline Cardozo, 제품 운영 디렉터 Michelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. Unknown 포스터와 Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt가 방송 그래픽에 AI 에이전트를 활용하는 시범 프로그램을 시작했다. Sky Germany와 AE Live 등이 참여하며, 두 가지 에이전틱 AI 도구를 non-production 환경에서 사용한다. 시범 운영은 10월에 시작해 mid-January(1월 중순)까지 이어진다."
+                "x": "Santa Monica에 본사를 둔 Lion Heart Distribution이 Mr. Unknown의 북미 배급권을 확보하고 2027년 2분기 극장 개봉을 계획하고 있다. TGA Productions가 제작한 D. Paul Thomas 감독의 이 영화에는 AI로 생성한(AI-generated) 연기자와 배경이 등장하며, 각본과 연출, 오리지널 음악은 사람이 맡았다."
               },
               {
                 "t": "p",
-                "x": "두 에이전트는 Knowledge Base Agent와 Design Agent다. Knowledge Base Agent는 500개가 넘는 플러그인과 2,000개 가까운 교육 강좌 등 승인된 Vizrt 지식 자료에서 자연어로 정보를 찾게 해 주며, 답변과 함께 근거 출처를 제시한다."
+                "x": "Mr. Unknown은 학대받으며 자란 뉴욕의 고아가 조직범죄에 빠졌다가 10년을 복역한 뒤, Dr. Sam으로 알려진 독특한 심리학자의 인도를 받는 이야기다. 최초의 AI-realized 신앙 장편으로 소개되며, Dr. Sam Mayhugh의 2019년 저서 Harold’s Story: A Journey of Uncommon Healing에서 영감을 받았다. Dan T. Hall이 AI 감독 겸 공동 총괄 프로듀서로 AI 영상 제작을 이끈다."
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Design Agent에서도 사용자는 자연어로 만들고 싶은 것을 설명하거나 승인된 시각 레퍼런스를 제공한다. 에이전트는 이를 바탕으로 Viz Artist와 Viz Engine 전반에서 디자인 워크플로의 일부를 앞당길 수 있다. 승인된 Graphic Hub와 로컬 폴더 안에서 작동하면서 장면 제작, reference-based 그래픽, 애니메이션, 컨트롤, 스크립팅, 셰이더 탐색을 지원한다. 모든 결과물은 계속 편집할 수 있다."
+                "x": "“각본과 연출의 비전, 음악은 사람이 만든 것입니다. AI는 그 선택을 화면에 옮기려고 우리가 쓰는 매체입니다. 감정에 대한 책임, 즉 무엇을 말하고 무엇을 보여주며 그것이 왜 중요한지는 여전히 우리 몫입니다.” Thomas의 말이다."
               },
               {
-                "t": "p",
-                "x": "이번 시범 사업과 Vizrt의 AI-powered 솔루션 전반은 OECD AI Principles와 EU AI Act의 관련 요건에 맞춰 개발된다. 시범 운영에서 나온 사용자 데이터는 기반 LLMs 학습에 쓰이지 않는다."
-              },
-              {
-                "t": "p",
-                "x": "Cardozo는 “라이브 제작에서 AI는 one-size-fits-all일 수 없다. 방송사와 제작팀에는 AI가 어디서 가치를 더하고 기존 워크플로에 어떻게 들어맞을지 스스로 정할 유연성이 필요하다”고 말했다."
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknown 포스터"
               }
             ]
           }
         },
         "ja": {
-          "headline": "Vizrtがグラフィック\nAIエージェントを試験",
-          "body": "VizrtがSky GermanyやAE Liveとグラフィック用AIエージェントを試す。",
-          "mini_headline": "Vizrt、グラフィックAIを試験",
+          "headline": "AI-realized映画\nMr. Unknown配給へ",
+          "body": "AIが演じ、人間が脚本と監督を担うMr. Unknownが劇場公開される。",
+          "mini_headline": "Mr. Unknown、劇場公開へ",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(左から)Vizrtプリンシパル・プロダクトマネージャーのNiki Whittle、プロダクトマネジメント担当VPのCaroline Cardozo、プロダクトオペレーション・ディレクターのMichelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. UnknownのポスターとDr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrtは、放送グラフィックにAIエージェントを使う試験プログラムを開始した。Sky GermanyやAE Liveなどが参加し、二つのエージェント型AIツールをnon-production環境で使う。試験は10月に始まり、mid-January(1月中旬)まで続く。"
+                "x": "Santa Monicaを拠点とするLion Heart DistributionがMr. Unknownの北米配給権を取得し、2027年第2四半期の劇場公開を予定している。TGA Productionsが手がけたD. Paul Thomas監督の本作は、AIで生成した(AI-generated)演者と背景を用いる一方、脚本、演出、オリジナル音楽は人間が担当した。"
               },
               {
                 "t": "p",
-                "x": "二つのエージェントはKnowledge Base AgentとDesign Agentだ。Knowledge Base Agentでは、500を超えるプラグインと2,000近いトレーニング講座を含む承認済みのVizrtナレッジソースから、自然言語で情報を検索できる。回答には裏付けとなる出典も示される。"
+                "x": "Mr. Unknownは、ニューヨークで虐待を受けた孤児が組織犯罪に手を染め、10年の服役を経て、Dr. Samとして知られる型破りな心理学者に導かれる物語だ。初のAI-realizedな信仰をテーマにした長編とうたわれ、Dr. Sam Mayhughの2019年の著書Harold’s Story: A Journey of Uncommon Healingに着想を得ている。Dan T. HallがAIディレクター兼共同エグゼクティブ・プロデューサーとしてAI映像制作を率いる。"
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Design Agentでも、ユーザーは作りたいものを自然言語で説明するか、承認済みのビジュアル参考資料を渡す。エージェントはそれを受けて、Viz ArtistとViz Engineにまたがるデザインワークフローの一部を加速できる。承認済みのGraphic Hubとローカルフォルダーの範囲内で動き、シーン制作、reference-basedのグラフィック、アニメーション、コントロール、スクリプト、シェーダーの検討を支援する。出力はすべて編集可能なままだ。"
+                "x": "「脚本も、監督としてのビジョンも、音楽も人間が生み出したものだ。AIは、その選択をスクリーンに映し出すために私たちが使う媒体にすぎない。感情面の責任、つまり何を語り、何を見せ、それがなぜ大切なのかは、今も私たちが負っている」とThomasは語る。"
               },
               {
-                "t": "p",
-                "x": "今回の試験とVizrtのAI-poweredソリューション全般は、OECD AI PrinciplesとEU AI Actの関連要件に沿って開発されている。試験で得たユーザーデータは、基盤となるLLMsの学習には使われない。"
-              },
-              {
-                "t": "p",
-                "x": "Cardozoは「ライブ制作におけるAIはone-size-fits-allではありえない。放送局や制作チームには、AIがどこで価値を生み、既存のワークフローにどう組み込むかを自ら決められる柔軟性が必要だ」と述べた。"
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknownのポスター"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Vizrt试点广播图形\nAI智能体工具",
-          "body": "Vizrt与Sky Germany、AE Live合作试点广播图形AI智能体。",
-          "mini_headline": "Vizrt测试图形智能体",
+          "headline": "AI-realized信仰片\nMr. Unknown获发行",
+          "body": "由AI出演、真人编剧和执导的Mr. Unknown将登陆影院。",
+          "mini_headline": "Mr. Unknown将登陆影院",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "（左起）Vizrt首席产品经理Niki Whittle、产品管理VP Caroline Cardozo、产品运营总监Michelle Fernandes"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Mr. Unknown海报与Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt启动了一项试点计划，测试在广播图形中使用AI智能体。Sky Germany和AE Live等公司参与试点，两款智能体AI工具在non-production环境中使用。试点于10月开始，持续到mid-January（1月中旬）。"
+                "x": "总部位于Santa Monica的Lion Heart Distribution已取得Mr. Unknown的北美发行权，计划于2027年第二季度在影院上映。该片由TGA Productions出品、D. Paul Thomas执导，片中的演员与场景均为AI生成（AI-generated），而剧本、导演和原创配乐则由人类完成。"
               },
               {
                 "t": "p",
-                "x": "这两个智能体是Knowledge Base Agent和Design Agent。Knowledge Base Agent让用户用自然语言从经批准的Vizrt知识来源中检索信息，这些来源包括500多个插件和近2,000节培训课程，并在回答时附上依据来源。"
+                "x": "Mr. Unknown讲述纽约一名受虐孤儿走上有组织犯罪之路，在狱中度过十年后，受到一位人称Dr. Sam的非传统心理学家引导的故事。该片被称为首部AI-realized信仰题材长片，灵感来自Dr. Sam Mayhugh于2019年出版的著作Harold’s Story: A Journey of Uncommon Healing。Dan T. Hall以AI导演兼联合执行制片人的身份主导AI视觉制作。"
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "使用Design Agent时，用户同样以自然语言描述想要创作的内容，或提供经批准的视觉参考。智能体随后可加速Viz Artist和Viz Engine中的部分设计流程。它在经批准的Graphic Hub和本地文件夹范围内工作，可支持场景创建、reference-based图形、动画、控件、脚本编写和着色器探索。所有输出均保持可编辑。"
+                "x": "“剧本、导演构想和音乐都是人类的创作。AI是我们用来把这些选择呈现在银幕上的媒介。情感上的责任——我们说什么、展示什么以及为何重要——仍由我们承担。”Thomas说。"
               },
               {
-                "t": "p",
-                "x": "此次试点及Vizrt更广泛的AI-powered解决方案均依照OECD AI Principles和EU AI Act的相关要求开发。试点中的用户数据不会用于训练底层LLMs。"
-              },
-              {
-                "t": "p",
-                "x": "Cardozo表示：“直播制作中的AI不可能one-size-fits-all。广播机构和制作团队需要有灵活性，自行决定AI在哪些环节创造价值、如何融入现有工作流程。”"
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Mr. Unknown海报"
               }
             ]
           }
         },
         "es": {
-          "headline": "Vizrt prueba agentes de IA\npara gráficos de emisión",
-          "body": "Vizrt prueba un Knowledge Base Agent y un Design Agent para gráficos de emisión con Sky Germany y AE Live.",
-          "mini_headline": "Vizrt prueba agentes gráficos",
+          "headline": "La película de fe AI-realized\nMr. Unknown logra distribución",
+          "body": "Lion Heart Distribution llevará a los cines Mr. Unknown, un filme con intérpretes de IA pero guion y dirección humanos.",
+          "mini_headline": "Mr. Unknown llega a los cines",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-                "cap": "(De izquierda a derecha) Niki Whittle, gerente principal de producto de Vizrt; Caroline Cardozo, VP de gestión de producto; y Michelle Fernandes, directora de operaciones de producto"
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+                "cap": "Póster de Mr. Unknown y Dr. Sam Mayhugh"
               },
               {
                 "t": "p",
-                "x": "Vizrt ha lanzado un programa piloto que prueba el uso de agentes de IA en gráficos de emisión. Sky Germany y AE Live figuran entre las empresas que participan en el piloto, en el que se utilizan dos herramientas de IA agéntica en entornos non-production. El piloto comenzó en octubre y se extiende hasta mid-January (mediados de enero)."
+                "x": "Lion Heart Distribution, con sede en Santa Monica, adquirió los derechos de distribución en Norteamérica de Mr. Unknown y planea su estreno en cines en el segundo trimestre de 2027. Producida por TGA Productions, la película del director D. Paul Thomas presenta intérpretes y entornos generados con IA (AI-generated), mientras que el guion, la dirección y la música original estuvieron a cargo de personas."
               },
               {
                 "t": "p",
-                "x": "Los dos agentes son Knowledge Base Agent y Design Agent. Knowledge Base Agent permite buscar en lenguaje natural información de fuentes de conocimiento aprobadas de Vizrt, que incluyen más de 500 plugins y casi 2,000 lecciones de formación, y acompaña sus respuestas con las fuentes que las respaldan."
+                "x": "Mr. Unknown sigue a un huérfano maltratado de Nueva York que se adentra en el crimen organizado y, tras una década en prisión, recibe la guía de un psicólogo poco convencional conocido como Dr. Sam. Se presenta como el primer largometraje de temática religiosa AI-realized, inspirado en el libro de 2019 de Dr. Sam Mayhugh Harold’s Story: A Journey of Uncommon Healing. Dan T. Hall encabeza la producción visual con IA como director de IA y coproductor ejecutivo."
+              },
+              {
+                "t": "video",
+                "yt": "F3bsBvqZgZo"
               },
               {
                 "t": "p",
-                "x": "Con Design Agent, también se usa el lenguaje natural para describir lo que se quiere crear, o se aportan referencias visuales aprobadas. El agente puede entonces acelerar partes del flujo de diseño en Viz Artist y Viz Engine. Puede apoyar la creación de escenas, gráficos reference-based, animaciones, controles, scripting y la exploración de shaders, siempre dentro de Graphic Hub y carpetas locales aprobadas. Todo el resultado sigue siendo editable."
+                "x": "“El guion, la visión de la dirección y la música son creaciones humanas. La IA es el medio que usamos para llevar esas decisiones a la pantalla. La responsabilidad emocional —lo que decimos, lo que mostramos y por qué importa— sigue siendo nuestra”, afirma Thomas."
               },
               {
-                "t": "p",
-                "x": "El piloto y las soluciones AI-powered de Vizrt en general se desarrollan de acuerdo con los OECD AI Principles y los requisitos pertinentes de la EU AI Act. Los datos de usuario del piloto no se emplean para entrenar los LLMs subyacentes."
-              },
-              {
-                "t": "p",
-                "x": "Cardozo afirmó: “La IA en la producción en directo no puede ser one-size-fits-all. Las cadenas y los equipos de producción necesitan flexibilidad para decidir dónde aporta valor la IA y cómo encaja en sus flujos de trabajo existentes”."
+                "t": "img",
+                "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+                "cap": "Póster de Mr. Unknown"
               }
             ]
           }
@@ -979,165 +969,165 @@
       }
     },
     {
-      "id": "sensetime-realita-avatar-model",
+      "id": "urun-ltx-steerable-video",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "SenseTime 아바타\n생성 중 동작 전환",
-      "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중에도 동작을 바꾼다.",
-      "mini_headline": "Realita, 아바타 실시간 조정",
+      "headline": "uRun, LTX 영상을\n생성 중에도 조종",
+      "body": "uRun은 LTX-2.5 영상을 5초씩 스트리밍하며 새 프롬프트로 방향을 튼다.",
+      "mini_headline": "uRun, LTX 영상을 실시간 조종",
       "tool": "Movies",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview",
       "accent": "#2ec5c5",
       "motif": "frame",
       "full": {
-        "mode": "full",
+        "mode": "summary",
         "blocks": [
           {
-            "t": "video",
-            "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+            "t": "p",
+            "x": "San Francisco 스타트업 uRun이 오픈 웨이트 AI 영상 모델 LTX-2.5를 자사 플랫폼에 들였다. uRun의 월요일 보도자료에 따르면 개발자는 영상을 스트리밍하면서 재생 도중에 방향을 바꿀 수 있다."
           },
           {
             "t": "p",
-            "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장이면 동기화된 영상과 오디오를 만들고, 생성 도중에도 새 동작 지시를 받아들인다. MiniMax H3를 바탕으로 작은 세그먼트 단위의 연속 스트림을 생성하므로 영상을 처음부터 다시 돌리지 않고도 아바타의 행동을 바꿀 수 있다."
+            "x": "AI 영상 모델은 대개 완성된 파일을 돌려준다. uRun 라이브 세션에서는 LTX-2.5가 소리까지 포함해 한 번에 약 5초 분량의 영상을 이어서 생성한다. 조종이 바로 먹히지는 않는다. uRun 문서를 보면 새 프롬프트는 다음 5초 구간부터 적용되고, 영상은 540p에 최대 초당 24프레임으로 재생된다."
           },
           {
             "t": "p",
-            "x": "캐릭터와 장면은 전역 프롬프트가 붙잡고, 연속된 17프레임 세그먼트마다 별도 지시가 움직임을 이끈다. 초당 24프레임으로 치면 약 0.71초다. 오디오 기반 애니메이션뿐 아니라 텍스트와 레퍼런스 음성으로 말과 영상을 함께 생성하는 기능도 있다. SenseTime은 24시간 내리 생성한 샘플을 시연했다."
+            "x": "“대부분의 영상 모델은 여전히 파일을 건넵니다. uRun의 LTX-2.5에서는 누군가 보는 동안에도 영상이 계속 생성되기 때문에, 사용자에게 반응하고 사용자가 조종할 수 있습니다.” uRun 공동창업자 Keegan McCallum의 말이다."
           },
           {
             "t": "p",
-            "x": "추론 코드는 12월 10일에 나왔다. 12월 11일에는 메모리 32GB RTX 5090 한 장으로 두 가지 작동 모드를 돌리는 프리셋이 뒤따랐다. 프로젝트가 밝힌 실시간 벤치마크에서는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장을 썼다."
+            "x": "uRun은 라이브 캐릭터, 인터랙티브 스토리, 게임을 용도로 내세운다. 접근은 아직 제한적이다. 보도자료는 퍼블릭 프리뷰라고 했지만 uRun 문서에는 API가 대기자 명단을 둔 프라이빗 프리뷰 단계로 적혀 있다. LTX-2.5는 이스라엘 Lightricks의 영상 AI 부문 LTX가 만들었고, 8월에 오픈 웨이트로 공개됐다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "SenseTime Realita lets you\nredirect avatars mid-clip",
-          "body": "SenseNova Realita animates a digital human with synced audio from one image and takes new motion cues mid-generation.",
-          "mini_headline": "Realita steers avatars live",
+          "headline": "uRun lets you steer LTX video\nwhile it is still generating",
+          "body": "uRun streams Lightricks' open LTX-2.5 model in five-second chunks that a new prompt can redirect mid-generation.",
+          "mini_headline": "uRun steers LTX video live",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San Francisco startup uRun has added LTX-2.5, an open-weights AI video model, to its platform. Developers can stream the video and change its direction while it plays, uRun said in a press release on Monday."
               },
               {
                 "t": "p",
-                "x": "SenseTime has released SenseNova Realita, a digital-human model that generates synchronized video and audio from a reference image while accepting new motion instructions during generation. Built on MiniMax H3, it produces a continuous stream in small segments, allowing an avatar’s actions to change without restarting the video."
+                "x": "Most AI video models return a finished file. In uRun’s live sessions, LTX-2.5 keeps generating about five seconds of video at a time, with sound. Steering is not instant: a new prompt applies only from the next five-second chunk, according to uRun’s documentation, and the video runs at 540p and up to 24 frames per second."
               },
               {
                 "t": "p",
-                "x": "A global prompt maintains the character and scene, while separate instructions guide movement in successive 17-frame segments—about 0.71 seconds at 24 frames per second. The project supports audio-driven animation as well as speech and video generation from text and a reference voice. SenseTime demonstrated samples from a continuous 24-hour generation run."
+                "x": "“Most video models still hand you a file. With LTX-2.5 on uRun, the video keeps generating while someone is watching, so it can react and be steered by the user,” said uRun co-founder Keegan McCallum."
               },
               {
                 "t": "p",
-                "x": "The inference code became public on December 10, followed by presets on December 11 that allow two operating modes to run on a single RTX 5090 with 32GB of memory. The project’s reported real-time benchmarks used four GPUs for lower-resolution video or eight for 768p output."
+                "x": "uRun pitches it for live characters, interactive stories and games. Access is limited: the press release calls it a public preview, but uRun’s documentation says the API is in private preview, with a waitlist. LTX-2.5 comes from LTX, the video AI arm of Israel’s Lightricks, and was released with open weights in August."
               }
             ]
           }
         },
         "ko": {
-          "headline": "SenseTime 아바타\n생성 중 동작 전환",
-          "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중에도 동작을 바꾼다.",
-          "mini_headline": "Realita, 아바타 실시간 조정",
+          "headline": "uRun, LTX 영상을\n생성 중에도 조종",
+          "body": "uRun은 LTX-2.5 영상을 5초씩 스트리밍하며 새 프롬프트로 방향을 튼다.",
+          "mini_headline": "uRun, LTX 영상을 실시간 조종",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San Francisco 스타트업 uRun이 오픈 웨이트 AI 영상 모델 LTX-2.5를 자사 플랫폼에 들였다. uRun의 월요일 보도자료에 따르면 개발자는 영상을 스트리밍하면서 재생 도중에 방향을 바꿀 수 있다."
               },
               {
                 "t": "p",
-                "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장이면 동기화된 영상과 오디오를 만들고, 생성 도중에도 새 동작 지시를 받아들인다. MiniMax H3를 바탕으로 작은 세그먼트 단위의 연속 스트림을 생성하므로 영상을 처음부터 다시 돌리지 않고도 아바타의 행동을 바꿀 수 있다."
+                "x": "AI 영상 모델은 대개 완성된 파일을 돌려준다. uRun 라이브 세션에서는 LTX-2.5가 소리까지 포함해 한 번에 약 5초 분량의 영상을 이어서 생성한다. 조종이 바로 먹히지는 않는다. uRun 문서를 보면 새 프롬프트는 다음 5초 구간부터 적용되고, 영상은 540p에 최대 초당 24프레임으로 재생된다."
               },
               {
                 "t": "p",
-                "x": "캐릭터와 장면은 전역 프롬프트가 붙잡고, 연속된 17프레임 세그먼트마다 별도 지시가 움직임을 이끈다. 초당 24프레임으로 치면 약 0.71초다. 오디오 기반 애니메이션뿐 아니라 텍스트와 레퍼런스 음성으로 말과 영상을 함께 생성하는 기능도 있다. SenseTime은 24시간 내리 생성한 샘플을 시연했다."
+                "x": "“대부분의 영상 모델은 여전히 파일을 건넵니다. uRun의 LTX-2.5에서는 누군가 보는 동안에도 영상이 계속 생성되기 때문에, 사용자에게 반응하고 사용자가 조종할 수 있습니다.” uRun 공동창업자 Keegan McCallum의 말이다."
               },
               {
                 "t": "p",
-                "x": "추론 코드는 12월 10일에 나왔다. 12월 11일에는 메모리 32GB RTX 5090 한 장으로 두 가지 작동 모드를 돌리는 프리셋이 뒤따랐다. 프로젝트가 밝힌 실시간 벤치마크에서는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장을 썼다."
+                "x": "uRun은 라이브 캐릭터, 인터랙티브 스토리, 게임을 용도로 내세운다. 접근은 아직 제한적이다. 보도자료는 퍼블릭 프리뷰라고 했지만 uRun 문서에는 API가 대기자 명단을 둔 프라이빗 프리뷰 단계로 적혀 있다. LTX-2.5는 이스라엘 Lightricks의 영상 AI 부문 LTX가 만들었고, 8월에 오픈 웨이트로 공개됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SenseTimeの新モデル\n生成中にアバター操作",
-          "body": "SenseNova Realitaは生成途中でもアバターの動きを変えられる。",
-          "mini_headline": "Realita、アバターを生成中に操作",
+          "headline": "uRunでLTX動画を\n生成中に操作",
+          "body": "uRunはLTX-2.5の動画を5秒単位で配信し、プロンプトで生成途中に方向を変えられる。",
+          "mini_headline": "uRun、LTX動画をライブで操作",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San FranciscoのスタートアップuRunは、オープンウェイトのAI動画モデルLTX-2.5を自社プラットフォームに追加した。開発者は動画をストリーミングし、再生中にその展開を変えられると、uRunは月曜日のプレスリリースで明らかにした。"
               },
               {
                 "t": "p",
-                "x": "SenseTimeは、参照画像から同期した映像と音声を生成し、生成中にも新たな動作指示を受け付けるデジタルヒューマンモデル「SenseNova Realita」を公開した。MiniMax H3をベースに、小さなセグメント単位で連続ストリームを出力するため、動画を最初からやり直さずにアバターの動作を変えられる。"
+                "x": "多くのAI動画モデルは完成したファイルを返す。uRunのライブセッションでは、LTX-2.5が音声付きで約5秒ずつ動画を生成し続ける。操作はすぐには反映されない。uRunのドキュメントによると、新しいプロンプトは次の5秒の区間から適用され、動画は540p、最大毎秒24フレームで再生される。"
               },
               {
                 "t": "p",
-                "x": "グローバルプロンプトがキャラクターとシーンを保ち、個別の指示が連続する17フレームのセグメントごとに動きを導く。毎秒24フレームで約0.71秒に相当する。音声駆動のアニメーションに加え、テキストと参照音声からの音声・映像生成にも対応する。SenseTimeは24時間連続で生成したサンプルを披露した。"
+                "x": "「多くの動画モデルはいまだにファイルを渡すだけだ。uRun上のLTX-2.5なら、誰かが見ている間も動画が生成され続けるので、ユーザーに反応し、ユーザーが操作できる」とuRun共同創業者のKeegan McCallumは述べた。"
               },
               {
                 "t": "p",
-                "x": "推論コードは12月10日に公開され、続いて12月11日には、32GB メモリーを搭載したRTX 5090一枚で二つの動作モードを動かせるプリセットが追加された。プロジェクトが示したリアルタイムのベンチマークでは、低解像度の映像に四基、768p 出力に八基のGPUsを使った。"
+                "x": "uRunはライブキャラクター、インタラクティブなストーリー、ゲームへの活用を打ち出している。ただし利用は限られている。プレスリリースはパブリックプレビューとしているが、uRunのドキュメントではAPIはウェイトリスト制のプライベートプレビューだ。LTX-2.5はイスラエルのLightricksの動画AI部門であるLTXが開発し、8月にオープンウェイトで公開された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SenseTime新模型\n生成中途可改动作",
-          "body": "SenseNova Realita可凭一张图生成带音频的数字人，生成中可接受新动作指令。",
-          "mini_headline": "Realita实时调控数字人",
+          "headline": "uRun让LTX视频\n边生成边调整",
+          "body": "uRun以五秒为单位串流开源的LTX-2.5，新提示词可在生成中途改变方向。",
+          "mini_headline": "uRun实时引导LTX视频",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San Francisco初创公司uRun已在其平台上加入开放权重AI视频模型LTX-2.5。uRun周一在新闻稿中表示，开发者可以流式传输视频，并在播放过程中改变其走向。"
               },
               {
                 "t": "p",
-                "x": "SenseTime发布了数字人模型SenseNova Realita，可根据一张参考图像生成同步的视频和音频，并在生成过程中接受新的动作指令。该模型基于MiniMax H3构建，以小片段形式持续输出视频流，无需重新开始视频即可改变虚拟形象的动作。"
+                "x": "大多数AI视频模型返回的是一个成品文件。在uRun的实时会话中，LTX-2.5会连同声音一起，每次持续生成约五秒的视频。引导并非即时生效：根据uRun的文档，新提示词只从下一个五秒片段开始生效，视频分辨率为540p，帧率最高每秒24帧。"
               },
               {
                 "t": "p",
-                "x": "全局提示词负责保持角色和场景，单独的指令则在连续的17帧片段中引导动作，按每秒24帧计算约为0.71秒。该项目支持音频驱动的动画，也支持根据文本和参考声音生成语音与视频。SenseTime展示了连续24小时生成过程中的样例。"
+                "x": "“大多数视频模型仍然只是交给你一个文件。在uRun上使用LTX-2.5，视频会在有人观看时持续生成，因此它能作出反应，也能由用户引导。”uRun联合创始人Keegan McCallum说。"
               },
               {
                 "t": "p",
-                "x": "推理代码于12月10日公开，12月11日又发布了预设，可在单张32GB 显存的RTX 5090上运行两种工作模式。项目公布的实时基准测试中，较低分辨率视频使用四块GPUs，768p 输出则使用八块。"
+                "x": "uRun将其定位于实时角色、互动故事和游戏。目前访问受限：新闻稿称其为公开预览，但uRun的文档显示API处于需排队登记的私有预览阶段。LTX-2.5出自以色列Lightricks旗下视频AI部门LTX，于8月以开放权重形式发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SenseTime Realita redirige\navatares en plena generación",
-          "body": "SenseNova Realita anima un humano digital con audio a partir de una imagen y admite cambios de movimiento en curso.",
-          "mini_headline": "Realita dirige avatares en vivo",
+          "headline": "uRun deja guiar el video de LTX\nmientras aún se genera",
+          "body": "uRun transmite el modelo abierto LTX-2.5 de Lightricks en tramos de cinco segundos que un nuevo prompt puede redirigir.",
+          "mini_headline": "uRun guía el video de LTX en vivo",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "La startup uRun, con sede en San Francisco, añadió a su plataforma LTX-2.5, un modelo de video con IA de pesos abiertos. Los desarrolladores pueden transmitir el video y cambiar su rumbo mientras se reproduce, según informó uRun el lunes en un comunicado de prensa."
               },
               {
                 "t": "p",
-                "x": "SenseTime ha lanzado SenseNova Realita, un modelo de humanos digitales que genera video y audio sincronizados a partir de una imagen de referencia y acepta nuevas instrucciones de movimiento durante la generación. Basado en MiniMax H3, produce un flujo continuo en pequeños segmentos, lo que permite cambiar las acciones de un avatar sin reiniciar el video."
+                "x": "La mayoría de los modelos de video con IA devuelven un archivo terminado. En las sesiones en vivo de uRun, LTX-2.5 sigue generando unos cinco segundos de video cada vez, con sonido. El control no es instantáneo: según la documentación de uRun, un nuevo prompt solo se aplica a partir del siguiente tramo de cinco segundos, y el video se reproduce a 540p y hasta 24 fotogramas por segundo."
               },
               {
                 "t": "p",
-                "x": "Un prompt global mantiene el personaje y la escena, mientras que instrucciones independientes guían el movimiento en segmentos sucesivos de 17 fotogramas, unos 0.71 segundos a 24 fotogramas por segundo. El proyecto admite animación impulsada por audio, así como generación de voz y video a partir de texto y una voz de referencia. SenseTime mostró muestras de una sesión de generación continua de 24 horas."
+                "x": "“La mayoría de los modelos de video todavía te entregan un archivo. Con LTX-2.5 en uRun, el video sigue generándose mientras alguien lo mira, así que puede reaccionar y el usuario puede guiarlo”, dijo Keegan McCallum, cofundador de uRun."
               },
               {
                 "t": "p",
-                "x": "El código de inferencia se publicó el 10 de diciembre, y el 11 de diciembre llegaron unos presets que permiten ejecutar dos modos de funcionamiento en una sola RTX 5090 con 32GB de memoria. Las pruebas de rendimiento en tiempo real que reporta el proyecto usaron cuatro GPUs para video de menor resolución u ocho para salida en 768p."
+                "x": "uRun lo presenta para personajes en vivo, historias interactivas y juegos. El acceso es limitado: el comunicado habla de una vista previa pública, pero la documentación de uRun indica que la API está en vista previa privada, con lista de espera. LTX-2.5 procede de LTX, la división de video con IA de la israelí Lightricks, y se publicó con pesos abiertos en agosto."
               }
             ]
           }
@@ -1145,105 +1135,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "SenseTime 아바타\n생성 중 동작 전환",
-          "body": "Realita는 이미지 한 장으로 아바타를 만들고 생성 중 동작을 바꾼다.",
-          "mini_headline": "Realita, 아바타 실시간 조정",
+          "headline": "uRun, LTX 영상을\n생성 중에도 조종",
+          "body": "uRun은 LTX-2.5를 5초 단위로 스트리밍하고 새 프롬프트로 방향을 바꾼다.",
+          "mini_headline": "uRun, LTX 영상을 실시간 조종",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San Francisco의 스타트업 uRun이 오픈 웨이트 AI 영상 모델 LTX-2.5를 자사 플랫폼에 추가했다. uRun은 월요일 보도자료에서 개발자가 영상을 스트리밍하면서 재생 중에 방향을 바꿀 수 있다고 밝혔다."
               },
               {
                 "t": "p",
-                "x": "SenseTime이 디지털 휴먼 모델 SenseNova Realita를 공개했다. 레퍼런스 이미지 한 장으로 동기화된 영상과 오디오를 생성하고, 생성 도중에도 새 동작 지시를 받는다. MiniMax H3를 기반으로 작은 세그먼트 단위의 연속 스트림을 만들기 때문에, 영상을 다시 시작하지 않고도 아바타의 행동을 바꿀 수 있다."
+                "x": "대부분의 AI 영상 모델은 완성된 파일을 돌려준다. uRun의 라이브 세션에서 LTX-2.5는 소리를 포함해 한 번에 약 5초 분량의 영상을 계속 생성한다. 조종이 곧바로 반영되지는 않는다. uRun 문서에 따르면 새 프롬프트는 다음 5초 구간부터 적용되며, 영상은 540p, 최대 초당 24프레임으로 재생된다."
               },
               {
                 "t": "p",
-                "x": "전역 프롬프트가 캐릭터와 장면을 유지하고, 별도 지시가 연속된 17프레임 세그먼트마다 움직임을 이끈다. 초당 24프레임 기준 약 0.71초 분량이다. 프로젝트는 오디오 기반 애니메이션은 물론 텍스트와 레퍼런스 음성으로 말과 영상을 생성하는 기능도 지원한다. SenseTime은 24시간 연속 생성으로 만든 샘플을 시연했다."
+                "x": "“대부분의 영상 모델은 여전히 파일을 건넵니다. uRun의 LTX-2.5에서는 누군가 보는 동안에도 영상이 계속 생성되기 때문에, 사용자에게 반응하고 사용자가 조종할 수 있습니다.” uRun 공동창업자 Keegan McCallum의 말이다."
               },
               {
                 "t": "p",
-                "x": "추론 코드는 12월 10일 공개됐고, 이어 12월 11일에는 메모리 32GB RTX 5090 한 장에서 두 가지 작동 모드를 돌릴 수 있는 프리셋이 나왔다. 프로젝트가 밝힌 실시간 벤치마크에는 저해상도 영상에 GPUs 네 장, 768p 출력에 여덟 장이 쓰였다."
+                "x": "uRun은 이를 라이브 캐릭터, 인터랙티브 스토리, 게임용으로 내세운다. 다만 접근은 제한적이다. 보도자료는 퍼블릭 프리뷰라고 했지만, uRun 문서에는 API가 대기자 명단을 둔 프라이빗 프리뷰 단계라고 적혀 있다. LTX-2.5는 이스라엘 Lightricks의 영상 AI 부문인 LTX가 만들었으며, 8월에 오픈 웨이트로 공개됐다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "SenseTimeの新モデル\n生成中にアバター操作",
-          "body": "SenseNova Realitaは生成途中でもアバターの動きを変えられる。",
-          "mini_headline": "Realita、アバターを生成中に操作",
+          "headline": "uRunでLTX動画を\n生成中に操作",
+          "body": "uRunはLTX-2.5の動画を5秒単位で配信し、プロンプトで生成途中に方向を変えられる。",
+          "mini_headline": "uRun、LTX動画をライブで操作",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San FranciscoのスタートアップuRunは、オープンウェイトのAI動画モデルLTX-2.5を自社プラットフォームに追加した。開発者は動画をストリーミングし、再生中にその展開を変えられると、uRunは月曜日のプレスリリースで明らかにした。"
               },
               {
                 "t": "p",
-                "x": "SenseTimeは、参照画像から同期した映像と音声を生成し、生成中にも新たな動作指示を受け付けるデジタルヒューマンモデル「SenseNova Realita」を公開した。MiniMax H3をベースに、小さなセグメント単位で連続ストリームを出力するため、動画を最初からやり直さずにアバターの動作を変えられる。"
+                "x": "多くのAI動画モデルは完成したファイルを返す。uRunのライブセッションでは、LTX-2.5が音声付きで約5秒ずつ動画を生成し続ける。操作はすぐには反映されない。uRunのドキュメントによると、新しいプロンプトは次の5秒の区間から適用され、動画は540p、最大毎秒24フレームで再生される。"
               },
               {
                 "t": "p",
-                "x": "グローバルプロンプトがキャラクターとシーンを保ち、個別の指示が連続する17フレームのセグメントごとに動きを導く。毎秒24フレームで約0.71秒に相当する。音声駆動のアニメーションに加え、テキストと参照音声からの音声・映像生成にも対応する。SenseTimeは24時間連続で生成したサンプルを披露した。"
+                "x": "「多くの動画モデルはいまだにファイルを渡すだけだ。uRun上のLTX-2.5なら、誰かが見ている間も動画が生成され続けるので、ユーザーに反応し、ユーザーが操作できる」とuRun共同創業者のKeegan McCallumは述べた。"
               },
               {
                 "t": "p",
-                "x": "推論コードは12月10日に公開され、続いて12月11日には、32GB メモリーを搭載したRTX 5090一枚で二つの動作モードを動かせるプリセットが追加された。プロジェクトが示したリアルタイムのベンチマークでは、低解像度の映像に四基、768p 出力に八基のGPUsを使った。"
+                "x": "uRunはライブキャラクター、インタラクティブなストーリー、ゲームへの活用を打ち出している。ただし利用は限られている。プレスリリースはパブリックプレビューとしているが、uRunのドキュメントではAPIはウェイトリスト制のプライベートプレビューだ。LTX-2.5はイスラエルのLightricksの動画AI部門であるLTXが開発し、8月にオープンウェイトで公開された。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "SenseTime新模型\n生成中途可改动作",
-          "body": "SenseNova Realita可凭一张图生成带音频的数字人，生成中可接受新动作指令。",
-          "mini_headline": "Realita实时调控数字人",
+          "headline": "uRun让LTX视频\n边生成边调整",
+          "body": "uRun以五秒为单位串流开源的LTX-2.5，新提示词可在生成中途改变方向。",
+          "mini_headline": "uRun实时引导LTX视频",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "San Francisco初创公司uRun已在其平台上加入开放权重AI视频模型LTX-2.5。uRun周一在新闻稿中表示，开发者可以流式传输视频，并在播放过程中改变其走向。"
               },
               {
                 "t": "p",
-                "x": "SenseTime发布了数字人模型SenseNova Realita，可根据一张参考图像生成同步的视频和音频，并在生成过程中接受新的动作指令。该模型基于MiniMax H3构建，以小片段形式持续输出视频流，无需重新开始视频即可改变虚拟形象的动作。"
+                "x": "大多数AI视频模型返回的是一个成品文件。在uRun的实时会话中，LTX-2.5会连同声音一起，每次持续生成约五秒的视频。引导并非即时生效：根据uRun的文档，新提示词只从下一个五秒片段开始生效，视频分辨率为540p，帧率最高每秒24帧。"
               },
               {
                 "t": "p",
-                "x": "全局提示词负责保持角色和场景，单独的指令则在连续的17帧片段中引导动作，按每秒24帧计算约为0.71秒。该项目支持音频驱动的动画，也支持根据文本和参考声音生成语音与视频。SenseTime展示了连续24小时生成过程中的样例。"
+                "x": "“大多数视频模型仍然只是交给你一个文件。在uRun上使用LTX-2.5，视频会在有人观看时持续生成，因此它能作出反应，也能由用户引导。”uRun联合创始人Keegan McCallum说。"
               },
               {
                 "t": "p",
-                "x": "推理代码于12月10日公开，12月11日又发布了预设，可在单张32GB 显存的RTX 5090上运行两种工作模式。项目公布的实时基准测试中，较低分辨率视频使用四块GPUs，768p 输出则使用八块。"
+                "x": "uRun将其定位于实时角色、互动故事和游戏。目前访问受限：新闻稿称其为公开预览，但uRun的文档显示API处于需排队登记的私有预览阶段。LTX-2.5出自以色列Lightricks旗下视频AI部门LTX，于8月以开放权重形式发布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "SenseTime Realita redirige\navatares en plena generación",
-          "body": "SenseNova Realita anima un humano digital con audio a partir de una imagen y admite cambios de movimiento en curso.",
-          "mini_headline": "Realita dirige avatares en vivo",
+          "headline": "uRun deja guiar el video de LTX\nmientras aún se genera",
+          "body": "uRun transmite el modelo abierto LTX-2.5 de Lightricks en tramos de cinco segundos que un nuevo prompt puede redirigir.",
+          "mini_headline": "uRun guía el video de LTX en vivo",
           "full": {
-            "mode": "full",
+            "mode": "summary",
             "blocks": [
               {
-                "t": "video",
-                "src": "https://github.com/user-attachments/assets/ecbaaa2d-ac74-427e-93cc-aa27262e8ebf"
+                "t": "p",
+                "x": "La startup uRun, con sede en San Francisco, añadió a su plataforma LTX-2.5, un modelo de video con IA de pesos abiertos. Los desarrolladores pueden transmitir el video y cambiar su rumbo mientras se reproduce, según informó uRun el lunes en un comunicado de prensa."
               },
               {
                 "t": "p",
-                "x": "SenseTime ha lanzado SenseNova Realita, un modelo de humanos digitales que genera video y audio sincronizados a partir de una imagen de referencia y acepta nuevas instrucciones de movimiento durante la generación. Basado en MiniMax H3, produce un flujo continuo en pequeños segmentos, lo que permite cambiar las acciones de un avatar sin reiniciar el video."
+                "x": "La mayoría de los modelos de video con IA devuelven un archivo terminado. En las sesiones en vivo de uRun, LTX-2.5 sigue generando unos cinco segundos de video cada vez, con sonido. El control no es instantáneo: según la documentación de uRun, un nuevo prompt solo se aplica a partir del siguiente tramo de cinco segundos, y el video se reproduce a 540p y hasta 24 fotogramas por segundo."
               },
               {
                 "t": "p",
-                "x": "Un prompt global mantiene el personaje y la escena, mientras que instrucciones independientes guían el movimiento en segmentos sucesivos de 17 fotogramas, unos 0.71 segundos a 24 fotogramas por segundo. El proyecto admite animación impulsada por audio, así como generación de voz y video a partir de texto y una voz de referencia. SenseTime mostró muestras de una sesión de generación continua de 24 horas."
+                "x": "“La mayoría de los modelos de video todavía te entregan un archivo. Con LTX-2.5 en uRun, el video sigue generándose mientras alguien lo mira, así que puede reaccionar y el usuario puede guiarlo”, dijo Keegan McCallum, cofundador de uRun."
               },
               {
                 "t": "p",
-                "x": "El código de inferencia se publicó el 10 de diciembre, y el 11 de diciembre llegaron unos presets que permiten ejecutar dos modos de funcionamiento en una sola RTX 5090 con 32GB de memoria. Las pruebas de rendimiento en tiempo real que reporta el proyecto usaron cuatro GPUs para video de menor resolución u ocho para salida en 768p."
+                "x": "uRun lo presenta para personajes en vivo, historias interactivas y juegos. El acceso es limitado: el comunicado habla de una vista previa pública, pero la documentación de uRun indica que la API está en vista previa privada, con lista de espera. LTX-2.5 procede de LTX, la división de video con IA de la israelí Lightricks, y se publicó con pesos abiertos en agosto."
               }
             ]
           }
@@ -1251,15 +1241,15 @@
       }
     },
     {
-      "id": "pentera-big-game-ai-ad-challenge",
+      "id": "mai-festival-sardinia-shorts",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
-      "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
-      "mini_headline": "Pentera의 AI Big Game 광고",
+      "headline": "M.AI 영화제, 100편\nAI-made 단편 상영",
+      "body": "영화제는 104개국 출품작 2,896편에서 AI-made 단편 100편을 추렸다.",
+      "mini_headline": "M.AI 영화제, AI 단편 100편 상영",
       "tool": "Movies",
-      "source": "Motionographer",
-      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
+      "source": "AWN",
+      "url": "https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia",
       "accent": "#eb367f",
       "motif": "frame",
       "full": {
@@ -1267,197 +1257,179 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+            "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+            "cap": "M.AI International AI Short Film Festival"
           },
           {
             "t": "p",
-            "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge에서 Pentera Apps용 30초 AI-generated 광고를 공모하고, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
+            "x": "제1회 M.AI International AI Short Film Festival이 금요일 이탈리아 사르데냐섬 칼리아리에서 막을 올린다. 104개 국가·지역에서 들어온 2,896편 가운데 인공지능으로 만든 단편 100편을 골랐다. 12월 18~20일 Sa Manifattura에서 열리며 입장은 무료다."
           },
           {
             "t": "p",
-            "x": "브리프의 주인공은 뜻밖의 인물이다. 개발자들이 어느 때보다 빠르게 코드를 내놓는 사이 웹 앱을 묵묵히 지키는 사람, AppSec 엔지니어다. Pentera가 원하는 건 재치 있고 따뜻하고 인간적인 작품이다. 후드 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 빼야 한다."
-          },
-          {
-            "t": "img",
-            "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+            "x": "“일부 작품이 일상을 그려내는 다정함은 미처 예상하지 못했습니다.” 예술감독 Carolina Melis의 말이다. 그는 영화제 집행위원장 Graziano Di Paola, 국제 심사위원단과 함께 상영작을 추렸다."
           },
           {
             "t": "p",
-            "x": "출품작은 Pentera Apps 엔드 카드를 넣은 30초 길이로, 16:9 비율에 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올려 Pentera를 태그하고 #PenteraBigGameAd와 #PenteraApps를 단다. 심사는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 맡는다."
+            "x": "Melis는 13명 규모 심사위원단의 위원장이다. 심사위원단이 주는 상은 다섯 개이고, 최고상은 M.AI Grand Prix for Best AI Short Film(€1,500)이다. 출품작마다 사용한 도구와 모델, AI로 생성한 요소, 사람이 맡은 창작 역할을 적은 AI 사용 신고서가 함께 제출됐다."
           },
           {
             "t": "p",
-            "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자에게는 16인치 MacBook Pro가, 세 번째 입상자에게는 최대 $3,000 상당의 한 해 치 AI 영상 구독권이 돌아간다. 접수 마감은 12월 31일이다."
+            "x": "결선 진출작은 12월 20일 일요일 오후에 상영하고, 수상작은 같은 날 저녁 시상식 겸 폐막식에서 발표한다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Pentera invites AI filmmakers\nto make its Big Game ad",
-          "body": "Pentera will air a winning 30-second AI-generated spot on Big Game Sunday, with entries closing December 31.",
-          "mini_headline": "Pentera's AI Big Game ad",
+          "headline": "M.AI Festival brings 100\nAI-made shorts to Sardinia",
+          "body": "The festival picked 100 AI-made shorts from 2,896 entries across 104 countries for its December 18-20 run in Cagliari.",
+          "mini_headline": "M.AI Festival shows 100 AI shorts",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "Cybersecurity company Pentera is handing its Big Game commercial to an AI filmmaker. The Pentera Big Game Ad Challenge asks for a 30-second AI-generated spot for Pentera Apps, and the winning ad is planned to air on Big Game Sunday, February 14, 2027."
+                "x": "The first M.AI International AI Short Film Festival opens Friday in Cagliari, on the Italian island of Sardinia, with 100 shorts made using artificial intelligence, picked from 2,896 submissions from 104 countries and territories. The festival runs December 18-20 at Sa Manifattura. Admission is free."
               },
               {
                 "t": "p",
-                "x": "The brief puts an unlikely hero at the center: the AppSec engineer, one of the quiet people who keep web apps safe while developers ship code faster than ever. Pentera wants the work witty, warm and human. No hooded hackers, no code rain, no doom."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "\"What I hadn't anticipated was the tenderness with which some of these films portray everyday life,\" said artistic director Carolina Melis, who picked the lineup with festival director Graziano Di Paola and the international jury."
               },
               {
                 "t": "p",
-                "x": "Entries run 30 seconds, including the Pentera Apps end card, in 16:9 at 1920×1080 or higher, with English voiceover or dialogue. Filmmakers post their spot on LinkedIn, tag Pentera, and add #PenteraBigGameAd and #PenteraApps. Judges include Pentera’s CMO and Creative Director, a Video Partnership Manager at Google and the Director of Creative AI at Artlist."
+                "x": "Melis chairs the 13-member jury, which gives five awards, led by the M.AI Grand Prix for Best AI Short Film (€1,500). Each short came with an AI use declaration listing the tools and models, which elements were AI generated and who filled the human creative roles."
               },
               {
                 "t": "p",
-                "x": "First place earns airtime before the Big Game, a $3,000 prize and creator credit. Second place wins a 16-inch MacBook Pro, and third a year of AI video subscriptions worth up to $3,000. Entries close December 31."
+                "x": "The finalists screen Sunday afternoon, December 20, and the winners are announced that evening at the awards and closing ceremony."
               }
             ]
           }
         },
         "ko": {
-          "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
-          "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
-          "mini_headline": "Pentera의 AI Big Game 광고",
+          "headline": "M.AI 영화제, 100편\nAI-made 단편 상영",
+          "body": "영화제는 104개국 출품작 2,896편에서 AI-made 단편 100편을 추렸다.",
+          "mini_headline": "M.AI 영화제, AI 단편 100편 상영",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge에서 Pentera Apps용 30초 AI-generated 광고를 공모하고, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
+                "x": "제1회 M.AI International AI Short Film Festival이 금요일 이탈리아 사르데냐섬 칼리아리에서 막을 올린다. 104개 국가·지역에서 들어온 2,896편 가운데 인공지능으로 만든 단편 100편을 골랐다. 12월 18~20일 Sa Manifattura에서 열리며 입장은 무료다."
               },
               {
                 "t": "p",
-                "x": "브리프의 주인공은 뜻밖의 인물이다. 개발자들이 어느 때보다 빠르게 코드를 내놓는 사이 웹 앱을 묵묵히 지키는 사람, AppSec 엔지니어다. Pentera가 원하는 건 재치 있고 따뜻하고 인간적인 작품이다. 후드 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 빼야 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“일부 작품이 일상을 그려내는 다정함은 미처 예상하지 못했습니다.” 예술감독 Carolina Melis의 말이다. 그는 영화제 집행위원장 Graziano Di Paola, 국제 심사위원단과 함께 상영작을 추렸다."
               },
               {
                 "t": "p",
-                "x": "출품작은 Pentera Apps 엔드 카드를 넣은 30초 길이로, 16:9 비율에 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올려 Pentera를 태그하고 #PenteraBigGameAd와 #PenteraApps를 단다. 심사는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 맡는다."
+                "x": "Melis는 13명 규모 심사위원단의 위원장이다. 심사위원단이 주는 상은 다섯 개이고, 최고상은 M.AI Grand Prix for Best AI Short Film(€1,500)이다. 출품작마다 사용한 도구와 모델, AI로 생성한 요소, 사람이 맡은 창작 역할을 적은 AI 사용 신고서가 함께 제출됐다."
               },
               {
                 "t": "p",
-                "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자에게는 16인치 MacBook Pro가, 세 번째 입상자에게는 최대 $3,000 상당의 한 해 치 AI 영상 구독권이 돌아간다. 접수 마감은 12월 31일이다."
+                "x": "결선 진출작은 12월 20일 일요일 오후에 상영하고, 수상작은 같은 날 저녁 시상식 겸 폐막식에서 발표한다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Big Game広告を\nAI作家に託すPentera",
-          "body": "Penteraは30秒のAI広告の優勝作をBig Game Sundayに放映する。",
-          "mini_headline": "PenteraのAI Big Game広告",
+          "headline": "M.AI映画祭に100本\nAI-made短編が集結",
+          "body": "M.AI映画祭は104カ国の応募2,896本からAI-made短編100本を選んだ。",
+          "mini_headline": "M.AI映画祭、AI短編100本を上映",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "サイバーセキュリティ企業のPenteraは、Big Gameのテレビ広告をAI映像作家に任せる。「Pentera Big Game Ad Challenge」はPentera Apps向けの30秒のAI-generated広告を募集しており、優勝作は2027年2月14日のBig Game Sundayに放映される予定だ。"
+                "x": "第1回M.AI International AI Short Film Festivalが金曜日、イタリア・サルデーニャ島のカリアリで開幕する。104の国と地域から寄せられた2,896本の応募作から、人工知能を使って制作された短編100本を選んだ。会期は12月18〜20日、会場はSa Manifatturaで、入場は無料だ。"
               },
               {
                 "t": "p",
-                "x": "ブリーフが主役に据えるのは意外な人物、AppSecエンジニアだ。開発者がかつてない速さでコードを出荷するなか、ウェブアプリの安全を静かに守る人々の一人である。Penteraが求めるのは、機知に富み、温かく、人間味のある作品だ。フードをかぶったハッカーも、流れ落ちるコードも、破滅の気配もいらない。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "「予想していなかったのは、いくつかの作品が日常を描くときの優しさだった」と、芸術監督のCarolina Melisは語る。Melisは映画祭ディレクターのGraziano Di Paola、国際審査員団とともに上映作を選んだ。"
               },
               {
                 "t": "p",
-                "x": "応募作はPentera Appsのエンドカードを含めて30秒、16:9 で1920×1080 以上、英語のナレーションまたはせりふ付きとする。制作者はLinkedInに作品を投稿し、Penteraをタグ付けして#PenteraBigGameAdと#PenteraAppsを付ける。審査員には、PenteraのCMOとCreative Director、GoogleのVideo Partnership Manager、ArtlistのDirector of Creative AIが名を連ねる。"
+                "x": "Melisは13人の審査員団の委員長を務め、審査員団は五つの賞を授与する。その筆頭がM.AI Grand Prix for Best AI Short Film(€1,500)だ。各作品には、使用したツールとモデル、AIで生成した要素、人間が担った創作上の役割を記したAI使用申告書が添えられた。"
               },
               {
                 "t": "p",
-                "x": "優勝者にはBig Game前の放映枠、$3,000 の賞金、クリエイタークレジットが与えられる。準優勝者には16インチのMacBook Pro、三位には最大$3,000 相当の一年分のAI動画サブスクリプションが贈られる。応募は12月31日に締め切られる。"
+                "x": "最終候補作は12月20日日曜日の午後に上映され、受賞作は同日夜の授賞式兼閉会式で発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pentera征集AI\n制作Big Game广告",
-          "body": "Pentera将在Big Game Sunday播出30秒AI获胜广告，12月31日截止。",
-          "mini_headline": "Pentera的AI Big Game广告",
+          "headline": "M.AI电影节带来100部\nAI-made短片登陆撒丁岛",
+          "body": "M.AI电影节从104个国家的2,896部投稿中选出100部AI-made短片。",
+          "mini_headline": "M.AI电影节放映100部AI短片",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "网络安全公司Pentera把自家的Big Game广告交给AI电影人来做。Pentera Big Game Ad Challenge为Pentera Apps征集30秒的AI-generated广告，获胜作品计划于2027年2月14日Big Game Sunday播出。"
+                "x": "首届M.AI International AI Short Film Festival周五在意大利撒丁岛的卡利亚里开幕，展映100部借助人工智能制作的短片，它们选自来自104个国家和地区的2,896部投稿作品。电影节于12月18日至20日在Sa Manifattura举行，免费入场。"
               },
               {
                 "t": "p",
-                "x": "此次创意简报把一位意想不到的主角放在中心：AppSec工程师。在开发者以前所未有的速度交付代码时，正是这些默默无闻的人守护着网络应用的安全。Pentera希望作品诙谐、温暖、有人情味，不要戴兜帽的黑客，不要代码雨，也不要末日氛围。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“我没有预料到的是，其中一些影片描绘日常生活时流露出的温柔。”艺术总监Carolina Melis说。她与电影节总监Graziano Di Paola及国际评审团共同选出了参展片单。"
               },
               {
                 "t": "p",
-                "x": "参赛作品时长30秒，须包含Pentera Apps片尾卡，画幅16:9，分辨率1920×1080 或更高，配英语旁白或对白。创作者需将作品发布到LinkedIn，标记Pentera，并加上#PenteraBigGameAd和#PenteraApps。评委包括Pentera的CMO和Creative Director、Google的Video Partnership Manager，以及Artlist的Director of Creative AI。"
+                "x": "Melis担任由13名成员组成的评审团主席，评审团将颁发五个奖项，其中最高奖为M.AI Grand Prix for Best AI Short Film（€1,500）。每部短片都附有一份AI使用声明，列出所用工具和模型、哪些元素由AI生成，以及由谁承担人类创作角色。"
               },
               {
                 "t": "p",
-                "x": "第一名将获得Big Game前的播出时段、$3,000 奖金和创作者署名。第二名可获16英寸MacBook Pro，第三名可获价值最高$3,000 的一年AI视频订阅。投稿截止日期为12月31日。"
+                "x": "入围作品将于12月20日周日下午放映，获奖名单当晚在颁奖暨闭幕典礼上公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pentera busca cineastas de AI\npara su anuncio del Big Game",
-          "body": "Pentera emitirá en el Big Game Sunday un anuncio AI-generated de 30 segundos, con plazo hasta el 31 de diciembre.",
-          "mini_headline": "El anuncio de AI de Pentera para el Big Game",
+          "headline": "M.AI Festival lleva 100 cortos\nAI-made a Cerdeña",
+          "body": "El festival eligió 100 cortos AI-made de 2,896 obras de 104 países para Cagliari, del 18 al 20 de diciembre.",
+          "mini_headline": "M.AI Festival proyecta 100 cortos con IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "La empresa de ciberseguridad Pentera confía su anuncio del Big Game a un cineasta que trabaje con AI. El Pentera Big Game Ad Challenge pide un spot AI-generated de 30 segundos para Pentera Apps, y está previsto que el anuncio ganador se emita en el Big Game Sunday, el 14 de febrero de 2027."
+                "x": "El primer M.AI International AI Short Film Festival abre el viernes en Cagliari, en la isla italiana de Cerdeña, con 100 cortometrajes hechos con inteligencia artificial, seleccionados entre 2,896 obras presentadas desde 104 países y territorios. El festival se celebra del 18 al 20 de diciembre en Sa Manifattura. La entrada es gratuita."
               },
               {
                 "t": "p",
-                "x": "El brief sitúa en el centro a un héroe inesperado: el ingeniero de AppSec, una de esas personas discretas que mantienen seguras las aplicaciones web mientras los desarrolladores publican código más rápido que nunca. Pentera quiere una pieza ingeniosa, cálida y humana. Nada de hackers con capucha, ni lluvia de código, ni catastrofismo."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“Lo que no había previsto era la ternura con la que algunas de estas películas retratan la vida cotidiana”, dijo la directora artística Carolina Melis, que eligió la programación junto con el director del festival, Graziano Di Paola, y el jurado internacional."
               },
               {
                 "t": "p",
-                "x": "Las piezas deben durar 30 segundos, incluido el cierre de Pentera Apps, en formato 16:9 a 1920×1080 o superior, con locución o diálogos en inglés. Los cineastas publican su spot en LinkedIn, etiquetan a Pentera y añaden #PenteraBigGameAd y #PenteraApps. El jurado incluye al CMO y al Creative Director de Pentera, a un Video Partnership Manager de Google y al Director of Creative AI de Artlist."
+                "x": "Melis preside el jurado de 13 miembros, que entrega cinco premios, encabezados por el M.AI Grand Prix for Best AI Short Film (€1,500). Cada corto se presentó con una declaración de uso de IA que detallaba las herramientas y los modelos, qué elementos se generaron con IA y quién asumió los roles creativos humanos."
               },
               {
                 "t": "p",
-                "x": "El primer puesto obtiene tiempo de emisión antes del Big Game, un premio de $3,000 y crédito como creador. El segundo puesto gana un MacBook Pro de 16 pulgadas, y el tercero, un año de suscripciones de video con AI por valor de hasta $3,000. El plazo de inscripción cierra el 31 de diciembre."
+                "x": "Los finalistas se proyectan la tarde del domingo 20 de diciembre, y los ganadores se anuncian esa misma noche en la ceremonia de premios y clausura."
               }
             ]
           }
@@ -1465,137 +1437,125 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "Pentera 빅게임 광고\nAI 영화인에게 공모",
-          "body": "Pentera가 30초 AI 광고 우승작을 Big Game 당일 방영한다.",
-          "mini_headline": "Pentera의 AI Big Game 광고",
+          "headline": "M.AI 영화제, 100편\nAI-made 단편 상영",
+          "body": "영화제는 104개국 출품작 2,896편 중 AI-made 단편 100편을 골랐다.",
+          "mini_headline": "M.AI 영화제, AI 단편 100편 상영",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "사이버보안 기업 Pentera가 Big Game 광고를 AI 영화인에게 맡긴다. Pentera Big Game Ad Challenge는 Pentera Apps를 위한 30초 분량의 AI-generated 광고를 공모하며, 우승작은 2027년 2월 14일 Big Game Sunday에 방영할 예정이다."
+                "x": "제1회 M.AI International AI Short Film Festival이 금요일 이탈리아 사르데냐섬의 칼리아리에서 개막한다. 104개 국가와 지역에서 접수된 2,896편 가운데 인공지능으로 만든 단편 100편을 골랐다. 영화제는 12월 18~20일 Sa Manifattura에서 열리며 입장은 무료다."
               },
               {
                 "t": "p",
-                "x": "브리프는 뜻밖의 주인공을 중심에 둔다. 개발자들이 그 어느 때보다 빠르게 코드를 내놓는 동안 웹 앱을 조용히 지키는 사람, 바로 AppSec 엔지니어다. Pentera는 재치 있고 따뜻하며 인간적인 작품을 원한다. 후드를 쓴 해커도, 쏟아지는 코드도, 파멸의 분위기도 없어야 한다."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“일부 작품이 일상을 그려내는 다정함은 미처 예상하지 못했습니다.” 예술감독 Carolina Melis의 말이다. 그는 영화제 집행위원장 Graziano Di Paola, 국제 심사위원단과 함께 상영작을 골랐다."
               },
               {
                 "t": "p",
-                "x": "출품작은 Pentera Apps 엔드 카드를 포함해 30초 길이에, 16:9 비율과 1920×1080 이상 해상도, 영어 보이스오버나 대사를 갖춰야 한다. 참가자는 LinkedIn에 광고를 올리고 Pentera를 태그한 뒤 #PenteraBigGameAd와 #PenteraApps를 붙인다. 심사위원으로는 Pentera의 CMO와 Creative Director, Google의 Video Partnership Manager, Artlist의 Director of Creative AI가 참여한다."
+                "x": "Melis는 13명으로 구성된 심사위원단의 위원장을 맡는다. 심사위원단은 다섯 개 상을 수여하며, 그중 최고상은 M.AI Grand Prix for Best AI Short Film(€1,500)이다. 모든 출품작에는 사용한 도구와 모델, AI로 생성한 요소, 사람이 맡은 창작 역할을 적은 AI 사용 신고서가 함께 제출됐다."
               },
               {
                 "t": "p",
-                "x": "우승자는 Big Game 직전 방영 시간과 상금 $3,000, 제작자 크레딧을 받는다. 준우승자는 16인치 MacBook Pro를, 세 번째 입상자는 최대 $3,000 상당의 한 해 치 AI 영상 구독권을 받는다. 접수는 12월 31일 마감한다."
+                "x": "결선 진출작은 12월 20일 일요일 오후에 상영되고, 수상작은 그날 저녁 시상식 겸 폐막식에서 발표된다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "Big Game広告を\nAI作家に託すPentera",
-          "body": "Penteraは30秒のAI広告の優勝作をBig Game Sundayに放映する。",
-          "mini_headline": "PenteraのAI Big Game広告",
+          "headline": "M.AI映画祭に100本\nAI-made短編が集結",
+          "body": "M.AI映画祭は104カ国の応募2,896本からAI-made短編100本を選んだ。",
+          "mini_headline": "M.AI映画祭、AI短編100本を上映",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "サイバーセキュリティ企業のPenteraは、Big Gameのテレビ広告をAI映像作家に任せる。「Pentera Big Game Ad Challenge」はPentera Apps向けの30秒のAI-generated広告を募集しており、優勝作は2027年2月14日のBig Game Sundayに放映される予定だ。"
+                "x": "第1回M.AI International AI Short Film Festivalが金曜日、イタリア・サルデーニャ島のカリアリで開幕する。104の国と地域から寄せられた2,896本の応募作から、人工知能を使って制作された短編100本を選んだ。会期は12月18〜20日、会場はSa Manifatturaで、入場は無料だ。"
               },
               {
                 "t": "p",
-                "x": "ブリーフが主役に据えるのは意外な人物、AppSecエンジニアだ。開発者がかつてない速さでコードを出荷するなか、ウェブアプリの安全を静かに守る人々の一人である。Penteraが求めるのは、機知に富み、温かく、人間味のある作品だ。フードをかぶったハッカーも、流れ落ちるコードも、破滅の気配もいらない。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "「予想していなかったのは、いくつかの作品が日常を描くときの優しさだった」と、芸術監督のCarolina Melisは語る。Melisは映画祭ディレクターのGraziano Di Paola、国際審査員団とともに上映作を選んだ。"
               },
               {
                 "t": "p",
-                "x": "応募作はPentera Appsのエンドカードを含めて30秒、16:9 で1920×1080 以上、英語のナレーションまたはせりふ付きとする。制作者はLinkedInに作品を投稿し、Penteraをタグ付けして#PenteraBigGameAdと#PenteraAppsを付ける。審査員には、PenteraのCMOとCreative Director、GoogleのVideo Partnership Manager、ArtlistのDirector of Creative AIが名を連ねる。"
+                "x": "Melisは13人の審査員団の委員長を務め、審査員団は五つの賞を授与する。その筆頭がM.AI Grand Prix for Best AI Short Film(€1,500)だ。各作品には、使用したツールとモデル、AIで生成した要素、人間が担った創作上の役割を記したAI使用申告書が添えられた。"
               },
               {
                 "t": "p",
-                "x": "優勝者にはBig Game前の放映枠、$3,000 の賞金、クリエイタークレジットが与えられる。準優勝者には16インチのMacBook Pro、三位には最大$3,000 相当の一年分のAI動画サブスクリプションが贈られる。応募は12月31日に締め切られる。"
+                "x": "最終候補作は12月20日日曜日の午後に上映され、受賞作は同日夜の授賞式兼閉会式で発表される。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "Pentera征集AI\n制作Big Game广告",
-          "body": "Pentera将在Big Game Sunday播出30秒AI获胜广告，12月31日截止。",
-          "mini_headline": "Pentera的AI Big Game广告",
+          "headline": "M.AI电影节带来100部\nAI-made短片登陆撒丁岛",
+          "body": "M.AI电影节从104个国家的2,896部投稿中选出100部AI-made短片。",
+          "mini_headline": "M.AI电影节放映100部AI短片",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "网络安全公司Pentera把自家的Big Game广告交给AI电影人来做。Pentera Big Game Ad Challenge为Pentera Apps征集30秒的AI-generated广告，获胜作品计划于2027年2月14日Big Game Sunday播出。"
+                "x": "首届M.AI International AI Short Film Festival周五在意大利撒丁岛的卡利亚里开幕，展映100部借助人工智能制作的短片，它们选自来自104个国家和地区的2,896部投稿作品。电影节于12月18日至20日在Sa Manifattura举行，免费入场。"
               },
               {
                 "t": "p",
-                "x": "此次创意简报把一位意想不到的主角放在中心：AppSec工程师。在开发者以前所未有的速度交付代码时，正是这些默默无闻的人守护着网络应用的安全。Pentera希望作品诙谐、温暖、有人情味，不要戴兜帽的黑客，不要代码雨，也不要末日氛围。"
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“我没有预料到的是，其中一些影片描绘日常生活时流露出的温柔。”艺术总监Carolina Melis说。她与电影节总监Graziano Di Paola及国际评审团共同选出了参展片单。"
               },
               {
                 "t": "p",
-                "x": "参赛作品时长30秒，须包含Pentera Apps片尾卡，画幅16:9，分辨率1920×1080 或更高，配英语旁白或对白。创作者需将作品发布到LinkedIn，标记Pentera，并加上#PenteraBigGameAd和#PenteraApps。评委包括Pentera的CMO和Creative Director、Google的Video Partnership Manager，以及Artlist的Director of Creative AI。"
+                "x": "Melis担任由13名成员组成的评审团主席，评审团将颁发五个奖项，其中最高奖为M.AI Grand Prix for Best AI Short Film（€1,500）。每部短片都附有一份AI使用声明，列出所用工具和模型、哪些元素由AI生成，以及由谁承担人类创作角色。"
               },
               {
                 "t": "p",
-                "x": "第一名将获得Big Game前的播出时段、$3,000 奖金和创作者署名。第二名可获16英寸MacBook Pro，第三名可获价值最高$3,000 的一年AI视频订阅。投稿截止日期为12月31日。"
+                "x": "入围作品将于12月20日周日下午放映，获奖名单当晚在颁奖暨闭幕典礼上公布。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Pentera busca cineastas de AI\npara su anuncio del Big Game",
-          "body": "Pentera emitirá en el Big Game Sunday un anuncio AI-generated de 30 segundos, con plazo hasta el 31 de diciembre.",
-          "mini_headline": "El anuncio de AI de Pentera para el Big Game",
+          "headline": "M.AI Festival lleva 100 cortos\nAI-made a Cerdeña",
+          "body": "El festival eligió 100 cortos AI-made de 2,896 obras de 104 países para Cagliari, del 18 al 20 de diciembre.",
+          "mini_headline": "M.AI Festival proyecta 100 cortos con IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?resize=850%2C444&quality=89&ssl=1"
+                "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+                "cap": "M.AI International AI Short Film Festival"
               },
               {
                 "t": "p",
-                "x": "La empresa de ciberseguridad Pentera confía su anuncio del Big Game a un cineasta que trabaje con AI. El Pentera Big Game Ad Challenge pide un spot AI-generated de 30 segundos para Pentera Apps, y está previsto que el anuncio ganador se emita en el Big Game Sunday, el 14 de febrero de 2027."
+                "x": "El primer M.AI International AI Short Film Festival abre el viernes en Cagliari, en la isla italiana de Cerdeña, con 100 cortometrajes hechos con inteligencia artificial, seleccionados entre 2,896 obras presentadas desde 104 países y territorios. El festival se celebra del 18 al 20 de diciembre en Sa Manifattura. La entrada es gratuita."
               },
               {
                 "t": "p",
-                "x": "El brief sitúa en el centro a un héroe inesperado: el ingeniero de AppSec, una de esas personas discretas que mantienen seguras las aplicaciones web mientras los desarrolladores publican código más rápido que nunca. Pentera quiere una pieza ingeniosa, cálida y humana. Nada de hackers con capucha, ni lluvia de código, ni catastrofismo."
-              },
-              {
-                "t": "img",
-                "src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge-2.jpg?resize=850%2C444&quality=89&ssl=1"
+                "x": "“Lo que no había previsto era la ternura con la que algunas de estas películas retratan la vida cotidiana”, dijo la directora artística Carolina Melis, que eligió la programación junto con el director del festival, Graziano Di Paola, y el jurado internacional."
               },
               {
                 "t": "p",
-                "x": "Las piezas deben durar 30 segundos, incluido el cierre de Pentera Apps, en formato 16:9 a 1920×1080 o superior, con locución o diálogos en inglés. Los cineastas publican su spot en LinkedIn, etiquetan a Pentera y añaden #PenteraBigGameAd y #PenteraApps. El jurado incluye al CMO y al Creative Director de Pentera, a un Video Partnership Manager de Google y al Director of Creative AI de Artlist."
+                "x": "Melis preside el jurado de 13 miembros, que entrega cinco premios, encabezados por el M.AI Grand Prix for Best AI Short Film (€1,500). Cada corto se presentó con una declaración de uso de IA que detallaba las herramientas y los modelos, qué elementos se generaron con IA y quién asumió los roles creativos humanos."
               },
               {
                 "t": "p",
-                "x": "El primer puesto obtiene tiempo de emisión antes del Big Game, un premio de $3,000 y crédito como creador. El segundo puesto gana un MacBook Pro de 16 pulgadas, y el tercero, un año de suscripciones de video con AI por valor de hasta $3,000. El plazo de inscripción cierra el 31 de diciembre."
+                "x": "Los finalistas se proyectan la tarde del domingo 20 de diciembre, y los ganadores se anuncian esa misma noche en la ceremonia de premios y clausura."
               }
             ]
           }

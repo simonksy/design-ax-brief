@@ -1,86 +1,166 @@
 {
   "section": "medicine",
-  "now_iso": "2026-12-14T22:54:53Z",
+  "now_iso": "2026-12-16T00:06:20Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
-      "source": "STAT",
+      "title": "CMS touts early success of AI prior auth model but patient impact remains unclear",
+      "url": "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear",
+      "source": "Fierce Healthcare",
       "category": "medicine",
-      "published_iso": "2026-12-14T09:30:00+00:00",
-      "excerpt": "Parkland Health, the Dallas public safety-net system, has spent two years tracking a \"fingerprint\" of its generative-AI clinical tools (message volume, character counts) to catch drift, as STAT examines whether resource-strapped safety-net hospitals can deploy AI safely.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+      "published_iso": "2026-12-15T15:45:00-05:00",
+      "excerpt": "The Centers for Medicare and Medicaid Services is touting the first six months of its technology-assisted prior authorization model as an early success in reducing unnecessary Medicare services and",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/ai-powered_prior_authorization.png?VersionId=88PSpY06qSRagS0gv6wl_CUyX8fCP7ry"
+    },
+    {
+      "title": "AMA issues guidance on healthcare AI regulatory sandboxes, including 6 ‘core elements’",
+      "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
+      "source": "Fierce Healthcare",
+      "category": "medicine",
+      "published_iso": "2026-12-15T14:00:00-05:00",
+      "excerpt": "The American Medical Association (AMA) issued a series of recommendations for healthcare artificial intelligence regulatory sandboxes in its latest guidance for the rapidly evolving technology.&nbs",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-2213516421.jpg?VersionId=U5QE_Dmok9M1nug8oF6PTBQ9mQrqr8ps"
+    },
+    {
+      "title": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
+      "source": "Fierce Healthcare",
+      "category": "medicine",
+      "published_iso": "2026-12-15T08:30:00-05:00",
+      "excerpt": "Clinical AI platform Abridge rolled out a new desktop experience that combines traditional medical dictation, AI-generated clinical notes and an AI-powered clinical assistant into one platform.&nbs",
+      "og_image": "https://qtxasset.com/quartz/qcloud5/media/image/gettyimages-905898428.jpg?VersionId=WNix4kP_AhTcMDUiqSDBuz.9SDJXpm3d"
+    },
+    {
+      "title": "How AMA and the Federation of State Medical Boards Differ When it Comes to Regulating AI",
+      "url": "https://medcitynews.com/2026/12/how-ama-and-the-federation-of-state-medical-boards-differ-when-it-comes-to-regulating-ai/",
+      "source": "MedCity News",
+      "category": "medicine",
+      "published_iso": "2026-12-15T10:00:00+00:00",
+      "excerpt": "The American Medical Association and the Federation of State Medical Boards have both issued recommendations and draft guidance on how AI should be regulated. Here's how the two documents differ.",
+      "og_image": "https://medcitynews.com/wp-content/uploads/sites/7/2026/09/GettyImages-2217168478.jpg",
       "history_match": {
-        "score": 0.15,
-        "date": "2026-11-25",
-        "url": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/",
-        "title": "AI can analyze X-rays and CT scans to draft radiology reports. Will it make care better, safer?",
+        "score": 0.224,
+        "date": "2026-12-11",
+        "url": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+        "title": "State medical board group proposes framework for overseeing clinical AI",
         "band": "related"
       }
     },
     {
-      "title": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
-      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
-      "source": "STAT",
+      "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+      "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+      "source": "Healthcare Dive",
       "category": "medicine",
-      "published_iso": "2026-12-09T19:41:20+00:00",
-      "excerpt": "Federal and state officials acknowledged the confusion over who regulates autonomous AI tools in health care, but offered no immediate solutions.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/12/ai_summit_2026-1776-1024x576.jpg"
-    },
-    {
-      "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
-      "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/",
-      "source": "STAT",
-      "category": "medicine",
-      "published_iso": "2026-12-08T14:39:00+00:00",
-      "excerpt": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
-      "og_image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2280225436-1024x576.jpg"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
-      "category": "medicine",
-      "published_iso": "2026-12-14T05:00:00-05:00",
-      "excerpt": "Startups pay physicians about $500 an hour to be interviewed so they can train AI clones of individual doctors that pharma companies poll for market research on prescribing decisions; early tests raise questions about how faithfully the clones reproduce the real doctors.",
-      "og_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
-    },
-    {
-      "title": "Real-time environmental intelligence and conversational AI for allergic rhinitis management: a propensity score-matched evaluation of ENTenna",
-      "url": "https://www.nature.com/articles/s41746-026-03513-5",
-      "source": "npj Digital Medicine",
-      "category": "medicine",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "excerpt": "Allergic rhinitis (AR) is a chronic, environmentally driven condition whose symptoms fluctuate with exposures, yet conventional episodic management often fails to support continuous self-care. AI advances, particularly large language models and multimodal data integration, offer opportunities for ad",
+      "published_iso": "2026-12-15T10:48:52-05:00",
+      "excerpt": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology’s impact on healthcare costs.",
       "og_image": null
     },
     {
-      "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
-      "url": "https://www.nature.com/articles/s41746-026-03577-3",
-      "source": "npj Digital Medicine",
+      "title": "Artera AI Test Refines Recurrence Risk Assessment in HR+ Breast Cancer",
+      "url": "https://www.targetedonc.com/view/artera-mmai-validation-tailorx-breast-cancer-recurrence-risk",
+      "source": "Targeted Oncology",
       "category": "medicine",
-      "published_iso": "2026-12-14T00:00:00Z",
-      "excerpt": "We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform. Integration, resource planning and feedback capture remain constraints alongside model validation. At one center, nine angiography models ran in the background, with expected finite quantitative o",
-      "og_image": null
+      "published_iso": "2026-12-15T19:00:00Z",
+      "excerpt": "Rima Patel, MD, discusses TAILORx findings validating Artera AI for recurrence risk assessment in HR-positive, HER2-negative breast cancer.",
+      "og_image": "https://cdn.sanity.io/images/0vv8moc6/targetedonc/9324ddbdcbaad04d119f1948ddc065bff1c24700-1920x1080.png?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+      "history_match": {
+        "score": 0.258,
+        "date": "2026-12-09",
+        "url": "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-to-present-breast-cancer-research-at-the-2026-san-antonio-breast-cancer-symposium",
+        "title": "Mount Sinai at SABCS 2026: external TAILORx validation of Artera multimodal AI digital pathology for distant metastasis and late recurrence",
+        "band": "related"
+      }
     },
     {
-      "title": "Multimodal learning analytics with AI-derived image assessment in ultrasound simulation training",
-      "url": "https://www.nature.com/articles/s41746-026-03643-w",
-      "source": "npj Digital Medicine",
+      "title": "DEXIS Receives FDA 510(k) Clearance for Expanded AI Capability in DTX Studio",
+      "url": "https://www.prnewswire.com/news-releases/dexis-receives-fda-510k-clearance-for-expanded-ai-capability-in-dtx-studio-302967051.html",
+      "source": "PR Newswire",
       "category": "medicine",
-      "published_iso": "2026-12-13T00:00:00Z",
-      "excerpt": "In this study we investigate how a post-hoc AI image classifier relates to trainee physiological and cognitive responses. We developed a simulation platform combining eye-tracking, galvanic skin response, and an explainable AI classifier, using retrospective data from 101 trainees and prospective ev",
-      "og_image": null
+      "published_iso": "2026-12-15T12:30:00Z",
+      "excerpt": "/PRNewswire/ -- DEXIS™, a global leader in dental imaging, intraoral scanning, and diagnostic software, today announced that it has received U.S. Food and Drug...",
+      "og_image": "https://mmx.prnewswire.com/media/MS1712484/Dexis-Logo.jpg?id=OA3130115&p=facebook",
+      "history_match": {
+        "score": 0.154,
+        "date": "2026-11-17",
+        "url": "https://orthotw.com/2026/11/naitive-receives-fda-510-k-clearance-for-osteosight-spine-extending-ai-enabled-opportunistic-bone-health-assessment-to-spine-and-chest-x-rays",
+        "title": "Naitive Receives FDA 510(k) Clearance for OsteoSight Spine, Extending AI-Enabled Opportunistic Bone Health Assessment to Spine and Chest X-rays",
+        "band": "related"
+      }
     },
     {
-      "title": "[Interview] Making chronic itch visible: Korean researchers turn to AI to improve eldercare",
-      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34188",
-      "source": "Korea Biomedical Review",
+      "title": "Rhythm AI Announces FDA Clearance for STAR Artemis™ Mapping System",
+      "url": "https://www.prnewswire.com/news-releases/rhythm-ai-announces-fda-clearance-for-star-artemis-mapping-system-302967096.html",
+      "source": "PR Newswire",
       "category": "medicine",
-      "published_iso": "2026-12-14T16:30:40+09:00",
-      "excerpt": "“An elderly woman tells me the itching is driving her crazy and scratches herself until she bleeds all night. Yet her skin looks perfectly normal. Unlike heart disease or diabetes, where blood tests give us hard numbers, itching is invisible, leaving doctors and patients equally frustrated. Older ad",
-      "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34188_37451_240_v150.jpg"
+      "published_iso": "2026-12-15T13:47:00Z",
+      "excerpt": "/PRNewswire/ -- Rhythm AI, a medtech company developing AI-powered mapping software for electrophysiologists (EPs) treating atrial fibrillation (AF), today...",
+      "og_image": "https://mmx.prnewswire.com/media/MS2053565/Rhythm-AI-RPA-Grouping-automatically-marks-STARburst-patterns-on-the-map.jpg?id=OA3130237&p=facebook"
+    },
+    {
+      "title": "A deep learning system for diagnosis of fifteen vitreoretinal disorders with multi-modal widefield imaging",
+      "url": "https://www.nature.com/articles/s41746-026-03699-8",
+      "source": "npj Digital Medicine",
+      "category": "medicine",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "excerpt": "Widefield (WF) fundus imaging is indispensable for vitreoretinal disorder diagnosis, motivating the development of a multi‑modal deep learning system (DLS) based on WF imaging. We developed and evaluated a multi-modal DLS that integrates WF color fundus photographs (CFP) and WF optical coherence tom",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03699-8/MediaObjects/41746_2026_3699_Fig1_HTML.png"
+    },
+    {
+      "title": "Development and multi-cohort validation of frailty screening from chest radiographs using deep learning",
+      "url": "https://www.nature.com/articles/s41746-026-03567-5",
+      "source": "npj Digital Medicine",
+      "category": "medicine",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "excerpt": "Frailty screening is critical for prevention but limited by resource-intensiveness; existing AI focuses on chronological age rather than direct assessment. We developed CXR-Frailty, a deep learning model to assess multidimensional frailty from routine chest radiographs. Following development using C",
+      "og_image": null,
+      "history_match": {
+        "score": 0.252,
+        "date": "2026-11-29",
+        "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2600590",
+        "title": "Opportunistic Risk Assessment of Major Osteoporotic Fractures from Routine Chest Radiographs Using Deep Learning",
+        "band": "related"
+      }
+    },
+    {
+      "title": "Clinically-grounded agentic AI for lung cancer care",
+      "url": "https://www.nature.com/articles/s41746-026-03470-z",
+      "source": "npj Digital Medicine",
+      "category": "medicine",
+      "published_iso": "2026-12-15T00:00:00Z",
+      "excerpt": "Lung cancer (LC) remains the leading cancer-related mortality cause worldwide. Artificial intelligence may support screening, diagnosis, and treatment, but LC care is fragmented across specialties, asynchronous data, and isolated tools. We propose a pathway-aware agentic clinical intelligence framew",
+      "og_image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03470-z/MediaObjects/41746_2026_3470_Fig1_HTML.png",
+      "history_match": {
+        "score": 0.171,
+        "date": "2026-12-02",
+        "url": "https://www.prnewswire.com/news-releases/artificial-intelligence-used-to-find-potential-lung-cancers-in-patients-not-being-screened-302954384.html",
+        "title": "Artificial Intelligence Used to Find Potential Lung Cancers in Patients Not Being Screened",
+        "band": "related"
+      }
+    },
+    {
+      "title": "의약품 개발에 AI 쓸 때 지켜야 할 원칙…식약처, 첫 가이드라인 제정",
+      "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045463",
+      "source": "청년의사",
+      "category": "medicine",
+      "published_iso": "2026-12-15T06:12:17+09:00",
+      "excerpt": "식품의약품안전처가 의약품 개발 과정에 인공지능(AI)을 활용할 때 지켜야 할 기본 원칙과 모델 신뢰성 평가 기준 등을 구체화했다. 업체가 AI를 안전하게 활용하도록 안내하기 위함이다.식약처 소속 식품의약품안전평가원은 의약품 개발 과정에서 AI를 안전하고 신뢰성 있게 쓰도록 주요 고려사항을 담은 '인공지능(AI)을 활용한 의약품 개발 시 고려사항'(민원인 안내서)을 지난 11일 제정했다고 밝혔다.가이드라인에는 AI 활용의 기본 원칙과 AI 모델 신뢰성 평가 방법, AI 모델 생애주기 관리, 규제기관과의 협의 방법 등이 담겼다. 부록에",
+      "og_image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045463_3049616_2850_v150.jpg",
+      "history_match": {
+        "score": 0.363,
+        "date": "2026-12-09",
+        "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172434",
+        "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…모델 신뢰성 평가에 방점",
+        "band": "related"
+      }
+    },
+    {
+      "title": "구급대원 음성 듣고 이송병원 추천까지…AI 구급차 서울 달린다",
+      "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045473",
+      "source": "청년의사",
+      "category": "medicine",
+      "published_iso": "2026-12-15T11:09:49+09:00",
+      "excerpt": "구급대원이 환자를 처치하는 동안 인공지능(AI)이 현장 대화를 기록하고 환자 중증도를 예측해 적정 이송병원까지 추천하는 시스템이 실제 구급차에 적용된다.세브란스병원 심장내과 장혁재 교수 연구팀은 소방청 연구개발(R&D) 과제로 개발한 '지능형 구급활동 지원 플랫폼'이 서울 서북권 구급현장에서 실증에 들어간다고 15일 밝혔다. 실증은 오는 2027년 12월 31일까지 진행된다.응급환자 생존율을 높이려면 구급현장에서 환자 상태를 신속하게 파악하고 적절한 의료기관으로 이송해야 한다. 그러나 구급대원은 환자 처치와 상태 평가, 구급활동일지",
+      "og_image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045473_3049634_2833_v150.jpg"
     },
     {
       "title": "병원 문 나선 환자, 누가 돌볼까…서울의료원 'AI 연속진료' 모색",
@@ -92,140 +172,86 @@
       "og_image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045457_3049604_1144_v150.jpg"
     },
     {
-      "title": "선진입 의료기술 후속 평가 ‘법적 분쟁’ 빈번...권리구제·제도 보완 과제",
-      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018856",
+      "title": "Lunit joins 700,000-woman UK trial to assess AI’s role in national breast screening",
+      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34191",
+      "source": "Korea Biomedical Review",
+      "category": "medicine",
+      "published_iso": "2026-12-15T11:23:35+09:00",
+      "excerpt": "Lunit said Tuesday it will participate in what is billed as the world’s largest clinical trial of AI in breast cancer screening, with nearly 700,000 women in the U.K. to be invited to participate.The trial, known as EDITH (Early Detection using Information Technology in Health), is backed by 10 mill",
+      "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34191_37455_2125_v150.jpg",
+      "history_match": {
+        "score": 0.316,
+        "date": "2026-11-24",
+        "url": "https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo",
+        "title": "Can AI spot breast cancer earlier? NHS launches world's largest trial to find out",
+        "band": "related"
+      }
+    },
+    {
+      "title": "[Interview] Making chronic itch visible: Korean researchers turn to AI to improve eldercare",
+      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34188",
+      "source": "Korea Biomedical Review",
+      "category": "medicine",
+      "published_iso": "2026-12-14T16:30:40+09:00",
+      "excerpt": "“An elderly woman tells me the itching is driving her crazy and scratches herself until she bleeds all night. Yet her skin looks perfectly normal. Unlike heart disease or diabetes, where blood tests give us hard numbers, itching is invisible, leaving doctors and patients equally frustrated. Older ad",
+      "og_image": "https://cdn.koreabiomed.com/news/thumbnail/202612/34188_37451_240_v150.jpg"
+    },
+    {
+      "title": "복지부, AI 기반 지역의료 수요예측·재난대응 시스템 개발 추진",
+      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018875",
       "source": "의학신문",
       "category": "medicine",
-      "published_iso": "2026-12-15T06:00:00+09:00",
-      "excerpt": "선진입·후평가로 현장에 들어온 의료기술이 후속 신의료기술평가 결과를 두고 법적 분쟁으로 번지는 가운데, 정부가 AI 의료기술의 건강보험 정식등재체계 마련에 착수해 제도 보완 필요성이 커지고 있다.",
-      "og_image": "https://cdn.bosa.co.kr/news/photo/202612/3018856_419667_1914.jpg"
+      "published_iso": "2026-12-15T20:00:00+09:00",
+      "excerpt": "정부가 인공지능(AI)과 보건의료데이터를 활용해 지역별 의료수요를 예측하고, 재난 발생 시 의료자원 배분과 환자 이송을 최적화하",
+      "og_image": "https://cdn.bosa.co.kr/news/photo/202612/3018875_419683_5352.jpg"
     },
     {
-      "title": "\"유방암 병리판독 맡긴 AI, 모델마다 판독 달라\"",
-      "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99517",
-      "source": "e-의료정보",
+      "title": "의료 AI, 임상 성과 기반 ‘기관 단위 보상’ 제언",
+      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018977",
+      "source": "의학신문",
       "category": "medicine",
-      "published_iso": "2026-12-14T08:29:44+09:00",
-      "excerpt": "상용 생성형 인공지능(AI)이 유방암 병리 이미지를 분석하는 과정에서 모델마다 서로 다른 판독 양상을 보이는 것으로 나타났다. 정확도가 높은 모델에서도 특정 암 유형을 놓치거나 실제 존재하지 않는 병리 소견을 제시하는 사례가 확인돼, 현 단계에서는 독립적인 진단 도구로 활용하기 어렵다",
-      "og_image": "https://cdn.kmedinfo.co.kr/news/thumbnail/202612/99517_63767_2928_v150.jpg"
-    },
-    {
-      "title": "코어라인소프트, 뇌출혈 AI 비급여 1년 더…연 6만건 사용",
-      "url": "https://www.dailypharm.com/user/news/345693",
-      "source": "데일리팜",
-      "category": "medicine",
-      "published_iso": "2026-12-14T11:19:44+09:00",
-      "excerpt": "코어라인소프트는 뇌출혈 판독 보조 소프트웨어 에이뷰 뉴로캐드(AVIEW NeuroCAD)의 비급여 사용 기간이 1년 연장됐다고 밝혔다. 올해 말 종료될 예정이었던 사용 기간이 늘면서 도입 의료기관은 2027년에도 비급여로 청구할 수 있게 됐다. 에이뷰 뉴로캐드는 조영제를 쓰지 않은 뇌 컴퓨터단층촬영(CT) 영상에서 뇌출혈 유무와 출혈량을 분석하고 판독 우선순위를 제시한다. 2023년 혁신…",
-      "og_image": "https://vod.dailypharm.com/new_dailypharm/news/thumbnail/2026/12/14/9558d474-6ba1-489f-9d8f-65936f5ec560.png"
-    },
-    {
-      "title": "The high-stakes public health implications of consumer generative AI",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00168-8/fulltext",
-      "source": "The Lancet Digital Health",
-      "category": "medicine",
-      "published_iso": "2026-12-14T09:41:24Z",
-      "excerpt": "Lancet Digital Health year-end editorial: consumer-facing generative AI moved faster than anticipated in 2026, with personal agents and health-specific hubs such as ChatGPT Health, raising high-stakes public health implications.",
-      "og_image": null
-    },
-    {
-      "title": "Alzheimer’s disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE)",
-      "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00057-9/fulltext",
-      "source": "The Lancet Digital Health",
-      "category": "medicine",
-      "published_iso": "2026-12-07T20:27:03Z",
-      "excerpt": "LATTE runs bias-calibrated federated target trial emulation across EHR networks without pooling data; in dementia prevention it flagged existing drug classes worth prioritising for prospective trials in patients with mild cognitive impairment.",
-      "og_image": null
-    },
-    {
-      "title": "From AI-ECG To Broader Clinical AI — Understanding the Downstream Consequences of Algorithm Error",
-      "url": "https://ai.nejm.org/doi/full/10.1056/AIp2600722",
-      "source": "NEJM AI",
-      "category": "medicine",
-      "published_iso": "2026-12-11T15:00:48Z",
-      "excerpt": "NEJM AI perspective using AI-ECG as a case to examine what happens downstream in clinical care when algorithm errors occur (false positives, cascades of testing), and implications for broader clinical AI.",
-      "og_image": null
-    },
-    {
-      "title": "Medical Admissions Essays and Generative Artificial Intelligence",
-      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.48801",
-      "source": "JAMA Network Open",
-      "category": "medicine",
-      "published_iso": "2026-12-11T16:30:18Z",
-      "excerpt": "JAMA Network Open study on generative AI use in medical school admissions essays (date verified via Crossref created).",
-      "og_image": null,
+      "published_iso": "2026-12-16T06:00:00+09:00",
+      "excerpt": "의료 AI의 임상 성과를 평가해 건강보험에서 의료기관 단위로 보상하자는 전문가의 제언이 나왔다.보건복지부 제약바이오산업과 임강섭",
+      "og_image": "https://cdn.bosa.co.kr/news/photo/202612/3018977_419793_5153.jpg",
       "history_match": {
-        "score": 0.248,
-        "date": "2026-11-21",
-        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.44315",
-        "title": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+        "score": 0.171,
+        "date": "2026-11-19",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3016746",
+        "title": "복지부, 의료기관 운영 AI도 성과보상 검토...\"효과 확인되면 신속 지급\"",
         "band": "related"
       }
     },
     {
-      "title": "AI scribes lost their edge. Now they’re trying on new identities",
-      "url": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
-      "source": "Endpoints News",
+      "title": "MRI 활용 3분 만에 ‘뇌 나이’ 예측 AI 개발",
+      "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018943",
+      "source": "의학신문",
       "category": "medicine",
-      "published_iso": "2026-12-10T14:00:46+00:00",
-      "excerpt": "AI scribe startups court insurers, pharma and billers as Microsoft and Epic grab 46% of a $950M market.",
-      "og_image": "https://endpoints.news/wp-content/uploads/2025/10/AI-health-shutterstock-1.jpg",
-      "history_match": {
-        "score": 0.15,
-        "date": "2026-12-10",
-        "url": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
-        "title": "Doximity unveils prior authorization feature for AI scribing tool",
-        "band": "related"
-      }
+      "published_iso": "2026-12-15T15:40:34+09:00",
+      "excerpt": "국내 연구팀이 뇌 자기공명영상(MRI)을 활용해 3분 이내에 개인의 뇌 나이를 예측하는 인공지능(AI) 모델을 개발하고 뇌 나이",
+      "og_image": "https://cdn.bosa.co.kr/news/photo/202612/3018943_419762_2642.jpg"
     },
     {
-      "title": "10 years of showing our work in health and AI",
-      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
-      "source": "Google",
+      "title": "\"돌봄의 빈틈 파고든 AI, 이제는 제도가 답할 차례\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81729",
+      "source": "히트뉴스",
       "category": "medicine",
-      "published_iso": "2026-12-11T00:00:00Z",
-      "excerpt": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
-      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.width-1300.png",
-      "history_match": {
-        "score": 0.212,
-        "date": "2026-12-14",
-        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-        "title": "10 years: From a landmark paper to one million AI eye screenings",
-        "band": "related"
-      }
+      "published_iso": "2026-12-16T06:02:00+09:00",
+      "excerpt": "돌봄 인력이 자리를 비운 사이 고령자의 건강 상태를 살피고 이상징후를 감지하는 인공지능(AI)이 돌봄 현장에 들어서고 있다. 정부는 고령화에 따른 돌봄 수요 증가와 인력 부족에 대응해 가정과 장기요양시설을 대상으로 AI 서비스 실증에 나섰다.다만 기술이 지속 가능한 돌봄으로 이어지려면 제도적 뒷받침이 필요하다는 목소리가 나온다. AI가 감지한 위험에 대응할 인력과 기관을 연계하고 기술의 효과를 검증해 활용 성과에 따른 보상체계를 마련해야 한다는 것이다.15일 서울대학교 보건대학원에서 열린 '2026 서울대",
+      "og_image": "https://cdn.hitnews.co.kr/news/thumbnail/202612/81729_111398_322_v150.jpg"
     }
   ],
+  "dedup": {
+    "dropped": 0,
+    "kept": 20,
+    "against_days": 5
+  },
   "story_dedup": {
     "history_days": 30,
     "dropped": [],
-    "review": 4,
+    "review": 8,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-15",
-      "title": "AI linked to higher recall rates in screening mammography",
-      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/womens-imaging-preview/article/16425472/ai-linked-to-higher-recall-rates-in-screening-mammography"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "FDA Clears IND for Biolojic's BD200, the First AI-Designed Multibody ADC to Enter Clinical Trials",
-      "url": "https://www.biopharminternational.com/view/fda-clears-ind-for-biolojic-s-bd200-the-first-ai-designed-multibody-adc-to-enter-clinical-trials"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Patient comfort with AI's clinical decisions tied to provider oversight: Gallup",
-      "url": "https://www.healthcaredive.com/news/patient-comfort-with-ais-clinical-decisions-tied-to-provider-oversight-ga/874623/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "AI improves rare kidney cancer diagnosis, but overreliance poses risks: AMC study",
-      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33846"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "NHS launches £200k project to shape how safety and performance of AI diagnostic tools are monitored",
-      "url": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored/"
-    },
     {
       "date": "2026-11-16",
       "title": "모니터 대신 환자 눈 맞춘다…정신과·소청과 호평 AI 차팅 '니어닥'",
@@ -950,6 +976,31 @@
       "date": "2026-12-14",
       "title": "Clinical textual priors shift ultrasound interpretations and suppress expressed uncertainty in multimodal large language models",
       "url": "https://www.nature.com/articles/s41746-026-03609-y"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "\"유방암 병리판독 맡긴 AI, 모델마다 판독 달라\"",
+      "url": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99517"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "코어라인소프트, 뇌출혈 AI 비급여 1년 더…연 6만건 사용",
+      "url": "https://www.dailypharm.com/user/news/345693"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+      "url": "https://www.nature.com/articles/s41746-026-03577-3"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     }
   ]
 }

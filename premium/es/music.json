@@ -14313,6 +14313,128 @@
           "x": "El procesamiento se ejecuta en local, en el equipo del usuario, y no mediante un servicio de renderizado en la nube. VAELIS cuesta $99 hasta el 20 de diciembre, luego $149 hasta el 31 de diciembre y $199 a partir del 1 de enero de 2027. También hay una prueba gratuita de 14 días."
         }
       ]
+    },
+    "music/elevenlabs-dubbing-v25-sing": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+        },
+        {
+          "t": "p",
+          "x": "ElevenLabs lanza hoy Eleven Dubbing v2.5, un modelo que conserva la emoción y la interpretación del hablante original para que las voces dobladas suenen naturales y fieles a la fuente. Además, hasta donde sabe la empresa, es el primer modelo de doblaje capaz de cantar. Dubbing v2.5 mantiene reconocible al hablante en más de 90 idiomas; Vimeo, monday.com y eToro lo usan desde el lanzamiento."
+        },
+        {
+          "t": "img",
+          "src": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tylg0w3mnxh-Gradient-columns.webp",
+          "cap": "Evaluaciones de Dubbing v2.5"
+        },
+        {
+          "t": "p",
+          "x": "Frente a Eleven Dubbing v2, las evaluaciones internas registran caídas del 60% en la tasa de error de palabras, del 64% en segmentos sin doblar, del 96% en locuciones duplicadas y del 51% en la filtración del acento de origen."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5 procesa música directamente. Basta con introducir un archivo de audio o video full-mix para que el modelo devuelva una mezcla completa con voces localizadas, sin necesidad de separar stems ni aislar la voz. Conserva la interpretación en pop, hip hop, rock, country y R&B, y mantiene el ritmo y la afinación para que las voces dobladas sigan alineadas con la música. \"Dubbing v2.5 se mantiene perfectamente afinado durante las canciones\", dijo Alessandro Pedrani, AI lead de Vimeo."
+        },
+        {
+          "t": "p",
+          "x": "Eleven Dubbing v2.5 está disponible desde hoy en ElevenCreative, ElevenAPI y ElevenMusic."
+        }
+      ]
+    },
+    "music/pnk-audio-korean-instruments": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
+          "cap": "Bandera de Corea del Sur"
+        },
+        {
+          "t": "p",
+          "x": "La startup surcoreana PNK Audio da a la inteligencia artificial (AI) un uso interesante: crear versiones virtuales de instrumentos tradicionales coreanos que productores de todo el mundo pueden utilizar."
+        },
+        {
+          "t": "p",
+          "x": "Según informó Chosun Biz, la empresa graba a músicos que tocan instrumentos como el gayageum, el haegeum y el janggu, y usa esas grabaciones para construir versiones virtuales."
+        }
+      ]
+    },
+    "music/abramus-brazil-ai-bill": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15144257/miniatura-1.jpg?fit=500%2C340&ssl=1",
+          "cap": "Una carta abierta de organizaciones del sector creativo (creative-sector) aborda la protección de los derechos de autor en el proyecto de ley de IA (AI) de Brasil."
+        },
+        {
+          "t": "p",
+          "x": "Abramus, Autvis y otras 37 organizaciones del sector creativo pidieron a los legisladores brasileños que protejan los derechos de autor y conexos en el PL nº 2338/2023, el proyecto que establece un marco regulatorio para la inteligencia artificial en Brasil. Su carta abierta reclama reglas para el uso de obras protegidas en el entrenamiento y la aplicación de sistemas de IA generativa."
+        },
+        {
+          "t": "p",
+          "x": "Dirigida a los diputados federales, la carta pide tres protecciones: licencia previa para el uso de obras protegidas; transparencia efectiva sobre el contenido utilizado en cada producto o servicio de IA; y una remuneración justa a los titulares de derechos, mediante negociación directa o gestión colectiva."
+        },
+        {
+          "t": "p",
+          "x": "Los firmantes sostienen que los titulares de derechos necesitan saber cuáles de sus obras han usado los desarrolladores y usuarios de sistemas de IA generativa, y quieren poder restringir su uso, de modo que cualquier mecanismo de opt-out especifique los contenidos y tipos de uso que abarca. La carta cita el artículo 5, XXVII de la Constitución Federal de Brasil y el Convenio de Berna, y argumenta que unas protecciones más claras podrían reducir los litigios por derechos de autor. Según los grupos, la industria creativa representa aproximadamente el 3% del PIB (GDP) de Brasil."
+        }
+      ]
+    },
+    "music/billboard-artist-identity-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024",
+          "cap": "Market Opener"
+        },
+        {
+          "t": "p",
+          "x": "En la era de la IA, los derechos sobre el nombre, la imagen, la semejanza y la voz de los artistas nunca han sido tan valiosos. ¿Quién se queda con ese dinero? A principios de este año, Taylor Swift, Lionel Richie y Matthew McConaughey empezaron a solicitar el registro de sus voces como marca."
+        },
+        {
+          "t": "p",
+          "x": "Según los expertos, el mercado de los derechos de nombre, imagen, semejanza y voz (NILV) se está convirtiendo en una industria multimillonaria (multibillion-dollar), gracias a los acuerdos de licencia de inteligencia artificial (AI) y a empresas de voz como Eleven Labs. Dan Neely, fundador/CEO de Vermillio, sostiene que el uso de la semejanza llegará a ser un negocio de \"$100 billion\" para 2028."
+        },
+        {
+          "t": "p",
+          "x": "Spotify, Udio, KLAY, Suno y otras compañías planean productos de IA que usan el nombre y la voz de un artista, pero los artistas suelen conservar el control de este derecho incluso cuando ceden sus masters y su edición, lo que deja en sus manos el poder de participar o no. Los derechos NILV ya se incluyen en algunas operaciones de catálogo, lo que eleva los precios."
+        },
+        {
+          "t": "p",
+          "x": "El problema: los deepfakes de IA están mucho más extendidos que los acuerdos de voz con licencia, y los derechos NILV solo están protegidos a nivel estatal. Mitch Glazier, presidente/CEO de la RIAA, impulsa la ley federal NO FAKES Act, que sigue sin aprobarse tres años después de su primera presentación."
+        }
+      ]
+    },
+    "music/suno-v61-wild": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?w=1600&h=900&fit=crop&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1 llega hoy a los suscriptores con mejoras concretas surgidas de los comentarios de la comunidad. Se basa en v6, una generación de modelos que Suno desarrolla con los socios del sector WMG, BMG y Believe."
+        },
+        {
+          "t": "p",
+          "x": "El audio apagado y la pérdida de fidelidad en canciones largas estuvieron entre las críticas más frecuentes a v6. El modelo está ajustado para priorizar una fidelidad constante: voces más limpias y mejor pronunciadas en distintos idiomas, instrumentos más claros y potentes, una calidad que se mantiene de principio a fin y menos filtración entre las pistas de voz e instrumentos."
+        },
+        {
+          "t": "p",
+          "x": "v6.1 sigue mejor los prompts largos y detallados, y un condicionamiento MIDI mejorado hace que se ciña más a la melodía o partitura indicada. También responde mejor a las instrucciones entre corchetes —indicaciones de producción—, lo que ayuda a lograr mejores dúos."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/cl7b1q1i/production/624052bf82e6c9019845d36bea0159971eabd9d2-5898x3318.jpg?w=1280&fit=max&auto=format",
+          "cap": ""
+        },
+        {
+          "t": "p",
+          "x": "v6.1-wild cambia algo de previsibilidad por amplitud: además de la variedad de instrumentación, tono y timbre de v6-wild, ofrece melodías más variadas en cada creación y funciona mejor con géneros minoritarios: una canción punk tendrá voces ásperas y una pista experimental minimalista conservará el espacio entre los instrumentos."
+        }
+      ]
     }
   }
 }

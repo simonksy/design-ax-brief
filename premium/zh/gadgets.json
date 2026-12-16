@@ -15846,6 +15846,151 @@
           "x": "三星电子相关人士解释称：“这与其说是为了盈利，不如说是为了应对第三方对API的商业化使用以及监管加强。”"
         }
       ]
+    },
+    "gadgets/fujifilm-vibecoded-firmware-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0%2C0.18679950186799%2C100%2C99.626400996264&w=2400",
+          "cap": "Fujifilm GFX100RF"
+        },
+        {
+          "t": "p",
+          "x": "随着易用的 AI 编程工具问世，自制相机固件迅速走红，但 Fujifilm 正在劝阻摄影师跟风。Fujifilm 在周一发布的声明中警告，用户若修改其数码相机的规格，或安装“Genuine Software”（正版软件）以外的任何程序，可能会对设备“造成损坏”，或导致保修失效。"
+        },
+        {
+          "t": "p",
+          "x": "Fujifilm 在通知中表示：“请注意，除 Fujifilm Corporation 官方提供的软件外，我们没有也不会核实任何第三方软件或工具的内容、运行或安全性。”公司称，未经授权的固件可能导致照片和视频数据损坏或丢失、无法进行官方更新、相机无法启动或正常运行，并造成未具体说明的“永久性损坏”。"
+        },
+        {
+          "t": "p",
+          "x": "DPReview 曾在十一月报道，“许多最新款相机”的固件在“过去一两个月里”遭到破解，并指出这与 AI 工具能力和普及度的快速提升有关。在 Fujifilm 发出通知之前，Ricoh 本月早些时候也发布了类似声明。虽然相机厂商没有直接点名氛围编程，但它们明确表示不认可未经授权的改装。"
+        }
+      ]
+    },
+    "gadgets/tuesday-labs-cute-home-robot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated-e1797361289837.jpg?w=1024",
+          "cap": "Tuesday Labs 的机器人 Voxel。"
+        },
+        {
+          "t": "p",
+          "x": "Tuesday Labs 打造了一款名为 Voxel 的小型人形机器人，定位为家庭助手。它的第一项工作将是整理家务，但目前还无法胜任。Voxel 现在能做的、也是 CEO Ros Shinkle 优先考虑的，是讨人喜欢：跳舞、和人碰拳、露出一脸疑惑的表情。Tuesday 还聘请了一位 Pixar 动画师来设计机器人的动作。"
+        },
+        {
+          "t": "p",
+          "x": "Shinkle 在 Boston Dynamics 担任工程师时就认识到，人们对机器人产生共情是不可避免的，这是“早在我们出现之前，进化就已做出的决定”。在 Tuesday Labs，她决定顺应这一现实。"
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2429-rotated-e1797361385625.jpg?w=668",
+          "cap": "Tuesday Labs CEO Ros Shinkle 与她的机器人 Voxel。"
+        },
+        {
+          "t": "p",
+          "x": "家用机器人的能力仍然有限：Figure AI 最擅长的居家任务是铺床，成功率也只有 67%。Shinkle 相信，各家前沿实验室对模型的投入将带来所需的软件，她举了 Generalist AI、Nvidia 最新的 GR00T 模型和 OpenAI 的 Astra 模型为例。Tuesday 希望建立合适的评估体系，让这些软件在实际场景中发挥作用；明年年中将在员工家中启动 beta 测试。"
+        },
+        {
+          "t": "p",
+          "x": "目前，这意味着要支付 $20,000，才能在 2028 年收到一台 Voxel 机器人。"
+        }
+      ]
+    },
+    "gadgets/superheat-gpu-water-heater": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6.png",
+          "cap": "Superheat I2C 个人 AI 服务器"
+        },
+        {
+          "t": "p",
+          "x": "Superheat 此前承诺用 Bitcoin 挖矿产生的热量为用户加热用水，如今它想把 AI 服务器放进家庭，用推理产生的热量提供热水。其原型产品 I2C 热水器将配备两块 RTX 4090 GPUs 和 50 加仑储水箱，可将水温保持在最高 60 °C。"
+        },
+        {
+          "t": "p",
+          "x": "I2C 既可以作为个人 AI 服务器运行用户自己的本地 AI 模型，也可以通过 Superheat 的算力撮合市场出租给云端推理客户。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/8msbNCb4nQvkcKBBjULmqG.png",
+          "cap": "Superheat I2C 的工作原理"
+        },
+        {
+          "t": "p",
+          "x": "Superheat 预计月租金为 $799，另需 $4000 可退还押金。用户出租服务器每月预计最多可赚 $600，但公司表示收入并不固定，“净成本可能更高”。配置包括 Ryzen 9 9950X3D CPU、128GB 内存（RAM）以及 6.5 TB NVMe 存储。关键问题在于，云端推理需求是否足以实现这样的收益。感兴趣的用户可在 CES 2027 上进一步了解 I2C。"
+        }
+      ]
+    },
+    "gadgets/kandao-focus-gimbal-webcam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1-1280x720.jpg",
+          "cap": "装在双轴云台上的 Kandao Focus 4K AI 摄像头"
+        },
+        {
+          "t": "p",
+          "x": "KanDao 今天发布了 Focus 和 Focus SE 两款 4K 摄像头，它们安装在双轴云台上，而非固定夹子上。Focus 在 Amazon 售价 $139，增加了电动 AI 追踪功能；Focus SE 售价 $119，采用同样的摄像头，但云台没有电机驱动。"
+        },
+        {
+          "t": "p",
+          "x": "两款产品都在 F/1.6 镜头后使用同一块 1/1.5 英寸 CMOS 传感器。视频最高为 4K 30 帧每秒，1080p 和 720p 模式最高可达 60 帧每秒，并支持相位检测自动对焦。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-ai-tracking-presenter.jpg",
+          "cap": "演讲者在白板前走动，Kandao Focus 对其进行追踪"
+        },
+        {
+          "t": "p",
+          "x": "AI 追踪是区分两款产品的功能，只有 $139 的 Focus 具备。其电动双轴云台可实时跟随演讲者。三种手势可控制摄像头：张开手掌开关追踪，L 形手势放大或缩小，V 形手势寻找白板。Whiteboard Mode 会自动识别白板，锁定书写内容并放大。"
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-deskview-mode.jpg",
+          "cap": "处于 Deskview Mode、向下倾斜的 Kandao Focus"
+        },
+        {
+          "t": "p",
+          "x": "Deskview Mode 会让摄像头向下朝桌面倾斜；将任一款摄像头旋转 90 度，即可录制无裁切的 4K 竖屏视频。Privacy Mode 会让摄像头进入待机、关闭麦克风，并将镜头朝桌面倾斜 90 度。"
+        }
+      ]
+    },
+    "gadgets/homepod-mini2-siri-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Apple今天随iOS 27.3、iPadOS 27.3和macOS 27.3一同发布了适用于HomePod和HomePod mini的HomePod Software 27.3。"
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+          "cap": "HomePod mini 2"
+        },
+        {
+          "t": "p",
+          "x": "HomePod Software 27.3为HomePod mini 2加入了Siri AI。当这款音箱与兼容的iPhone或iPad一起完成设置后，HomePod mini 2上的Siri AI可以运用广泛的世界知识和个人情境，帮助用户“每天完成更多事情”。"
+        },
+        {
+          "t": "p",
+          "x": "HomePod mini 2上的Siri AI支持自然对话、详细回答以及更好的智能家居控制。"
+        },
+        {
+          "t": "p",
+          "x": "由于HomePod mini 2只有2GB RAM，它需要借助一台支持Apple Intelligence的已配对iOS设备来处理Siri AI的个人请求。Siri AI仅限HomePod mini 2，不会登陆旧款设备。"
+        },
+        {
+          "t": "p",
+          "x": "Apple的发布说明提到：从启用Apple Intelligence的iPhone获取的个人情境理解、广泛的世界知识、用自然语言发现音乐和播客，以及在一次请求中控制多个智能家居配件和场景。HomePod mini 2上的Siri AI支持英语、法语、日语、韩语、葡萄牙语和西班牙语。部分Apple Intelligence和Siri AI功能设有每日使用上限。"
+        },
+        {
+          "t": "p",
+          "x": "HomePod软件可通过iPhone、iPad或Mac上的Home应用，在“家庭设置 > 软件更新”中安装；若开启了自动更新，也会自动安装。"
+        }
+      ]
     }
   }
 }

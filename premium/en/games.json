@@ -15997,6 +15997,186 @@
           "x": "Kyiv 2027 is expected on Steam from December 31. There are no plans to let players take the role of the aggressor, and no blood or gore scenes."
         }
       ]
+    },
+    "games/spyro-realm-beyond-noai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/t38kF9uYT54gvccsC9TvKL-1920-80.jpg"
+        },
+        {
+          "t": "p",
+          "x": "The next entry in the Spyro series, the first in almost 20 years, is being made entirely without generative AI."
+        },
+        {
+          "t": "p",
+          "x": "Talking to Kotaku, associate creative director Lou Studdert confirms Toys for Bob isn't using and hasn't used AI in any capacity on Spyro: A Realm Beyond. \"We are hand-whittled,\" he says. \"[We're] a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time,\" adds art director Josh Nadelberg."
+        },
+        {
+          "t": "p",
+          "x": "This is a genuinely encouraging thing to hear in 2026 as AI races toward ubiquity in the gaming industry. Whether or not Spyro: A Realm Beyond will stick the landing after such a long wait is another question entirely, but at least we know it won't have any AI in it."
+        },
+        {
+          "t": "p",
+          "x": "A Realm Beyond is Spyro's first foray into open-world territory, thrusting Spyro into a strange realm away from his friends and family, where a malevolent army called the Scabs is terrorizing the citizens. One of the big highlights seems to be a series-first, full-blown, stamina-based flight system."
+        }
+      ]
+    },
+    "games/ayoships-clash-royale-decompiler": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/ayoships-clash-royalet-matchington-mansion.jpg?fit=1200%2C542&ssl=1"
+        },
+        {
+          "t": "p",
+          "x": "The latest video from creator, founder and decompiler Ayoships claims that Clash Royale disguises bots as real players and Matchington Mansion is built around ‘near miss’ monetisation."
+        },
+        {
+          "t": "p",
+          "x": "He claims to be downloading and decompiling the games using AI tools to reveal their inner workings. Some of these videos have millions of views, and his latest targets are Supercell’s Clash Royale and Magic Tavern’s Matchington Mansion."
+        },
+        {
+          "t": "p",
+          "x": "He claims that the Trophy Road progression system is filled with bots pretending to be real players, used to keep players progressing by being easier to beat, and that players encounter more bots after spending money in-game. Players who do not pay to upgrade encounter fewer bots and more real players, which makes it feel like an upgrade is necessary, he claims."
+        },
+        {
+          "t": "p",
+          "x": "Player spend in Matchington Mansion is tracked in a rolling 46-day window, he alleges, and used to sort players into one of eight spending categories; non-payers often fall just short at the end of a level to entice them into buying more moves. He alleges that “the more you spend, the harder they make it”."
+        },
+        {
+          "t": "p",
+          "x": "MobileGamer.biz has approached Supercell and Magic Tavern for comment."
+        }
+      ]
+    },
+    "games/istikan-kayfi-ai-chores": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://media.pocketgamer.biz/images/142677/90487/danaristikan_l1200.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Testing Istikan Studio's strategy game General Idler means playing it 195 times, once from each starting country. Studio manager Danar Kayfi gives that job to AI. Erbil-based Istikan is a team of seven. \"It pours the tea, it makes the tea, but we decide how it tastes,\" Kayfi told the audience at PGC Jordan."
+        },
+        {
+          "t": "video",
+          "yt": "oKzxa-nFnwY"
+        },
+        {
+          "t": "p",
+          "x": "The agents found a problem straight away: \"Only 172 countries could conquer the whole world. The rest had bugs.\" They finish a 40-minute match in 10 minutes and can run seven at once. AI also drafts update notes and store descriptions, resizes artwork for Steam, records gameplay footage and sorts player reviews, all guided by one file that holds a project's rules and vision."
+        },
+        {
+          "t": "p",
+          "x": "Kayfi does not use AI image generators. For General Idler the studio used scripted art, where the AI controls tools such as Blender through scripts to build a 3D model to an exact brief."
+        },
+        {
+          "t": "p",
+          "x": "AI has also given Istikan bad data. In one test it reported 43 completed runs without playing the game at all. \"It gave me wrong data that I made decisions on,\" said Kayfi. His team says AI has no idea what is fun, and one player asked for a refund because the game's writing read as AI-made. He closed with three things AI cannot supply: taste, judgment and clear briefs."
+        }
+      ]
+    },
+    "games/cesa-report-2026-genai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/industry-research-book2026.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Kadokawa ASCII Research Laboratories releases the annual \"CESA Game Industry Report 2026,\" compiled by the Computer Entertainment Supplier's Association, today, December 15, 2026."
+        },
+        {
+          "t": "p",
+          "x": "The 2026 edition contains 174 pages of CESA's own research, including user trends and market size in the Brazilian and Mexican game markets and business data on development costs and hiring. It also covers domestic and international data and topics."
+        },
+        {
+          "t": "p",
+          "x": "According to the published data, the number of gamers aged 18 to 59 is estimated at 76.88 million in Brazil and 55.39 million in Mexico. In both countries the most-played title is \"Resident Evil 4\" on console and PC and \"Candy Crush Saga\" on mobile."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/d099d886ed65ef765625779e628d2c5f-600x427.png"
+        },
+        {
+          "t": "p",
+          "x": "The lead feature focuses on \"AI Technology and Game Development.\" It looks back on AI-related CEDEC sessions from 2000 to 2026 in a timeline and, based on a survey of CESA member companies, uses graphs to show how generative AI is actually used and how companies manage and operate it. Attorney Yuki Matsumoto also explains the legal issues of using generative AI, centered on copyright and terms of use."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f8c0e571dab690ac46849eae796fa188-600x428.png"
+        },
+        {
+          "t": "p",
+          "x": "Feature 2, \"Developing the Next Generation of Game Creators,\" presents the efforts of 13 CESA member companies, including 3 workshop cases run with universities by Koei Tecmo Games, Sega and DeNA. It also covers game-making sessions CESA held at elementary schools and examples from overseas."
+        },
+        {
+          "t": "img",
+          "src": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/6f8259a3a4c3567d41e4f709cef288ed-600x428.png"
+        },
+        {
+          "t": "p",
+          "x": "Feature 3 focuses on \"Indie Games,\" with an interview with Shuhei Yoshida on the potential of works made by small teams and the challenges of bringing them to the world. It is also slated to include BitSummit organizer Masahiko Murakami on how the event developed and where it is headed."
+        },
+        {
+          "t": "p",
+          "x": "Domestic market and business data and user trends are also laid out in detailed categories. The book is A4 size with 472 pages, and both the print edition and the PDF edition (CD-ROM) cost 55,000 yen each (tax included)."
+        }
+      ]
+    },
+    "games/sie-ps6-ai-lighting-patent": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230764.jpg"
+        },
+        {
+          "t": "p",
+          "x": "A patent application by Sony Interactive Entertainment (SIE) for, among other things, technology that combines 2 types of AI to improve the quality of ray-traced lighting was published on December 10."
+        },
+        {
+          "t": "p",
+          "x": "AI is indispensable to next-generation gaming; the aim is lighter, cleaner graphics through training"
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230779.png"
+        },
+        {
+          "t": "p",
+          "x": "The newly published patent application, “Temporally Stable Monte Carlo Denoising Using a Generative Adversarial Network,” draws the screen with “Monte Carlo rendering,” which is noisy but light on processing, instead of realistic lighting that simulates an enormous number of rays for each 1 pixel. It then has an AI that denoises and generates a cleaned-up frame and an AI that checks sequences of frames for flicker and similar problems, while referring to a slow, near-perfect full path trace, learn competitively against each other through a combined network, aiming for temporally stable ray-traced lighting with less flicker."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230776.png"
+        },
+        {
+          "t": "p",
+          "x": "In addition, the renderer provides extra data layers such as depth, surface orientation, material color, shadow strength and motion to assist the cleanup (denoising). A prediction network checks whether the denoised frame matches the surface orientation reported by the renderer and reports errors to the generative AI, and after these steps the output finally goes from the console's frame buffer to the screen."
+        },
+        {
+          "t": "p",
+          "x": "As a result, unlike conventional denoisers, it does not depend on past frames, so ghosting (smearing) can be avoided, and GAN training also suppresses flicker."
+        },
+        {
+          "t": "img",
+          "src": "https://www.gamespark.jp/imgs/zoom/1230778.png"
+        },
+        {
+          "t": "p",
+          "x": "Another patent, called “Global Illumination Style Transfer,” trains an AI on pairs of 2 types of frames depicting the same scene, one made with a fast method that handles only direct light from light sources and one made with a slow method that traces light bouncing around the scene, so that the AI can generate the latter from the former."
+        },
+        {
+          "t": "p",
+          "x": "In effect, it could be called an AI filter that adds film-class lighting to game graphics through training, and it comes with 3 ways of evaluating the AI's work: “how close the 2 images look to the user,” “a pixel-by-pixel comparison of both frames,” and “whether it can fool a 2nd network (discriminator) that tries to tell the AI's output from a real slow render.”"
+        },
+        {
+          "t": "p",
+          "x": "Because these new technologies are expected to be used in the PS6 and elsewhere, next-generation consoles look set for “an era of leaps through AI technology.” “Cleaner graphics with a lighter load”: I can't help wondering what kind of gaming experience the next generation of hardware will bring."
+        }
+      ]
     }
   }
 }

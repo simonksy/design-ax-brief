@@ -1,213 +1,220 @@
 {
   "section": "music",
-  "now_iso": "2026-12-14T22:54:53Z",
+  "now_iso": "2026-12-16T00:06:20Z",
   "window_hours": 336,
   "items": [
     {
-      "title": "Suno rolls out v6.1 and v6.1-wild: crisper vocals, more control and bigger exploration",
-      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
-      "source": "Suno",
-      "published_iso": "2026-12-14T16:53:00Z",
-      "excerpt": "Suno's v6.1 model family is rolling out to subscribers with improvements driven by community feedback after the muffled-audio backlash to v6: crisper vocals, tighter prompt adherence and a wilder exploration variant.",
-      "og_image": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?rect=0,37,1966,1032&w=1200&h=630&fit=crop&auto=format",
-      "category": "music"
-    },
-    {
-      "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
-      "url": "https://musictech.com/news/industry/aiode-open-platform/",
-      "source": "MusicTech",
-      "published_iso": "2026-12-14T16:50:54+00:00",
-      "excerpt": "BandLab-owned Aiode launches Aiode Open Platform, opening its licensed-data AI models (prompt-based stem separation, take generation, beat mapping) to third-party DAWs, DJ software, games and AI assistants.",
-      "og_image": "https://musictech.com/wp-content/uploads/2026/12/aiode-open-platform-hero@2000x1500-1068x801.jpg",
-      "category": "music"
-    },
-    {
-      "title": "Nereus Audio releases Nereid guitar synth plugin with a neural note tracker",
-      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/",
-      "source": "Rekkerd.org",
-      "published_iso": "2026-12-14T14:26:19+00:00",
-      "excerpt": "Nereid turns an ordinary guitar into polyphonic synth parts with a neural note tracker trained on real guitar playing — up to eight notes, bends and slides, ~13 ms latency, no hex pickup — then runs it through a talk box and 90s cassette chain.",
-      "og_image": "https://rekkerd.org/wp-content/uploads/2026/12/Nereus-Audio-Nereid.jpg",
-      "category": "music"
-    },
-    {
-      "title": "PNK Audio is building virtual AI versions of Korean instruments",
-      "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
-      "source": "Music Ally",
-      "published_iso": "2026-12-14T13:30:00+00:00",
-      "excerpt": "South Korean startup PNK Audio records players of the gayageum, haegeum and janggu and uses AI to build virtual versions of traditional Korean instruments for producers worldwide.",
-      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1",
-      "category": "music"
-    },
-    {
-      "title": "Record label 'industry controllers' operating a 'market-exclusion scheme' against AI creators, says Suno user in lawsuit",
-      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/",
-      "source": "CMU",
-      "published_iso": "2026-12-14T16:35:56Z",
-      "excerpt": "Mark Grissom (Grissom Music Group), who made ~400 songs with Suno, has sued trade bodies and streaming services over AI-music definitions, labelling rules and demonetisation of AI tracks. Note: related to the Grissom v Tidal suit carded 12-10/11 — new, broader suit.",
-      "og_image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/12/Suno-ai-lawsuit.png",
+      "title": "Lyria 4 launches in Google Flow Music: precise editing, audio references, stem separation, lyric translation",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "source": "Google (The Keyword)",
       "category": "music",
+      "published_iso": "2026-12-15T18:03:00+00:00",
+      "excerpt": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.width-1300.png"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "category": "music",
+      "published_iso": "2026-12-15T18:01:30+00:00",
+      "excerpt": "Lyria 4, DeepMind's best music model yet, brings deep musical understanding, studio-grade sound and targeted multi-turn editing; also available to businesses via API.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+    },
+    {
+      "title": "Google's Lyria 4 lays out a song's structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "source": "The Verge",
+      "category": "music",
+      "published_iso": "2026-12-15T18:12:17+00:00",
+      "excerpt": "Lyria 4 plans a song's structure before generating audio, making section-level AI music editing easier inside Flow Music.",
+      "og_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200",
       "history_match": {
-        "score": 0.152,
-        "date": "2026-12-10",
-        "url": "https://allhiphop.com/news/exclusive-songwriter-sues-to-keep-tidals-ai-ban-from-sweeping-up-his-music/",
-        "title": "Songwriter Sues To Keep Tidal's AI Ban From Sweeping Up His Music",
+        "score": 0.185,
+        "date": "2026-11-19",
+        "url": "https://www.semafor.com/article/11/17/2026/inside-googles-push-to-make-ai-the-new-auto-tune",
+        "title": "Exclusive: Inside Google's push to make AI the new Auto-Tune",
         "band": "related"
       }
     },
     {
-      "title": "CTS Eventim expands Google partnership to bring live events to Gemini app",
-      "url": "https://www.musicweek.com/live/read/cts-eventim-expands-google-partnership-to-bring-live-events-to-gemini-app/095751",
-      "source": "Music Week",
-      "published_iso": "2026-12-14T16:51:00+00:00",
-      "excerpt": "As part of Google's European pilot, CTS Eventim brings concerts and festivals into the Gemini app in Germany: fans describe what they want in their own words, Gemini suggests events and links out to ticket purchase.",
-      "og_image": "https://www.musicweek.com/cimages/f2225cd9670047ff73fd33b950b24962.jpg",
+      "title": "Meet Google Flow Music, the AI Team for Vibe Coding Music Production Tools",
+      "url": "https://www.billboard.com/pro/meet-google-flow-music-interview/",
+      "source": "Billboard",
       "category": "music",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "excerpt": "Billboard interviews the ex-Riffusion team behind Google Flow Music about vibe-coded production tools and the Lyria-powered roadmap.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/11/google-flow-music-logo-billboard-1800.jpg?w=1024",
       "history_match": {
-        "score": 0.194,
-        "date": "2026-12-09",
-        "url": "https://www.androidauthority.com/google-recorder-music-generation-3743580/",
-        "title": "Google Recorder officially hands music generation duties over to Gemini",
+        "score": 0.275,
+        "date": "2026-11-26",
+        "url": "https://mixing.co.kr/en/44791",
+        "title": "Audiotool Integrates Google Flow Music, Lets Users Play Vibe-Coded Instruments Together in a Browser DAW",
         "band": "related"
       }
     },
     {
-      "title": "'They cannot just throw us under the bus': How CISAC backed creators on AI",
-      "url": "https://www.musicweek.com/publishing/read/they-cannot-just-throw-us-under-the-bus-how-cisac-backed-creators-on-ai/095453",
-      "source": "Music Week",
-      "published_iso": "2026-12-14T07:00:00+00:00",
-      "excerpt": "CISAC director general Gadi Oron says the society's AI impact report (EUR10bn creator losses over five years) shifted policymakers, and is confident of winning the AI argument. Interview/feature — weaker news hook.",
-      "og_image": "https://www.musicweek.com/cimages/4f93864709c0da178e710e7e20c7b4da.jpg",
-      "category": "music"
-    },
-    {
-      "title": "오케스트라·AI 협업 '서울의 고요한 밤' 첫 공개…\"창작 도울 수는 있어도 결국 사람이 예술을 완성\"",
-      "url": "https://www.khan.co.kr/article/202612132002025",
-      "source": "경향신문",
-      "published_iso": "2026-12-13T20:02:00+09:00",
-      "excerpt": "Post-show report: Seoul Philharmonic premiered the Gemini/Flow Music-assisted carol 'Seoul's Silent Night' at the free Miracle Seoul concert at COEX Starfield Library on 12-12; assistant conductor Song Min-kyu says AI helped but humans completed the work. Off-list outlet (on-list Korean feeds had no post-show piece; planner flagged this as wanted).",
-      "og_image": "https://img.khan.co.kr/news/2026/12/13/l_2026121401000399800036401.jpg",
-      "category": "music"
-    },
-    {
-      "title": "아내가 생전 부른 적 없는 노래를 故아내 목소리로 만들었네",
-      "url": "https://www.newsis.com/view/NISX20261214_0003907985",
-      "source": "뉴시스",
-      "published_iso": "2026-12-14T15:31:38+09:00",
-      "excerpt": "EBS Docuprime 'AI Sapiens' part 4 (aired 12-14) follows a pioneering AI artist who uses AI voice synthesis to make his late wife 'sing' songs she never recorded, and surveys AI artists topping Korean charts.",
-      "og_image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002319145_web.jpg",
-      "category": "music"
-    },
-    {
-      "title": "\"AI는 사랑 노래 써도 사랑해 본 적은 없다\"…시릴 히메네스, 새해 '그루브 머신' 발매 [인터뷰]",
-      "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13527",
-      "source": "AI포스트",
-      "published_iso": "2026-12-14T16:45:37+09:00",
-      "excerpt": "French AI-assisted independent artist Cyril Jimenez discusses his Jan 1 album 'Groove Machine', arguing the industry should distinguish mass-automated AI output from personal projects where artists write, curate, mix and master with AI. Interview — weak news hook.",
-      "og_image": "https://cdn.aipostkorea.com/news/photo/202612/13527_24516_4244.png",
-      "category": "music"
-    },
-    {
-      "title": "'Enough Is Enough': Journey's Neal Schon threatens legal action over AI-generated lies following Deen Castronovo's death",
-      "url": "https://americansongwriter.com/enough-is-enough-journeys-neal-schon-threatens-legal-action-over-ai-generated-lies-following-deen-castronovos-death/",
-      "source": "American Songwriter",
-      "published_iso": "2026-12-14T15:29:47+00:00",
-      "excerpt": "Neal Schon threatened legal action over fake AI-generated statements and stories circulating online after the death of Journey drummer Deen Castronovo. Borderline: AI misinformation, not a music-creation tool.",
-      "og_image": "https://americansongwriter.com/wp-content/uploads/sites/7/2026/12/NS_08aa14.jpg?w=2000",
+      "title": "Artists' Identities Are Becoming a Multibillion-Dollar AI Industry. So Who Gets to Profit?",
+      "url": "https://www.billboard.com/pro/ai-artists-identities-big-business-where-does-money-go/",
+      "source": "Billboard",
       "category": "music",
-      "history_match": {
-        "score": 0.153,
-        "date": "2026-11-28",
-        "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
-        "title": "BumaStemra Officially Takes Legal Action Against YourNeuroTune",
-        "band": "related"
-      }
+      "published_iso": "2026-12-15T20:11:25+00:00",
+      "excerpt": "AI has made artists' name, image, likeness and voice rights a big business; Billboard maps where the money goes as the licensed-voice market heats up.",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/market-opener-cr-nicholas-law-billboard-2026-bb14-1800.jpg?w=1024"
     },
     {
-      "title": "SGAE says shops and gyms are canceling music licenses for AI tracks",
-      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/",
-      "source": "InterSpace Music",
-      "published_iso": "2026-12-14T18:17:02+00:00",
-      "excerpt": "Spain's SGAE says businesses are terminating public-performance licences and swapping in 'royalty-free' AI music libraries such as MuzakIA and Ondeon; SGAE estimates up to 28% of music copyright revenue at risk by 2028. Off-list (no on-list outlet carried it); director's comments date from 12-06.",
-      "og_image": "https://i0.wp.com/interspacemusic.com/blog/wp-content/uploads/2026/12/sgae-ia-opcion-c-software-musica-scaled-1.webp?fit=2560%2C1707&ssl=1",
-      "category": "music"
-    },
-    {
-      "title": "The Music Industry Is Getting an A.I. Remix",
-      "url": "https://www.newyorker.com/magazine/2026/12/21/the-music-industry-is-getting-an-ai-remix",
-      "source": "The New Yorker",
-      "published_iso": "2026-12-14T11:00:00Z",
-      "excerpt": "Magazine feature: anyone using Suno or other AI music generators can make a professional-sounding song in seconds — what that means for working producers and songwriters. Off-list, feature/analysis.",
-      "og_image": "https://media.newyorker.com/photos/6b18243e3bd48aafec30f061/16:9/w_1280,c_limit/r50645.jpg",
-      "category": "music"
-    },
-    {
-      "title": "Carmine Appice embraces A.I. for Cactus music videos and song ideas, says he would never release A.I.-generated audio",
-      "url": "https://blabbermouth.net/news/carmine-appice-embraces-a-i-for-cactus-music-videos-and-song-ideas-says-he-would-never-release-a-i-generated-audio",
-      "source": "Blabbermouth",
-      "published_iso": "2026-12-14T11:54:25+00:00",
-      "excerpt": "Veteran drummer Carmine Appice uses AI to create cinematic music videos and song ideas for Cactus but draws the line at releasing AI-generated audio. Off-list; AI music video angle.",
-      "og_image": "https://assets.blabbermouth.net/media/carmineappicecassiusdec2026_638.jpg",
-      "category": "music"
-    },
-    {
-      "title": "무디뮤직, AI 작사·작곡·업로드 자동화로 5천 곡 돌파… 음악 들으며 모은 쿠키로 33만 개 상품 교환",
-      "url": "https://www.etnews.com/20261214000276",
-      "source": "전자신문",
-      "published_iso": "2026-12-14T13:27:00+09:00",
-      "excerpt": "Korean platform Moody Music says its fully automated AI lyric-writing, composition and upload pipeline has passed 5,033 free-to-stream songs, with listen-to-earn reward coins. Off-list, PR-driven.",
-      "og_image": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.bc4af9966afb44bf827473bc1eac1323_P1.jpg",
-      "category": "music"
-    },
-    {
-      "title": "AI가 만든 클래식 캐럴...'서울의 고요한 밤'",
-      "url": "https://m.ytn.co.kr/news_view.amp.php?param=0106_202612131711159153",
-      "source": "YTN",
-      "published_iso": "2026-12-13T17:11:00+09:00",
-      "excerpt": "Same event as the Kyunghyang post-show report (alternate source with video): Seoul Philharmonic, first Asian orchestra to use Google generative AI for a carol, introduced 'Seoul's Silent Night' to citizens. Use only one of the two.",
-      "og_image": "https://image.ytn.co.kr/general/jpg/2026/1213/202612131711159153_t.jpg",
+      "title": "Tinashe says she 'looks at someone differently' if they use AI in the studio",
+      "url": "https://www.billboard.com/music/rb-hip-hop/tinashe-ai-music-1236407322/",
+      "source": "Billboard",
       "category": "music",
+      "published_iso": "2026-12-15T21:24:23+00:00",
+      "excerpt": "In her Rolling Stone cover story Tinashe criticised artists who use AI in the studio: 'The whole point is to be creative.'",
+      "og_image": "https://www.billboard.com/wp-content/uploads/2026/12/2304886234-e1797364294619.jpg?w=1024"
+    },
+    {
+      "title": "구글과 서울시향이 함께 선보인 캐럴 '서울의 고요한 밤'을 나만의 스타일로 리믹스해 보세요",
+      "url": "https://blog.google/intl/ko-kr/company-news/spo-silent-night-in-seoul-remix/",
+      "source": "구글코리아 블로그",
+      "category": "music",
+      "published_iso": "2026-12-16T00:00:00+09:00",
+      "excerpt": "12월 12일 코엑스 별마당 공연에서 초연된 서울시향 x 구글 AI 캐럴 '서울의 고요한 밤' 후기와 함께, 제미나이·플로우 뮤직 음원과 프롬프트를 공개해 누구나 리믹스할 수 있게 했다.",
+      "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SPO_Concert_1.width-1300.jpg",
       "history_match": {
-        "score": 0.285,
+        "score": 0.299,
         "date": "2026-12-02",
         "url": "https://www.yna.co.kr/view/AKR20261201147800017",
         "title": "제미나이로 만든 관현악캐럴 '서울의 고요한 밤'…서울시향 초연",
         "band": "related"
       }
+    },
+    {
+      "title": "Eleven Dubbing v2.5: the first dubbing model that can sing, in 90+ languages",
+      "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "source": "ElevenLabs",
+      "category": "music",
+      "published_iso": "2026-12-15T12:00:00+00:00",
+      "excerpt": "Eleven Dubbing v2.5 dubs songs and video in 90+ languages while keeping the original voice and performance — ElevenLabs says it is the first dubbing model that can sing.",
+      "og_image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp"
+    },
+    {
+      "title": "PNK Audio is building virtual AI versions of Korean instruments",
+      "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
+      "source": "Music Ally",
+      "category": "music",
+      "published_iso": "2026-12-14T13:30:00+00:00",
+      "excerpt": "South Korean startup PNK Audio uses AI to create virtual versions of traditional Korean instruments for producers worldwide.",
+      "og_image": "https://i0.wp.com/musically.com/wp-content/uploads/2025/09/South-Korea-flag.jpg?fit=2000%2C1500&ssl=1"
+    },
+    {
+      "title": "Perfect Corp. announce YouCam Muse AI Music Video Challenge",
+      "url": "https://www.soundonsound.com/news/perfect-corp-announce-youcam-muse-ai-music-video-challenge",
+      "source": "Sound On Sound",
+      "category": "music",
+      "published_iso": "2026-12-15T13:01:04+00:00",
+      "excerpt": "Perfect Corp. invites songwriters to turn an original song into an AI-generated music video with YouCam Muse.",
+      "og_image": null
+    },
+    {
+      "title": "Reepeet sets Abuja launch for AI music practice platform",
+      "url": "https://interspacemusic.com/blog/reepeet-abuja-ai-music-practice-launch-december-2026/",
+      "source": "InterSpace Music",
+      "category": "music",
+      "published_iso": "2026-12-15T16:03:06+00:00",
+      "excerpt": "Reepeet plans a December 17 Abuja launch for its AI music practice tool.",
+      "og_image": "https://i0.wp.com/d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/12/15165358/isd-cover-37896-reepeet-sets-abuja-launch-for-ai-music-practice-platform.png?fit=1200%2C675&ssl=1"
+    },
+    {
+      "title": "Abramus and Autvis press for copyright in Brazil's AI bill",
+      "url": "https://interspacemusic.com/blog/abramus-and-autvis-urge-copyright-protections-in-brazils-ai-bill/",
+      "source": "InterSpace Music",
+      "category": "music",
+      "published_iso": "2026-12-15T13:36:36+00:00",
+      "excerpt": "Brazilian collecting society Abramus and Autvis join 37 creative-sector groups seeking prior licensing, transparency and fair payment under AI bill PL 2338/2023.",
+      "og_image": "https://i0.wp.com/interspacemusic.com/blog/wp-content/uploads/2026/12/miniatura-1.jpg?fit=500%2C340&ssl=1"
+    },
+    {
+      "title": "아내가 생전 부른 적 없는 노래를 故아내 목소리로 만들었네",
+      "url": "https://www.newsis.com/view/NISX20261214_0003907985",
+      "source": "뉴시스",
+      "category": "music",
+      "published_iso": "2026-12-14T15:31:38+09:00",
+      "excerpt": "EBS 다큐프라임 'AI 사피엔스' 4부가 세상을 떠난 아내의 목소리를 AI로 복원해 새 노래를 만든 AI 아티스트의 사연을 다룬다.",
+      "og_image": "https://img1.newsis.com/2026/12/14/NISI20261214_0002319145_web.jpg"
+    },
+    {
+      "title": "\"AI는 사랑 노래 써도 사랑해 본 적은 없다\"…시릴 히메네스, 새해 '그루브 머신' 발매 [인터뷰]",
+      "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13527",
+      "source": "AI포스트",
+      "category": "music",
+      "published_iso": "2026-12-14T16:45:37+09:00",
+      "excerpt": "프렌치 터치 뮤지션 시릴 히메네스가 신보 'Groove Machine'을 앞두고 AI 음악 시대의 인간적 불완전함과 작품 의도의 중요성을 말했다.",
+      "og_image": "https://cdn.aipostkorea.com/news/photo/202612/13527_24516_4244.png"
+    },
+    {
+      "title": "Corpus Laundering and the Limits of Post-Infringement Copyright Control",
+      "url": "https://arxiv.org/abs/2612.20587",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-13T09:39:38+00:00",
+      "excerpt": "When a developer copies a song catalogue, generates new melodies from it, deletes the originals and passes the replacement corpus on for model training, what can rights holders stop? The paper argues EU Enforcement Directive remedies can reach it.",
+      "og_image": null
+    },
+    {
+      "title": "One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning",
+      "url": "https://arxiv.org/abs/2612.10275",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-07T03:42:50+00:00",
+      "excerpt": "A zero-shot method that synthesizes singing in an unseen speaker's voice from a short speech reference, without melody conditions such as scores or F0 contours.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.352,
+        "date": "2026-12-05",
+        "url": "https://arxiv.org/abs/2612.01613",
+        "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
+        "band": "related"
+      }
+    },
+    {
+      "title": "SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing",
+      "url": "https://arxiv.org/abs/2612.11830",
+      "source": "arXiv",
+      "category": "music",
+      "published_iso": "2026-12-05T00:37:02+00:00",
+      "excerpt": "A unified Transfusion-based model for understanding, generating and editing speech, music, sound effects and mixed acoustic scenes.",
+      "og_image": null,
+      "history_match": {
+        "score": 0.226,
+        "date": "2026-12-06",
+        "url": "https://arxiv.org/abs/2612.01638",
+        "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+        "band": "related"
+      }
     }
   ],
+  "dedup": {
+    "dropped": 0,
+    "kept": 18,
+    "against_days": 5
+  },
   "story_dedup": {
     "history_days": 30,
-    "dropped": [],
-    "review": 4,
+    "dropped": [
+      {
+        "url": "https://mixing.co.kr/45302",
+        "title": "Describe a DAW Feature and AI Codes It: UA Universe, a Platform for Custom LUNA Tools, Enters Public Beta",
+        "match": {
+          "score": 0.524,
+          "date": "2026-11-27",
+          "url": "https://www.gearnews.com/ua-universe-studio/",
+          "title": "UA Universe: A New Developer Platform and Community for LUNA"
+        }
+      }
+    ],
+    "review": 5,
     "same_story_pairs": []
   },
   "history_digest": [
-    {
-      "date": "2026-11-15",
-      "title": "Can Music Generation Models Tap Along? Evaluating Generative Approaches to Beat Tracking",
-      "url": "https://arxiv.org/abs/2611.14971"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "AI-powered label PaRa Music says it's identified the next big Indian regional music sub-genre",
-      "url": "https://musically.com/2026/11/12/ai-powered-label-para-music-says-its-identified-the-next-big-indian-regional-music-sub-genre/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Suno boss talks streaming fraud: 'AI music is not a crime'",
-      "url": "https://musically.com/2026/11/13/suno-boss-talks-streaming-fraud-ai-music-is-not-a-crime/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "AI 노래가 전화 화면까지 들어온다…민티파이 운영사 뮤직플랫, V 컬러링 서비스 시작",
-      "url": "https://www.aipostkorea.com/news/articleView.html?idxno=13276"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "50 Cent Trolls Former Nvidia CEO Jensen Huang's Affair With 'P.I.M.P.' Music Video AI Deepfake",
-      "url": "https://www.billboard.com/music/rb-hip-hop/50-cent-trolls-former-nvidia-ceo-jensen-huang-pimp-video-ai-1236381001/"
-    },
     {
       "date": "2026-11-16",
       "title": "Music Inpainting With Similarity-Guided Latent Diffusion",
@@ -922,6 +929,31 @@
       "date": "2026-12-14",
       "title": "'It's jingoistic butt rock': why has this AI slop Viking video won over the internet?",
       "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Record label 'industry controllers' operating a 'market-exclusion scheme' against AI creators, says Suno user in lawsuit",
+      "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "SGAE says shops and gyms are canceling music licenses for AI tracks",
+      "url": "https://interspacemusic.com/blog/sgae-says-shops-and-gyms-are-canceling-music-licenses-for-ai-tracks/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
+      "url": "https://musictech.com/news/industry/aiode-open-platform/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Nereus Audio releases Nereid guitar synth plugin with a neural note tracker",
+      "url": "https://rekkerd.org/nereus-audio-releases-nereid-guitar-synth-plugin-with-a-neural-note-tracker/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Suno rolls out v6.1 and v6.1-wild: crisper vocals, more control and bigger exploration",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
     }
   ]
 }

@@ -1,106 +1,96 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "games",
   "items": [
     {
-      "rank": 1,
-      "title": "PS6の画質はAIが決める？ソニー、レイトレのちらつきを消すAIと「映画級ライティング」AIの特許出願が公開",
-      "url": "http://www.gamespark.jp/article/2026/12/15/176131.html",
-      "source": "Game*Spark",
-      "published_iso": "2026-12-15T00:43:21+09:00",
-      "og_image": "https://www.gamespark.jp/imgs/ogp_f/1230778.png",
-      "excerpt": "SIEがAIを駆使した複数の特許を公開しました",
-      "category": "games",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "source": "Eurogamer",
+      "published_iso": "2026-12-15T11:28:50+00:00",
+      "og_image": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "excerpt": "Daniel Vogel spoke on OpenAI's Astra model, saying it is \"clearly the future\" of artistic expression, as Fortnite players push back the use of generative AI.",
       "tool": "Games",
       "accent": "#7928ca",
       "motif": "cube",
-      "rationale": "New SIE patent filings (AI ray-tracing denoise/anti-flicker and AI cinematic lighting) - distinct from the 12-08 chained-upscaler patent card; signals how next-gen console rendering will lean on neural passes."
+      "rationale": "Epic's COO puts a concrete claim on record: OpenAI's Astra 6.3 puts GTA 6-scale production within reach of AI, with humans left to 'validate fun'. Eurogamer is the strongest of the three copies because it also covers the Fortnite player backlash."
     },
     {
-      "rank": 2,
-      "title": "넥슨, '메이플스토리 월드' AI 창작 기능 '휙' 시범 서비스 오픈",
-      "url": "https://www.inews24.com/view/2036587",
-      "source": "inews24 (아이뉴스24)",
-      "published_iso": "2026-12-11T16:24:28+09:00",
-      "og_image": "https://image.inews24.com/v1/e8de9605c70ae9.jpg",
-      "excerpt": "넥슨(공동 대표 강대현∙김정욱)은 '메이플스토리 월드'의 신규 AI 창작 기능 '휙(HWICK)'의 국내 시범 서비스를 오픈했다고 11일 밝혔다. 휙은 코딩 등 개발 지식이 없어도 생성형 AI와 메이플스토리 월드의 방대한 리소스를 활용해 게임·웹툰 등 콘텐츠를 제작할 수 있다.",
-      "category": "games",
+      "title": "Spyro A Realm Beyond was made completely without AI: \"We're a bunch of craftspeople\"",
+      "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/",
+      "source": "GamesRadar+",
+      "published_iso": "2026-12-14T19:33:07Z",
+      "og_image": "https://cdn.mos.cms.futurecdn.net/t38kF9uYT54gvccsC9TvKL-1920-80.jpg",
+      "excerpt": "Toys for Bob, not Toys for Claude",
       "tool": "Games",
       "accent": "#0070f3",
       "motif": "cube",
-      "rationale": "Concrete product launch: Nexon opens a no-code generative-AI creation feature on MapleStory Worlds - Korea's answer to Roblox's AI builder, usable today."
+      "rationale": "Toys for Bob says it made a major Spyro release with no AI at all. It shows 'human-made' becoming a selling point and is the counterweight to Epic's AI-maximalist position."
     },
     {
-      "rank": 3,
-      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-      "source": "GamesIndustry.biz",
-      "published_iso": "2026-12-14T14:59:30+00:00",
-      "og_image": "https://assetsio.gnwcdn.com/immens.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "excerpt": "Early access for the Immens engine is planned for 2027",
-      "category": "games",
+      "title": "AI decompiler makes fresh claims about Clash Royale bots and Matchington Mansion monetisation",
+      "url": "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/",
+      "source": "MobileGamer.biz",
+      "published_iso": "2026-12-15T15:39:06+00:00",
+      "og_image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/ayoships-clash-royalet-matchington-mansion.jpg?fit=1200%2C542&ssl=1",
+      "excerpt": "The latest video from creator, founder and decompiler Ayoships claims that Clash Royale disguises bots as real players and Matchington Mansion is built around 'near miss' monetisation.",
       "tool": "Games",
       "accent": "#f5a623",
       "motif": "cube",
-      "rationale": "First public reveal of a new AI-native game engine with a trailer and a 2027 early-access date - the product reveal, not the funding, is the news."
+      "rationale": "AI decompilation is now being used to expose hidden bot and monetisation design in big mobile hits. Studios face a new kind of transparency risk."
     },
     {
-      "rank": 4,
-      "title": "라이브2D, 언리얼, 고도엔진...별 4만 'AI 게임 스튜디오' 반전",
-      "url": "https://www.gamey.kr/news/articleView.html?idxno=3020362",
-      "source": "Gamey (게임와이)",
-      "published_iso": "2026-12-13T16:19:22+09:00",
-      "og_image": "https://cdn.gamey.kr/news/thumbnail/202612/3020362_177054_3819_v150.jpg",
-      "excerpt": "최근 클로드(Claude) 코드로 게임을 만들 때 쓸 수 있는 무료 오픈소스 도구를 소개하는 짧은 영상이 인스타그램 릴스에서 잇따라 퍼지고 있다. 게임와이가 6개 도구의 깃허브(GitHub) 저장소와 공식 문서를 확인한 결과, 설치 조건은 도구마다 크게 달랐다.",
-      "category": "games",
+      "title": "\"It gave me wrong data that I made decisions on\": How Istikan Studio's Danar Kayfi hands the boring work to AI, and where it failed",
+      "url": "https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
+      "source": "PocketGamer.biz",
+      "published_iso": "2026-12-15T15:42:00+00:00",
+      "og_image": "https://media.pocketgamer.biz/images/142677/90487/danaristikan_l1200.jpg",
+      "excerpt": "Studio manager Danar Kayfi told PGC Jordan that AI now handles bug hunting, playtesting and store pages for his seven-person team, but still cannot tell what is fun",
       "tool": "Games",
       "accent": "#2ec5c5",
       "motif": "cube",
-      "rationale": "Hands-on verification of six viral open-source Claude Code game-making repos (Live2D, Unreal, Godot) and their real install requirements - directly actionable for devs."
+      "rationale": "A seven-person studio's practical account of what AI handles in bug hunting, playtesting and store pages, and where it gave wrong data. This is directly actionable for small teams."
     },
     {
-      "rank": 5,
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "source": "PC Gamer",
-      "published_iso": "2026-12-12T20:41:42Z",
-      "og_image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
-      "excerpt": "It's also considering options for a potential acquisition, as a treat.",
-      "category": "games",
+      "title": "ゲーム業界の「今」を捉える年次レポート『CESAゲーム産業レポート2026』本日12月15日発売。生成AIの利用実態や国内外のゲーム市場、インディーゲームの展望などを掲載",
+      "url": "https://news.denfaminicogamer.jp/news/2612152s",
+      "source": "Denfaminicogamer",
+      "published_iso": "2026-12-15T07:21:11+00:00",
+      "og_image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/industry-research-book2026.jpg",
+      "excerpt": "ブラジル・メキシコのゲーム市場の動向を174ページにわたって紹介するほか、各企業のAIの利活用を掲載",
       "tool": "Games",
       "accent": "#eb367f",
       "motif": "cube",
-      "rationale": "New official CD Projekt position (The Witcher/Cyberpunk maker): player-facing content stays human-made while the studio builds internal AI dev tools - a concrete policy line from a major AAA studio, distinct from the 12-11 PlayStation statement."
+      "rationale": "Japan's industry body CESA publishes its 2026 annual report, which documents how companies actually use generative AI. It is a credible, industry-level data source and adds a fifth outlet and a Japanese view."
     }
   ],
   "dedup": {
     "checks": {
-      "http://www.gamespark.jp/article/2026/12/15/176131.html": {
+      "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai": {
         "verdict": "new",
-        "nearest": "https://wccftech.com/playstation-6-4k-120-fps-target-sony-adaptive-super-resolution-16x-upscaling/",
+        "nearest": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
         "new_action": ""
       },
-      "https://www.inews24.com/view/2036587": {
+      "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/": {
         "verdict": "new",
-        "nearest": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "nearest": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
         "new_action": ""
       },
-      "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer": {
+      "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/": {
         "verdict": "new",
-        "nearest": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "nearest": "https://www.dexerto.com/gaming/clash-royale-recruits-creator-of-ai-cheating-tool-to-help-catch-cheaters-3430356/",
         "new_action": ""
       },
-      "https://www.gamey.kr/news/articleView.html?idxno=3020362": {
+      "https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/": {
         "verdict": "new",
-        "nearest": "http://www.gamey.kr/news/articleView.html?idxno=3019684",
+        "nearest": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
         "new_action": ""
       },
-      "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/": {
+      "https://news.denfaminicogamer.jp/news/2612152s": {
         "verdict": "new",
-        "nearest": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+        "nearest": "https://80.lv/articles/in-2026-games-industry-loyalty-hits-record-low-amid-ongoing-layoffs/",
         "new_action": ""
       }
     },
-    "note": "SWAP: removed Gamey 'D2 Path Master' (idxno=3020390) after enrichment found AI only incidental (mod infers map seed from floor tiles); replaced with PC Gamer CD Projekt AI-policy statement (no CD Projekt card in games' 30-day history; nearest is the 12-11 PlayStation 'not to replace people' statement - different company, different statement). Other swap options rejected: Unity 3D data-prep blog (vendor tutorial), xQc Claude Roblox (anecdote), Wccftech Hollow Wake (Astra follow-up, no new release), GamesRadar Epic COO / Aftermath / Dexerto Ninja (Fortnite-Epic AI running story), Game*Spark Steam curator keys (Steam AI-slop running story), Spyro/Steelblood (AI incidental), Inven HypeReels (outside games). Earlier drops unchanged: Aftermath 'Paranoia Over AI Is Eating Fortnite' and Dexerto 'Ninja calls Epic AI disgusting' (carded 12-07/12-08/12-11 running story); GamesRadar Epic COO GTA6 quote; Wccftech 'Hollow Wake' (follow-up of 12-13 Astra card); 4Gamer Access Accepted column (covered 11-24 / 12-10). Cross-section: orchestrator should re-scan 'CD Projekt' in published_urls.json / archive.json."
+    "note": "SWAP: dropped GameY 'Diablo II Key of Hate solved by AI' (https://www.gamey.kr/news/articleView.html?idxno=3020390) after the orchestrator's fact-check. It is a mod (D2 Path Master), the AI use is only relayed second-hand with no statement from the maker, and the same mod was rejected the previous day for having no AI in the body. Replaced it with the CESA Game Industry Report 2026 (Denfaminicogamer), a new release with generative-AI usage data and no history match; its nearest is the 12-08 80.lv industry survey, which is a different report. KOTOR no-AI was considered but passed over: same angle as Spyro, and it would be a second Eurogamer card. Epic COO GTA6 remark appeared 3x (Eurogamer, PC Gamer, Game*Spark); kept Eurogamer and dropped PC Gamer and Game*Spark as same-story copies. It is a new statement by a different exec (Vogel on Astra 6.3), distinct from the 12-08 Sweeney card and the 12-13 Astra Cyberpunk-demo card. Dropped Aftermath 'Paranoia over AI eating Fortnite' as commentary on the running Fortnite AI story. Dropped the Roblox AI code review pair (cluster c8; a dev-tool story, not game-facing). Dropped 4Gamer Access Accepted (column on AI clones; rehashes 11-24 GI.biz and 12-10 Dexerto). Not picked on score: Asmongold stunt, Liftoff ad tool (adtech), Unity Spark internal jam (promo), MaliyoCON takeaways (AI incidental). Cross-section published_urls.json could not be grepped by this Read-only agent; orchestrator should exact-grep these 5 URLs and 'Daniel Vogel'/'Astra'/'CESA' before roll."
   }
 }

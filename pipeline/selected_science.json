@@ -1,181 +1,101 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "science",
-  "picks": [
-    {
-      "title": "Anthropic's game-changing math results verified by independent mathematician",
-      "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
-      "source": "Scientific American",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#2ec5c5",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T19:20:00Z",
-      "og_image": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200",
-      "excerpt": "New independent checks confirm the mathematical logic behind dozens of major new number-theory results produced by Anthropic mathematician Levent Alpoge with Claude — a concrete verification step after last week's abc/GRH claims.",
-      "rationale": "Follow-up of the 11-21 Alpoge/Riemann claim card with a new concrete event: an independent mathematician has now verified the results. The single formal-math pick for the day."
-    },
-    {
-      "title": "New AI system may shed light on the invisible mechanics of how human bodies move",
-      "url": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T15:20:10-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-      "excerpt": "Harvard SEAS ImpedanceMimic learns joint stiffness and damping alongside target motion for simulated human bodies, reproducing ground reaction forces across six movements without force plates (arXiv; NeurIPS 2026 PhysWorldAI workshop best paper).",
-      "rationale": "Fresh (12-14) biomechanics method: recovers ground reaction forces without force plates, a concrete change to how movement science is measured."
-    },
-    {
-      "title": "Morse code benchmark puts brain-inspired AI's sense of timing to the test",
-      "url": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T16:40:08-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-      "excerpt": "Boise State's TEMPO benchmark encodes Morse code as spikes with human timing variability fitted to 44 real recordings; a multi-timescale spiking network reached 75.7% on 26 letters, and shuffling spike order cut accuracy (Neuromorphic Computing and Engineering).",
-      "rationale": "New neuromorphic/cognition benchmark with hard numbers (44 recordings, 75.7%); fresh 12-14 and a different subfield from the other picks."
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "source": "Quanta Magazine",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#7928ca",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T14:50:19Z",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
-      "excerpt": "Mohammed AlQuraishi, who lived through AlphaFold's upheaval of structural biology, talks about interpretability, the frontier of AI-driven biology and what it means to do science after AI solves a field's central problem.",
-      "rationale": "Fresh Quanta Q&A with a leading AI-biology researcher on doing science after AI solves a field's core problem; a timely counterpoint to the math-proof wave, no pathogen angle."
-    },
-    {
-      "title": "Marrying quantum chemistry with machine learning reveals how ions interact in water",
-      "url": "https://www.chemistryworld.com/news/marrying-quantum-chemistry-with-machine-learning-reveals-how-ions-interact-in-water/4024623.article",
-      "source": "Chemistry World",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#eb367f",
-      "motif": "sphere",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-      "excerpt": "A quantum-chemistry-trained ML model predicts calcium carbonate's behaviour in water closely matching experimental results, revealing how ions pair in solution.",
-      "rationale": "Chemistry result where an ML potential trained on quantum chemistry matches experiment on calcium carbonate ion pairing; adds a fourth outlet and a chemistry slot."
-    }
-  ],
   "items": [
     {
-      "title": "Anthropic's game-changing math results verified by independent mathematician",
-      "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
-      "source": "Scientific American",
-      "category": "science",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html",
+      "source": "Tech Xplore (Simons Foundation)",
+      "category": "research_automation",
       "tool": "Science",
       "accent": "#2ec5c5",
       "motif": "sphere",
-      "published_iso": "2026-12-14T19:20:00Z",
-      "og_image": "https://static.scientificamerican.com/dam/asset/51f87dd8-d994-4232-ab58-5043bb7528ab/Numbers-and-circuits.jpg?m=1797275434.887&w=1200",
-      "excerpt": "New independent checks confirm the mathematical logic behind dozens of major new number-theory results produced by Anthropic mathematician Levent Alpoge with Claude — a concrete verification step after last week's abc/GRH claims.",
-      "rationale": "Follow-up of the 11-21 Alpoge/Riemann claim card with a new concrete event: an independent mathematician has now verified the results. The single formal-math pick for the day."
+      "published_iso": "2026-12-15T14:40:13-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/can-ai-models-think-cr.jpg",
+      "excerpt": "Flatiron Institute, NYU and Princeton (Polymathic AI) tested 16 LLMs on inferring the physical laws of 22 simulated universes through experiments; Claude Opus 4.7 solved half (26% first try), GPT-5.5 eight, and Claude Fable 5 / Opus 5.5 nearly three-quarters in an expanded run, but all struggled with extra dimensions and dark matter (arXiv; NeurIPS 2026).",
+      "rationale": "New benchmark on whether LLMs can discover physical laws by experiment, with model-by-model results (Flatiron/NYU/Princeton, NeurIPS 2026)."
     },
     {
-      "title": "New AI system may shed light on the invisible mechanics of how human bodies move",
-      "url": "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#0070f3",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T15:20:10-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-system-may-shed.jpg",
-      "excerpt": "Harvard SEAS ImpedanceMimic learns joint stiffness and damping alongside target motion for simulated human bodies, reproducing ground reaction forces across six movements without force plates (arXiv; NeurIPS 2026 PhysWorldAI workshop best paper).",
-      "rationale": "Fresh (12-14) biomechanics method: recovers ground reaction forces without force plates, a concrete change to how movement science is measured."
-    },
-    {
-      "title": "Morse code benchmark puts brain-inspired AI's sense of timing to the test",
-      "url": "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html",
-      "source": "Tech Xplore",
-      "category": "science",
-      "tool": "Science",
-      "accent": "#f5a623",
-      "motif": "sphere",
-      "published_iso": "2026-12-14T16:40:08-05:00",
-      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/morse-code-benchmark-f.jpg",
-      "excerpt": "Boise State's TEMPO benchmark encodes Morse code as spikes with human timing variability fitted to 44 real recordings; a multi-timescale spiking network reached 75.7% on 26 letters, and shuffling spike order cut accuracy (Neuromorphic Computing and Engineering).",
-      "rationale": "New neuromorphic/cognition benchmark with hard numbers (44 recordings, 75.7%); fresh 12-14 and a different subfield from the other picks."
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "source": "Quanta Magazine",
-      "category": "science",
+      "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
+      "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+      "source": "Phys.org",
+      "category": "astronomy",
       "tool": "Science",
       "accent": "#7928ca",
       "motif": "sphere",
-      "published_iso": "2026-12-14T14:50:19Z",
-      "og_image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
-      "excerpt": "Mohammed AlQuraishi, who lived through AlphaFold's upheaval of structural biology, talks about interpretability, the frontier of AI-driven biology and what it means to do science after AI solves a field's central problem.",
-      "rationale": "Fresh Quanta Q&A with a leading AI-biology researcher on doing science after AI solves a field's core problem; a timely counterpoint to the math-proof wave, no pathogen angle."
+      "published_iso": "2026-12-15T05:00:03-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg",
+      "excerpt": "A Cambridge (Cavendish/Infosys-Cambridge AI Centre) and ENS Paris team used the Denario multi-agent LLM system to build a weak-lensing cosmological inference pipeline that took first place on one of three leaderboards of the NeurIPS FAIR Universe Weak Lensing Uncertainty Challenge (Communications AI & Computing).",
+      "rationale": "A multi-agent AI system built a cosmology pipeline that won a leaderboard; concrete evidence of agentic research automation."
     },
     {
-      "title": "Marrying quantum chemistry with machine learning reveals how ions interact in water",
-      "url": "https://www.chemistryworld.com/news/marrying-quantum-chemistry-with-machine-learning-reveals-how-ions-interact-in-water/4024623.article",
-      "source": "Chemistry World",
-      "category": "science",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "source": "ScienceDaily (Cornell University)",
+      "category": "psychology",
+      "tool": "Science",
+      "accent": "#f5a623",
+      "motif": "sphere",
+      "published_iso": "2026-12-11T07:54:29-05:00",
+      "og_image": null,
+      "excerpt": "Cornell-led PNAS study with 879 participants passed stories through human-only, AI-only (GPT-4o, Claude) and mixed networks; ~600 raters judged AI revisions more creative, but AI-only networks converged while humans preserved diversity, and hybrid human-AI societies balanced both.",
+      "rationale": "PNAS experiment with 879 participants: AI rewrites rated more creative but AI-only chains converge; useful for anyone mixing human and AI writing."
+    },
+    {
+      "title": "Swipe, don't calculate: Machines learn expert intuition from simple comparisons",
+      "url": "https://techxplore.com/news/2026-12-swipe-dont-machines-expert-intuition.html",
+      "source": "Tech Xplore",
+      "category": "physics",
+      "tool": "Science",
+      "accent": "#0070f3",
+      "motif": "sphere",
+      "published_iso": "2026-12-15T08:40:01-05:00",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/swipe-dont-calculate-m.jpg",
+      "excerpt": "LMU Munich (CALA), Osaka University and SPring-8 trained an uncertainty-aware neural network on an expert's pairwise comparisons to learn what a 'good' electron beam is, then used it to optimize a laser-plasma accelerator and a free-electron laser at SPring-8, beating hand-crafted objectives and reducing reward hacking (Nature Machine Intelligence, 'User-aligned optimization of a compact particle accelerator').",
+      "rationale": "Learning an objective from expert pairwise preferences to tune real particle accelerators (Nature Machine Intelligence); a reusable method beyond physics."
+    },
+    {
+      "title": "AI-powered tool integrates Chinese-English dyslexia screening with personalized learning support",
+      "url": "https://phys.org/news/2026-12-ai-powered-tool-chineseenglish-dyslexia.html",
+      "source": "Phys.org",
+      "category": "psychology",
       "tool": "Science",
       "accent": "#eb367f",
       "motif": "sphere",
-      "published_iso": "2026-12-07T00:00:00Z",
-      "og_image": "https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/8/0/5/552805_gettyimages1425538526copy_968653.jpg",
-      "excerpt": "A quantum-chemistry-trained ML model predicts calcium carbonate's behaviour in water closely matching experimental results, revealing how ions pair in solution.",
-      "rationale": "Chemistry result where an ML potential trained on quantum chemistry matches experiment on calcium carbonate ion pairing; adds a fourth outlet and a chemistry slot."
+      "published_iso": "2026-12-15T00:00:00Z",
+      "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-powered-tool-integr.jpg",
+      "excerpt": "University of Hong Kong researchers built I-DID, an AI tool that screens for Chinese-English dyslexia and recommends games matched to each child's profile; tests on 1,336 participants (431 children, 905 adults) found at-risk children scored lower on literacy but matched peers in creativity and social-emotional skills.",
+      "rationale": "HKU's I-DID tool pairs bilingual dyslexia screening with matched learning games, tested on 1,336 people; an applied cognitive-science result."
     }
   ],
-  "backup": {
-    "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
-    "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
-    "source": "Phys.org (KRISS)",
-    "category": "science",
-    "tool": "Science",
-    "accent": "#ff5a4d",
-    "motif": "sphere",
-    "published_iso": "2026-12-09T12:00:00Z",
-    "og_image": "https://scx1.b-cdn.net/csz/news/800a/2026/when-ai-isnt-sure-kris.jpg",
-    "excerpt": "KRISS deep ensembles produce 3D per-pixel uncertainty maps for serial block-face EM segmentation of mouse cells, separating data and model uncertainty (Microscopy and Microanalysis).",
-    "rationale": "Backup only (not a pick): would need its own dedup.checks entry if swapped in; nearest digest item is the 12-04 STED-FM microscopy model, a different study."
-  },
   "dedup": {
     "checks": {
-      "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/": {
-        "verdict": "follow-up",
-        "nearest": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-        "new_action": "Independent verification (12-14): an outside mathematician checked and confirmed the logic of dozens of the number-theory results Alpoge produced with Claude, after the 11-21 claim card."
+      "https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html": {
+        "verdict": "new",
+        "nearest": "https://thequantuminsider.com/2026/11/19/zapata-quantum-launches-open-challenge-to-verify-ai-generated-quantum-research/",
+        "new_action": ""
       },
-      "https://techxplore.com/news/2026-12-ai-invisible-mechanics-human-bodies.html": {
+      "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html": {
+        "verdict": "new",
+        "nearest": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+        "new_action": ""
+      },
+      "https://www.sciencedaily.com/releases/2026/12/261209235637.htm": {
+        "verdict": "new",
+        "nearest": "https://www.nature.com/articles/s42256-026-01345-2",
+        "new_action": ""
+      },
+      "https://techxplore.com/news/2026-12-swipe-dont-machines-expert-intuition.html": {
+        "verdict": "new",
+        "nearest": "https://quantumcomputingreport.com/mit-and-quantum-machines-demonstrate-real-time-reinforcement-learning-atom-cooling-in-7-3-microseconds-on-opx/",
+        "new_action": ""
+      },
+      "https://phys.org/news/2026-12-ai-powered-tool-chineseenglish-dyslexia.html": {
         "verdict": "new",
         "nearest": "",
         "new_action": ""
-      },
-      "https://techxplore.com/news/2026-12-morse-code-benchmark-brain-ai.html": {
-        "verdict": "new",
-        "nearest": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-        "new_action": ""
-      },
-      "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/": {
-        "verdict": "new",
-        "nearest": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-        "new_action": ""
-      },
-      "https://www.chemistryworld.com/news/marrying-quantum-chemistry-with-machine-learning-reveals-how-ions-interact-in-water/4024623.article": {
-        "verdict": "new",
-        "nearest": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html",
-        "new_action": ""
       }
     },
-    "note": "Formal-math cluster (4 items): kept only SciAm 'verified by independent mathematician' as a follow-up of the 11-21 Riemann claim card (new action: independent verification). Dropped Nature 'Is mathematics solved?' (feature/retrospective, no new event), DongA Science 'OpenAI and Anthropic race to solve Riemann' (reporting on the same running story), and SciAm 'Math war erupts' (12-12, commentary on OpenAI vs Anthropic claims, already covered by the 12-13 Quanta 'AI avalanche' card). Dropped Universe Today quasars (same USP study as the 12-04 phys.org 'Simulated skies ... distant quasars' card). Dropped Quanta Yang-Mills (AI math-physics retrospective, overlaps the 11-21 Navier-Stokes and 12-13 avalanche cards). Dropped MIT ICEBERG 2.0 (overlaps the 11-26 DeepMind mass-spec and 12-01 DongA unknown-chemical structure cards). Dropped CeMM DNA-CRAFT (related to the 12-04 genetic-switches card). Avoided SingularityHub 'LLMs picked up the language of biology' (tripped the safety classifier on 12-14, swapped out then) and Umea DeepEST (bacterial-pathogen framing). Passed over: arXiv/npj/Comms Physics items (no og_image or weaker). Outlets: Scientific American 1, Tech Xplore 2 (cap), Quanta 1, Chemistry World 1 = 4 outlets. No pick URL appears in history_digest; cross-section check: these are science research URLs and the 12-15 curator brief assigns none of them to another section."
+    "note": "Dropped as duplicate: MIT ICEBERG 2.0 (news.mit.edu ...-1209), which is probably the same paper as dongascience 81136 (2026-12-01, '잘모르는 화학물질 구조 예측 AI 성능 3배 향상'). Skipped SciAm Catalan's constant (OpenAI 700+ AI proofs) because it is a running OpenAI-math-claims story (12-02 SciAm, 12-06 Nature Poincaré, 12-13 Quanta avalanche) and the proof batch may already be covered; it has no new verified action, only mathematicians still checking. Not picked, not duplicates: Columbia emotions/3D faces (history_match 'related' with 12-05 Nature MI emotion geometry, but a different study; left out only because Tech Xplore already has 2 picks), 3 arXiv preprints with no image and narrow appeal, and The Conversation analyst-bias commentary (opinion, no new data). Outlets: Tech Xplore 2, Phys.org 2, ScienceDaily 1."
   }
 }

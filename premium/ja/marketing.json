@@ -8786,6 +8786,127 @@
           "x": "これらの操作はベータ扱いだ。新しいオーディエンスはPROCESSINGから始まり、ACTIVEになるまでターゲティングできない。各オーディエンスには国コードを一つ設定し、作成後は変更できない。削除は取り消せない。「すべてのオーディエンスタイプが削除できるわけではないため、まずdeletableフィールドを確認すること」。Amazonはレート制限、最小オーディエンス規模、一般提供の時期を公表していない。"
         }
       ]
+    },
+    "marketing/merchant-center-image-autofix": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Googleは1月14日から、メールで通知したMerchant Centerアカウントで画像の自動改善を有効にする。1月31日に施行される500 x 500ピクセルの最小画像サイズ要件に先立ち、条件を満たす低解像度画像の改善を試みるもので、変更は「商品の見た目を変えることなく」行われる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/merchant-center-email-menachem-ani.jpg",
+          "cap": "Menachem Aniの投稿。1月14日に始まる画像の自動改善と、2027年1月31日の画像サイズ期限を伝えるGoogleのメールが写っている。"
+        },
+        {
+          "t": "p",
+          "x": "この設定を有効にすると、Merchant Centerはテキスト、透かし、ロゴといった販促用オーバーレイを取り除き、画像が最小要件サイズより小さければアップスケールする。この処理は「新たなシーンやクリエイティブ要素を生成しない」。アップスケールは「段階的に展開中」だ。"
+        },
+        {
+          "t": "p",
+          "x": "自動で改善できない画像もあるため、販売者は「サイズ要件を満たさない残りの画像を2027年1月31日までに手動で更新しなければならない」。設定はProductsの下のAutomationsタブにある。メールを受け取ったアカウントの販売者にとっては、オプトインではなくオプトアウトするかどうかが問題になる。"
+        }
+      ]
+    },
+    "marketing/kochava-mcp-tiktok-agentic": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://ppc.land/content/images/size/w2000/2026/12/kochava-mcp-tiktok-agentic-hub-ai-write-access-attribution-scoreboard-clockwork-arm.jpg",
+          "cap": "TikTok Agentic HubのKochava MCPは、ポストバックとアトリビューション期間を編集する19のツールをAIに与える"
+        },
+        {
+          "t": "p",
+          "x": "Kochavaは、2026年12月11日に発表した「Kochava for Advertisers」MCPサーバーを、広告主向けAIツールのTikTok for BusinessマーケットプレイスであるTikTok Agentic Hubに掲載した。Claude、Cursor、GitHub CopilotなどのAIアシスタントは、アトリビューションや顧客生涯価値のデータを読み取れるほか、チームが許可すれば、キャンペーン、トラッカー、ポストバック、アトリビューション期間、SmartLinksを変更できる。"
+        },
+        {
+          "t": "p",
+          "x": "KochavaのGitHub READMEには50のツールが記載されている。31は読み取り専用で、19はデータの書き込みや削除を行う。ハブの掲載情報には44のツールが表示されている。無料のApp Analyticsには30日間のデータ保持が含まれ、チャット内から設定でき、APIキーは会話の中で返される。"
+        },
+        {
+          "t": "p",
+          "x": "Kochavaは、まず分析から始め、その後「好きな場所に配置できるhuman-in-the-loopの承認ゲート」を加えることを推奨している。ドキュメントにはKochava側の承認手順は記されておらず、どちらの文書もエージェントによる変更の記録には触れていない。Advertiser SolutionsのGMであるJason Hicksは「広告主が、AIを使うことと自社データを安全に保つことのどちらかを選ばなければならない状況であってはならない」と述べた。"
+        }
+      ]
+    },
+    "marketing/salesforce-in-claude-ga": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.salesforce.com/news/wp-content/uploads/sites/3/2026/12/Webinar-Claudeforce-Anthropic-BlogImage-1500x844-1.png",
+          "cap": "薄い青の背景に配されたAnthropicとSalesforceのロゴ。"
+        },
+        {
+          "t": "p",
+          "x": "本日、Salesforce in Claudeが一般提供となり、マーケティング、コマース、レベニューの各チーム向けの新しい構築済みスキルにより、営業以外にも広がる。BACA Systemsでは既に従業員の半数以上がSalesforce in Claudeを使っており、Legoraでは営業商談の50%以上がSalesforceと連携したClaudeで作成・更新されている。"
+        },
+        {
+          "t": "p",
+          "x": "Marketingスキルを使えば、マーケターはSalesforceの顧客データに基づき、Claude上でキャンペーンを企画から開始まで進められる。オーディエンスの構築、レビュー用コンテンツの作成とパーソナライズ、成果の追跡までを担う。Revenueスキルは見積、注文、承認を自然言語で管理し、Commerceスキルは購入者ごとの価格設定から発注書番号を使ったチェックアウトまで、B2B購入者を支援する。"
+        },
+        {
+          "t": "p",
+          "x": "Agent Identityにより、登録された各エージェントは固有のID、責任を負うオーナー、範囲を限定したアクセス権を持つ。Agent Tracing(Beta)は、エージェントが行う個々のツール呼び出しを表示する。AgentExchangeの構築済みアーティファクトテンプレートは、ライブのCRMデータをダッシュボードや経営陣向けレポートに変える。"
+        },
+        {
+          "t": "p",
+          "x": "現在、Claude TeamプランとEnterpriseプランで一般提供されている。各スキルセットにはSalesforce製品ライセンスが必要で、既存のSalesforce権限の範囲内で動作する。"
+        }
+      ]
+    },
+    "marketing/kakaopay-meta-muse-pay": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.690504c919484a589701f8bd469c1725_P1.png",
+          "cap": "写真=生成AI"
+        },
+        {
+          "t": "p",
+          "x": "KakaoPayが、Metaの個人向け人工知能(AI)エージェント「Muse」に決済サービスを連携させる。オンラインショッピングモールやオフライン店舗を超え、AIエージェントへと決済の接点を広げる形だ。国内の決済サービスのうち、Museに公式の決済手段として連携するのはKakaoPayだけだ。"
+        },
+        {
+          "t": "p",
+          "x": "Museは去る10日に国内サービスを始めたAIエージェントだ。単純な質疑応答にとどまらず、ウェブ検索や予約、ショッピングなど利用者の日常業務を代行する。利用者はMuseアプリで対話形式で商品を探して注文した後、外部の決済アプリに移動せずにKakaoPayで支払える。"
+        },
+        {
+          "t": "p",
+          "x": "AIエージェントが商品の検索や比較、注文を代行する環境では、消費者はショッピングモールに直接アクセスしなくても購入を完了できる。決済事業者にとっても、既存の加盟店の確保だけでなく、AIプラットフォームとの連携が重要になるわけだ。今後、AIエージェントを通じた商品購入やサービス予約が活発になれば、新たな決済取扱高を確保できると見込まれる。"
+        }
+      ]
+    },
+    "marketing/gemini-shopping-agent-launch": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?w=1024",
+          "cap": "画像提供: Google"
+        },
+        {
+          "t": "p",
+          "x": "Googleがまた新たなAIエージェント「Gemini agent」を投入する。今回はInstinctとMuseに対抗する狙いだ。過去のメッセージの文脈を引き継げる単一の会話スレッドを提供するという構想である。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini agentは新設の「Agent」タブに置かれ、Calendar、Gmail、DriveといったGoogleアプリと連携する。こうした連携やその他の個人的な文脈を通じて、商品の調査や監視、Universal Commerce Protocol(UCP)による注文、メールの確認ができる。"
+        },
+        {
+          "t": "p",
+          "x": "ユーザーに代わって店舗に電話をかけ、商品の在庫確認、サービス料金の問い合わせ、予約を行い、作業内容を要約することもできる。これらはGoogleが新たに公開した音声モデルに由来する機能だ。U.S.(米国)のAndroid向けGoogle Messagesの新しいコネクターにより、テキストメッセージから情報を拾い、返信の下書きも作れる。"
+        },
+        {
+          "t": "p",
+          "x": "GoogleはGemini Liveにも70を超える言語で機能を追加する。ユーザーは映像を見せて、映っている物について質問したり、買い物リストを作ったりできる。ユーザーがスマートフォンをロックしても、エージェントは作業を続ける。"
+        },
+        {
+          "t": "p",
+          "x": "Gemini agentはU.S.(米国)、カナダ、オーストラリア、韓国の全ユーザーに向け、Android、iOS、ウェブ、macOS、Windowsで順次提供される。来年にはさらに多くの国に広げる予定だ。"
+        }
+      ]
     }
   }
 }

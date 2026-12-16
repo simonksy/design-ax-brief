@@ -20098,6 +20098,131 @@
           "x": "“그 원고는 들어가자마자 제작 승인을 받았습니다.” Carnahan은 이렇게 덧붙였다. “어떤 면에서는 사람들의 생계를 앗아갈 겁니다. 하지만 이걸 어떻게 우리에게 유리하게 쓸지 고민하는 건 우리 모두의 몫이라고도 생각합니다… 바뀌지 않을 테니까요. 지니는 이미 병 밖으로 완전히 나왔습니다.”"
         }
       ]
+    },
+    "movies/google-flow-agent-preview": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+        },
+        {
+          "t": "p",
+          "x": "Google AI Ultra 구독자에게 오늘, 새로 설계해 한층 강력해진 Google Flow 에이전트를 얼리 액세스로 선보인다. 이제 Flow는 최대 60초 길이의 멀티샷 영상을 기획·생성하고 음악을 입혀 편집까지 한다. 채팅 스레드 하나 안에서 창작 프로젝트를 아이디어부터 완성본까지 끌고 가는 셈이다."
+        },
+        {
+          "t": "p",
+          "x": "Flow에는 Standard와 Deep Thinking 모드가 있어 프로젝트 전반에서 더 길고 여러 단계로 된 제작을 해낸다. 원하는 내용을 평범한 말로 설명하면 Flow 에이전트가 샷 계획, 비주얼 생성, 내레이션 추가, 컷마다 음악 맞추기를 돕는다. 창작 결정은 모두 사용자가 쥔다."
+        },
+        {
+          "t": "p",
+          "x": "에이전트는 멀티샷 계획을 짜고, 사용자의 참고 이미지와 로고, 웹 검색, Google Maps로 맥락을 잡는다. 내레이션을 써서 생성하고 끊김 없는 Lyria 사운드트랙을 붙인다. 깔끔한 모션 그래픽도 만들며, 처음부터 다시 할 필요 없이 필요한 부분만 고치고 완성 컷을 16:9, 9:16, 1:1 크기로 바꿔 준다."
+        },
+        {
+          "t": "p",
+          "x": "얼리 액세스는 오늘부터 데스크톱 웹에서 대상 Google AI Ultra 구독자에게 열린다. 이들은 flow.google.com에 자동 등록되고, Settings에서 언제든 기존 Google Flow로 돌아갈 수 있다. 더 넓은 배포는 2027년 초다. 프리뷰 기간에는 에이전트 기획과 코드 실행에 추가 요금이 붙지 않는다. 이미지와 영상 생성에는 지금처럼 표준 Flow 크레딧이 든다."
+        }
+      ]
+    },
+    "movies/mr-unknown-ai-faith-film": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+          "cap": "Mr. Unknown 포스터와 Dr. Sam Mayhugh"
+        },
+        {
+          "t": "p",
+          "x": "Santa Monica에 본사를 둔 Lion Heart Distribution이 Mr. Unknown 북미 배급권을 따내고 2027년 2분기 극장 개봉을 준비한다. TGA Productions가 제작하고 D. Paul Thomas가 연출한 이 영화는 AI로 생성한(AI-generated) 연기자와 배경을 쓰지만, 각본과 연출, 오리지널 음악은 사람이 맡았다."
+        },
+        {
+          "t": "p",
+          "x": "Mr. Unknown은 학대 속에 자란 뉴욕의 고아가 조직범죄에 빠졌다가 10년을 복역하고, Dr. Sam으로 불리는 독특한 심리학자의 인도를 받는 이야기다. 최초의 AI-realized 신앙 장편으로 소개된 이 작품은 Dr. Sam Mayhugh의 2019년 저서 Harold’s Story: A Journey of Uncommon Healing에서 출발했다. AI 영상 제작은 AI 감독 겸 공동 총괄 프로듀서 Dan T. Hall이 이끈다."
+        },
+        {
+          "t": "video",
+          "yt": "F3bsBvqZgZo"
+        },
+        {
+          "t": "p",
+          "x": "“각본과 연출의 비전, 음악은 사람이 만든 것입니다. AI는 그 선택을 화면에 옮기려고 우리가 쓰는 매체입니다. 감정에 대한 책임, 즉 무엇을 말하고 무엇을 보여주며 그것이 왜 중요한지는 여전히 우리 몫입니다.” Thomas의 말이다."
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+          "cap": "Mr. Unknown 포스터"
+        }
+      ]
+    },
+    "movies/urun-ltx-steerable-video": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "San Francisco 스타트업 uRun이 오픈 웨이트 AI 영상 모델 LTX-2.5를 자사 플랫폼에 들였다. uRun의 월요일 보도자료에 따르면 개발자는 영상을 스트리밍하면서 재생 도중에 방향을 바꿀 수 있다."
+        },
+        {
+          "t": "p",
+          "x": "AI 영상 모델은 대개 완성된 파일을 돌려준다. uRun 라이브 세션에서는 LTX-2.5가 소리까지 포함해 한 번에 약 5초 분량의 영상을 이어서 생성한다. 조종이 바로 먹히지는 않는다. uRun 문서를 보면 새 프롬프트는 다음 5초 구간부터 적용되고, 영상은 540p에 최대 초당 24프레임으로 재생된다."
+        },
+        {
+          "t": "p",
+          "x": "“대부분의 영상 모델은 여전히 파일을 건넵니다. uRun의 LTX-2.5에서는 누군가 보는 동안에도 영상이 계속 생성되기 때문에, 사용자에게 반응하고 사용자가 조종할 수 있습니다.” uRun 공동창업자 Keegan McCallum의 말이다."
+        },
+        {
+          "t": "p",
+          "x": "uRun은 라이브 캐릭터, 인터랙티브 스토리, 게임을 용도로 내세운다. 접근은 아직 제한적이다. 보도자료는 퍼블릭 프리뷰라고 했지만 uRun 문서에는 API가 대기자 명단을 둔 프라이빗 프리뷰 단계로 적혀 있다. LTX-2.5는 이스라엘 Lightricks의 영상 AI 부문 LTX가 만들었고, 8월에 오픈 웨이트로 공개됐다."
+        }
+      ]
+    },
+    "movies/mai-festival-sardinia-shorts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+          "cap": "M.AI International AI Short Film Festival"
+        },
+        {
+          "t": "p",
+          "x": "제1회 M.AI International AI Short Film Festival이 금요일 이탈리아 사르데냐섬 칼리아리에서 막을 올린다. 104개 국가·지역에서 들어온 2,896편 가운데 인공지능으로 만든 단편 100편을 골랐다. 12월 18~20일 Sa Manifattura에서 열리며 입장은 무료다."
+        },
+        {
+          "t": "p",
+          "x": "“일부 작품이 일상을 그려내는 다정함은 미처 예상하지 못했습니다.” 예술감독 Carolina Melis의 말이다. 그는 영화제 집행위원장 Graziano Di Paola, 국제 심사위원단과 함께 상영작을 추렸다."
+        },
+        {
+          "t": "p",
+          "x": "Melis는 13명 규모 심사위원단의 위원장이다. 심사위원단이 주는 상은 다섯 개이고, 최고상은 M.AI Grand Prix for Best AI Short Film(€1,500)이다. 출품작마다 사용한 도구와 모델, AI로 생성한 요소, 사람이 맡은 창작 역할을 적은 AI 사용 신고서가 함께 제출됐다."
+        },
+        {
+          "t": "p",
+          "x": "결선 진출작은 12월 20일 일요일 오후에 상영하고, 수상작은 같은 날 저녁 시상식 겸 폐막식에서 발표한다."
+        }
+      ]
+    },
+    "movies/hbomax-turkey-spongeworthy-ai-films": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+          "cap": "Spongeworthy Studio 제공"
+        },
+        {
+          "t": "p",
+          "x": "HBO Max Turkey가 Istanbul-based AI 스튜디오 Spongeworthy의 English-language AI-generated 영화 세 편을 튀르키예에서 독점 스트리밍할 권리를 따냈다. 스튜디오의 최신 장편 “A Woman Asleep”도 계약에 들어 있다. 이 작품은 2027년 현지 극장에서 먼저 개봉한 뒤 스트리밍으로 공개된다."
+        },
+        {
+          "t": "p",
+          "x": "Vikki Bardot가 연출한 80-minute 분량의 이 영화는 최근 독일 FilmFestival Cottbus 경쟁 부문에서 처음 상영됐다. 기성 영화제 경쟁 부문에 오른 첫 완전 AI-generated 장편이라는 소개가 붙었다. 내레이션은 감독 본인의 목소리를 학습한 AI 음성 복제가 맡았고 음악도 AI-generated다. Bardot의 AI 단편 “Dreamt by Another”도 패키지에 들어갔다."
+        },
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+          "cap": "Başka Sinema 제공"
+        },
+        {
+          "t": "p",
+          "x": "세 번째는 Alkan Avcıoğlu가 연출한 2025년 다큐멘터리 “Post Truth”다. 영상·사운드·음악·목소리를 전부 인공지능으로 만들었다. Avcıoğlu는 “우리는 새로 생긴 AI-only 영화제에는 출품하지 않는다. 우리 영화가 다른 어떤 영화와도 같은 기준으로 평가받기를 원한다”고 말했다. 두 사람에 따르면 Spongeworthy 영화는 100곳이 넘는 전통 영화제에서 상영됐고, 차기 프로젝트는 HBO와 협의 중이다."
+        }
+      ]
     }
   }
 }

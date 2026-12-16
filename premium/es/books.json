@@ -14298,6 +14298,83 @@
           "x": "Citan los métodos de Anthropic, la empresa detrás de Claude: millones de libros fueron destruidos durante una operación de digitalización destinada a entrenar su IA. «Pedimos, por tanto, algo muy sencillo: que los contenidos que no son libros dejen de presentarse como tales», resumen."
         }
       ]
+    },
+    "books/donga-ai-story-endings": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135205292.3.png",
+          "cap": "La AI creó historias más creativas que los humanos, pero en grupo la diversidad disminuyó. La colaboración entre humanos e IA equilibró ambos factores. Imagen generada con ChatGPT"
+        },
+        {
+          "t": "p",
+          "x": "La inteligencia artificial (AI) muestra una imaginación ingeniosa cuando escribe sola, pero cuando los agentes de IA se pasaron historias entre sí produjeron resultados parecidos, según un estudio. En cambio, cuando humanos e IA escribieron juntos, surgieron historias a la vez muy creativas y diversas. Así lo publicó el día 8 un equipo de investigación internacional de la Universidad Cornell, en Estados Unidos, en la revista Proceedings of the National Academy of Sciences (PNAS)."
+        },
+        {
+          "t": "p",
+          "x": "En el estudio participaron 1473 hablantes nativos de inglés residentes en el Reino Unido y 8590 agentes de IA. El equipo dividió a los participantes en grupos humanos, grupos de IA y grupos mixtos de humanos e IA, y les hizo repetir 25 veces la reescritura de un relato breve sobre ‘una persona que descubre a un gato jugando con las llaves de casa que había perdido’."
+        },
+        {
+          "t": "p",
+          "x": "Los resultados mostraron que la IA superó a los humanos en la creatividad de cada historia, mientras que los humanos superaron a la IA en la diversidad de las historias producidas por el grupo en su conjunto. La IA convertía, por ejemplo, una historia cotidiana sobre la búsqueda de unas llaves en otra sobre el espacio o los agujeros negros, pero al elegir una y otra vez temas parecidos, sus resultados se fueron uniformando. Los humanos mantuvieron el planteamiento original y cada uno añadió ideas y detalles distintos."
+        },
+        {
+          "t": "p",
+          "x": "Nori Jacoby, profesor adjunto de Psicología en Cornell y autor principal del artículo, explicó: “Los agentes de IA encontraron una laguna. En gran medida ignoraron la historia original y pasaron muy rápido a otra distinta”."
+        },
+        {
+          "t": "p",
+          "x": "Los grupos en los que personas e IA trabajaron juntas lograron el mejor equilibrio entre creatividad y diversidad. La IA amplió las posibilidades de las historias con ideas nuevas, mientras que las personas evitaron que los relatos se inclinaran en una sola dirección. “Este estudio muestra que el terreno que humanos e IA pueden alcanzar trabajando juntos es más amplio que el que cada uno alcanza por separado”, dijo Jacoby."
+        }
+      ]
+    },
+    "books/scholarlykitchen-ai-assessment": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://scholarlykitchen.sspnet.org/wp-content/uploads/2026/12/iStock-1466353453-1.jpg"
+        },
+        {
+          "t": "p",
+          "x": "Richard de Grijs, profesor de Astrofísica en la Macquarie University, señala que en octubre OpenAI publicó 722 manuscritos matemáticos, agrupados en 372 familias de resultados; su historial de revisiones registró después tres retiradas. Generar resultados candidatos crea una carga de trabajo considerable para quienes deben revisarlos. Pero ¿cómo se reconocerá ese trabajo?"
+        },
+        {
+          "t": "p",
+          "x": "Entre los 181 encuestados de la Pulse Check Poll de SSP de septiembre de 2026, el 73 por ciento situó los manuscritos AI-generated (generados por IA) o manipulados entre sus tres principales preocupaciones de integridad, mientras que solo el 10 por ciento expresó gran confianza en la capacidad de sus organizaciones para detectarlos."
+        },
+        {
+          "t": "p",
+          "x": "Las instituciones que introducen asistencia de IA (AI) deben establecer quién revisa sus recomendaciones y cuánto tiempo requieren esas tareas. Cuando la IA influye en un análisis, los lectores necesitan información suficiente sobre el modelo, su tarea y las comprobaciones realizadas. DORA, CRediT, las declaraciones de contribución y los registros de ORCID pueden hacer visibles la revisión, la corrección y la revisión por pares ante universidades, financiadores y editoriales."
+        },
+        {
+          "t": "p",
+          "x": "La IA seguirá cambiando cómo se realiza y evalúa la investigación. Una evaluación responsable puede ayudar a determinar si revisar sus resultados se convierte en un trabajo científico valorado o en una carga adicional que el investigador asume a su propia costa."
+        }
+      ]
+    },
+    "books/books-meta-vellum-scan": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/CleanShot-2026-12-14-at-7.43.07-AM@2x-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Documentos judiciales recién desclasificados muestran cómo Meta dio un giro de emergencia: pasó de usar libros y artículos académicos descargados por torrent para entrenar sus modelos de IA a intentar escanear y destruir al menos 3 millones de libros en un «supersitio» en Texas, en lo que describió ante sus directivos como el «October Max Surge» de su programa de escaneo de libros el año pasado. La empresa estudió comprar pequeñas cadenas de librerías o bibliotecas privadas y contratar un «ejército de contratistas» para escanear y destruir libros, y dijo a sus directivos que había «agotado» la capacidad de la industria comercial de escaneo de libros."
+        },
+        {
+          "t": "p",
+          "x": "Según una presentación interna de Meta, un juez en una demanda por derechos de autor contra Anthropic había determinado que piratear libros para entrenar IA podía ser ilegal, pero sugirió que comprar y escanear libros para entrenar IA era legal. «Entrenar con libros de sitios piratas: no está bien», dice una diapositiva titulada «Why Book Scanning?». «Comprar un libro, cortarle el lomo, escanear las páginas: bien»."
+        },
+        {
+          "t": "img",
+          "src": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-6a54d950-0e4f-4f6e-a009-d8d2e62ec216-1.png"
+        },
+        {
+          "t": "p",
+          "x": "Una presentación para directivos, entre ellos Mark Zuckerberg, señala que prescindir de conjuntos de datos de libros no seguros, incluidos los libros de Anna’s Archive y LibGen, supondría perder «la gran mayoría de nuestros datos de libros» y «casi todos los datos STEM de alta calidad», lo que causaría «retrocesos en todos los principales benchmarks de STEM y razonamiento». «En general, tenemos muchos menos datos que todos nuestros competidores», añade, y apunta que 3 millones de libros serían mejor que 1,5 millones."
+        }
+      ]
     }
   }
 }

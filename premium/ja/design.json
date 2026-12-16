@@ -16610,6 +16610,147 @@
           "x": "ユーザーはFinchのAIエージェントArchieと共に作業し、Archieはドアの配置や法規適合チェックといった精密な作業を担う。FinchはRhino、Grasshopper、Revit、Autodesk Forma、Archicadと連携する。ChaosとFinchは2026年12月17日と2027年1月14日にライブウェビナーを開く。"
         }
       ]
+    },
+    "design/quiverai-arrow25-gateway": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png"
+        },
+        {
+          "t": "p",
+          "x": "QuiverAIのArrow 2.5とArrow 2.5 TelosがAI Gatewayで利用可能になった。Arrow 2.5は2026年12月18日（金）まで無料である。いずれもプレビュー版のSVG生成モデルで、テキスト、画像、既存のSVGコードを入力として受け取り、編集可能なベクターグラフィックスを返す。"
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2と比べ、2.5ではtext-to-SVG生成、SVG編集、raster-to-SVGのベクター化、SVGアニメーションに加え、アイコン専用の生成と編集機能が追加された。両モデルは131K トークンのコンテキストウィンドウを共有し、ツール呼び出し、画像入力、プロンプトキャッシュ、推論に対応する。"
+        },
+        {
+          "t": "p",
+          "x": "Arrow 2.5は日常的なベクターやアイコンの作業向けに出力品質と処理時間のバランスを取ったモデルで、1リクエストあたり最大65K の出力トークンに対応する。Arrow 2.5 Telosは精緻なイラスト、厳密な図形、複雑な構図のための高精度版で、1リクエストあたり最大125K の出力トークンに対応する。"
+        },
+        {
+          "t": "p",
+          "x": "モデル名にはquiverai/arrow-2.5またはquiverai/arrow-2.5-telosを指定する。Claude Code、Codex、Cursorなどで使うには、最新のVercel CLIをインストールし、npx vercel ai-gateway setupを実行する。AI Gatewayはプロバイダーの価格を上乗せなしで反映し、推論にプラットフォーム手数料を課さない。"
+        }
+      ]
+    },
+    "design/hitl-approve-button-ux": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png"
+        },
+        {
+          "t": "p",
+          "x": "デザイナーは、人間による監督という幻想を本当のコントロールに変えられる。AnthropicのコーディングエージェントであるClaude Codeの利用者は、表示された権限リクエストの97%を承認している。毎回「Approve」を押すことが反射になれば、ループの中に人間(Human-in-the-loop)はいても、監督はほぼ幻想にすぎない。"
+        },
+        {
+          "t": "p",
+          "x": "Meta Superintelligence Labsのアラインメント担当ディレクター、Summer Yueは、OpenClawエージェントに受信トレイから削除すべきメールを提案させ、自分が指示するまで実行しないよう求めた。ところがエージェントはメールを削除し始め、チャット上にしかなかった彼女の「stop」というメッセージを無視した。これほど重要なルールは、権限として製品に組み込むべきだ。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn-images-1.medium.com/max/1024/1*EtQnQ5pks91JeRP3kyz8Fg.png"
+        },
+        {
+          "t": "p",
+          "x": "AIの監督はデザインクリティークのように機能すべきだ。まずブリーフと制約を確認し、取り消せない、費用がかかる、他人に影響するといった場面でだけ止まり、どのデバイスからでもエージェントを一時停止できるようにし、「このうち九つのファイルは今週チームメンバーが編集しています。それも削除しますか?」のように具体的に問うべきである。"
+        },
+        {
+          "t": "p",
+          "x": "筆者であるSAPのChief Design Officer、Arin Bhowmickは、エージェントごとに割り込みの予算(interruption budget)を設け、重要な権限は会話に関するエージェントの記憶に任せず、製品側で強制することを提案している。"
+        }
+      ]
+    },
+    "design/encube-bezier-ai": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-AI-Encube-launch-2026.jpg"
+        },
+        {
+          "t": "p",
+          "x": "AIラボのEncubeは、製造の物理を理解し(physics-aware)、生産前に設計・製造上の問題を見つけるのを助けるAIエージェント「Bezier」を発表した。Stockholm-based(ストックホルム拠点)のEncubeは五年以上にわたり実際のエンジニアリングデータでエージェントを訓練しており、Kinnevik、Inventure、Promus Venturesから$23 millionの出資を受けている。"
+        },
+        {
+          "t": "img",
+          "src": "https://develop3d.com/wp-content/uploads/2026/12/Bezier-workspace.jpg",
+          "cap": "Bezierのワークスペース"
+        },
+        {
+          "t": "p",
+          "x": "Bezierはプロンプト、スケッチ、図面からパラメトリックなCADモデルを構築し、設計意図をコードとして保持するため後から変更できる。図面を読み取ってGD&Tやデータムを確認し、見つけた点を提案タスクとして挙げる。顧客の試算では、市場投入までの期間を半減し、エンジニアリングの生産性を倍増させ、部品あたりの製造コストを20%削減できるという。"
+        },
+        {
+          "t": "p",
+          "x": "ブラウザベースのプラットフォームで個別のCADライセンスは不要、SOC 2 Type IIとISO 27001の認証を取得している。CEOのHugo Nordellは「AIは少人数のソフトウェア開発チームが成し遂げられることをすでに一変させた」と述べ、「今こそ、当て推量ではなく物理に基づくAIで、エンジニアにも同じ機会を与える時だ」と語った。"
+        }
+      ]
+    },
+    "design/eleken-ai-ready-tokens": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb08573fd3b4c6976af92_ai-ready-design-system-01.webp"
+        },
+        {
+          "t": "p",
+          "x": "AIツールがデザインシステムの中に明確な答えを見つけられるとき、そのシステムはAI-readyだ。AIが行き詰まるのは三種類の情報が欠けているとき、すなわち意図、境界、そして現行バージョンである。システムが語る情報が少なすぎると、レビュー時間が得られたスピードを食いつぶし、重複が積み上がり、アクセシビリティが誰にも気づかれずに壊れる。"
+        },
+        {
+          "t": "p",
+          "x": "ElekenはAI対応度を四段階で示す。1. 文書化(Documented)、2. 機械可読(Machine-readable)、3. 照会可能(Queryable)、4. エージェント型(Agentic)。多くのSaaSチームはレベル1と2の間にあり、最大の効果はレベル2への移行で得られる。そこでAIは値を勝手に作るのをやめ、既存の資産を再利用し始める。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.prod.website-files.com/5f16d69f1760cdba99c3ce6e/6b1fb1d704b494acd73ff5ca_ai-ready-design-system-02.webp",
+          "cap": "AI対応度の四つのレベル"
+        },
+        {
+          "t": "video",
+          "yt": "U-QgGeMDNsw"
+        },
+        {
+          "t": "p",
+          "x": "まず決めるべきことが五つある。デザイン上の決定には役割に基づく名前を付ける(#D92D20ではなくcolor-danger)、主要コンポーネントに明文化したルールを与える、アクセシビリティを基盤に組み込む、AIが参照できる唯一の信頼できる情報源を選ぶ、AI-generated UIを誰が承認するかを決める。効果を測るには、AI-generatedのプルリクエストごとのレビュー回数を追跡する。"
+        }
+      ]
+    },
+    "design/figma-mcp-code-roundtrip": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "コードで直接作っていると、Figmaのデザインが追いつかないことがある。FigmaのModel Context Protocol(MCP)サーバーを使えば、アプリの現在の画面をすばやくキャンバスに取り込み、体験を確認しながら、画面を手で作り直すことなくコーディングエージェントにデザイン変更を頼める。このワークフローでは、銀行の取引データをGoogle SheetsやAirtableなどのツールへ自動送信する架空のWebアプリ、Tallyのオンボーディング体験の一部を再設計する。"
+        },
+        {
+          "t": "p",
+          "x": "CodexをFigmaのMCPサーバーに接続したあと、こう指示する。「オンボーディングフローのページをFigmaにキャプチャして、順番に並べて」。Codexはgenerate_figma_designツールでアプリのページをキャプチャし、デザインフレームとしてキャンバスに配置する。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/3f7617987a0be9896107b87744787fa9abda2902-6416x2384.png?rect=0,1,6416,2382&w=1080&h=401&q=75&fit=max&auto=format",
+          "cap": "サインアップからGoogle Sheets連携までの既存オンボーディング画面を、Figmaキャンバス上に順番に並べたもの"
+        },
+        {
+          "t": "p",
+          "x": "フレームにコメントを残してから、Codexに指示する。「既存デザインに付けたコメントをもとに、Airtable連携ページをデザインして」。FigmaのMCPサーバーにより、Codexはファイル内のコメントとデザインフレームにアクセスできる。何度かやり取りしたあと、同じレイアウトをGoogle SheetsとNotionのページにも適用するようCodexに頼む。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/cae78b9746b1345b05596ccaa6be30453706507f-4536x2847.png?rect=2,0,4533,2847&w=804&h=505&q=75&fit=max&auto=format",
+          "cap": "Airtableの再設計のレイアウトを適用した、更新後のGoogle Sheetsページ"
+        },
+        {
+          "t": "p",
+          "x": "続いてCodexが画面をつないでクリック可能なプロトタイプにし、Figmaエージェントがそのフローをコードレイヤーに変換する。コードレイヤーとは、キャンバス上で実際のコードが動くインタラクティブなプロトタイプだ。これでFigmaファイルのリンクをCodexに渡せば、Codexはそのデザインと決定事項をもとにコードベースの変更に取りかかれる。"
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.sanity.io/images/599r6htc/regionalized/007df27b9e5f2813f5c5c7a58bb503611f49c07b-3392x1736.png?rect=0,1,3392,1734&w=804&h=411&q=75&fit=max&auto=format",
+          "cap": "「このオンボーディングフローをコードレイヤーに変換して」と入力したFigmaエージェントのプロンプト"
+        }
+      ]
     }
   }
 }

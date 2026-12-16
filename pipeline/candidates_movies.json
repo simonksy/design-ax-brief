@@ -1,24 +1,87 @@
 {
  "section": "movies",
- "now_iso": "2026-12-14T22:54:53Z",
+ "now_iso": "2026-12-16T00:06:20Z",
  "window_hours": 336,
  "items": [
   {
-   "title": "HBO Max Turkey Picks Up Three AI-Generated Films From Pioneering Studio Spongeworthy (EXCLUSIVE)",
-   "url": "https://variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675/",
-   "source": "Variety",
-   "published_iso": "2026-12-14T11:40:53+00:00",
-   "excerpt": "HBO Max has picked up Turkish streaming rights to three fully AI-generated films from Turkish studio Spongeworthy, including its latest feature 'A Woman Asleep'.",
-   "og_image": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=563&crop=1",
+   "title": "AI-Realized Faith-Based Film Heading to Theaters in Industry First as 'Mr. Unknown' Lands Distribution (Exclusive)",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+   "source": "The Hollywood Reporter",
+   "published_iso": "2026-12-15T18:41:10+00:00",
+   "excerpt": "Lion Heart Distribution has acquired TGA Productions' 'Mr. Unknown', a faith-based film that features AI performers and environments, while direction, writing and score were done by humans; it is set for a theatrical release.",
+   "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
    "category": "movies"
   },
   {
-   "title": "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
-   "url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
-   "source": "Higgsfield",
-   "published_iso": "2026-12-14T14:05:00Z",
-   "excerpt": "Kuaishou's Kling 4.5 (preview) is live exclusively on Higgsfield: 3-45 second clips per generation (up from 30s in Kling 4.0), 480p Draft or 1080p, native dialogue/music/SFX audio, start/end frames; a 45s 1080p clip costs ~$5.53. Not yet on Kuaishou's own site.",
-   "og_image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/eace7d397a5daec26680e720e0f97196120b6744-5760x3240.jpg",
+   "title": "He Wanted to Use AI to Bring James Dean Back to the Movies — Then His World Fell Apart",
+   "url": "https://www.indiewire.com/news/general-news/ai-james-dean-film-collapsed-finding-jack-investigation-1235235933/",
+   "source": "IndieWire",
+   "published_iso": "2026-12-15T15:00:00+00:00",
+   "excerpt": "An IndieWire investigation into 'Finding Jack' director Anton Ernst's attempt to resurrect James Dean with AI and digital-double technology, and how the project collapsed.",
+   "og_image": "https://www.indiewire.com/wp-content/uploads/2024/04/MSDREWI_EC026_b1e718.jpg?w=650",
+   "category": "movies"
+  },
+  {
+   "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
+   "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+   "source": "TechNode",
+   "published_iso": "2026-12-15T03:52:46+00:00",
+   "excerpt": "Kuaishou's Kling AI launched Kling 4.5 Preview for subscribers worldwide, generating up to 45 seconds of video in a single pass with improved cross-scene consistency, plus a cheaper Draft Mode for iteration.",
+   "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2560%2C1355&ssl=1",
+   "category": "movies"
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google Blog",
+   "published_iso": "2026-12-15T18:00:00+00:00",
+   "excerpt": "Google Flow's agent enters experimental preview for AI Ultra subscribers, turning briefs into finished multi-shot videos (up to about 60 seconds) inside one Flow workspace.",
+   "og_image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+   "category": "movies"
+  },
+  {
+   "title": "uRun lets developers steer LTX's AI video while it is still generating",
+   "url": "https://thenextweb.com/news/urun-ltx-2-5-steerable-real-time-video-preview",
+   "source": "The Next Web",
+   "published_iso": "2026-12-15T17:47:22+00:00",
+   "excerpt": "Startup uRun streams Lightricks' open video model LTX-2.5 in five-second chunks that a new prompt can redirect mid-generation; access is a waitlisted preview.",
+   "og_image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
+   "category": "movies"
+  },
+  {
+   "title": "Vigloo Launches In-App Showcase for AI Microdrama Creators",
+   "url": "https://postperspective.com/vigloo-launches-in-app-showcase-for-ai-microdrama-creators/",
+   "source": "postPerspective",
+   "published_iso": "2026-12-15T22:26:33+00:00",
+   "excerpt": "SpoonLabs' vertical microdrama app Vigloo introduced Vigloo Showcase, an in-app destination connecting AI microdrama creators with audiences and a pathway for promising titles to become official Vigloo series.",
+   "og_image": "https://postperspective.com/wp-content/uploads/2026/12/vigloo-app.jpg",
+   "category": "movies"
+  },
+  {
+   "title": "The State of the VFX Industry 2027: In Search of a New Balance",
+   "url": "https://vfxvoice.com/the-state-of-the-vfx-industry-2027-in-search-of-a-new-balance/",
+   "source": "VFX Voice",
+   "published_iso": "2026-12-15T16:59:13+00:00",
+   "excerpt": "VFX Voice's annual industry survey finds vendors experimenting with AI/ML-enabled tools and gen-AI integration, but unwilling to bake unproven AI savings into bids as streaming economics and real-time pipelines reshape the business.",
+   "og_image": "https://vfxvoice.com/wp-content/uploads/2026/11/PIX-3-ILM-ra1580.comp_.kbak_.075849.v21.1041.jpg",
+   "category": "movies"
+  },
+  {
+   "title": "Inaugural M.AI Festival Brings 100 AI-Made Shorts to Sardinia",
+   "url": "https://www.awn.com/news/inaugural-mai-festival-brings-100-ai-made-shorts-sardinia",
+   "source": "AWN",
+   "published_iso": "2026-12-15T17:04:15+00:00",
+   "excerpt": "Artistic director Carolina Melis selected 100 AI-made shorts from 2,896 entries across 104 countries for the first M.AI Festival, free to attend December 18-20 in Cagliari.",
+   "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082055-og-mai-2026.jpg?itok=UKQq_MwO",
+   "category": "movies"
+  },
+  {
+   "title": "Vice Studios, AI Studio Wonder Team With Rapper Belly on Adult Animated Series 'Best Budz' (EXCLUSIVE)",
+   "url": "https://variety.com/2026/tv/news/vice-studios-wonder-studios-belly-best-budz-1236973999/",
+   "source": "Variety",
+   "published_iso": "2026-12-14T17:30:00+00:00",
+   "excerpt": "Vice Studios and AI studio Wonder Studios have teamed with Ahmad 'Belly' Balshe on the adult animated comedy series 'Best Budz'.",
+   "og_image": "https://variety.com/wp-content/uploads/2026/12/4069F587-5E17-4005-A94E-F9BD95AF8C00.jpeg?w=1000&h=563&crop=1",
    "category": "movies"
   },
   {
@@ -26,53 +89,8 @@
    "url": "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
    "source": "TechNode",
    "published_iso": "2026-12-14T07:02:29+00:00",
-   "excerpt": "ByteDance is preparing Seedance 2.6 (not 3.0) to extend single-run video length beyond Seedance 2.5's 30 seconds and answer Alibaba's 45-second HappyWan, Blue Whale News reports; no date or pricing yet.",
+   "excerpt": "ByteDance is preparing a new version of its Seedance video-generation model, expected as Seedance 2.6 rather than 3.0, with longer single-pass generation (report, not yet launched).",
    "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-   "category": "movies"
-  },
-  {
-   "title": "SenseTime releases Realita avatar model with live motion control",
-   "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
-   "source": "TechNode",
-   "published_iso": "2026-12-14T07:03:20+00:00",
-   "excerpt": "SenseNova Realita generates synchronized video and audio of a digital human from one reference image and accepts new motion instructions mid-generation, streaming 17-frame segments so an avatar's actions change without restarting the clip.",
-   "og_image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-   "category": "movies"
-  },
-  {
-   "title": "Vizrt reveals agentic AI graphics pilot",
-   "url": "https://www.broadcastnow.co.uk/tech-innovation/vizrt-reveals-agentic-ai-graphics-pilot/5223355.article",
-   "source": "Broadcast",
-   "published_iso": "2026-12-14T16:16:00+00:00",
-   "excerpt": "Vizrt is piloting two AI agents for broadcast graphics, a Knowledge Base Agent and a Design Agent, with Sky Germany and AE Live in non-production environments from October to mid-January.",
-   "og_image": "https://d11p0alxbet5ud.cloudfront.net/Pictures/1024x536/5/7/5/1494575_vizrtagenticaiprogrammemanagers_550765.jpg",
-   "category": "movies"
-  },
-  {
-   "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-   "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
-   "source": "Motionographer",
-   "published_iso": "2026-12-14T13:29:46+00:00",
-   "excerpt": "Cybersecurity firm Pentera will air a winning 30-second AI-generated ad on Big Game Sunday (Feb 14, 2027); entries close Dec 31, judged by Pentera, Google and Artlist's creative-AI director.",
-   "og_image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?fit=1200%2C627&quality=89&ssl=1",
-   "category": "movies"
-  },
-  {
-   "title": "Fujifilm Issues Notice to Combat Wave of AI-Assisted Camera Modification Hacks",
-   "url": "https://nofilmschool.com/fujifilm-notice-regarding-software-modification-tools",
-   "source": "No Film School",
-   "published_iso": "2026-12-14T16:30:02+00:00",
-   "excerpt": "Fujifilm warns that third-party firmware modification tools, many now built with AI assistance, can damage cameras and void warranties, as a new wave of AI-coded mods pushes video specs past supported limits.",
-   "og_image": "https://nofilmschool.com/media-library/image.jpg?id=68925075&width=1200&height=600&coordinates=0%2C45%2C0%2C45",
-   "category": "movies"
-  },
-  {
-   "title": "OpenAI Rolls Out GPT-6.3 Astra With Native Audio and Video Understanding",
-   "url": "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding/",
-   "source": "ProVideo Coalition",
-   "published_iso": "2026-12-14T05:38:41-08:00",
-   "excerpt": "GPT-6.3 Astra adds native audio/video understanding and, per OpenAI, follows storyboards more closely when creating or editing video and animation, with more natural movement and precise scene changes.",
-   "og_image": null,
    "category": "movies"
   },
   {
@@ -80,35 +98,17 @@
    "url": "https://www.animationmagazine.net/2026/12/tech-reviews-autodesks-3ds-max-27-photocraft-onyx-ai-matte/",
    "source": "Animation Magazine",
    "published_iso": "2026-12-13T22:53:12+00:00",
-   "excerpt": "Todd Sheridan Perry reviews 3ds Max 2027, open-source PhotoCraft and the ONYX AI Matte ML matte/roto solution for VFX and animation pipelines.",
+   "excerpt": "Animation Magazine's monthly tech reviews cover 3ds Max 2027, open-source PhotoCraft and the ONYX AI Matte machine-learning matte/roto solution.",
    "og_image": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Autodesk-3ds-max.jpg",
    "category": "movies"
   },
   {
-   "title": "콘텐츠산업 파고든 AI…\"'김부장'처럼 AI 협업 늘어날 것\"",
-   "url": "https://www.yna.co.kr/view/AKR20261214115700005",
-   "source": "연합뉴스",
-   "published_iso": "2026-12-14T15:18:16+09:00",
-   "excerpt": "한국콘텐츠진흥원 조사에서 콘텐츠산업의 생성형 AI 도입률이 45.6%로 급증했다; 콘진원은 AI 고도화 속에서 기술의 디테일을 살리는 인간 역할이 더 중요해질 것이라고 봤다.",
-   "og_image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214115700005_01_i_P4.jpg",
-   "category": "movies"
-  },
-  {
-   "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
-   "url": "https://www.worldlabs.ai/blog/atlas-paper",
-   "source": "World Labs",
-   "published_iso": "2026-12-08T00:00:00Z",
-   "excerpt": "World Labs published the technical report for Atlas, a 14B autoregressive diffusion world model that unifies 3D reconstruction and generation as view synthesis; Atlas-3D also outputs depth and Gaussian splats, with code and weights promised for early 2027. (Date from page body: December 8, 2026.)",
-   "og_image": "https://wlt-ai-cdn.art/atlas/paper/media/teaser/dense.9bed4de0.jpg",
-   "category": "movies"
-  },
-  {
-   "title": "Tripo AI's H3.5 Turns One Image Into a Print-Ready 3D Model",
-   "url": "https://www.awn.com/news/tripo-ais-h35-turns-one-image-print-ready-3d-model",
-   "source": "Animation World Network",
-   "published_iso": "2026-12-10T13:45:00-08:00",
-   "excerpt": "Tripo AI's H3.5 3D-native foundation model generates high-poly, watertight meshes from a single reference image, keeping thin parts thin, for 3D printing and game/animation assets. (Date from AWN RSS; HTML 403.)",
-   "og_image": "https://www.awn.com/sites/default/files/styles/small_featured/public/image/attached/1082026-tripo-h3-5-1280.jpg",
+   "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
+   "source": "AI타임스",
+   "published_iso": "2026-12-15T18:15:23+09:00",
+   "excerpt": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰'를 공개했다. 장면 간 일관성과 저비용 드래프트 모드를 강화했다.",
+   "og_image": "https://cdn.aitimes.com/news/photo/202612/218475_223110_326.jpg",
    "category": "movies"
   }
  ]

@@ -14429,6 +14429,131 @@
           "x": "“那个剧本交上去，就获批开拍了。”Carnahan补充道，“在某些方面，它会让人丢掉饭碗。但我也认为，我们所有人都有责任想清楚如何让它为我们所用……因为这不会改变，精灵已经彻底从瓶子里出来了。”"
         }
       ]
+    },
+    "movies/google-flow-agent-preview": {
+      "blocks": [
+        {
+          "t": "video",
+          "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/FlowAgent_LaunchFilm_v22_FINAL_BeatSync_Alt_compressed.mp4"
+        },
+        {
+          "t": "p",
+          "x": "今天，我们面向Google AI Ultra订阅用户以早期体验形式推出Google Flow中经过重新设计、功能更强大的智能体。Flow现在可以规划、生成、配乐并剪辑最长60秒的多镜头视频，在一个连续的聊天线程中把创意项目从构想推进到成品。"
+        },
+        {
+          "t": "p",
+          "x": "借助Standard和Deep Thinking模式，Flow能在整个项目中完成更长、多步骤的制作。用日常语言描述你的需求，Flow智能体就能帮助规划镜头、生成画面、添加旁白，并让音乐与每个剪辑点同步，同时每个创意决定都由你掌握。"
+        },
+        {
+          "t": "p",
+          "x": "该智能体可以制定多镜头方案，借助你的参考图像、标志、网络搜索和Google Maps确定背景信息，撰写并生成旁白并配上连贯的Lyria配乐，制作简洁的动态图形，无需重来即可进行针对性修改，还能将成片调整为16:9、9:16和1:1。"
+        },
+        {
+          "t": "p",
+          "x": "早期体验今天起面向桌面网页端符合条件的Google AI Ultra订阅用户开放，他们会在flow.google.com自动加入，并可随时在Settings中切换回经典版Google Flow，之后将于2027年初更大范围推出。预览期间，智能体规划和代码执行不额外收费；生成的图像和视频仍消耗标准Flow点数。"
+        }
+      ]
+    },
+    "movies/mr-unknown-ai-faith-film": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Mr-Unknown-Movie-Poster-and-Dr.-Sam-Mayhugh-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+          "cap": "Mr. Unknown海报与Dr. Sam Mayhugh"
+        },
+        {
+          "t": "p",
+          "x": "总部位于Santa Monica的Lion Heart Distribution已取得Mr. Unknown的北美发行权，计划于2027年第二季度在影院上映。该片由TGA Productions出品、D. Paul Thomas执导，片中的演员与场景均为AI生成（AI-generated），而剧本、导演和原创配乐则由人类完成。"
+        },
+        {
+          "t": "p",
+          "x": "Mr. Unknown讲述纽约一名受虐孤儿走上有组织犯罪之路，在狱中度过十年后，受到一位人称Dr. Sam的非传统心理学家引导的故事。该片被称为首部AI-realized信仰题材长片，灵感来自Dr. Sam Mayhugh于2019年出版的著作Harold’s Story: A Journey of Uncommon Healing。Dan T. Hall以AI导演兼联合执行制片人的身份主导AI视觉制作。"
+        },
+        {
+          "t": "video",
+          "yt": "F3bsBvqZgZo"
+        },
+        {
+          "t": "p",
+          "x": "“剧本、导演构想和音乐都是人类的创作。AI是我们用来把这些选择呈现在银幕上的媒介。情感上的责任——我们说什么、展示什么以及为何重要——仍由我们承担。”Thomas说。"
+        },
+        {
+          "t": "img",
+          "src": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Poster_Mr.Unknown-1-EMBED-2026.jpg?w=1000",
+          "cap": "Mr. Unknown海报"
+        }
+      ]
+    },
+    "movies/urun-ltx-steerable-video": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "San Francisco初创公司uRun已在其平台上加入开放权重AI视频模型LTX-2.5。uRun周一在新闻稿中表示，开发者可以流式传输视频，并在播放过程中改变其走向。"
+        },
+        {
+          "t": "p",
+          "x": "大多数AI视频模型返回的是一个成品文件。在uRun的实时会话中，LTX-2.5会连同声音一起，每次持续生成约五秒的视频。引导并非即时生效：根据uRun的文档，新提示词只从下一个五秒片段开始生效，视频分辨率为540p，帧率最高每秒24帧。"
+        },
+        {
+          "t": "p",
+          "x": "“大多数视频模型仍然只是交给你一个文件。在uRun上使用LTX-2.5，视频会在有人观看时持续生成，因此它能作出反应，也能由用户引导。”uRun联合创始人Keegan McCallum说。"
+        },
+        {
+          "t": "p",
+          "x": "uRun将其定位于实时角色、互动故事和游戏。目前访问受限：新闻稿称其为公开预览，但uRun的文档显示API处于需排队登记的私有预览阶段。LTX-2.5出自以色列Lightricks旗下视频AI部门LTX，于8月以开放权重形式发布。"
+        }
+      ]
+    },
+    "movies/mai-festival-sardinia-shorts": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://www.awn.com/sites/default/files/styles/og_1200/public/image/attached/1082055-og-mai-2026.jpg?itok=TKKto21I",
+          "cap": "M.AI International AI Short Film Festival"
+        },
+        {
+          "t": "p",
+          "x": "首届M.AI International AI Short Film Festival周五在意大利撒丁岛的卡利亚里开幕，展映100部借助人工智能制作的短片，它们选自来自104个国家和地区的2,896部投稿作品。电影节于12月18日至20日在Sa Manifattura举行，免费入场。"
+        },
+        {
+          "t": "p",
+          "x": "“我没有预料到的是，其中一些影片描绘日常生活时流露出的温柔。”艺术总监Carolina Melis说。她与电影节总监Graziano Di Paola及国际评审团共同选出了参展片单。"
+        },
+        {
+          "t": "p",
+          "x": "Melis担任由13名成员组成的评审团主席，评审团将颁发五个奖项，其中最高奖为M.AI Grand Prix for Best AI Short Film（€1,500）。每部短片都附有一份AI使用声明，列出所用工具和模型、哪些元素由AI生成，以及由谁承担人类创作角色。"
+        },
+        {
+          "t": "p",
+          "x": "入围作品将于12月20日周日下午放映，获奖名单当晚在颁奖暨闭幕典礼上公布。"
+        }
+      ]
+    },
+    "movies/hbomax-turkey-spongeworthy-ai-films": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=667&crop=1",
+          "cap": "图片：Spongeworthy Studio"
+        },
+        {
+          "t": "p",
+          "x": "HBO Max Turkey拿下Istanbul-based AI工作室Spongeworthy三部English-language、AI-generated影片在土耳其的独家流媒体版权。其中包括该工作室最新长片《A Woman Asleep》，该片计划于2027年先在当地院线上映，再上线流媒体。"
+        },
+        {
+          "t": "p",
+          "x": "这部80-minute影片由Vikki Bardot执导，近期在德国FilmFestival Cottbus竞赛单元首映，被称为首部入围老牌电影节竞赛单元的完全AI-generated长片。旁白使用以导演本人声音训练的AI声音克隆，配乐同样是AI-generated。Bardot的AI短片《Dreamt by Another》也包含在这批作品中。"
+        },
+        {
+          "t": "img",
+          "src": "https://variety.com/wp-content/uploads/2025/09/Post-Truth.jpg",
+          "cap": "图片：Başka Sinema"
+        },
+        {
+          "t": "p",
+          "x": "第三部是Alkan Avcıoğlu执导的2025年纪录片《Post Truth》，画面、声音、音乐和配音全部由人工智能制作。Avcıoğlu表示：“我们不向新兴的AI-only电影节投片。我们希望自己的影片与其他任何影片接受同样标准的评判。”两人称，Spongeworthy的影片已在超过100个传统电影节上放映，并正与HBO洽谈后续项目。"
+        }
+      ]
     }
   }
 }

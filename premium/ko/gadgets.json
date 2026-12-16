@@ -21855,6 +21855,151 @@
           "x": "삼성전자 관계자는 “수익화 목적보다는 외부 사업자의 상업적 API 활용과 규제 강화에 대응하기 위한 차원”이라고 설명했다."
         }
       ]
+    },
+    "gadgets/fujifilm-vibecoded-firmware-warning": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0%2C0.18679950186799%2C100%2C99.626400996264&w=2400",
+          "cap": "Fujifilm GFX100RF"
+        },
+        {
+          "t": "p",
+          "x": "누구나 쓰는 AI 코딩 도구가 나오면서 맞춤형 카메라 펌웨어가 크게 유행했다. Fujifilm은 사진가들에게 이 흐름에 올라타지 말라고 당부한다. 월요일 낸 성명에서 Fujifilm은 자사 디지털카메라 사양을 바꾸거나 “Genuine Software”(정품 소프트웨어) 외의 프로그램을 깔면 기기에 “손상을 일으키거나” 보증이 무효가 될 수 있다고 경고했다."
+        },
+        {
+          "t": "p",
+          "x": "Fujifilm은 공지에서 “Fujifilm Corporation이 공식 제공하는 소프트웨어 외에 어떤 서드파티 소프트웨어나 도구도 그 내용, 작동, 안전성을 검증하지 않았으며 앞으로도 검증하지 않을 것임을 유의해 달라”고 밝혔다. 승인되지 않은 펌웨어는 사진·영상 데이터를 망가뜨리거나 날리고, 공식 업데이트를 막고, 카메라가 켜지지 않거나 제대로 돌지 않게 만들며, 구체적으로 밝히지 않은 “영구적 손상”까지 일으킬 수 있다는 게 회사 설명이다."
+        },
+        {
+          "t": "p",
+          "x": "DPReview는 11월 “최신 카메라 상당수”의 펌웨어가 “지난 한두 달 사이” 해킹됐다고 보도했다. 원인으로는 빠르게 발전하고 널리 퍼진 AI 도구를 꼽았다. Fujifilm의 공지는 이달 초 Ricoh가 낸 비슷한 성명에 이어 나왔다. 카메라 업체들이 바이브 코딩을 직접 거론하지는 않지만, 승인되지 않은 개조는 허용하지 않겠다는 뜻만큼은 분명하다."
+        }
+      ]
+    },
+    "gadgets/tuesday-labs-cute-home-robot": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated-e1797361289837.jpg?w=1024",
+          "cap": "Tuesday Labs의 로봇 Voxel."
+        },
+        {
+          "t": "p",
+          "x": "Tuesday Labs는 가정용 도우미를 내건 소형 휴머노이드 Voxel을 만들었다. 첫 임무는 집 정리가 되겠지만 아직 그럴 준비는 안 됐다. 지금 Voxel이 할 줄 아는 일이자 CEO Ros Shinkle이 가장 앞에 둔 일은 사람을 사로잡는 것이다. 춤을 추고, 주먹 인사를 건네고, 영락없이 갸우뚱한 표정을 짓는다. Tuesday는 로봇 동작을 다듬으려고 Pixar 애니메이터를 데려왔다."
+        },
+        {
+          "t": "p",
+          "x": "Shinkle은 Boston Dynamics 엔지니어 시절, 사람이 로봇에 감정을 이입하는 건 피할 수 없다는 걸 배웠다. “우리가 존재하기 훨씬 전에 진화가 내린 결정”이라는 설명이다. Tuesday Labs에서 그는 이 현실을 정면으로 활용하기로 했다."
+        },
+        {
+          "t": "img",
+          "src": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2429-rotated-e1797361385625.jpg?w=668",
+          "cap": "Tuesday Labs의 CEO Ros Shinkle과 로봇 Voxel."
+        },
+        {
+          "t": "p",
+          "x": "가정용 로봇은 아직 능력이 모자라다. Figure AI가 집 안에서 가장 잘한다는 침대 정리조차 성공률이 67%에 그쳤다. Shinkle은 프런티어 연구소들의 모델 투자가 소프트웨어 문제를 풀어 주리라 확신하며 Generalist AI, Nvidia의 최신 GR00T 모델, OpenAI의 Astra 모델을 예로 든다. Tuesday는 그 소프트웨어가 현장에서 제대로 돌아가도록 적절한 평가 체계를 갖추려 한다. 베타 테스트는 내년 중반 직원들 집에서 시작한다."
+        },
+        {
+          "t": "p",
+          "x": "지금으로서는 2028년에 배송되는 Voxel 로봇을 받으려면 $20,000를 내야 한다."
+        }
+      ]
+    },
+    "gadgets/superheat-gpu-water-heater": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6.png",
+          "cap": "Superheat I2C 개인용 AI 서버"
+        },
+        {
+          "t": "p",
+          "x": "Bitcoin 채굴 열로 물을 데워 주겠다던 Superheat가 이번엔 가정에 AI 서버를 들여 추론 열로 온수를 공급하려 한다. 시제품 I2C 온수기는 RTX 4090 GPUs 두 개와 50갤런 저장 탱크를 갖췄고 물을 최고 60 °C로 유지한다."
+        },
+        {
+          "t": "p",
+          "x": "I2C는 자기 로컬 AI 모델을 돌리는 개인용 AI 서버로 써도 되고, 연산 자원과 구매자를 이어 주는 Superheat 마켓플레이스에서 클라우드 추론 고객에게 빌려줘도 된다."
+        },
+        {
+          "t": "img",
+          "src": "https://cdn.mos.cms.futurecdn.net/8msbNCb4nQvkcKBBjULmqG.png",
+          "cap": "Superheat I2C의 작동 방식"
+        },
+        {
+          "t": "p",
+          "x": "Superheat가 내다본 월 임대료는 $799이고, 돌려받는 보증금 $4000이 따로 든다. 서버를 빌려주면 한 달에 최대 $600를 벌 것으로 예상되지만, 회사는 수입이 들쭉날쭉하고 \"순비용이 더 높을 수 있다\"고 밝혔다. 사양에는 Ryzen 9 9950X3D CPU, 128GB RAM, 6.5 TB NVMe 저장장치가 들어간다. 관건은 그만한 수익을 낼 만큼 클라우드 추론 수요가 받쳐 주느냐다. 관심 있는 고객은 CES 2027에서 I2C를 더 자세히 볼 수 있다."
+        }
+      ]
+    },
+    "gadgets/kandao-focus-gimbal-webcam": {
+      "blocks": [
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-4k-gimbal-webcam-hero-1-1280x720.jpg",
+          "cap": "두 축 짐벌에 올린 Kandao Focus 4K AI 웹캠"
+        },
+        {
+          "t": "p",
+          "x": "KanDao가 오늘 Focus와 Focus SE를 내놨다. 고정 클립 대신 두 축 짐벌에 올린 4K 웹캠 두 종이다. Amazon에서 $139인 Focus는 모터 구동 AI 추적 기능을 더했고, $119에 파는 Focus SE는 같은 카메라를 모터 없는 짐벌에 얹었다."
+        },
+        {
+          "t": "p",
+          "x": "두 모델 모두 F/1.6 렌즈 뒤에 같은 1/1.5인치 CMOS 센서를 넣었다. 영상은 최대 4K 30프레임, 1080p와 720p 모드는 최대 60프레임이며 위상차 자동초점을 지원한다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-ai-tracking-presenter.jpg",
+          "cap": "화이트보드 앞을 걷는 발표자를 Kandao Focus가 추적하는 모습"
+        },
+        {
+          "t": "p",
+          "x": "두 모델을 가르는 건 AI 추적으로, $139 Focus에만 있다. 모터 구동 두 축 짐벌이 발표자를 실시간으로 따라간다. 카메라는 손동작 세 가지로 다룬다. 손바닥을 펴면 추적이 켜지고 꺼지며, L자 모양은 확대·축소를, V자 모양은 화이트보드 찾기를 맡는다. Whiteboard Mode는 보드를 알아서 찾아 글씨에 초점을 고정하고 확대한다."
+        },
+        {
+          "t": "img",
+          "src": "https://the-gadgeteer.com/wp-content/uploads/2026/12/kandao-focus-deskview-mode.jpg",
+          "cap": "Deskview Mode로 아래를 향한 Kandao Focus"
+        },
+        {
+          "t": "p",
+          "x": "Deskview Mode는 카메라를 책상 쪽으로 기울인다. 어느 모델이든 카메라를 90도 돌리면 잘림 없는 4K 세로 영상을 찍는다. Privacy Mode는 웹캠을 대기 상태로 돌리고 마이크를 끈 뒤 렌즈를 책상 쪽으로 90도 숙인다."
+        }
+      ]
+    },
+    "gadgets/homepod-mini2-siri-ai": {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Apple이 오늘 iOS 27.3, iPadOS 27.3, macOS 27.3과 함께 HomePod와 HomePod mini용 HomePod Software 27.3을 내놨다."
+        },
+        {
+          "t": "img",
+          "src": "https://images.macrumors.com/t/hcJPbRFQ6ldLDRVtXkCPOoTrhAE=/400x0/article-new/2026/10/homepod-mini-2-feature5.jpg?lossy",
+          "cap": "HomePod mini 2"
+        },
+        {
+          "t": "p",
+          "x": "HomePod Software 27.3으로 HomePod mini 2에 Siri AI가 들어간다. 호환되는 iPhone이나 iPad로 스피커를 설정하면 HomePod mini 2의 Siri AI가 폭넓은 세계 지식과 개인 맥락을 활용해 사용자가 \"매일 더 많은 일을 해내도록\" 돕는다."
+        },
+        {
+          "t": "p",
+          "x": "HomePod mini 2의 Siri AI는 대화가 자연스럽고 답변이 자세하며 스마트홈 제어도 한층 나아졌다."
+        },
+        {
+          "t": "p",
+          "x": "HomePod mini 2는 RAM이 2GB뿐이어서 Siri AI의 개인 요청은 Apple Intelligence를 지원하는 페어링된 iOS 기기가 대신 처리한다. Siri AI는 HomePod mini 2에서만 쓸 수 있고 이전 기기에는 들어가지 않는다."
+        },
+        {
+          "t": "p",
+          "x": "Apple 릴리스 노트가 꼽은 기능은 Apple Intelligence를 켠 iPhone에서 가져오는 개인 맥락 이해, 폭넓은 세계 지식, 자연어로 음악과 팟캐스트 찾기, 한 번의 요청으로 여러 스마트홈 액세서리와 장면 제어다. HomePod mini 2의 Siri AI는 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 지원한다. 일부 Apple Intelligence와 Siri AI 기능은 하루 사용 한도가 있다."
+        },
+        {
+          "t": "p",
+          "x": "HomePod 소프트웨어는 iPhone, iPad, Mac의 Home 앱에서 홈 설정 > 소프트웨어 업데이트로 설치한다. 자동 업데이트를 켜 두면 알아서 깔린다."
+        }
+      ]
     }
   }
 }

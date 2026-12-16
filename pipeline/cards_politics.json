@@ -1,221 +1,167 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "section": "politics",
   "cards": [
     {
-      "id": "politics-frontier-visibility-act",
+      "id": "politics-g20-doral-declaration",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "상무부에 프런티어 AI\n중단권 주는 상원 법안",
-      "body": "뱅크스·김 상원의원 법안은 대형 AI 개발사가 위험을 의무적으로 보고하게 한다.",
-      "mini_headline": "Banks-Kim 프런티어 AI 법안",
+      "headline": "G20 도럴 선언\n부문별 AI 규칙 지지",
+      "body": "G20 선언은 AI를 초지능(SI)이라 부르고 부문별·위험 기반 접근을 지지했다.",
+      "mini_headline": "G20, 위험 기반 AI 규칙 지지",
       "tool": "Politics",
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
       "accent": "#3b6bff",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
-            "t": "img",
-            "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-            "cap": "짐 뱅크스 상원의원(R-Ind.)"
+            "t": "p",
+            "x": "도널드 J. 트럼프(Donald J. Trump) 대통령이 주최해 플로리다주 마이애미(Miami, Florida)에서 열린 정상회의에서 G20 정상들은 규제 현대화, 에너지 풍요, 혁신, 무역을 중심에 둔 도럴 선언(Doral Declaration)을 내놓았다."
           },
           {
             "t": "p",
-            "x": "짐 뱅크스(Jim Banks, R-Ind.)·앤디 김(Andy Kim, D-N.J.) 상원의원이 월요일 상무부의 신규 AI 모델 감독을 강화하는 법안을 발의했다. 특정 모델의 시험이나 출시를 상무부가 일시 중단시킬 수 있는 권한도 담겼다."
+            "x": "선언의 혁신 항목은 \"초지능(Super Intelligence, SI)을 포함한\" 신흥 기술의 부상이 생산성과 성장에 막대한 잠재력을 지녔다고 밝혔다. 각주에는 이런 설명이 붙었다. \"의장국에 대한 존중의 뜻으로, 이 성명은 일부 국가가 인공지능(Artificial Intelligence, AI)이라 부르는 것을 초지능(Super Intelligence, SI)으로 지칭한다.\""
           },
           {
             "t": "p",
-            "x": "Frontier Model Visibility Act(프런티어 모델 가시성법)는 대형 프런티어 AI 개발사가 사이버보안, 내부자 위협, 인사 보안, 위험관리 관행 정보를 연방정부에 정기적으로 제출하도록 한다. 모델 가중치 무단 접근처럼 국가안보 위험을 낳는 ‘중대 사건’이 생기면 72시간 안에 상무장관에게 알려야 한다."
+            "x": "정상들은 이들 기술이 \"정책 프레임워크와 부문별(sector-specific), 위험 기반(risk-based) 배치 접근으로 뒷받침될 수 있다\"고 했다. 디지털 시스템을 노리는 사이버보안 위험 같은 SI 관련(SI-related) 위험에 대응해야 한다고 강조했고, 공공 부문이 SI를 안전하고 믿을 수 있게 도입하도록 장려하기로 했다."
           },
           {
             "t": "p",
-            "x": "상무부는 모델을 검사할 수 있고 ‘국가안보, 사이버보안 또는 공공안전에 상당한 해를 끼칠 가능성이 있다’고 판단한 활동에는 일시 중지 명령도 내릴 수 있다."
-          },
-          {
-            "t": "p",
-            "x": "김 의원은 성명에서 “AI는 빠르게 움직인다. 위험을 보지 못하면 막을 수도 없다”고 말했다. 뱅크스 의원은 법안이 “관료적 월권을 막는 엄격한 가드레일”을 마련한다고 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "법안은 직전 한 해 매출이 5억 달러 이상이거나, 학습 비용이 10억 달러를 넘거나, 국가안보 위험으로 지정된 폐쇄형 AI 모델 개발사에만 적용된다. 오픈소스 모델은 대상이 아니다."
+            "x": "정상들은 신흥 기술을 위한 캐롤라이나 원칙(Carolina Principles for Emerging Technologies)을 활용하라고 권했다. 새 규제는 기존 프레임워크로 다룰 수 없는 새로운 문제에 집중해야 한다는 요구도 담았다. 자발적 국제 협력을 지지하는 한편 \"신흥 기술 거버넌스에서 국가 주권을 지키겠다\"고 약속했다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Senate bill would let Commerce\npause frontier AI rollouts",
-          "body": "Senators Jim Banks and Andy Kim's Frontier Model Visibility Act would require large AI developers to report risks.",
-          "mini_headline": "Banks-Kim frontier AI bill",
+          "headline": "G20 Doral Declaration backs\nsector-specific AI rules",
+          "body": "The G20 declaration calls AI 'Super Intelligence' and backs sector-specific, risk-based approaches to its deployment.",
+          "mini_headline": "G20 backs risk-based AI rules",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "Sen. Jim Banks (R-Ind.)"
+                "t": "p",
+                "x": "The G20 leaders who met in Miami, Florida, for a summit hosted by President Donald J. Trump issued the Doral Declaration, focused on regulatory modernization, energy abundance, innovation, and trade."
               },
               {
                 "t": "p",
-                "x": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced a bill Monday that would strengthen the Commerce Department’s oversight of new AI models, including by giving the agency the power to temporarily halt the testing or rollout of certain models."
+                "x": "Its innovation section says the rise of emerging technologies, \"including Super Intelligence (SI),\" offers tremendous potential for productivity and growth. A footnote explains: \"Out of respect for the Presidency, this statement refers to Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI).\""
               },
               {
                 "t": "p",
-                "x": "The Frontier Model Visibility Act would require large frontier AI developers to regularly provide the federal government with information about cybersecurity, insider threats, personnel security and risk management practices, and to notify the Commerce secretary within 72 hours about “material events” posing national security risks, such as unauthorized access to model weights."
+                "x": "The leaders say these technologies \"can be supported by policy frameworks and sector-specific, risk-based approaches to deployment,\" stress addressing SI-related risks such as cybersecurity risks to digital systems, and will encourage secure, trustworthy SI adoption by the public sector."
               },
               {
                 "t": "p",
-                "x": "Commerce could also examine models and issue temporary cease-and-desist orders halting activities deemed “likely to cause substantial harm to the national security, cybersecurity, or public safety.”"
-              },
-              {
-                "t": "p",
-                "x": "“AI is moving fast — we cannot protect against its risks if we can’t see them,” Kim said in a statement. Banks said the bill puts “strict guardrails in place to prevent bureaucratic overreach.”"
-              },
-              {
-                "t": "p",
-                "x": "The legislation would only apply to developers of closed-source AI models that brought in at least $500 million in revenue in the past year, cost more than $1 billion to train or are deemed a national security risk. Open-source models would not be covered."
+                "x": "They encourage use of the Carolina Principles for Emerging Technologies, ask that any new regulation focus on novel issues existing frameworks cannot address, and pledge to \"preserve national sovereignty in the governance of emerging technologies\" while supporting voluntary international cooperation."
               }
             ]
           }
         },
         "ko": {
-          "headline": "상무부에 프런티어 AI\n중단권 주는 상원 법안",
-          "body": "뱅크스·김 상원의원 법안은 대형 AI 개발사가 위험을 의무적으로 보고하게 한다.",
-          "mini_headline": "Banks-Kim 프런티어 AI 법안",
+          "headline": "G20 도럴 선언\n부문별 AI 규칙 지지",
+          "body": "G20 선언은 AI를 초지능(SI)이라 부르고 부문별·위험 기반 접근을 지지했다.",
+          "mini_headline": "G20, 위험 기반 AI 규칙 지지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "짐 뱅크스 상원의원(R-Ind.)"
+                "t": "p",
+                "x": "도널드 J. 트럼프(Donald J. Trump) 대통령이 주최해 플로리다주 마이애미(Miami, Florida)에서 열린 정상회의에서 G20 정상들은 규제 현대화, 에너지 풍요, 혁신, 무역을 중심에 둔 도럴 선언(Doral Declaration)을 내놓았다."
               },
               {
                 "t": "p",
-                "x": "짐 뱅크스(Jim Banks, R-Ind.)·앤디 김(Andy Kim, D-N.J.) 상원의원이 월요일 상무부의 신규 AI 모델 감독을 강화하는 법안을 발의했다. 특정 모델의 시험이나 출시를 상무부가 일시 중단시킬 수 있는 권한도 담겼다."
+                "x": "선언의 혁신 항목은 \"초지능(Super Intelligence, SI)을 포함한\" 신흥 기술의 부상이 생산성과 성장에 막대한 잠재력을 지녔다고 밝혔다. 각주에는 이런 설명이 붙었다. \"의장국에 대한 존중의 뜻으로, 이 성명은 일부 국가가 인공지능(Artificial Intelligence, AI)이라 부르는 것을 초지능(Super Intelligence, SI)으로 지칭한다.\""
               },
               {
                 "t": "p",
-                "x": "Frontier Model Visibility Act(프런티어 모델 가시성법)는 대형 프런티어 AI 개발사가 사이버보안, 내부자 위협, 인사 보안, 위험관리 관행 정보를 연방정부에 정기적으로 제출하도록 한다. 모델 가중치 무단 접근처럼 국가안보 위험을 낳는 ‘중대 사건’이 생기면 72시간 안에 상무장관에게 알려야 한다."
+                "x": "정상들은 이들 기술이 \"정책 프레임워크와 부문별(sector-specific), 위험 기반(risk-based) 배치 접근으로 뒷받침될 수 있다\"고 했다. 디지털 시스템을 노리는 사이버보안 위험 같은 SI 관련(SI-related) 위험에 대응해야 한다고 강조했고, 공공 부문이 SI를 안전하고 믿을 수 있게 도입하도록 장려하기로 했다."
               },
               {
                 "t": "p",
-                "x": "상무부는 모델을 검사할 수 있고 ‘국가안보, 사이버보안 또는 공공안전에 상당한 해를 끼칠 가능성이 있다’고 판단한 활동에는 일시 중지 명령도 내릴 수 있다."
-              },
-              {
-                "t": "p",
-                "x": "김 의원은 성명에서 “AI는 빠르게 움직인다. 위험을 보지 못하면 막을 수도 없다”고 말했다. 뱅크스 의원은 법안이 “관료적 월권을 막는 엄격한 가드레일”을 마련한다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "법안은 직전 한 해 매출이 5억 달러 이상이거나, 학습 비용이 10억 달러를 넘거나, 국가안보 위험으로 지정된 폐쇄형 AI 모델 개발사에만 적용된다. 오픈소스 모델은 대상이 아니다."
+                "x": "정상들은 신흥 기술을 위한 캐롤라이나 원칙(Carolina Principles for Emerging Technologies)을 활용하라고 권했다. 새 규제는 기존 프레임워크로 다룰 수 없는 새로운 문제에 집중해야 한다는 요구도 담았다. 자발적 국제 협력을 지지하는 한편 \"신흥 기술 거버넌스에서 국가 주권을 지키겠다\"고 약속했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "上院法案、商務省に\nフロンティアAI停止権",
-          "body": "バンクス、キム両上院議員の法案は大手AI開発企業にリスク報告を義務づける。",
-          "mini_headline": "Banks-Kim フロンティアAI法案",
+          "headline": "G20ドラル宣言、\n分野別AI規制を支持",
+          "body": "G20宣言はAIを「超知能」と呼び、分野別・リスクベースの手法を支持した。",
+          "mini_headline": "G20、リスクベースのAI規制を支持",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "ジム・バンクス上院議員(R-Ind.)"
+                "t": "p",
+                "x": "ドナルド・J・トランプ(Donald J. Trump)大統領が主催し、フロリダ州マイアミ(Miami, Florida)で開かれた首脳会議に集まったG20首脳は、規制の近代化、エネルギーの豊富さ、イノベーション、貿易に焦点を当てたドラル宣言(Doral Declaration)を発表した。"
               },
               {
                 "t": "p",
-                "x": "ジム・バンクス(R-Ind.)、アンディ・キム(D-N.J.)両上院議員は月曜日、新たなAIモデルに対する商務省の監督を強める法案を提出した。特定モデルのテストや公開を一時停止させる権限を同省に与える内容も含む。"
+                "x": "宣言のイノベーションの項は、「超知能(Super Intelligence、SI)を含む」新興技術の台頭が生産性と成長に大きな可能性をもたらすとしている。脚注は次のように説明する。「議長国への敬意から、本声明は一部の国が人工知能(Artificial Intelligence、AI)と呼ぶものを超知能(Super Intelligence、SI)と表記する」"
               },
               {
                 "t": "p",
-                "x": "Frontier Model Visibility Actは、大手フロンティアAI開発企業に対し、サイバーセキュリティ、内部脅威、人員セキュリティ、リスク管理の実務に関する情報を連邦政府へ定期的に提出するよう求める。モデルの重みへの不正アクセスなど国家安全保障上のリスクとなる「重大事象」が起きた場合は、72時間以内に商務長官へ通知しなければならない。"
+                "x": "首脳らは、これらの技術は「政策枠組みと、分野別(sector-specific)かつリスクベース(risk-based)の導入手法によって支えられ得る」とし、デジタルシステムへのサイバーセキュリティリスクなどSI関連(SI-related)のリスクへの対処を強調したうえで、公共部門による安全で信頼できるSI導入を促すとした。"
               },
               {
                 "t": "p",
-                "x": "商務省はモデルを検査し、「国家安全保障、サイバーセキュリティ、または公共の安全に重大な損害を与えるおそれがある」と判断した活動を止める一時的な停止命令を出すこともできる。"
-              },
-              {
-                "t": "p",
-                "x": "キム氏は声明で「AIは急速に進んでいる。見えないリスクからは身を守れない」と述べた。バンクス氏は、法案が「官僚の行き過ぎを防ぐ厳格なガードレール」を設けると語った。"
-              },
-              {
-                "t": "p",
-                "x": "法案の対象は、直近の年間売上高が5億ドル以上、学習コストが10億ドル超、または国家安全保障上のリスクと見なされたクローズドソースAIモデルの開発企業に限られる。オープンソースモデルは対象外だ。"
+                "x": "首脳らは新興技術に関するカロライナ原則(Carolina Principles for Emerging Technologies)の活用を促し、新たな規制は既存の枠組みでは対処できない新しい課題に絞るよう求めた。さらに、自発的な国際協力を支持しつつ「新興技術のガバナンスにおける国家主権を守る」と約束した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "参院法案拟授权商务部\n叫停前沿AI模型发布",
-          "body": "吉姆·班克斯与安迪·金两位参议员的法案将要求大型AI开发商报告风险。",
-          "mini_headline": "Banks-Kim前沿AI法案",
+          "headline": "G20多拉尔宣言\n支持分领域AI规则",
+          "body": "G20宣言将AI称为“超级智能”，并支持分领域、基于风险的部署方式。",
+          "mini_headline": "G20支持基于风险的AI规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "参议员吉姆·班克斯(R-Ind.)"
+                "t": "p",
+                "x": "G20领导人齐聚佛罗里达州迈阿密（Miami, Florida），出席由唐纳德·J·特朗普（Donald J. Trump）总统主办的峰会，并发表了《多拉尔宣言》（Doral Declaration），聚焦监管现代化、能源充裕、创新和贸易。"
               },
               {
                 "t": "p",
-                "x": "参议员吉姆·班克斯(R-Ind.)和安迪·金(D-N.J.)周一提出一项法案，加强商务部对新AI模型的监管，包括授权该部门暂时叫停特定模型的测试或发布。"
+                "x": "宣言创新部分指出，新兴技术的兴起，“包括超级智能（Super Intelligence, SI）”，为生产率和增长带来巨大潜力。一条脚注解释称：“出于对主席国的尊重，本声明使用超级智能（Super Intelligence, SI）一词，部分国家称之为人工智能（Artificial Intelligence, AI）。”"
               },
               {
                 "t": "p",
-                "x": "《Frontier Model Visibility Act》要求大型前沿AI开发商定期向联邦政府提供有关网络安全、内部威胁、人员安全和风险管理做法的信息，并在出现模型权重遭未经授权访问等构成国家安全风险的“重大事件”时，于72小时内通知商务部长。"
+                "x": "领导人表示，这些技术“可以通过政策框架以及分领域（sector-specific）、基于风险（risk-based）的部署方式加以支持”，强调应对与SI相关（SI-related）的风险，例如数字系统面临的网络安全风险，并将鼓励公共部门安全、可信地采用SI。"
               },
               {
                 "t": "p",
-                "x": "商务部还可以审查模型，并对被认定“可能对国家安全、网络安全或公共安全造成重大损害”的活动发布临时停止令。"
-              },
-              {
-                "t": "p",
-                "x": "金在声明中说：“AI发展很快——看不到风险，就无法防范风险。”班克斯表示，该法案设立了“严格的护栏，防止官僚越权”。"
-              },
-              {
-                "t": "p",
-                "x": "该法案仅适用于闭源AI模型开发商，条件是上一年度营收至少5亿美元、训练成本超过10亿美元，或被认定构成国家安全风险。开源模型不在适用范围内。"
+                "x": "他们鼓励采用《卡罗来纳新兴技术原则》（Carolina Principles for Emerging Technologies），要求任何新监管聚焦现有框架无法解决的新问题，并承诺在支持自愿国际合作的同时，“在新兴技术治理中维护国家主权”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Senado: Comercio podría frenar\nlanzamientos de AI de frontera",
-          "body": "La ley de los senadores Jim Banks y Andy Kim obligaría a los grandes desarrolladores de AI a informar riesgos.",
-          "mini_headline": "Ley Banks-Kim sobre AI de frontera",
+          "headline": "Declaración de Doral del G20\napoya reglas de IA sectoriales",
+          "body": "La declaración del G20 llama a la IA «Super Intelligence» y apoya enfoques sectoriales y basados en el riesgo.",
+          "mini_headline": "El G20 apoya reglas de IA basadas en el riesgo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "El senador Jim Banks (R-Ind.)"
+                "t": "p",
+                "x": "Los líderes del G20 reunidos en Miami, Florida, en una cumbre organizada por el presidente Donald J. Trump emitieron la Declaración de Doral (Doral Declaration), centrada en la modernización regulatoria, la abundancia energética, la innovación y el comercio."
               },
               {
                 "t": "p",
-                "x": "Los senadores Jim Banks (R-Ind.) y Andy Kim (D-N.J.) presentaron el lunes un proyecto de ley que reforzaría la supervisión del Departamento de Comercio sobre los nuevos modelos de AI, incluida la facultad de detener temporalmente las pruebas o el lanzamiento de ciertos modelos."
+                "x": "Su apartado de innovación afirma que el auge de las tecnologías emergentes, «incluida la Super Intelligence (SI)», ofrece un enorme potencial de productividad y crecimiento. Una nota al pie explica: «Por respeto a la Presidencia, esta declaración se refiere a la Super Intelligence (SI), que algunos países denominan Artificial Intelligence (AI)»."
               },
               {
                 "t": "p",
-                "x": "La Frontier Model Visibility Act exigiría a los grandes desarrolladores de AI de frontera entregar con regularidad al gobierno federal información sobre ciberseguridad, amenazas internas, seguridad del personal y prácticas de gestión de riesgos, y notificar al secretario de Comercio en un plazo de 72 horas los “hechos materiales” que supongan riesgos para la seguridad nacional, como el acceso no autorizado a los pesos de un modelo."
+                "x": "Los líderes afirman que estas tecnologías «pueden apoyarse en marcos de política y en enfoques de despliegue sectoriales (sector-specific) y basados en el riesgo (risk-based)», subrayan la necesidad de abordar los riesgos relacionados con la SI (SI-related), como los riesgos de ciberseguridad para los sistemas digitales, y fomentarán una adopción segura y confiable de la SI por parte del sector público."
               },
               {
                 "t": "p",
-                "x": "Comercio también podría examinar modelos y emitir órdenes temporales de cese para detener actividades que considere “probables causantes de un daño sustancial a la seguridad nacional, la ciberseguridad o la seguridad pública”."
-              },
-              {
-                "t": "p",
-                "x": "“La AI avanza rápido: no podemos protegernos de sus riesgos si no podemos verlos”, dijo Kim en un comunicado. Banks afirmó que el proyecto establece “salvaguardas estrictas para evitar extralimitaciones burocráticas”."
-              },
-              {
-                "t": "p",
-                "x": "La ley solo se aplicaría a desarrolladores de modelos de AI de código cerrado que hayan ingresado al menos 500 millones de dólares en el último año, cuyo entrenamiento haya costado más de 1000 millones de dólares o que se consideren un riesgo para la seguridad nacional. Los modelos de código abierto quedarían excluidos."
+                "x": "Alientan el uso de los Carolina Principles for Emerging Technologies, piden que cualquier nueva regulación se centre en cuestiones novedosas que los marcos existentes no puedan abordar y se comprometen a «preservar la soberanía nacional en la gobernanza de las tecnologías emergentes», al tiempo que apoyan la cooperación internacional voluntaria."
               }
             ]
           }
@@ -223,141 +169,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "상무부에 프런티어 AI\n중단권 주는 상원 법안",
-          "body": "뱅크스·김 상원의원 법안은 대형 AI 개발사에 위험 보고를 의무화한다.",
-          "mini_headline": "Banks-Kim 프런티어 AI 법안",
+          "headline": "G20 도럴 선언,\n부문별 AI 규칙 지지",
+          "body": "G20 선언은 AI를 초지능(SI)으로 부르며 부문별·위험 기반 접근을 지지했다.",
+          "mini_headline": "G20, 위험 기반 AI 규칙 지지",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "짐 뱅크스 상원의원(R-Ind.)"
+                "t": "p",
+                "x": "도널드 J. 트럼프(Donald J. Trump) 대통령이 주최해 플로리다주 마이애미(Miami, Florida)에서 열린 정상회의에 모인 G20 정상들은 규제 현대화, 에너지 풍요, 혁신, 무역에 초점을 맞춘 도럴 선언(Doral Declaration)을 발표했다."
               },
               {
                 "t": "p",
-                "x": "짐 뱅크스(Jim Banks, R-Ind.)·앤디 김(Andy Kim, D-N.J.) 상원의원이 월요일 상무부의 신규 AI 모델 감독을 강화하는 법안을 발의했다. 상무부에 특정 모델의 시험이나 출시를 일시 중단시킬 권한을 주는 내용도 담겼다."
+                "x": "선언의 혁신 항목은 \"초지능(Super Intelligence, SI)을 포함한\" 신흥 기술의 부상이 생산성과 성장에 막대한 잠재력을 지닌다고 밝힌다. 각주는 이렇게 설명한다. \"의장국에 대한 존중의 뜻으로, 이 성명은 일부 국가가 인공지능(Artificial Intelligence, AI)이라 부르는 것을 초지능(Super Intelligence, SI)으로 지칭한다.\""
               },
               {
                 "t": "p",
-                "x": "Frontier Model Visibility Act(프런티어 모델 가시성법)는 대형 프런티어 AI 개발사가 사이버보안, 내부자 위협, 인사 보안, 위험관리 관행에 관한 정보를 연방정부에 정기적으로 제출하도록 한다. 모델 가중치 무단 접근처럼 국가안보 위험을 낳는 ‘중대 사건’이 생기면 72시간 안에 상무장관에게 알려야 한다."
+                "x": "정상들은 이들 기술이 \"정책 프레임워크와 부문별(sector-specific), 위험 기반(risk-based) 배치 접근으로 뒷받침될 수 있다\"고 말했다. 또 디지털 시스템에 대한 사이버보안 위험 같은 SI 관련(SI-related) 위험에 대응해야 한다고 강조하고, 공공 부문의 안전하고 신뢰할 수 있는 SI 도입을 장려하기로 했다."
               },
               {
                 "t": "p",
-                "x": "상무부는 모델을 검사하고, ‘국가안보, 사이버보안 또는 공공안전에 상당한 해를 끼칠 가능성이 있다’고 판단한 활동에 대해 일시적인 중지 명령을 내릴 수도 있다."
-              },
-              {
-                "t": "p",
-                "x": "김 의원은 성명에서 “AI는 빠르게 움직인다. 위험을 보지 못하면 막을 수도 없다”고 말했다. 뱅크스 의원은 이 법안이 “관료적 월권을 막는 엄격한 가드레일”을 마련한다고 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "법안은 직전 한 해 매출이 5억 달러 이상이거나, 학습 비용이 10억 달러를 넘거나, 국가안보 위험으로 지정된 폐쇄형 AI 모델 개발사에만 적용된다. 오픈소스 모델은 대상이 아니다."
+                "x": "정상들은 신흥 기술을 위한 캐롤라이나 원칙(Carolina Principles for Emerging Technologies)의 활용을 권장하고, 새 규제는 기존 프레임워크로 다룰 수 없는 새로운 문제에 집중해야 한다고 요구했다. 아울러 자발적 국제 협력을 지지하면서 \"신흥 기술 거버넌스에서 국가 주권을 지키겠다\"고 약속했다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "上院法案、商務省に\nフロンティアAI停止権",
-          "body": "バンクス、キム両上院議員の法案は大手AI開発企業にリスク報告を義務づける。",
-          "mini_headline": "Banks-Kim フロンティアAI法案",
+          "headline": "G20ドラル宣言、\n分野別AI規制を支持",
+          "body": "G20宣言はAIを「超知能」と呼び、分野別・リスクベースの手法を支持した。",
+          "mini_headline": "G20、リスクベースのAI規制を支持",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "ジム・バンクス上院議員(R-Ind.)"
+                "t": "p",
+                "x": "ドナルド・J・トランプ(Donald J. Trump)大統領が主催し、フロリダ州マイアミ(Miami, Florida)で開かれた首脳会議に集まったG20首脳は、規制の近代化、エネルギーの豊富さ、イノベーション、貿易に焦点を当てたドラル宣言(Doral Declaration)を発表した。"
               },
               {
                 "t": "p",
-                "x": "ジム・バンクス(R-Ind.)、アンディ・キム(D-N.J.)両上院議員は月曜日、新たなAIモデルに対する商務省の監督を強める法案を提出した。特定モデルのテストや公開を一時停止させる権限を同省に与える内容も含む。"
+                "x": "宣言のイノベーションの項は、「超知能(Super Intelligence、SI)を含む」新興技術の台頭が生産性と成長に大きな可能性をもたらすとしている。脚注は次のように説明する。「議長国への敬意から、本声明は一部の国が人工知能(Artificial Intelligence、AI)と呼ぶものを超知能(Super Intelligence、SI)と表記する」"
               },
               {
                 "t": "p",
-                "x": "Frontier Model Visibility Actは、大手フロンティアAI開発企業に対し、サイバーセキュリティ、内部脅威、人員セキュリティ、リスク管理の実務に関する情報を連邦政府へ定期的に提出するよう求める。モデルの重みへの不正アクセスなど国家安全保障上のリスクとなる「重大事象」が起きた場合は、72時間以内に商務長官へ通知しなければならない。"
+                "x": "首脳らは、これらの技術は「政策枠組みと、分野別(sector-specific)かつリスクベース(risk-based)の導入手法によって支えられ得る」とし、デジタルシステムへのサイバーセキュリティリスクなどSI関連(SI-related)のリスクへの対処を強調したうえで、公共部門による安全で信頼できるSI導入を促すとした。"
               },
               {
                 "t": "p",
-                "x": "商務省はモデルを検査し、「国家安全保障、サイバーセキュリティ、または公共の安全に重大な損害を与えるおそれがある」と判断した活動を止める一時的な停止命令を出すこともできる。"
-              },
-              {
-                "t": "p",
-                "x": "キム氏は声明で「AIは急速に進んでいる。見えないリスクからは身を守れない」と述べた。バンクス氏は、法案が「官僚の行き過ぎを防ぐ厳格なガードレール」を設けると語った。"
-              },
-              {
-                "t": "p",
-                "x": "法案の対象は、直近の年間売上高が5億ドル以上、学習コストが10億ドル超、または国家安全保障上のリスクと見なされたクローズドソースAIモデルの開発企業に限られる。オープンソースモデルは対象外だ。"
+                "x": "首脳らは新興技術に関するカロライナ原則(Carolina Principles for Emerging Technologies)の活用を促し、新たな規制は既存の枠組みでは対処できない新しい課題に絞るよう求めた。さらに、自発的な国際協力を支持しつつ「新興技術のガバナンスにおける国家主権を守る」と約束した。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "参院法案拟授权商务部\n叫停前沿AI模型发布",
-          "body": "吉姆·班克斯与安迪·金两位参议员的法案将要求大型AI开发商报告风险。",
-          "mini_headline": "Banks-Kim前沿AI法案",
+          "headline": "G20多拉尔宣言\n支持分领域AI规则",
+          "body": "G20宣言将AI称为“超级智能”，并支持分领域、基于风险的部署方式。",
+          "mini_headline": "G20支持基于风险的AI规则",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "参议员吉姆·班克斯(R-Ind.)"
+                "t": "p",
+                "x": "G20领导人齐聚佛罗里达州迈阿密（Miami, Florida），出席由唐纳德·J·特朗普（Donald J. Trump）总统主办的峰会，并发表了《多拉尔宣言》（Doral Declaration），聚焦监管现代化、能源充裕、创新和贸易。"
               },
               {
                 "t": "p",
-                "x": "参议员吉姆·班克斯(R-Ind.)和安迪·金(D-N.J.)周一提出一项法案，加强商务部对新AI模型的监管，包括授权该部门暂时叫停特定模型的测试或发布。"
+                "x": "宣言创新部分指出，新兴技术的兴起，“包括超级智能（Super Intelligence, SI）”，为生产率和增长带来巨大潜力。一条脚注解释称：“出于对主席国的尊重，本声明使用超级智能（Super Intelligence, SI）一词，部分国家称之为人工智能（Artificial Intelligence, AI）。”"
               },
               {
                 "t": "p",
-                "x": "《Frontier Model Visibility Act》要求大型前沿AI开发商定期向联邦政府提供有关网络安全、内部威胁、人员安全和风险管理做法的信息，并在出现模型权重遭未经授权访问等构成国家安全风险的“重大事件”时，于72小时内通知商务部长。"
+                "x": "领导人表示，这些技术“可以通过政策框架以及分领域（sector-specific）、基于风险（risk-based）的部署方式加以支持”，强调应对与SI相关（SI-related）的风险，例如数字系统面临的网络安全风险，并将鼓励公共部门安全、可信地采用SI。"
               },
               {
                 "t": "p",
-                "x": "商务部还可以审查模型，并对被认定“可能对国家安全、网络安全或公共安全造成重大损害”的活动发布临时停止令。"
-              },
-              {
-                "t": "p",
-                "x": "金在声明中说：“AI发展很快——看不到风险，就无法防范风险。”班克斯表示，该法案设立了“严格的护栏，防止官僚越权”。"
-              },
-              {
-                "t": "p",
-                "x": "该法案仅适用于闭源AI模型开发商，条件是上一年度营收至少5亿美元、训练成本超过10亿美元，或被认定构成国家安全风险。开源模型不在适用范围内。"
+                "x": "他们鼓励采用《卡罗来纳新兴技术原则》（Carolina Principles for Emerging Technologies），要求任何新监管聚焦现有框架无法解决的新问题，并承诺在支持自愿国际合作的同时，“在新兴技术治理中维护国家主权”。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Senado: Comercio podría frenar\nlanzamientos de AI de frontera",
-          "body": "La ley de los senadores Jim Banks y Andy Kim obligaría a los grandes desarrolladores de AI a informar riesgos.",
-          "mini_headline": "Ley Banks-Kim sobre AI de frontera",
+          "headline": "Declaración de Doral del G20\napoya reglas de IA sectoriales",
+          "body": "La declaración del G20 llama a la IA «Super Intelligence» y apoya enfoques sectoriales y basados en el riesgo.",
+          "mini_headline": "El G20 apoya reglas de IA basadas en el riesgo",
           "full": {
             "mode": "summary",
             "blocks": [
               {
-                "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/12/banksjim_120326gn02_w.jpg?w=1280",
-                "cap": "El senador Jim Banks (R-Ind.)"
+                "t": "p",
+                "x": "Los líderes del G20 reunidos en Miami, Florida, en una cumbre organizada por el presidente Donald J. Trump emitieron la Declaración de Doral (Doral Declaration), centrada en la modernización regulatoria, la abundancia energética, la innovación y el comercio."
               },
               {
                 "t": "p",
-                "x": "Los senadores Jim Banks (R-Ind.) y Andy Kim (D-N.J.) presentaron el lunes un proyecto de ley que reforzaría la supervisión del Departamento de Comercio sobre los nuevos modelos de AI, incluida la facultad de detener temporalmente las pruebas o el lanzamiento de ciertos modelos."
+                "x": "Su apartado de innovación afirma que el auge de las tecnologías emergentes, «incluida la Super Intelligence (SI)», ofrece un enorme potencial de productividad y crecimiento. Una nota al pie explica: «Por respeto a la Presidencia, esta declaración se refiere a la Super Intelligence (SI), que algunos países denominan Artificial Intelligence (AI)»."
               },
               {
                 "t": "p",
-                "x": "La Frontier Model Visibility Act exigiría a los grandes desarrolladores de AI de frontera entregar con regularidad al gobierno federal información sobre ciberseguridad, amenazas internas, seguridad del personal y prácticas de gestión de riesgos, y notificar al secretario de Comercio en un plazo de 72 horas los “hechos materiales” que supongan riesgos para la seguridad nacional, como el acceso no autorizado a los pesos de un modelo."
+                "x": "Los líderes afirman que estas tecnologías «pueden apoyarse en marcos de política y en enfoques de despliegue sectoriales (sector-specific) y basados en el riesgo (risk-based)», subrayan la necesidad de abordar los riesgos relacionados con la SI (SI-related), como los riesgos de ciberseguridad para los sistemas digitales, y fomentarán una adopción segura y confiable de la SI por parte del sector público."
               },
               {
                 "t": "p",
-                "x": "Comercio también podría examinar modelos y emitir órdenes temporales de cese para detener actividades que considere “probables causantes de un daño sustancial a la seguridad nacional, la ciberseguridad o la seguridad pública”."
-              },
-              {
-                "t": "p",
-                "x": "“La AI avanza rápido: no podemos protegernos de sus riesgos si no podemos verlos”, dijo Kim en un comunicado. Banks afirmó que el proyecto establece “salvaguardas estrictas para evitar extralimitaciones burocráticas”."
-              },
-              {
-                "t": "p",
-                "x": "La ley solo se aplicaría a desarrolladores de modelos de AI de código cerrado que hayan ingresado al menos 500 millones de dólares en el último año, cuyo entrenamiento haya costado más de 1000 millones de dólares o que se consideren un riesgo para la seguridad nacional. Los modelos de código abierto quedarían excluidos."
+                "x": "Alientan el uso de los Carolina Principles for Emerging Technologies, piden que cualquier nueva regulación se centre en cuestiones novedosas que los marcos existentes no puedan abordar y se comprometen a «preservar la soberanía nacional en la gobernanza de las tecnologías emergentes», al tiempo que apoyan la cooperación internacional voluntaria."
               }
             ]
           }
@@ -365,15 +275,599 @@
       }
     },
     {
-      "id": "politics-hawley-no-ai-chips-china",
+      "id": "politics-eu-quality-jobs-act",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "홀리, 대중국 AI 칩·\n중국 AI 투자 금지안",
-      "body": "홀리 법안은 중국의 미국(U.S.) AI 기술 접근과 중국 AI 투자를 막는다.",
-      "mini_headline": "홀리의 No AI Chips to China Act",
+      "headline": "EU, 알고리즘 업무결정\n사람이 검토하게 한다",
+      "body": "법안은 알고리즘 결정에 사람 검토를 요청할 권리를 주고 뇌 데이터 처리를 막는다.",
+      "mini_headline": "EU, Quality Jobs Act 제안",
       "tool": "Politics",
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
+      "accent": "#0070f3",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "p",
+            "x": "유럽연합 집행위원회(European Commission)가 Quality Jobs Act(양질의 일자리법)를 제안했다. 지침에는 인간 중심(human-centric) 알고리즘 관리 규칙과 연결되지 않을 권리 신설, 원격 근무까지 넓힌 보건·안전 규정, 하도급 사슬의 보호 장치 강화가 담겼다."
+          },
+          {
+            "t": "p",
+            "x": "우르줄라 폰데어라이엔(Ursula von der Leyen) 집행위원장은 \"우리는 AI를 활용하고, 세계적으로 경쟁하며, 노동자의 권리를 보호해야 한다. ... 이 법은 일터에서 알고리즘이 아니라 사람이 주도권을 쥐게 한다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "고강도 알고리즘 관리를 받는 EU 노동자는 약 48 million 명으로 추산된다. 제안대로라면 알고리즘은 노동자 해고나 중대한 징계 여부를 결정할 수 없다. 노동자는 고용주에게 주요 알고리즘 결정의 설명을 요구하고 사람이 검토해 달라고 요청할 수 있다. 고용주는 이런 도구로 노동자의 뇌 데이터를 처리해서도, 민감한 개인정보를 추론해서도, 노동자의 행동이나 권리 행사 방식을 예측해서도 안 된다."
+          },
+          {
+            "t": "p",
+            "x": "제안은 이제 유럽의회(European Parliament)와 이사회(Council)로 넘어간다. 채택되면 회원국(Member States)은 두 해 안에 이를 국내법에 반영해야 한다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "EU proposes human review of\nalgorithmic work decisions",
+          "body": "The Quality Jobs Act would let workers demand human review of algorithmic decisions and ban processing brain data.",
+          "mini_headline": "EU Quality Jobs Act proposed",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "The European Commission has proposed the Quality Jobs Act, a directive that sets rules for human-centric algorithmic management, establishes a right to disconnect, extends health and safety rules to remote work and strengthens safeguards in subcontracting chains."
+              },
+              {
+                "t": "p",
+                "x": "President Ursula von der Leyen said: \"We must harness AI, compete globally and protect workers' rights. ... It keeps people – not algorithms – in charge at work.\""
+              },
+              {
+                "t": "p",
+                "x": "Around 48 million EU workers are estimated to be subject to intensive algorithmic management. Under the proposal, algorithms may not decide whether to dismiss a worker or impose significant disciplinary measures; workers can ask employers to explain major algorithmic decisions and request a human review; and employers cannot use such tools to process workers' brain data, infer sensitive personal information, or predict how workers might behave or use their rights."
+              },
+              {
+                "t": "p",
+                "x": "The proposal now goes to the European Parliament and the Council. Once adopted, Member States will have two years to transpose it."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "EU, 알고리즘 업무결정\n사람이 검토하게 한다",
+          "body": "법안은 알고리즘 결정에 사람 검토를 요청할 권리를 주고 뇌 데이터 처리를 막는다.",
+          "mini_headline": "EU, Quality Jobs Act 제안",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "유럽연합 집행위원회(European Commission)가 Quality Jobs Act(양질의 일자리법)를 제안했다. 지침에는 인간 중심(human-centric) 알고리즘 관리 규칙과 연결되지 않을 권리 신설, 원격 근무까지 넓힌 보건·안전 규정, 하도급 사슬의 보호 장치 강화가 담겼다."
+              },
+              {
+                "t": "p",
+                "x": "우르줄라 폰데어라이엔(Ursula von der Leyen) 집행위원장은 \"우리는 AI를 활용하고, 세계적으로 경쟁하며, 노동자의 권리를 보호해야 한다. ... 이 법은 일터에서 알고리즘이 아니라 사람이 주도권을 쥐게 한다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "고강도 알고리즘 관리를 받는 EU 노동자는 약 48 million 명으로 추산된다. 제안대로라면 알고리즘은 노동자 해고나 중대한 징계 여부를 결정할 수 없다. 노동자는 고용주에게 주요 알고리즘 결정의 설명을 요구하고 사람이 검토해 달라고 요청할 수 있다. 고용주는 이런 도구로 노동자의 뇌 데이터를 처리해서도, 민감한 개인정보를 추론해서도, 노동자의 행동이나 권리 행사 방식을 예측해서도 안 된다."
+              },
+              {
+                "t": "p",
+                "x": "제안은 이제 유럽의회(European Parliament)와 이사회(Council)로 넘어간다. 채택되면 회원국(Member States)은 두 해 안에 이를 국내법에 반영해야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "EUが人による審査を提案\nアルゴリズムの労務判断",
+          "body": "法案は労働者にアルゴリズム判断への人の審査請求権を認め、脳データ処理を禁じる。",
+          "mini_headline": "EU、Quality Jobs Actを提案",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "欧州委員会(European Commission)は、Quality Jobs Act(良質な雇用法)を提案した。人間中心(human-centric)のアルゴリズム管理に関するルールを定め、つながらない権利を確立し、安全衛生規則をリモートワークに広げ、下請けの連鎖における保護策を強化する指令である。"
+              },
+              {
+                "t": "p",
+                "x": "ウルズラ・フォンデアライエン(Ursula von der Leyen)委員長は「われわれはAIを活用し、世界で競争し、労働者の権利を守らなければならない。...職場で主導権を握るのはアルゴリズムではなく人であり続ける」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "EUでは約 48 million 人の労働者が集中的なアルゴリズム管理の対象になっていると推計される。提案では、アルゴリズムが労働者の解雇や重大な懲戒処分を決めることはできない。労働者は雇用主に対し、重要なアルゴリズムの判断について説明を求め、人による審査を要求できる。雇用主はこうしたツールを使って労働者の脳データを処理したり、センシティブな個人情報を推測したり、労働者の行動や権利行使を予測したりすることはできない。"
+              },
+              {
+                "t": "p",
+                "x": "提案は今後、欧州議会(European Parliament)と理事会(Council)で審議される。採択されれば、加盟国(Member States)は二年以内に国内法化しなければならない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "EU拟要求人工复核\n算法作出的工作决定",
+          "body": "Quality Jobs Act将允许劳动者要求人工复核算法决定，并禁止处理脑数据。",
+          "mini_headline": "EU提出Quality Jobs Act",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "欧盟委员会（European Commission）提出了《Quality Jobs Act》（优质就业法）。这项指令为以人为本（human-centric）的算法管理制定规则，确立离线权，将健康与安全规则扩展至远程工作，并加强分包链中的保障措施。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会主席乌尔苏拉·冯德莱恩（Ursula von der Leyen）表示：“我们必须驾驭AI，参与全球竞争，并保护劳动者权利。...它让人而不是算法在工作中掌握主导权。”"
+              },
+              {
+                "t": "p",
+                "x": "据估计，约 48 million 名EU劳动者受到高强度算法管理。根据提案，算法不得决定是否解雇劳动者或施加重大纪律处分；劳动者可要求雇主解释重大算法决定，并申请人工复核；雇主不得利用此类工具处理劳动者的脑数据、推断敏感个人信息，或预测劳动者可能的行为及其行使权利的方式。"
+              },
+              {
+                "t": "p",
+                "x": "该提案现提交欧洲议会（European Parliament）和理事会（Council）审议。一旦通过，各成员国（Member States）将有两年时间将其转化为国内法。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La UE propone revisión humana\nde decisiones algorítmicas",
+          "body": "La Quality Jobs Act permitiría exigir revisión humana de decisiones algorítmicas y vetaría procesar datos cerebrales.",
+          "mini_headline": "La UE propone la Quality Jobs Act",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "La Comisión Europea ha propuesto la Quality Jobs Act, una directiva que fija normas para una gestión algorítmica centrada en las personas (human-centric), establece el derecho a la desconexión, extiende las normas de salud y seguridad al teletrabajo y refuerza las garantías en las cadenas de subcontratación."
+              },
+              {
+                "t": "p",
+                "x": "La presidenta Ursula von der Leyen afirmó: «Debemos aprovechar la IA (AI), competir a escala global y proteger los derechos de los trabajadores. ... Mantiene a las personas –no a los algoritmos– al mando en el trabajo»."
+              },
+              {
+                "t": "p",
+                "x": "Se estima que unos 48 millones de trabajadores de la UE (EU) están sujetos a una gestión algorítmica intensiva. Según la propuesta, los algoritmos no podrán decidir si se despide a un trabajador o se le imponen medidas disciplinarias significativas; los trabajadores podrán pedir a sus empleadores que expliquen las decisiones algorítmicas importantes y solicitar una revisión humana; y los empleadores no podrán usar estas herramientas para procesar datos cerebrales de los trabajadores, inferir información personal sensible ni predecir cómo podrían comportarse o ejercer sus derechos."
+              },
+              {
+                "t": "p",
+                "x": "La propuesta pasa ahora al Parlamento Europeo y al Consejo. Una vez adoptada, los Estados miembros tendrán dos años para transponerla."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "EU, 알고리즘 업무결정\n인간 검토 도입 제안",
+          "body": "법안은 노동자에게 알고리즘 결정 인간 검토권을 주고 뇌 데이터 처리를 금한다.",
+          "mini_headline": "EU, Quality Jobs Act 제안",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "유럽연합 집행위원회(European Commission)가 Quality Jobs Act(양질의 일자리법)를 제안했다. 이 지침은 인간 중심(human-centric) 알고리즘 관리 규칙을 정하고, 연결되지 않을 권리를 신설하며, 보건·안전 규정을 원격 근무로 넓히고, 하도급 사슬의 보호 장치를 강화한다."
+              },
+              {
+                "t": "p",
+                "x": "우르줄라 폰데어라이엔(Ursula von der Leyen) 집행위원장은 \"우리는 AI를 활용하고, 세계적으로 경쟁하며, 노동자의 권리를 보호해야 한다. ... 이 법은 일터에서 알고리즘이 아니라 사람이 주도권을 쥐게 한다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "EU 노동자 약 48 million 명이 고강도 알고리즘 관리를 받는 것으로 추산된다. 제안에 따르면 알고리즘은 노동자 해고나 중대한 징계 여부를 결정할 수 없다. 노동자는 고용주에게 주요 알고리즘 결정을 설명하라고 요구하고 사람의 검토를 요청할 수 있다. 고용주는 이런 도구로 노동자의 뇌 데이터를 처리하거나, 민감한 개인정보를 추론하거나, 노동자의 행동이나 권리 행사 방식을 예측할 수 없다."
+              },
+              {
+                "t": "p",
+                "x": "제안은 이제 유럽의회(European Parliament)와 이사회(Council)로 넘어간다. 채택되면 회원국(Member States)은 두 해 안에 이를 국내법으로 옮겨야 한다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "EUが人による審査を提案\nアルゴリズムの労務判断",
+          "body": "法案は労働者にアルゴリズム判断への人の審査請求権を認め、脳データ処理を禁じる。",
+          "mini_headline": "EU、Quality Jobs Actを提案",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "欧州委員会(European Commission)は、Quality Jobs Act(良質な雇用法)を提案した。人間中心(human-centric)のアルゴリズム管理に関するルールを定め、つながらない権利を確立し、安全衛生規則をリモートワークに広げ、下請けの連鎖における保護策を強化する指令である。"
+              },
+              {
+                "t": "p",
+                "x": "ウルズラ・フォンデアライエン(Ursula von der Leyen)委員長は「われわれはAIを活用し、世界で競争し、労働者の権利を守らなければならない。...職場で主導権を握るのはアルゴリズムではなく人であり続ける」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "EUでは約 48 million 人の労働者が集中的なアルゴリズム管理の対象になっていると推計される。提案では、アルゴリズムが労働者の解雇や重大な懲戒処分を決めることはできない。労働者は雇用主に対し、重要なアルゴリズムの判断について説明を求め、人による審査を要求できる。雇用主はこうしたツールを使って労働者の脳データを処理したり、センシティブな個人情報を推測したり、労働者の行動や権利行使を予測したりすることはできない。"
+              },
+              {
+                "t": "p",
+                "x": "提案は今後、欧州議会(European Parliament)と理事会(Council)で審議される。採択されれば、加盟国(Member States)は二年以内に国内法化しなければならない。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "EU拟要求人工复核\n算法作出的工作决定",
+          "body": "Quality Jobs Act将允许劳动者要求人工复核算法决定，并禁止处理脑数据。",
+          "mini_headline": "EU提出Quality Jobs Act",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "欧盟委员会（European Commission）提出了《Quality Jobs Act》（优质就业法）。这项指令为以人为本（human-centric）的算法管理制定规则，确立离线权，将健康与安全规则扩展至远程工作，并加强分包链中的保障措施。"
+              },
+              {
+                "t": "p",
+                "x": "欧盟委员会主席乌尔苏拉·冯德莱恩（Ursula von der Leyen）表示：“我们必须驾驭AI，参与全球竞争，并保护劳动者权利。...它让人而不是算法在工作中掌握主导权。”"
+              },
+              {
+                "t": "p",
+                "x": "据估计，约 48 million 名EU劳动者受到高强度算法管理。根据提案，算法不得决定是否解雇劳动者或施加重大纪律处分；劳动者可要求雇主解释重大算法决定，并申请人工复核；雇主不得利用此类工具处理劳动者的脑数据、推断敏感个人信息，或预测劳动者可能的行为及其行使权利的方式。"
+              },
+              {
+                "t": "p",
+                "x": "该提案现提交欧洲议会（European Parliament）和理事会（Council）审议。一旦通过，各成员国（Member States）将有两年时间将其转化为国内法。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "La UE propone revisión humana\nde decisiones algorítmicas",
+          "body": "La Quality Jobs Act permitiría exigir revisión humana de decisiones algorítmicas y vetaría procesar datos cerebrales.",
+          "mini_headline": "La UE propone la Quality Jobs Act",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "p",
+                "x": "La Comisión Europea ha propuesto la Quality Jobs Act, una directiva que fija normas para una gestión algorítmica centrada en las personas (human-centric), establece el derecho a la desconexión, extiende las normas de salud y seguridad al teletrabajo y refuerza las garantías en las cadenas de subcontratación."
+              },
+              {
+                "t": "p",
+                "x": "La presidenta Ursula von der Leyen afirmó: «Debemos aprovechar la IA (AI), competir a escala global y proteger los derechos de los trabajadores. ... Mantiene a las personas –no a los algoritmos– al mando en el trabajo»."
+              },
+              {
+                "t": "p",
+                "x": "Se estima que unos 48 millones de trabajadores de la UE (EU) están sujetos a una gestión algorítmica intensiva. Según la propuesta, los algoritmos no podrán decidir si se despide a un trabajador o se le imponen medidas disciplinarias significativas; los trabajadores podrán pedir a sus empleadores que expliquen las decisiones algorítmicas importantes y solicitar una revisión humana; y los empleadores no podrán usar estas herramientas para procesar datos cerebrales de los trabajadores, inferir información personal sensible ni predecir cómo podrían comportarse o ejercer sus derechos."
+              },
+              {
+                "t": "p",
+                "x": "La propuesta pasa ahora al Parlamento Europeo y al Consejo. Una vez adoptada, los Estados miembros tendrán dos años para transponerla."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "politics-cma-whatsapp-interim",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "영국 당국, Meta에\nWhatsApp 개방 명령",
+      "body": "CMA가 조사 중 Meta에 경쟁 AI의 WhatsApp 접근 복원을 명령했다.",
+      "mini_headline": "CMA, WhatsApp을 AI 에이전트에 다시 개방",
+      "tool": "Politics",
+      "source": "The Register",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "accent": "#f5a623",
+      "motif": "cube",
+      "full": {
+        "mode": "summary",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+          },
+          {
+            "t": "p",
+            "x": "영국 경쟁시장청(Competition and Markets Authority)이 Meta에 경쟁 AI 에이전트의 WhatsApp 접근 차단을 즉시 멈추고 다섯 영업일 안에 약관을 고치라고 명령했다. Meta의 시장 지배적 지위 남용 여부를 조사하기 시작한 지 일주일도 안 돼 내린 임시 조치다."
+          },
+          {
+            "t": "p",
+            "x": "조사의 중심에는 Meta가 지난달 UK에서 내놓은 AI 에이전트 Muse가 있다. CMA의 세라 카델(Sarah Cardell) 최고경영자는 \"Meta가 경쟁 AI 에이전트를 WhatsApp에서 제거하겠다는 위협이 임박해 신속히 조치했다\"고 말했다."
+          },
+          {
+            "t": "p",
+            "x": "Meta는 WhatsApp Business Platform 약관을 고쳐야 한다. 제3자(third-party) AI 어시스턴트와 에이전트가 UK(+44) 번호 이용자에게 메시지를 보낼 수 있게 하고 다른 기업들이 12월 8일에 누린 것 이상으로 유리한 조건과 가격을 제시하며 복귀한 제공업체가 이용자에게 복귀 사실을 알릴 수 있게 하라는 것이다. 따르지 않으면(Non-compliance) 전 세계 매출의 최대 5퍼센트까지 과징금을 물 수 있다."
+          },
+          {
+            "t": "p",
+            "x": "CMA는 Meta의 UK 경쟁법 위반 여부를 아직 판단하지 않았다. 이번 명령은 그사이 막 형성되는 AI 에이전트 시장이 피해를 입지 않게 하려는 조치다."
+          }
+        ]
+      },
+      "text": {
+        "en": {
+          "headline": "UK regulator orders Meta to\nreopen WhatsApp to AI agents",
+          "body": "The CMA's interim order requires Meta to restore rival AI agents' access to WhatsApp pending its investigation.",
+          "mini_headline": "CMA reopens WhatsApp to AI agents",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "Britain's Competition and Markets Authority has ordered Meta to stop blocking rival AI agents from WhatsApp immediately and amend its terms within five working days, imposing interim measures less than a week after opening an investigation into whether Meta is abusing its dominant position."
+              },
+              {
+                "t": "p",
+                "x": "At the heart of the probe is Muse, Meta's AI agent launched in the UK last month. \"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp,\" said CMA chief executive Sarah Cardell."
+              },
+              {
+                "t": "p",
+                "x": "Meta must rewrite its WhatsApp Business Platform terms so third-party AI assistants and agents can message users with UK (+44) numbers, offer terms and pricing at least as favorable as those other businesses had on December 8, and let returning providers tell users they're back. Non-compliance could bring fines of up to 5 percent of worldwide turnover."
+              },
+              {
+                "t": "p",
+                "x": "The CMA has yet to establish whether Meta has broken UK competition law; the orders aim to prevent damage to the fledgling AI agent market meanwhile."
+              }
+            ]
+          }
+        },
+        "ko": {
+          "headline": "영국 당국, Meta에\nWhatsApp 개방 명령",
+          "body": "CMA가 조사 중 Meta에 경쟁 AI의 WhatsApp 접근 복원을 명령했다.",
+          "mini_headline": "CMA, WhatsApp을 AI 에이전트에 다시 개방",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "영국 경쟁시장청(Competition and Markets Authority)이 Meta에 경쟁 AI 에이전트의 WhatsApp 접근 차단을 즉시 멈추고 다섯 영업일 안에 약관을 고치라고 명령했다. Meta의 시장 지배적 지위 남용 여부를 조사하기 시작한 지 일주일도 안 돼 내린 임시 조치다."
+              },
+              {
+                "t": "p",
+                "x": "조사의 중심에는 Meta가 지난달 UK에서 내놓은 AI 에이전트 Muse가 있다. CMA의 세라 카델(Sarah Cardell) 최고경영자는 \"Meta가 경쟁 AI 에이전트를 WhatsApp에서 제거하겠다는 위협이 임박해 신속히 조치했다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Meta는 WhatsApp Business Platform 약관을 고쳐야 한다. 제3자(third-party) AI 어시스턴트와 에이전트가 UK(+44) 번호 이용자에게 메시지를 보낼 수 있게 하고 다른 기업들이 12월 8일에 누린 것 이상으로 유리한 조건과 가격을 제시하며 복귀한 제공업체가 이용자에게 복귀 사실을 알릴 수 있게 하라는 것이다. 따르지 않으면(Non-compliance) 전 세계 매출의 최대 5퍼센트까지 과징금을 물 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "CMA는 Meta의 UK 경쟁법 위반 여부를 아직 판단하지 않았다. 이번 명령은 그사이 막 형성되는 AI 에이전트 시장이 피해를 입지 않게 하려는 조치다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "英当局、Metaに\nWhatsApp開放命令",
+          "body": "CMAは暫定命令で競合AIエージェントのWhatsApp接続回復をMetaに命じた。",
+          "mini_headline": "CMA、WhatsAppをAIエージェントに再開放",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "英国の競争・市場庁(Competition and Markets Authority)は、Metaに対し、競合するAIエージェントのWhatsAppからの締め出しを直ちにやめ、五営業日以内に利用規約を改めるよう命じた。Metaが支配的地位を乱用しているかどうかの調査を始めてから一週間足らずで暫定措置を科した形だ。"
+              },
+              {
+                "t": "p",
+                "x": "調査の焦点は、Metaが先月UKで投入したAIエージェントMuseだ。CMAのサラ・カーデル(Sarah Cardell)最高経営責任者は「競合AIエージェントをWhatsAppから排除するというMetaの差し迫った脅威を踏まえ、迅速に行動した」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Metaは、サードパーティー(third-party)のAIアシスタントやエージェントがUK(+44)番号の利用者にメッセージを送れるようWhatsApp Business Platformの規約を書き換え、他の企業が12月8日時点で得ていた条件・価格と少なくとも同等に有利な条件を提示し、復帰した事業者が利用者に復帰を知らせられるようにしなければならない。違反(Non-compliance)の場合、全世界売上高の最大5パーセントの制裁金が科される可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "CMAは、MetaがUKの競争法に違反したかどうかをまだ判断していない。今回の命令は、その間に生まれたばかりのAIエージェント市場が損なわれるのを防ぐ狙いがある。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "英国责令Meta向AI代理\n重新开放WhatsApp",
+          "body": "CMA临时令要求Meta在调查期间恢复竞争对手AI代理对WhatsApp的访问。",
+          "mini_headline": "CMA令WhatsApp向AI代理重新开放",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "英国竞争与市场管理局（Competition and Markets Authority）已责令Meta立即停止阻止竞争对手的AI代理接入WhatsApp，并在五个工作日内修改条款。这项临时措施距其就Meta是否滥用市场支配地位展开调查还不到一周。"
+              },
+              {
+                "t": "p",
+                "x": "调查的核心是Meta上月在UK推出的AI代理Muse。CMA首席执行官莎拉·卡德尔（Sarah Cardell）表示：“鉴于Meta即将把竞争对手的AI代理从WhatsApp移除的威胁迫在眉睫，我们迅速采取了行动。”"
+              },
+              {
+                "t": "p",
+                "x": "Meta必须改写其WhatsApp Business Platform条款，使第三方（third-party）AI助手和代理能够向使用UK（+44）号码的用户发送消息；提供的条款和价格至少要与其他企业在12月8日享有的同样优惠；并允许回归的提供商告知用户其已恢复服务。不遵守（Non-compliance）可能被处以最高达全球营业额百分之五的罚款。"
+              },
+              {
+                "t": "p",
+                "x": "CMA尚未认定Meta是否违反UK竞争法；这些命令旨在在此期间防止刚刚起步的AI代理市场受到损害。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El Reino Unido ordena a Meta\nreabrir WhatsApp a agentes de IA",
+          "body": "La orden provisional de la CMA obliga a Meta a reabrir WhatsApp a agentes de IA rivales mientras investiga.",
+          "mini_headline": "La CMA reabre WhatsApp a agentes de IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "La Autoridad de Competencia y Mercados (Competition and Markets Authority) del Reino Unido ha ordenado a Meta que deje de bloquear de inmediato a los agentes de IA rivales en WhatsApp y que modifique sus condiciones en un plazo de cinco días hábiles, al imponer medidas provisionales menos de una semana después de abrir una investigación sobre si Meta abusa de su posición dominante."
+              },
+              {
+                "t": "p",
+                "x": "En el centro de la investigación está Muse, el agente de IA (AI) que Meta lanzó en el Reino Unido (UK) el mes pasado. «Hemos actuado con rapidez ante la amenaza inminente de Meta de retirar de WhatsApp a los agentes de IA rivales», afirmó la directora ejecutiva de la CMA, Sarah Cardell."
+              },
+              {
+                "t": "p",
+                "x": "Meta debe reescribir las condiciones de su WhatsApp Business Platform para que asistentes y agentes de IA de terceros (third-party) puedan enviar mensajes a usuarios con números del Reino Unido (+44), ofrecer condiciones y precios al menos tan favorables como los que tenían otras empresas el 8 de diciembre y permitir que los proveedores que regresen avisen a los usuarios de su vuelta. El incumplimiento (Non-compliance) podría acarrear multas de hasta el 5 por ciento de la facturación mundial."
+              },
+              {
+                "t": "p",
+                "x": "La CMA aún no ha determinado si Meta ha infringido la ley de competencia del Reino Unido (UK); mientras tanto, las órdenes buscan evitar daños al incipiente mercado de agentes de IA."
+              }
+            ]
+          }
+        }
+      },
+      "_i18n_passed": {
+        "ko": {
+          "headline": "영국 당국, Meta에\nWhatsApp 개방 명령",
+          "body": "CMA가 조사 중 Meta에 경쟁 AI의 WhatsApp 접근 복구를 명령했다.",
+          "mini_headline": "CMA, WhatsApp을 AI 에이전트에 다시 개방",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "영국 경쟁시장청(Competition and Markets Authority)이 Meta에 경쟁 AI 에이전트의 WhatsApp 접근 차단을 즉시 멈추고 다섯 영업일 안에 약관을 고치라고 명령했다. Meta가 시장 지배적 지위를 남용하는지 조사에 착수한 지 일주일도 안 돼 임시 조치를 내린 것이다."
+              },
+              {
+                "t": "p",
+                "x": "조사의 핵심은 Meta가 지난달 UK에서 출시한 AI 에이전트 Muse다. CMA의 세라 카델(Sarah Cardell) 최고경영자는 \"Meta가 경쟁 AI 에이전트를 WhatsApp에서 제거하겠다는 위협이 임박해 신속히 조치했다\"고 말했다."
+              },
+              {
+                "t": "p",
+                "x": "Meta는 WhatsApp Business Platform 약관을 고쳐 제3자(third-party) AI 어시스턴트와 에이전트가 UK(+44) 번호 이용자에게 메시지를 보낼 수 있게 하고, 다른 기업들이 12월 8일에 누린 것 이상으로 유리한 조건과 가격을 제시하며, 복귀한 제공업체가 이용자에게 복귀 사실을 알릴 수 있게 해야 한다. 이를 따르지 않으면(Non-compliance) 전 세계 매출의 최대 5퍼센트에 이르는 과징금이 부과될 수 있다."
+              },
+              {
+                "t": "p",
+                "x": "CMA는 Meta가 UK 경쟁법을 위반했는지 아직 판단하지 않았다. 이번 명령은 그동안 막 형성되는 AI 에이전트 시장이 피해를 입지 않도록 하려는 것이다."
+              }
+            ]
+          }
+        },
+        "ja": {
+          "headline": "英当局、Metaに\nWhatsApp開放命令",
+          "body": "CMAは暫定命令で競合AIエージェントのWhatsApp接続回復をMetaに命じた。",
+          "mini_headline": "CMA、WhatsAppをAIエージェントに再開放",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "英国の競争・市場庁(Competition and Markets Authority)は、Metaに対し、競合するAIエージェントのWhatsAppからの締め出しを直ちにやめ、五営業日以内に利用規約を改めるよう命じた。Metaが支配的地位を乱用しているかどうかの調査を始めてから一週間足らずで暫定措置を科した形だ。"
+              },
+              {
+                "t": "p",
+                "x": "調査の焦点は、Metaが先月UKで投入したAIエージェントMuseだ。CMAのサラ・カーデル(Sarah Cardell)最高経営責任者は「競合AIエージェントをWhatsAppから排除するというMetaの差し迫った脅威を踏まえ、迅速に行動した」と述べた。"
+              },
+              {
+                "t": "p",
+                "x": "Metaは、サードパーティー(third-party)のAIアシスタントやエージェントがUK(+44)番号の利用者にメッセージを送れるようWhatsApp Business Platformの規約を書き換え、他の企業が12月8日時点で得ていた条件・価格と少なくとも同等に有利な条件を提示し、復帰した事業者が利用者に復帰を知らせられるようにしなければならない。違反(Non-compliance)の場合、全世界売上高の最大5パーセントの制裁金が科される可能性がある。"
+              },
+              {
+                "t": "p",
+                "x": "CMAは、MetaがUKの競争法に違反したかどうかをまだ判断していない。今回の命令は、その間に生まれたばかりのAIエージェント市場が損なわれるのを防ぐ狙いがある。"
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "英国责令Meta向AI代理\n重新开放WhatsApp",
+          "body": "CMA临时令要求Meta在调查期间恢复竞争对手AI代理对WhatsApp的访问。",
+          "mini_headline": "CMA令WhatsApp向AI代理重新开放",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "英国竞争与市场管理局（Competition and Markets Authority）已责令Meta立即停止阻止竞争对手的AI代理接入WhatsApp，并在五个工作日内修改条款。这项临时措施距其就Meta是否滥用市场支配地位展开调查还不到一周。"
+              },
+              {
+                "t": "p",
+                "x": "调查的核心是Meta上月在UK推出的AI代理Muse。CMA首席执行官莎拉·卡德尔（Sarah Cardell）表示：“鉴于Meta即将把竞争对手的AI代理从WhatsApp移除的威胁迫在眉睫，我们迅速采取了行动。”"
+              },
+              {
+                "t": "p",
+                "x": "Meta必须改写其WhatsApp Business Platform条款，使第三方（third-party）AI助手和代理能够向使用UK（+44）号码的用户发送消息；提供的条款和价格至少要与其他企业在12月8日享有的同样优惠；并允许回归的提供商告知用户其已恢复服务。不遵守（Non-compliance）可能被处以最高达全球营业额百分之五的罚款。"
+              },
+              {
+                "t": "p",
+                "x": "CMA尚未认定Meta是否违反UK竞争法；这些命令旨在在此期间防止刚刚起步的AI代理市场受到损害。"
+              }
+            ]
+          }
+        },
+        "es": {
+          "headline": "El Reino Unido ordena a Meta\nreabrir WhatsApp a agentes de IA",
+          "body": "La orden provisional de la CMA obliga a Meta a reabrir WhatsApp a agentes de IA rivales mientras investiga.",
+          "mini_headline": "La CMA reabre WhatsApp a agentes de IA",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://image.theregister.com/254388.jpg?imageId=254388&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+              },
+              {
+                "t": "p",
+                "x": "La Autoridad de Competencia y Mercados (Competition and Markets Authority) del Reino Unido ha ordenado a Meta que deje de bloquear de inmediato a los agentes de IA rivales en WhatsApp y que modifique sus condiciones en un plazo de cinco días hábiles, al imponer medidas provisionales menos de una semana después de abrir una investigación sobre si Meta abusa de su posición dominante."
+              },
+              {
+                "t": "p",
+                "x": "En el centro de la investigación está Muse, el agente de IA (AI) que Meta lanzó en el Reino Unido (UK) el mes pasado. «Hemos actuado con rapidez ante la amenaza inminente de Meta de retirar de WhatsApp a los agentes de IA rivales», afirmó la directora ejecutiva de la CMA, Sarah Cardell."
+              },
+              {
+                "t": "p",
+                "x": "Meta debe reescribir las condiciones de su WhatsApp Business Platform para que asistentes y agentes de IA de terceros (third-party) puedan enviar mensajes a usuarios con números del Reino Unido (+44), ofrecer condiciones y precios al menos tan favorables como los que tenían otras empresas el 8 de diciembre y permitir que los proveedores que regresen avisen a los usuarios de su vuelta. El incumplimiento (Non-compliance) podría acarrear multas de hasta el 5 por ciento de la facturación mundial."
+              },
+              {
+                "t": "p",
+                "x": "La CMA aún no ha determinado si Meta ha infringido la ley de competencia del Reino Unido (UK); mientras tanto, las órdenes buscan evitar daños al incipiente mercado de agentes de IA."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "politics-openai-agency-pitch",
+      "source_lang": "en",
+      "eyebrow": "AI NEWS",
+      "headline": "OpenAI, 연방·국제\nAI 감독기구 제안",
+      "body": "OpenAI가 AI 역량에 한도를 두고 개발을 점검할 연방·국제 기구를 제안했다.",
+      "mini_headline": "OpenAI, 새 AI 기구 제안",
+      "tool": "Politics",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
       "accent": "#7928ca",
       "motif": "cube",
       "full": {
@@ -381,197 +875,155 @@
         "blocks": [
           {
             "t": "img",
-            "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+            "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+            "cap": "샘 올트먼(Sam Altman, 오른쪽)이 월요일 밤 Mar-a-Lago Club에서 열린 G20 만찬에서 백악관 비서실장 스티븐 밀러(Stephen Miller), 케이티 밀러(Katie Miller)와 이야기를 나누고 있다. 사진: Jonathan Ernst/Reuters"
           },
           {
             "t": "p",
-            "x": "조시 홀리(R-Mo.) 상원의원이 월요일 중국의 미국(U.S.) AI 기술 접근을 차단하는 법안을 발의한다. 첨단 컴퓨터 칩이 중국으로 밀반입됐다는 의혹에 초당적 우려가 커진 가운데 나왔다."
+            "x": "OpenAI의 샘 올트먼(Sam Altman) CEO와 그레그 브록먼(Greg Brockman) 사장이 워싱턴(Washington)에서 의회와 트럼프(Trump) 행정부를 상대로 AI 중심(AI-focused) 연방 기구 신설을 제안하고 있다고 Axios가 보도했다. 이 기구는 짝이 되는 국제 기구와 함께 움직인다. 올트먼은 도럴(Doral) G20 정상회의에서 세계 정상들에게 이 구상을 공개했다."
           },
           {
             "t": "p",
-            "x": "CBS News가 처음 보도한 ‘No AI Chips to China Act’는 미국 기업의 중국 내 AI 연구와 미국 자본의 중국 AI 산업 투자도 금지한다."
+            "x": "OpenAI의 크리스 리헤인(Chris Lehane) 글로벌 대외협력 책임자는 \"AI는 사람이 통제할 수 있는 속도로만 발전해야 한다\"며 연방 기구의 이중 임무를 설명했다. 사람들을 심각한 피해에서 보호하는 일과 모두가 혜택을 누리게 하는 일이다."
           },
           {
             "t": "p",
-            "x": "홀리 의원은 X에 “중국은 우리의 최대 적국이다. AI 경쟁에서 이기는 길은 가장 앞선 기술을 그들에게 그만 내주는 것”이라고 썼다."
-          },
-          {
-            "t": "p",
-            "x": "트럼프 행정부는 미국(U.S.)의 수출 통제를 풀었다는 비판을 받아 왔다. 이번 주 상원 은행위원회에 출석할 예정인 하워드 러트닉 상무장관은 당국이 위반 의심 사례를 폭넓게 조사 중이라고 밝혀 왔다."
-          },
-          {
-            "t": "p",
-            "x": "홀리 의원이 지난해 발의한 법안이 이번 법안의 토대다. 그 법안은 미국(U.S.)과 중국 사이 AI 기술 수출입을 금지하려 했다."
+            "x": "리헤인에 따르면 연방 기구는 \"가장 강력한 AI 시스템의 역량에 분명한 한도를 두고, 이를 넘어서려면 안전 점검 관문을 거치게\" 한다. AI 개발은 직접 또는 독립 전문가를 거쳐 점검하고, 기준에 못 미치는 기업에는 \"진행하기 전에 위험을 해결하라\"고 요구한다. OpenAI는 캘리포니아(California)를 비롯한 다른 주들과도 협력하겠다고 밝혔다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Hawley bill would ban AI chips\nto China, Chinese AI investment",
-          "body": "Senator Josh Hawley's No AI Chips to China Act would cut China off from U.S. AI tech and bar investment in Chinese AI.",
-          "mini_headline": "Hawley's No AI Chips to China Act",
+          "headline": "OpenAI pitches federal and\nglobal AI oversight agencies",
+          "body": "OpenAI proposes a federal AI agency, paired with a global body, to set capability limits and inspect AI development.",
+          "mini_headline": "OpenAI pitches new AI agencies",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "Sam Altman (right) talks with White House Chief of Staff Stephen Miller and Katie Miller during the G20 dinner at Mar-a-Lago Club on Monday night. Photo: Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "Sen. Josh Hawley (R-Mo.) is introducing legislation Monday blocking China’s access to U.S. AI technology as bipartisan concerns mount over allegations of advanced computer chip smuggling into China."
+                "x": "OpenAI CEO Sam Altman and President Greg Brockman are in Washington to pitch Congress and the Trump administration on a new AI-focused federal agency that would work alongside a companion international body, Axios reports. Altman unveiled the proposal to world leaders at the G20 summit in Doral."
               },
               {
                 "t": "p",
-                "x": "The bill, dubbed the No AI Chips to China Act, would also prohibit U.S. companies from conducting AI research in China and bar American investments in China’s AI industry, CBS News first reported."
+                "x": "\"AI should advance only as fast as people can control it,\" said Chris Lehane, OpenAI's chief global affairs officer, describing a federal agency with a dual mandate: protecting people from serious harms and ensuring everyone can benefit."
               },
               {
                 "t": "p",
-                "x": "“China is our biggest adversary. The way to win the AI race is to quit giving them our most advanced technologies,” Hawley wrote on X."
-              },
-              {
-                "t": "p",
-                "x": "The Trump administration has come under scrutiny over loosened U.S. export controls. Commerce Secretary Howard Lutnick, expected before the Senate Banking Committee this week, has said officials conduct extensive investigations into suspected violations."
-              },
-              {
-                "t": "p",
-                "x": "The bill builds on a previous Hawley bill introduced last year that sought to prohibit the import and export of AI technology between the U.S. and China."
+                "x": "According to Lehane, the federal agency would set \"clear limits on the capabilities of the most powerful AI systems, with safety checkpoints for advancing beyond them,\" inspect AI development directly or through independent experts, and require companies that can't meet its standards to \"address the risks before moving ahead.\" OpenAI says it will also work with California and other states."
               }
             ]
           }
         },
         "ko": {
-          "headline": "홀리, 대중국 AI 칩·\n중국 AI 투자 금지안",
-          "body": "홀리 법안은 중국의 미국(U.S.) AI 기술 접근과 중국 AI 투자를 막는다.",
-          "mini_headline": "홀리의 No AI Chips to China Act",
+          "headline": "OpenAI, 연방·국제\nAI 감독기구 제안",
+          "body": "OpenAI가 AI 역량에 한도를 두고 개발을 점검할 연방·국제 기구를 제안했다.",
+          "mini_headline": "OpenAI, 새 AI 기구 제안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "샘 올트먼(Sam Altman, 오른쪽)이 월요일 밤 Mar-a-Lago Club에서 열린 G20 만찬에서 백악관 비서실장 스티븐 밀러(Stephen Miller), 케이티 밀러(Katie Miller)와 이야기를 나누고 있다. 사진: Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "조시 홀리(R-Mo.) 상원의원이 월요일 중국의 미국(U.S.) AI 기술 접근을 차단하는 법안을 발의한다. 첨단 컴퓨터 칩이 중국으로 밀반입됐다는 의혹에 초당적 우려가 커진 가운데 나왔다."
+                "x": "OpenAI의 샘 올트먼(Sam Altman) CEO와 그레그 브록먼(Greg Brockman) 사장이 워싱턴(Washington)에서 의회와 트럼프(Trump) 행정부를 상대로 AI 중심(AI-focused) 연방 기구 신설을 제안하고 있다고 Axios가 보도했다. 이 기구는 짝이 되는 국제 기구와 함께 움직인다. 올트먼은 도럴(Doral) G20 정상회의에서 세계 정상들에게 이 구상을 공개했다."
               },
               {
                 "t": "p",
-                "x": "CBS News가 처음 보도한 ‘No AI Chips to China Act’는 미국 기업의 중국 내 AI 연구와 미국 자본의 중국 AI 산업 투자도 금지한다."
+                "x": "OpenAI의 크리스 리헤인(Chris Lehane) 글로벌 대외협력 책임자는 \"AI는 사람이 통제할 수 있는 속도로만 발전해야 한다\"며 연방 기구의 이중 임무를 설명했다. 사람들을 심각한 피해에서 보호하는 일과 모두가 혜택을 누리게 하는 일이다."
               },
               {
                 "t": "p",
-                "x": "홀리 의원은 X에 “중국은 우리의 최대 적국이다. AI 경쟁에서 이기는 길은 가장 앞선 기술을 그들에게 그만 내주는 것”이라고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "트럼프 행정부는 미국(U.S.)의 수출 통제를 풀었다는 비판을 받아 왔다. 이번 주 상원 은행위원회에 출석할 예정인 하워드 러트닉 상무장관은 당국이 위반 의심 사례를 폭넓게 조사 중이라고 밝혀 왔다."
-              },
-              {
-                "t": "p",
-                "x": "홀리 의원이 지난해 발의한 법안이 이번 법안의 토대다. 그 법안은 미국(U.S.)과 중국 사이 AI 기술 수출입을 금지하려 했다."
+                "x": "리헤인에 따르면 연방 기구는 \"가장 강력한 AI 시스템의 역량에 분명한 한도를 두고, 이를 넘어서려면 안전 점검 관문을 거치게\" 한다. AI 개발은 직접 또는 독립 전문가를 거쳐 점검하고, 기준에 못 미치는 기업에는 \"진행하기 전에 위험을 해결하라\"고 요구한다. OpenAI는 캘리포니아(California)를 비롯한 다른 주들과도 협력하겠다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ホーリー法案、対中AI\n半導体と中国AI投資を禁止",
-          "body": "ホーリー氏の法案は中国の米国(U.S.)AI技術へのアクセスと中国AIへの投資を断つ。",
-          "mini_headline": "ホーリー氏のNo AI Chips to China Act",
+          "headline": "OpenAIが提案\n連邦・国際AI監督機関",
+          "body": "OpenAIは能力上限を定めAI開発を検査する連邦AI機関と国際機関の設置を提案した。",
+          "mini_headline": "OpenAI、新たなAI機関を提案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "月曜夜、Mar-a-Lago ClubでのG20夕食会で、ホワイトハウスのスティーブン・ミラー(Stephen Miller)首席補佐官、ケイティ・ミラー(Katie Miller)氏と話すサム・アルトマン(Sam Altman)氏(右)。写真：Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "ジョシュ・ホーリー上院議員(R-Mo.)は月曜日、中国による米国(U.S.)のAI技術へのアクセスを阻む法案を提出する。先端コンピューターチップが中国へ密輸されているとの疑惑をめぐり、超党派で懸念が強まっている。"
+                "x": "OpenAIのサム・アルトマン(Sam Altman)CEOとグレッグ・ブロックマン(Greg Brockman)社長がワシントン(Washington)を訪れ、議会とトランプ(Trump)政権に対し、国際的な姉妹機関と連携するAI特化型(AI-focused)の新たな連邦機関の設置を働きかけているとAxiosが報じた。アルトマン氏はドラル(Doral)でのG20サミットで、この提案を各国首脳に明らかにした。"
               },
               {
                 "t": "p",
-                "x": "CBS Newsが最初に報じたところによると、「No AI Chips to China Act」と名付けられた法案は、米企業による中国でのAI研究と、中国AI産業への米国からの投資も禁じる。"
+                "x": "「AIは人々が制御できる速さでしか進歩すべきではない」と、OpenAIの最高グローバル渉外責任者クリス・レヘイン(Chris Lehane)氏は語り、人々を深刻な被害から守ることと、誰もが恩恵を受けられるようにすることという二つの使命を担う連邦機関について説明した。"
               },
               {
                 "t": "p",
-                "x": "ホーリー氏はXに「中国は我々にとって最大の敵対国だ。AI競争に勝つには、最先端の技術を彼らに渡すのをやめることだ」と投稿した。"
-              },
-              {
-                "t": "p",
-                "x": "トランプ政権は米国(U.S.)の輸出規制を緩めたことで批判を浴びている。今週、上院銀行委員会に出席する予定のハワード・ラトニック商務長官は、当局が違反の疑いについて広範な調査を行っていると述べている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の法案は、ホーリー氏が昨年提出した、米国(U.S.)と中国の間のAI技術の輸出入禁止を目指す法案を土台にしている。"
+                "x": "レヘイン氏によると、連邦機関は「最も強力なAIシステムの能力に明確な上限を設け、それを超えて進むには安全のチェックポイントを設ける」ほか、AI開発を直接または独立した専門家を通じて検査し、基準を満たせない企業には「先に進む前にリスクに対処する」よう求める。OpenAIはカリフォルニア州(California)など他の州とも協力するとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "霍利法案拟禁止对华\n出口AI芯片及投资中国AI",
-          "body": "霍利的法案将切断中国获取美国(U.S.)AI技术的渠道，并禁止投资中国AI。",
-          "mini_headline": "霍利的No AI Chips to China Act",
+          "headline": "OpenAI提议设立\n联邦与全球AI监管机构",
+          "body": "OpenAI提议设立联邦AI机构并配套全球机构，以设定能力上限并检查AI开发。",
+          "mini_headline": "OpenAI提议新设AI机构",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "周一晚间，在Mar-a-Lago Club举行的G20晚宴上，萨姆·奥尔特曼（Sam Altman，右）与白宫办公厅主任斯蒂芬·米勒（Stephen Miller）及凯蒂·米勒（Katie Miller）交谈。图片：Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "参议员乔希·霍利(R-Mo.)周一提出立法，阻止中国获取美国(U.S.)AI技术。目前，围绕先进计算机芯片被走私至中国的指控，两党担忧日益加剧。"
+                "x": "据Axios报道，OpenAI首席执行官（CEO）萨姆·奥尔特曼（Sam Altman）和总裁格雷格·布罗克曼（Greg Brockman）正在华盛顿（Washington），向国会和特朗普（Trump）政府推介一个新的聚焦AI（AI-focused）的联邦机构，该机构将与一个配套的国际机构协同运作。奥尔特曼已在多拉尔（Doral）举行的G20峰会上向各国领导人公布了这一提议。"
               },
               {
                 "t": "p",
-                "x": "据CBS News率先报道，这项名为《No AI Chips to China Act》的法案还将禁止美国公司在中国开展AI研究，并禁止美国对中国AI产业投资。"
+                "x": "OpenAI首席全球事务官克里斯·勒哈内（Chris Lehane）表示：“AI的发展速度只应与人们能够掌控它的速度相当。”他介绍称，该联邦机构将肩负双重使命：保护人们免受严重伤害，并确保每个人都能受益。"
               },
               {
                 "t": "p",
-                "x": "霍利在X上写道：“中国是我们最大的对手。赢得AI竞赛的办法，就是不再把我们最先进的技术交给他们。”"
-              },
-              {
-                "t": "p",
-                "x": "特朗普政府因放松美国(U.S.)出口管制而受到审视。预计本周出席参议院银行委员会的商务部长霍华德·卢特尼克表示，官员们会对涉嫌违规行为开展广泛调查。"
-              },
-              {
-                "t": "p",
-                "x": "该法案以霍利去年提出的另一项法案为基础，那项法案试图禁止美国(U.S.)与中国之间的AI技术进出口。"
+                "x": "勒哈内说，该联邦机构将对“最强大AI系统的能力设定明确上限，并为突破上限设置安全检查点”，直接或通过独立专家检查AI开发，并要求无法达到其标准的公司“在继续推进之前先解决风险”。OpenAI表示，还将与加利福尼亚州（California）及其他州合作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Hawley busca vetar chips de AI\na China e inversión en AI china",
-          "body": "La No AI Chips to China Act de Hawley aislaría a China de la AI de EE. UU. (U.S.) y vetaría invertir en AI china.",
-          "mini_headline": "La No AI Chips to China Act de Hawley",
+          "headline": "OpenAI propone una agencia\nfederal y otra global de IA",
+          "body": "OpenAI propone una agencia federal de IA, con un homólogo global, que fije límites de capacidad e inspeccione la IA.",
+          "mini_headline": "OpenAI propone nuevas agencias de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "Sam Altman (derecha) conversa con el jefe de gabinete de la Casa Blanca, Stephen Miller, y con Katie Miller durante la cena del G20 en el Mar-a-Lago Club el lunes por la noche. Foto: Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "El senador Josh Hawley (R-Mo.) presenta el lunes un proyecto de ley que bloquea el acceso de China a la tecnología de AI de EE. UU. (U.S.), en medio de una creciente preocupación bipartidista por las denuncias de contrabando de chips informáticos avanzados hacia China."
+                "x": "El CEO de OpenAI, Sam Altman, y su presidente, Greg Brockman, están en Washington para presentar al Congreso y al Gobierno de Trump una nueva agencia federal centrada en la IA (AI-focused) que trabajaría junto a un organismo internacional complementario, según informa Axios. Altman presentó la propuesta a los líderes mundiales en la cumbre del G20 en Doral."
               },
               {
                 "t": "p",
-                "x": "El proyecto, llamado No AI Chips to China Act, también prohibiría a las empresas estadounidenses realizar investigación de AI en China y vetaría las inversiones estadounidenses en la industria de AI china, según informó primero CBS News."
+                "x": "«La IA solo debería avanzar tan rápido como las personas puedan controlarla», dijo Chris Lehane, director de asuntos globales de OpenAI, al describir una agencia federal con un doble mandato: proteger a las personas de daños graves y garantizar que todos puedan beneficiarse."
               },
               {
                 "t": "p",
-                "x": "“China es nuestro mayor adversario. La forma de ganar la carrera de la AI es dejar de darles nuestras tecnologías más avanzadas”, escribió Hawley en X."
-              },
-              {
-                "t": "p",
-                "x": "El gobierno de Trump ha sido cuestionado por flexibilizar los controles de exportación de EE. UU. (U.S.). El secretario de Comercio, Howard Lutnick, que comparecerá esta semana ante el Comité Bancario del Senado, ha dicho que los funcionarios realizan amplias investigaciones sobre presuntas infracciones."
-              },
-              {
-                "t": "p",
-                "x": "La iniciativa se basa en un proyecto anterior de Hawley, presentado el año pasado, que buscaba prohibir la importación y exportación de tecnología de AI entre EE. UU. (U.S.) y China."
+                "x": "Según Lehane, la agencia federal fijaría «límites claros a las capacidades de los sistemas de IA (AI) más potentes, con puntos de control de seguridad para avanzar más allá de ellos», inspeccionaría el desarrollo de la IA directamente o a través de expertos independientes y exigiría a las empresas que no puedan cumplir sus estándares «abordar los riesgos antes de seguir adelante». OpenAI afirma que también trabajará con California y otros estados."
               }
             ]
           }
@@ -579,137 +1031,109 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "홀리, 대중국 AI 칩·\n중국 AI 투자 금지안",
-          "body": "홀리 법안은 중국의 미국(U.S.) AI 기술 접근과 중국 AI 투자를 막는다.",
-          "mini_headline": "홀리의 No AI Chips to China Act",
+          "headline": "OpenAI, 연방·국제\nAI 감독기구 제안",
+          "body": "OpenAI는 역량 한도를 정하고 AI 개발을 점검할 연방·국제 기구를 제안했다.",
+          "mini_headline": "OpenAI, 새 AI 기구 제안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "샘 올트먼(Sam Altman, 오른쪽)이 월요일 밤 Mar-a-Lago Club에서 열린 G20 만찬에서 백악관 비서실장 스티븐 밀러(Stephen Miller), 케이티 밀러(Katie Miller)와 이야기하고 있다. 사진: Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "조시 홀리(R-Mo.) 상원의원이 월요일 중국의 미국(U.S.) AI 기술 접근을 차단하는 법안을 발의한다. 첨단 컴퓨터 칩이 중국으로 밀반입됐다는 의혹을 두고 초당적 우려가 커지는 가운데 나온 움직임이다."
+                "x": "OpenAI의 샘 올트먼(Sam Altman) CEO와 그레그 브록먼(Greg Brockman) 사장이 워싱턴(Washington)을 찾아 의회와 트럼프(Trump) 행정부에 AI 중심(AI-focused) 연방 기구 신설을 제안하고 있다고 Axios가 보도했다. 이 기구는 짝을 이루는 국제 기구와 함께 일하게 된다. 올트먼은 도럴(Doral) G20 정상회의에서 세계 정상들에게 이 구상을 공개했다."
               },
               {
                 "t": "p",
-                "x": "CBS News가 처음 보도한 바에 따르면 ‘No AI Chips to China Act’로 이름 붙은 이 법안은 미국 기업의 중국 내 AI 연구와 미국 자본의 중국 AI 산업 투자도 금지한다."
+                "x": "OpenAI의 크리스 리헤인(Chris Lehane) 글로벌 대외협력 책임자는 \"AI는 사람이 통제할 수 있는 속도로만 발전해야 한다\"며, 사람들을 심각한 피해로부터 보호하고 모두가 혜택을 누리도록 하는 이중 임무를 지닌 연방 기구를 설명했다."
               },
               {
                 "t": "p",
-                "x": "홀리 의원은 X에 “중국은 우리의 최대 적국이다. AI 경쟁에서 이기는 길은 가장 앞선 기술을 그들에게 그만 내주는 것”이라고 썼다."
-              },
-              {
-                "t": "p",
-                "x": "트럼프 행정부는 미국(U.S.)의 수출 통제를 완화한 일로 비판을 받아 왔다. 이번 주 상원 은행위원회에 출석할 예정인 하워드 러트닉 상무장관은 당국이 위반 의심 사례를 폭넓게 조사하고 있다고 말해 왔다."
-              },
-              {
-                "t": "p",
-                "x": "이번 법안은 홀리 의원이 지난해 발의한 법안을 바탕으로 한다. 당시 법안은 미국(U.S.)과 중국 사이의 AI 기술 수출입을 금지하려 했다."
+                "x": "리헤인에 따르면 연방 기구는 \"가장 강력한 AI 시스템의 역량에 분명한 한도를 두고, 이를 넘어서려면 안전 점검 관문을 거치게\" 하며, AI 개발을 직접 또는 독립 전문가를 통해 점검하고, 기준을 충족하지 못하는 기업에는 \"진행하기 전에 위험을 해결하라\"고 요구하게 된다. OpenAI는 캘리포니아(California) 및 다른 주들과도 협력하겠다고 밝혔다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "ホーリー法案、対中AI\n半導体と中国AI投資を禁止",
-          "body": "ホーリー氏の法案は中国の米国(U.S.)AI技術へのアクセスと中国AIへの投資を断つ。",
-          "mini_headline": "ホーリー氏のNo AI Chips to China Act",
+          "headline": "OpenAIが提案\n連邦・国際AI監督機関",
+          "body": "OpenAIは能力上限を定めAI開発を検査する連邦AI機関と国際機関の設置を提案した。",
+          "mini_headline": "OpenAI、新たなAI機関を提案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "月曜夜、Mar-a-Lago ClubでのG20夕食会で、ホワイトハウスのスティーブン・ミラー(Stephen Miller)首席補佐官、ケイティ・ミラー(Katie Miller)氏と話すサム・アルトマン(Sam Altman)氏(右)。写真：Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "ジョシュ・ホーリー上院議員(R-Mo.)は月曜日、中国による米国(U.S.)のAI技術へのアクセスを阻む法案を提出する。先端コンピューターチップが中国へ密輸されているとの疑惑をめぐり、超党派で懸念が強まっている。"
+                "x": "OpenAIのサム・アルトマン(Sam Altman)CEOとグレッグ・ブロックマン(Greg Brockman)社長がワシントン(Washington)を訪れ、議会とトランプ(Trump)政権に対し、国際的な姉妹機関と連携するAI特化型(AI-focused)の新たな連邦機関の設置を働きかけているとAxiosが報じた。アルトマン氏はドラル(Doral)でのG20サミットで、この提案を各国首脳に明らかにした。"
               },
               {
                 "t": "p",
-                "x": "CBS Newsが最初に報じたところによると、「No AI Chips to China Act」と名付けられた法案は、米企業による中国でのAI研究と、中国AI産業への米国からの投資も禁じる。"
+                "x": "「AIは人々が制御できる速さでしか進歩すべきではない」と、OpenAIの最高グローバル渉外責任者クリス・レヘイン(Chris Lehane)氏は語り、人々を深刻な被害から守ることと、誰もが恩恵を受けられるようにすることという二つの使命を担う連邦機関について説明した。"
               },
               {
                 "t": "p",
-                "x": "ホーリー氏はXに「中国は我々にとって最大の敵対国だ。AI競争に勝つには、最先端の技術を彼らに渡すのをやめることだ」と投稿した。"
-              },
-              {
-                "t": "p",
-                "x": "トランプ政権は米国(U.S.)の輸出規制を緩めたことで批判を浴びている。今週、上院銀行委員会に出席する予定のハワード・ラトニック商務長官は、当局が違反の疑いについて広範な調査を行っていると述べている。"
-              },
-              {
-                "t": "p",
-                "x": "今回の法案は、ホーリー氏が昨年提出した、米国(U.S.)と中国の間のAI技術の輸出入禁止を目指す法案を土台にしている。"
+                "x": "レヘイン氏によると、連邦機関は「最も強力なAIシステムの能力に明確な上限を設け、それを超えて進むには安全のチェックポイントを設ける」ほか、AI開発を直接または独立した専門家を通じて検査し、基準を満たせない企業には「先に進む前にリスクに対処する」よう求める。OpenAIはカリフォルニア州(California)など他の州とも協力するとしている。"
               }
             ]
           }
         },
         "zh": {
-          "headline": "霍利法案拟禁止对华\n出口AI芯片及投资中国AI",
-          "body": "霍利的法案将切断中国获取美国(U.S.)AI技术的渠道，并禁止投资中国AI。",
-          "mini_headline": "霍利的No AI Chips to China Act",
+          "headline": "OpenAI提议设立\n联邦与全球AI监管机构",
+          "body": "OpenAI提议设立联邦AI机构并配套全球机构，以设定能力上限并检查AI开发。",
+          "mini_headline": "OpenAI提议新设AI机构",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "周一晚间，在Mar-a-Lago Club举行的G20晚宴上，萨姆·奥尔特曼（Sam Altman，右）与白宫办公厅主任斯蒂芬·米勒（Stephen Miller）及凯蒂·米勒（Katie Miller）交谈。图片：Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "参议员乔希·霍利(R-Mo.)周一提出立法，阻止中国获取美国(U.S.)AI技术。目前，围绕先进计算机芯片被走私至中国的指控，两党担忧日益加剧。"
+                "x": "据Axios报道，OpenAI首席执行官（CEO）萨姆·奥尔特曼（Sam Altman）和总裁格雷格·布罗克曼（Greg Brockman）正在华盛顿（Washington），向国会和特朗普（Trump）政府推介一个新的聚焦AI（AI-focused）的联邦机构，该机构将与一个配套的国际机构协同运作。奥尔特曼已在多拉尔（Doral）举行的G20峰会上向各国领导人公布了这一提议。"
               },
               {
                 "t": "p",
-                "x": "据CBS News率先报道，这项名为《No AI Chips to China Act》的法案还将禁止美国公司在中国开展AI研究，并禁止美国对中国AI产业投资。"
+                "x": "OpenAI首席全球事务官克里斯·勒哈内（Chris Lehane）表示：“AI的发展速度只应与人们能够掌控它的速度相当。”他介绍称，该联邦机构将肩负双重使命：保护人们免受严重伤害，并确保每个人都能受益。"
               },
               {
                 "t": "p",
-                "x": "霍利在X上写道：“中国是我们最大的对手。赢得AI竞赛的办法，就是不再把我们最先进的技术交给他们。”"
-              },
-              {
-                "t": "p",
-                "x": "特朗普政府因放松美国(U.S.)出口管制而受到审视。预计本周出席参议院银行委员会的商务部长霍华德·卢特尼克表示，官员们会对涉嫌违规行为开展广泛调查。"
-              },
-              {
-                "t": "p",
-                "x": "该法案以霍利去年提出的另一项法案为基础，那项法案试图禁止美国(U.S.)与中国之间的AI技术进出口。"
+                "x": "勒哈内说，该联邦机构将对“最强大AI系统的能力设定明确上限，并为突破上限设置安全检查点”，直接或通过独立专家检查AI开发，并要求无法达到其标准的公司“在继续推进之前先解决风险”。OpenAI表示，还将与加利福尼亚州（California）及其他州合作。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Hawley busca vetar chips de AI\na China e inversión en AI china",
-          "body": "La No AI Chips to China Act de Hawley aislaría a China de la AI de EE. UU. (U.S.) y vetaría invertir en AI china.",
-          "mini_headline": "La No AI Chips to China Act de Hawley",
+          "headline": "OpenAI propone una agencia\nfederal y otra global de IA",
+          "body": "OpenAI propone una agencia federal de IA, con un homólogo global, que fije límites de capacidad e inspeccione la IA.",
+          "mini_headline": "OpenAI propone nuevas agencias de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://thehill.com/wp-content/uploads/sites/2/2026/09/hawleyjosh_080526nk01_w_89ce1b.jpg?w=1280"
+                "src": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+                "cap": "Sam Altman (derecha) conversa con el jefe de gabinete de la Casa Blanca, Stephen Miller, y con Katie Miller durante la cena del G20 en el Mar-a-Lago Club el lunes por la noche. Foto: Jonathan Ernst/Reuters"
               },
               {
                 "t": "p",
-                "x": "El senador Josh Hawley (R-Mo.) presenta el lunes un proyecto de ley que bloquea el acceso de China a la tecnología de AI de EE. UU. (U.S.), en medio de una creciente preocupación bipartidista por las denuncias de contrabando de chips informáticos avanzados hacia China."
+                "x": "El CEO de OpenAI, Sam Altman, y su presidente, Greg Brockman, están en Washington para presentar al Congreso y al Gobierno de Trump una nueva agencia federal centrada en la IA (AI-focused) que trabajaría junto a un organismo internacional complementario, según informa Axios. Altman presentó la propuesta a los líderes mundiales en la cumbre del G20 en Doral."
               },
               {
                 "t": "p",
-                "x": "El proyecto, llamado No AI Chips to China Act, también prohibiría a las empresas estadounidenses realizar investigación de AI en China y vetaría las inversiones estadounidenses en la industria de AI china, según informó primero CBS News."
+                "x": "«La IA solo debería avanzar tan rápido como las personas puedan controlarla», dijo Chris Lehane, director de asuntos globales de OpenAI, al describir una agencia federal con un doble mandato: proteger a las personas de daños graves y garantizar que todos puedan beneficiarse."
               },
               {
                 "t": "p",
-                "x": "“China es nuestro mayor adversario. La forma de ganar la carrera de la AI es dejar de darles nuestras tecnologías más avanzadas”, escribió Hawley en X."
-              },
-              {
-                "t": "p",
-                "x": "El gobierno de Trump ha sido cuestionado por flexibilizar los controles de exportación de EE. UU. (U.S.). El secretario de Comercio, Howard Lutnick, que comparecerá esta semana ante el Comité Bancario del Senado, ha dicho que los funcionarios realizan amplias investigaciones sobre presuntas infracciones."
-              },
-              {
-                "t": "p",
-                "x": "La iniciativa se basa en un proyecto anterior de Hawley, presentado el año pasado, que buscaba prohibir la importación y exportación de tecnología de AI entre EE. UU. (U.S.) y China."
+                "x": "Según Lehane, la agencia federal fijaría «límites claros a las capacidades de los sistemas de IA (AI) más potentes, con puntos de control de seguridad para avanzar más allá de ellos», inspeccionaría el desarrollo de la IA directamente o a través de expertos independientes y exigiría a las empresas que no puedan cumplir sus estándares «abordar los riesgos antes de seguir adelante». OpenAI afirma que también trabajará con California y otros estados."
               }
             ]
           }
@@ -717,565 +1141,165 @@
       }
     },
     {
-      "id": "politics-tta-high-impact-ai-cert",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "TTA, 고영향 AI\n첫 시범인증 부여",
-      "body": "고영향 AI 의무를 적용한 첫 시범인증이 카카오뱅크 등 6개 서비스에 돌아갔다.",
-      "mini_headline": "고영향 AI 첫 시범인증",
-      "tool": "Politics",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261214000332",
-      "accent": "#eb367f",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-          },
-          {
-            "t": "p",
-            "x": "한국정보통신기술협회(TTA)는 14일 'AI 신뢰성 얼라이언스 2026년 제2차 총회'를 열고 민간자율 검·인증 제도 성과를 공개했다."
-          },
-          {
-            "t": "p",
-            "x": "얼라이언스는 올해 대출심사·채용·보건의료 등 고영향 AI 분야 6개 기업·기관에 첫 시범인증을 수여했다. AI기본법에 명시된 고영향 AI 5대 책무(위험관리, 설명방안, 이용자보호, 사람 관리·감독, 문서작성·보관)를 실제 서비스에 적용한 첫 사례다. 카카오뱅크(대출심사), 위드마인드(채용), 마인드원(먹는물), 어반데이터랩(보건의료), 이지에이아이(산업안전), 한국전력공사 전력연구원(에너지)이 통과했다."
-          },
-          {
-            "t": "img",
-            "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-          },
-          {
-            "t": "p",
-            "x": "AI기본법은 고영향 AI 사업자에 책무를 부과했지만 1년간의 계도기간을 두고 제재를 유예했다. 이번 시범인증은 법적 의무면제를 부여하는 것은 아니지만 법 본격 시행에 앞서 기준을 보완하는 실증 역할을 한다."
-          },
-          {
-            "t": "p",
-            "x": "지난해 9월 출범한 얼라이언스에는 71개 기관, 전문가 113명이 참여한다. 내년에는 AI 생성 이미지·영상을 표시하는 '합성 콘텐츠 투명성' 표준안을 TTA 단체표준으로 제정하는 것이 목표다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "TTA, 고영향 AI\n첫 시범인증 부여",
-          "body": "고영향 AI 의무를 적용한 첫 시범인증이 카카오뱅크 등 6개 서비스에 돌아갔다.",
-          "mini_headline": "고영향 AI 첫 시범인증",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "한국정보통신기술협회(TTA)는 14일 'AI 신뢰성 얼라이언스 2026년 제2차 총회'를 열고 민간자율 검·인증 제도 성과를 공개했다."
-              },
-              {
-                "t": "p",
-                "x": "얼라이언스는 올해 대출심사·채용·보건의료 등 고영향 AI 분야 6개 기업·기관에 첫 시범인증을 수여했다. AI기본법에 명시된 고영향 AI 5대 책무(위험관리, 설명방안, 이용자보호, 사람 관리·감독, 문서작성·보관)를 실제 서비스에 적용한 첫 사례다. 카카오뱅크(대출심사), 위드마인드(채용), 마인드원(먹는물), 어반데이터랩(보건의료), 이지에이아이(산업안전), 한국전력공사 전력연구원(에너지)이 통과했다."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI기본법은 고영향 AI 사업자에 책무를 부과했지만 1년간의 계도기간을 두고 제재를 유예했다. 이번 시범인증은 법적 의무면제를 부여하는 것은 아니지만 법 본격 시행에 앞서 기준을 보완하는 실증 역할을 한다."
-              },
-              {
-                "t": "p",
-                "x": "지난해 9월 출범한 얼라이언스에는 71개 기관, 전문가 113명이 참여한다. 내년에는 AI 생성 이미지·영상을 표시하는 '합성 콘텐츠 투명성' 표준안을 TTA 단체표준으로 제정하는 것이 목표다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "TTA issues first high-impact\nAI pilot certifications",
-          "body": "The first pilot certifications applying high-impact AI duties went to 6 services, including KakaoBank.",
-          "mini_headline": "First high-impact AI pilot certification",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The Telecommunications Technology Association (TTA) held the 'AI Trustworthiness Alliance 2nd General Meeting of 2026' on the 14th and released the results of its private-sector voluntary verification and certification program."
-              },
-              {
-                "t": "p",
-                "x": "This year the alliance awarded its first pilot certifications to 6 companies and institutions in high-impact AI fields such as loan screening, hiring and healthcare. It is the first case of the 5 core duties for high-impact AI set out in the AI Basic Act (risk management, explanation measures, user protection, human management and oversight, and documentation and record-keeping) being applied to real services. KakaoBank (loan screening), Withmind (hiring), Mindone (drinking water), Urban Datalab (healthcare), Easy AI (industrial safety) and the Korea Electric Power Corporation's Research Institute (energy) passed."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The AI Basic Act imposes duties on high-impact AI operators but defers penalties through a 1-year guidance period. The pilot certification does not grant any exemption from legal obligations, but it serves as a real-world test to refine the standards before the law takes full effect."
-              },
-              {
-                "t": "p",
-                "x": "Launched in September last year, the alliance includes 71 institutions and 113 experts. Next year it aims to adopt a 'synthetic content transparency' standard for labeling AI-generated images and video as a TTA group standard."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "TTA、高影響AIに\n初の試験認証を付与",
-          "body": "高影響AIの義務を適用した初の試験認証が、カカオバンクなど6サービスに与えられた。",
-          "mini_headline": "高影響AIで初の試験認証",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "韓国情報通信技術協会(TTA)は14日、「AI信頼性アライアンス2026年第2回総会」を開き、民間自律の検証・認証制度の成果を公表した。"
-              },
-              {
-                "t": "p",
-                "x": "アライアンスは今年、融資審査・採用・保健医療など高影響AI分野の6企業・機関に初の試験認証を授与した。AI基本法に定められた高影響AIの5大責務(リスク管理、説明方策、利用者保護、人による管理・監督、文書作成・保管)を実際のサービスに適用した初の事例だ。カカオバンク(融資審査)、ウィズマインド(採用)、マインドワン(飲料水)、アーバンデータラボ(保健医療)、イージーエーアイ(産業安全)、韓国電力公社電力研究院(エネルギー)が通過した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI基本法は高影響AI事業者に責務を課したが、1年間の啓発期間を設けて制裁を猶予した。今回の試験認証は法的義務の免除を与えるものではないが、法の本格施行を前に基準を補う実証の役割を果たす。"
-              },
-              {
-                "t": "p",
-                "x": "昨年9月に発足したアライアンスには71機関、専門家113人が参加している。来年はAI生成の画像・映像を表示する「合成コンテンツの透明性」標準案を、TTA団体標準として制定することを目指す。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "TTA向高影响AI\n颁发首批试点认证",
-          "body": "首批适用高影响AI义务的试点认证授予了KakaoBank等6项服务。",
-          "mini_headline": "高影响AI首批试点认证",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "韩国信息通信技术协会(TTA)14日召开“AI可信联盟2026年第2次全体大会”，公布了民间自律检验认证制度的成果。"
-              },
-              {
-                "t": "p",
-                "x": "联盟今年向贷款审查、招聘、医疗卫生等高影响AI领域的6家企业和机构颁发了首批试点认证。这是首次将AI基本法规定的高影响AI 5大义务(风险管理、解释方案、用户保护、人工管理与监督、文件编制与保存)应用于实际服务。KakaoBank(贷款审查)、Withmind(招聘)、Mindone(饮用水)、Urban Datalab(医疗卫生)、Easy AI(产业安全)和韩国电力公社电力研究院(能源)通过了认证。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI基本法虽对高影响AI经营者规定了义务，但设置了1年的指导期，暂缓处罚。此次试点认证并不免除法律义务，但在法律全面施行前起到补充标准的实证作用。"
-              },
-              {
-                "t": "p",
-                "x": "该联盟于去年9月成立，有71家机构、113名专家参与。明年的目标是将标注AI生成图像和视频的“合成内容透明度”标准草案制定为TTA团体标准。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "AI de alto impacto: TTA otorga\nlas primeras certificaciones",
-          "body": "Las primeras certificaciones piloto con deberes de AI de alto impacto fueron para 6 servicios, entre ellos KakaoBank.",
-          "mini_headline": "Primera certificación piloto de AI de alto impacto",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La Asociación de Tecnología de Telecomunicaciones (TTA) celebró el día 14 la '2.ª Asamblea General de 2026 de la Alianza de Confiabilidad de la AI' y presentó los resultados de su sistema privado y voluntario de verificación y certificación."
-              },
-              {
-                "t": "p",
-                "x": "Este año, la alianza otorgó sus primeras certificaciones piloto a 6 empresas e instituciones de ámbitos de AI de alto impacto como la evaluación de préstamos, la contratación y la atención sanitaria. Es el primer caso en que las 5 obligaciones de la AI de alto impacto fijadas en la Ley Básica de AI (gestión de riesgos, medidas de explicación, protección de usuarios, gestión y supervisión humanas, y elaboración y conservación de documentos) se aplican a servicios reales. Superaron el proceso KakaoBank (evaluación de préstamos), Withmind (contratación), Mindone (agua potable), Urban Datalab (atención sanitaria), Easy AI (seguridad industrial) y el Instituto de Investigación Eléctrica de la Korea Electric Power Corporation (energía)."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La Ley Básica de AI impuso obligaciones a los operadores de AI de alto impacto, pero aplazó las sanciones con un periodo de orientación de 1 año. La certificación piloto no exime de obligaciones legales, pero sirve como prueba práctica para completar los criterios antes de la plena entrada en vigor de la ley."
-              },
-              {
-                "t": "p",
-                "x": "La alianza, creada en septiembre del año pasado, reúne a 71 instituciones y 113 expertos. Para el próximo año, su objetivo es adoptar como estándar de grupo de la TTA una propuesta de 'transparencia del contenido sintético' para señalar imágenes y videos generados por AI."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "TTA issues first high-impact\nAI pilot certifications",
-          "body": "The first pilot certifications applying high-impact AI duties went to 6 services, including KakaoBank.",
-          "mini_headline": "First high-impact AI pilot certification",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The Telecommunications Technology Association (TTA) held the 'AI Trustworthiness Alliance 2nd General Meeting of 2026' on the 14th and released the results of its private-sector voluntary verification and certification program."
-              },
-              {
-                "t": "p",
-                "x": "This year the alliance awarded its first pilot certifications to 6 companies and institutions in high-impact AI fields such as loan screening, hiring and healthcare. It is the first case of the 5 core duties for high-impact AI set out in the AI Basic Act (risk management, explanation measures, user protection, human management and oversight, and documentation and record-keeping) being applied to real services. KakaoBank (loan screening), Withmind (hiring), Mindone (drinking water), Urban Datalab (healthcare), Easy AI (industrial safety) and the Korea Electric Power Corporation's Research Institute (energy) passed."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "The AI Basic Act imposes duties on high-impact AI operators but defers penalties through a 1-year guidance period. The pilot certification does not grant any exemption from legal obligations, but it serves as a real-world test to refine the standards before the law takes full effect."
-              },
-              {
-                "t": "p",
-                "x": "Launched in September last year, the alliance includes 71 institutions and 113 experts. Next year it aims to adopt a 'synthetic content transparency' standard for labeling AI-generated images and video as a TTA group standard."
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "TTA、高影響AIに\n初の試験認証を付与",
-          "body": "高影響AIの義務を適用した初の試験認証が、カカオバンクなど6サービスに与えられた。",
-          "mini_headline": "高影響AIで初の試験認証",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "韓国情報通信技術協会(TTA)は14日、「AI信頼性アライアンス2026年第2回総会」を開き、民間自律の検証・認証制度の成果を公表した。"
-              },
-              {
-                "t": "p",
-                "x": "アライアンスは今年、融資審査・採用・保健医療など高影響AI分野の6企業・機関に初の試験認証を授与した。AI基本法に定められた高影響AIの5大責務(リスク管理、説明方策、利用者保護、人による管理・監督、文書作成・保管)を実際のサービスに適用した初の事例だ。カカオバンク(融資審査)、ウィズマインド(採用)、マインドワン(飲料水)、アーバンデータラボ(保健医療)、イージーエーアイ(産業安全)、韓国電力公社電力研究院(エネルギー)が通過した。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI基本法は高影響AI事業者に責務を課したが、1年間の啓発期間を設けて制裁を猶予した。今回の試験認証は法的義務の免除を与えるものではないが、法の本格施行を前に基準を補う実証の役割を果たす。"
-              },
-              {
-                "t": "p",
-                "x": "昨年9月に発足したアライアンスには71機関、専門家113人が参加している。来年はAI生成の画像・映像を表示する「合成コンテンツの透明性」標準案を、TTA団体標準として制定することを目指す。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "TTA向高影响AI\n颁发首批试点认证",
-          "body": "首批适用高影响AI义务的试点认证授予了KakaoBank等6项服务。",
-          "mini_headline": "高影响AI首批试点认证",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "韩国信息通信技术协会(TTA)14日召开“AI可信联盟2026年第2次全体大会”，公布了民间自律检验认证制度的成果。"
-              },
-              {
-                "t": "p",
-                "x": "联盟今年向贷款审查、招聘、医疗卫生等高影响AI领域的6家企业和机构颁发了首批试点认证。这是首次将AI基本法规定的高影响AI 5大义务(风险管理、解释方案、用户保护、人工管理与监督、文件编制与保存)应用于实际服务。KakaoBank(贷款审查)、Withmind(招聘)、Mindone(饮用水)、Urban Datalab(医疗卫生)、Easy AI(产业安全)和韩国电力公社电力研究院(能源)通过了认证。"
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI基本法虽对高影响AI经营者规定了义务，但设置了1年的指导期，暂缓处罚。此次试点认证并不免除法律义务，但在法律全面施行前起到补充标准的实证作用。"
-              },
-              {
-                "t": "p",
-                "x": "该联盟于去年9月成立，有71家机构、113名专家参与。明年的目标是将标注AI生成图像和视频的“合成内容透明度”标准草案制定为TTA团体标准。"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "AI de alto impacto: TTA otorga\nlas primeras certificaciones",
-          "body": "Las primeras certificaciones piloto con deberes de AI de alto impacto fueron para 6 servicios, entre ellos KakaoBank.",
-          "mini_headline": "Primera certificación piloto de AI de alto impacto",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.d96d2681cf8a410fbf78a41f1862342d_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La Asociación de Tecnología de Telecomunicaciones (TTA) celebró el día 14 la '2.ª Asamblea General de 2026 de la Alianza de Confiabilidad de la AI' y presentó los resultados de su sistema privado y voluntario de verificación y certificación."
-              },
-              {
-                "t": "p",
-                "x": "Este año, la alianza otorgó sus primeras certificaciones piloto a 6 empresas e instituciones de ámbitos de AI de alto impacto como la evaluación de préstamos, la contratación y la atención sanitaria. Es el primer caso en que las 5 obligaciones de la AI de alto impacto fijadas en la Ley Básica de AI (gestión de riesgos, medidas de explicación, protección de usuarios, gestión y supervisión humanas, y elaboración y conservación de documentos) se aplican a servicios reales. Superaron el proceso KakaoBank (evaluación de préstamos), Withmind (contratación), Mindone (agua potable), Urban Datalab (atención sanitaria), Easy AI (seguridad industrial) y el Instituto de Investigación Eléctrica de la Korea Electric Power Corporation (energía)."
-              },
-              {
-                "t": "img",
-                "src": "https://img.etnews.com/news/article/2026/12/14/news-p.v1.20261214.30b39ac378e540afa7018252bbe4330c_P1.jpg"
-              },
-              {
-                "t": "p",
-                "x": "La Ley Básica de AI impuso obligaciones a los operadores de AI de alto impacto, pero aplazó las sanciones con un periodo de orientación de 1 año. La certificación piloto no exime de obligaciones legales, pero sirve como prueba práctica para completar los criterios antes de la plena entrada en vigor de la ley."
-              },
-              {
-                "t": "p",
-                "x": "La alianza, creada en septiembre del año pasado, reúne a 71 instituciones y 113 expertos. Para el próximo año, su objetivo es adoptar como estándar de grupo de la TTA una propuesta de 'transparencia del contenido sintético' para señalar imágenes y videos generados por AI."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-wired-forbidden-clothes-slop",
+      "id": "politics-dc-power-tax-bill",
       "source_lang": "en",
       "eyebrow": "AI NEWS",
-      "headline": "anti-Trump AI\n계정 배후는 극우 상점",
-      "body": "WIRED는 MAGA 조롱 AI 영상 계정 배후로 극우 굿즈 업체를 지목했다.",
-      "mini_headline": "화제의 AI 슬롭 계정, 누가 운영하나",
+      "headline": "상원의원들, 대형 AI\n데이터센터 전력세 발의",
+      "body": "워런·블런트 로체스터 상원의원이 대형 AI 데이터센터 단계별 전력세 법안을 냈다.",
+      "mini_headline": "AI 데이터센터 전력 과세 법안",
       "tool": "Politics",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "accent": "#ff5a4d",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html",
+      "accent": "#2ec5c5",
       "motif": "cube",
       "full": {
         "mode": "summary",
         "blocks": [
           {
             "t": "img",
-            "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+            "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
           },
           {
             "t": "p",
-            "x": "트럼프 지지자를 횡설수설하고 쉽게 속는 촌뜨기로 그린 2018년 밈 ‘MAGAtards’의 AI-generated(AI 생성) 클립이 중간선거 뒤 몇 주 새 퍼졌다. 한 영상은 조회수 530만 회를 넘겼다."
+            "x": "민주당 엘리자베스 워런(Elizabeth Warren)·리사 블런트 로체스터(Lisa Blunt Rochester) 의원이 화요일 브래드 슈나이더(Brad Schneider) 의원과 함께 대형 AI 데이터센터의 전력 소비에 킬로와트시(kilowatt-hour)당 $0.10 또는 $0.20를 매기는 법안을 냈다. 민주당은 다음 달 의회 주도권을 넘겨받을 채비를 하고 있다."
           },
           {
             "t": "p",
-            "x": "WIRED에 따르면 이 클립들은 주로 Forbidden HQ(@WearForbidden)에서 나왔다. 브랜드이자 밈 페이지인 Forbidden Clothes가 운영하는 X 계정으로, X·Facebook·TikTok을 합친 팔로어가 315,000명이 넘는다."
+            "x": "$0.10 소비세는 최대 전력 사용 시 20메가와트 이상인 데이터센터에, $0.20 부과금은 500메가와트에 이르는 시설에 붙는다. 기준에 못 미치면 과세하지 않는다. Yale Budget Lab은 이 법안으로 10년간 $440 billion 이상이 걷힐 것으로 추산했다."
           },
           {
             "t": "p",
-            "x": "WIRED는 Forbidden Clothes가 단순한 anti-MAGA(반MAGA) 계정이 아니라 반유대주의·인종차별·동성애 혐오·트랜스젠더 혐오 상품을 파는 의류 브랜드이고 X에 올리는 AI 생성 영상에서도 반유대주의 클리셰를 퍼뜨린다고 보도했다. 브랜드 웹사이트는 자사에 정치색이 없다고 소개한다."
-          },
-          {
-            "t": "p",
-            "x": "영상은 진영을 가리지 않고 공유됐다. 영상 하나를 공유한 활동가 숀 킹(Shaun King)은 WIRED에 X에서는 게시물이 눈길을 끌 수 있지만 “그 사람이 누구인지, 무엇을 지지하는지 전혀 모를 수도 있다”고 말했다."
-          },
-          {
-            "t": "p",
-            "x": "조지워싱턴대의 극단주의 연구자 존 루이스(Jon Lewis)는 이런 계정이 ‘slop AI’ 유머를 빌려 반유대주의를 정상화한다고 짚었다."
+            "x": "워런은 X에 \"이제 AI 기업이 공정한 몫을 내게 할 때\"라고 쓰면서 가계가 더 높은 공공요금과 일자리 혼란을 떠안고 있다고 주장했다. 도널드 트럼프(Donald Trump) 대통령은 거부권을 쥐고 있다."
           }
         ]
       },
       "text": {
         "en": {
-          "headline": "Viral anti-Trump AI account\ntraced to far-right merch store",
-          "body": "WIRED traced a viral AI video account mocking MAGA supporters to Forbidden Clothes, a far-right merch brand.",
-          "mini_headline": "Who runs a viral AI slop account",
+          "headline": "Senators propose a power tax\non large AI data centers",
+          "body": "Senators Warren and Blunt Rochester introduced a bill to levy a tiered electricity tax on large AI data centers.",
+          "mini_headline": "Bill taxes AI data center power",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "AI-generated clips of “MAGAtards” — a 2018 meme depicting Trump voters as incoherent, easily duped rubes — have gone viral in the weeks after the midterms, with one video passing 5.3 million views."
+                "x": "Democratic lawmakers Elizabeth Warren and Lisa Blunt Rochester, along with Brad Schneider, introduced legislation Tuesday that would charge $0.10 or $0.20 per kilowatt-hour of electricity consumed by large AI data centers, as the party prepares to take control of Congress next month."
               },
               {
                 "t": "p",
-                "x": "According to WIRED, the clips come largely from Forbidden HQ (@WearForbidden), an X account run by the brand and meme page Forbidden Clothes, which has more than 315,000 followers across X, Facebook and TikTok."
+                "x": "The $0.10 excise tax would apply to data centers reaching at least 20 megawatts at peak energy use and the $0.20 levy to facilities hitting 500 megawatts; those below the thresholds would not face the tax. The Yale Budget Lab estimates the bill would raise more than $440 billion over 10 years."
               },
               {
                 "t": "p",
-                "x": "WIRED reports that Forbidden Clothes is not a straightforward anti-MAGA account but a clothing brand selling antisemitic, racist, homophobic and transphobic merchandise, and that its AI-generated videos on X also push antisemitic tropes. The brand’s website says it is apolitical."
-              },
-              {
-                "t": "p",
-                "x": "The videos have been reshared across the political spectrum. Activist Shaun King, who shared one, told WIRED that on X a post can be engaging “but you may have no idea in the world who that person is or what they stand for.”"
-              },
-              {
-                "t": "p",
-                "x": "Extremism researcher Jon Lewis of George Washington University said such accounts use “slop AI” humor to normalize antisemitism."
+                "x": "\"It's time to make AI companies pay their fair share,\" Warren wrote on X, arguing households absorb higher utility costs and job disruption. President Donald Trump retains veto power."
               }
             ]
           }
         },
         "ko": {
-          "headline": "anti-Trump AI\n계정 배후는 극우 상점",
-          "body": "WIRED는 MAGA 조롱 AI 영상 계정 배후로 극우 굿즈 업체를 지목했다.",
-          "mini_headline": "화제의 AI 슬롭 계정, 누가 운영하나",
+          "headline": "상원의원들, 대형 AI\n데이터센터 전력세 발의",
+          "body": "워런·블런트 로체스터 상원의원이 대형 AI 데이터센터 단계별 전력세 법안을 냈다.",
+          "mini_headline": "AI 데이터센터 전력 과세 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "트럼프 지지자를 횡설수설하고 쉽게 속는 촌뜨기로 그린 2018년 밈 ‘MAGAtards’의 AI-generated(AI 생성) 클립이 중간선거 뒤 몇 주 새 퍼졌다. 한 영상은 조회수 530만 회를 넘겼다."
+                "x": "민주당 엘리자베스 워런(Elizabeth Warren)·리사 블런트 로체스터(Lisa Blunt Rochester) 의원이 화요일 브래드 슈나이더(Brad Schneider) 의원과 함께 대형 AI 데이터센터의 전력 소비에 킬로와트시(kilowatt-hour)당 $0.10 또는 $0.20를 매기는 법안을 냈다. 민주당은 다음 달 의회 주도권을 넘겨받을 채비를 하고 있다."
               },
               {
                 "t": "p",
-                "x": "WIRED에 따르면 이 클립들은 주로 Forbidden HQ(@WearForbidden)에서 나왔다. 브랜드이자 밈 페이지인 Forbidden Clothes가 운영하는 X 계정으로, X·Facebook·TikTok을 합친 팔로어가 315,000명이 넘는다."
+                "x": "$0.10 소비세는 최대 전력 사용 시 20메가와트 이상인 데이터센터에, $0.20 부과금은 500메가와트에 이르는 시설에 붙는다. 기준에 못 미치면 과세하지 않는다. Yale Budget Lab은 이 법안으로 10년간 $440 billion 이상이 걷힐 것으로 추산했다."
               },
               {
                 "t": "p",
-                "x": "WIRED는 Forbidden Clothes가 단순한 anti-MAGA(반MAGA) 계정이 아니라 반유대주의·인종차별·동성애 혐오·트랜스젠더 혐오 상품을 파는 의류 브랜드이고 X에 올리는 AI 생성 영상에서도 반유대주의 클리셰를 퍼뜨린다고 보도했다. 브랜드 웹사이트는 자사에 정치색이 없다고 소개한다."
-              },
-              {
-                "t": "p",
-                "x": "영상은 진영을 가리지 않고 공유됐다. 영상 하나를 공유한 활동가 숀 킹(Shaun King)은 WIRED에 X에서는 게시물이 눈길을 끌 수 있지만 “그 사람이 누구인지, 무엇을 지지하는지 전혀 모를 수도 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "조지워싱턴대의 극단주의 연구자 존 루이스(Jon Lewis)는 이런 계정이 ‘slop AI’ 유머를 빌려 반유대주의를 정상화한다고 짚었다."
+                "x": "워런은 X에 \"이제 AI 기업이 공정한 몫을 내게 할 때\"라고 쓰면서 가계가 더 높은 공공요금과 일자리 혼란을 떠안고 있다고 주장했다. 도널드 트럼프(Donald Trump) 대통령은 거부권을 쥐고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "anti-Trump AI\n動画の黒幕は極右グッズ店",
-          "body": "WIREDはMAGA支持者を嘲るAI動画アカウントの運営元を極右グッズ業者と特定した。",
-          "mini_headline": "話題のAIスロップアカウントの正体",
+          "headline": "大型AIデータセンターに\n電力税、上院議員が提案",
+          "body": "ウォーレン上院議員らが大型AIデータセンターに段階的な電力税を課す法案を提出した。",
+          "mini_headline": "AIデータセンターの電力に課税する法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "トランプ支持者を支離滅裂でだまされやすい田舎者として描く2018年のミーム「MAGAtards」のAI-generated(AI生成)クリップが、中間選挙後の数週間で拡散し、ある動画は再生回数530万回を超えた。"
+                "x": "民主党のエリザベス・ウォーレン(Elizabeth Warren)、リサ・ブラントロチェスター(Lisa Blunt Rochester)両議員はブラッド・シュナイダー(Brad Schneider)議員とともに火曜日、大型AIデータセンターが消費する電力にキロワット時(kilowatt-hour)あたり$0.10または$0.20を課す法案を提出した。民主党は来月、議会の主導権を握る準備を進めている。"
               },
               {
                 "t": "p",
-                "x": "WIREDによると、クリップの多くはForbidden HQ(@WearForbidden)から出ている。ブランド兼ミームページのForbidden Clothesが運営するXアカウントで、X、Facebook、TikTokを合わせたフォロワーは315,000人を超える。"
+                "x": "$0.10の物品税はピーク時の電力使用量が20メガワット以上に達するデータセンターに、$0.20の課徴金は500メガワットに達する施設に適用され、基準を下回る施設は課税対象外となる。Yale Budget Labは、この法案で10年間に $440 billion 超の税収が見込めると推計している。"
               },
               {
                 "t": "p",
-                "x": "WIREDは、Forbidden Clothesが単純なanti-MAGA(反MAGA)アカウントではなく、反ユダヤ主義・人種差別・同性愛嫌悪・トランスジェンダー嫌悪の商品を売る衣料ブランドであり、X上のAI生成動画でも反ユダヤ主義的なステレオタイプを広めていると報じた。同ブランドのウェブサイトは、自らを政治色がないとしている。"
-              },
-              {
-                "t": "p",
-                "x": "動画は政治的立場を問わず再共有されている。動画の一つを共有した活動家のショーン・キング氏はWIREDに対し、Xでは投稿が人を引きつけることはあっても「その人が誰で、何を支持しているのか、まったくわからないかもしれない」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "ジョージ・ワシントン大学の過激主義研究者ジョン・ルイス氏は、こうしたアカウントが「slop AI」的なユーモアを使って反ユダヤ主義を当たり前のものにしていると指摘した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "anti-Trump AI\n账号背后是极右周边店",
-          "body": "WIRED查明，嘲讽MAGA支持者的爆红AI视频账号背后是极右周边品牌。",
-          "mini_headline": "爆红AI垃圾内容账号由谁运营",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI-generated(AI生成)的“MAGAtards”短视频在中期选举后的几周内迅速走红，其中有段视频播放量超过530万次。“MAGAtards”是2018年出现的网络迷因，把特朗普选民描绘成语无伦次、容易受骗的乡巴佬。"
-              },
-              {
-                "t": "p",
-                "x": "据WIRED报道，这些片段大多出自Forbidden HQ(@WearForbidden)。这是品牌兼迷因页面Forbidden Clothes运营的X账号，其在X、Facebook和TikTok上的粉丝合计超过315,000人。"
-              },
-              {
-                "t": "p",
-                "x": "WIRED报道称，Forbidden Clothes并非单纯的anti-MAGA(反MAGA)账号，而是销售反犹、种族主义、恐同和恐跨商品的服装品牌，其在X上发布的AI生成视频也在宣扬反犹刻板印象。该品牌网站则称自己不涉政治。"
-              },
-              {
-                "t": "p",
-                "x": "这些视频在不同政治立场的人群中被转发。曾转发过其中某条视频的活动人士肖恩·金(Shaun King)对WIRED说，在X上，帖子可能很吸引人，“但你可能完全不知道那个人是谁、立场是什么”。"
-              },
-              {
-                "t": "p",
-                "x": "乔治·华盛顿大学极端主义研究员乔恩·刘易斯(Jon Lewis)表示，这类账号利用“slop AI”式幽默，让反犹主义常态化。"
+                "x": "ウォーレン氏はXに「AI企業に応分の負担をさせる時だ」と投稿し、家計が光熱費の上昇と雇用の混乱を背負っていると訴えた。ドナルド・トランプ(Donald Trump)大統領は拒否権を持つ。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cuenta viral anti-Trump con AI\nes de una tienda de ultraderecha",
-          "body": "WIRED vinculó una cuenta de videos de AI que se burla de seguidores MAGA con Forbidden Clothes, marca de ultraderecha.",
-          "mini_headline": "Quién está detrás de una cuenta viral de AI slop",
+          "headline": "Senadores proponen un impuesto\na la energía de centros de IA",
+          "body": "Los senadores Warren y Blunt Rochester proponen gravar por tramos la electricidad de grandes centros de datos de IA.",
+          "mini_headline": "Un proyecto grava la energía de centros de datos de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "Los clips generados con AI (AI-generated) de los “MAGAtards”, un meme de 2018 que retrata a los votantes de Trump como paletos incoherentes y fáciles de engañar, se han viralizado en las semanas posteriores a las elecciones de mitad de mandato, y uno de los videos superó los 5.3 millones de visualizaciones."
+                "x": "Los legisladores demócratas Elizabeth Warren y Lisa Blunt Rochester, junto con Brad Schneider, presentaron el martes un proyecto de ley que cobraría $0.10 o $0.20 por kilovatio-hora (kilowatt-hour) de electricidad consumida por los grandes centros de datos de IA, mientras el partido se prepara para tomar el control del Congreso el próximo mes."
               },
               {
                 "t": "p",
-                "x": "Según WIRED, los clips provienen en su mayoría de Forbidden HQ (@WearForbidden), una cuenta de X gestionada por la marca y página de memes Forbidden Clothes, que suma más de 315,000 seguidores entre X, Facebook y TikTok."
+                "x": "El impuesto especial de $0.10 se aplicaría a los centros de datos que alcancen al menos 20 megavatios en su pico de consumo energético, y el gravamen de $0.20 a las instalaciones que lleguen a 500 megavatios; las que queden por debajo de esos umbrales no pagarían el impuesto. El Yale Budget Lab calcula que el proyecto recaudaría más de 440 mil millones de dólares ($440 billion) en 10 años."
               },
               {
                 "t": "p",
-                "x": "WIRED informa que Forbidden Clothes no es simplemente una cuenta anti-MAGA, sino una marca de ropa que vende artículos antisemitas, racistas, homófobos y tránsfobos, y que sus videos generados con AI en X también difunden tópicos antisemitas. El sitio web de la marca afirma que es apolítica."
+                "x": "«Es hora de que las empresas de IA (AI) paguen lo que les corresponde», escribió Warren en X, argumentando que los hogares absorben mayores costos de servicios públicos y la disrupción laboral. El presidente Donald Trump conserva el poder de veto."
+              }
+            ]
+          }
+        },
+        "zh": {
+          "headline": "参议员提议对大型\nAI数据中心征电力税",
+          "body": "参议员Warren与Blunt Rochester提案对大型AI数据中心分级征电力税。",
+          "mini_headline": "法案拟对AI数据中心用电征税",
+          "full": {
+            "mode": "summary",
+            "blocks": [
+              {
+                "t": "img",
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "Los videos se han compartido en todo el espectro político. El activista Shaun King, que compartió uno, dijo a WIRED que en X una publicación puede resultar atractiva “pero puede que no tengas ni idea de quién es esa persona ni de lo que defiende”."
+                "x": "民主党议员Elizabeth Warren、Lisa Blunt Rochester与Brad Schneider周二提出立法，拟对大型AI数据中心每消耗一千瓦时电力收取$0.10或$0.20，而民主党正准备于下个月接掌Congress。"
               },
               {
                 "t": "p",
-                "x": "Jon Lewis, investigador del extremismo de la Universidad George Washington, afirmó que estas cuentas usan el humor de la “slop AI” para normalizar el antisemitismo."
+                "x": "$0.10的消费税将适用于峰值用电至少达到20 megawatts的数据中心，$0.20的税额则适用于达到500 megawatts的设施；低于门槛者不必缴税。Yale Budget Lab估计，该法案在10年内可筹集逾4400亿美元。"
+              },
+              {
+                "t": "p",
+                "x": "Warren在X上写道：“是时候让AI公司缴纳其应付的份额了。”她认为家庭承担了更高的公用事业费用和就业冲击。总统Donald Trump仍握有否决权。"
               }
             ]
           }
@@ -1283,499 +1307,105 @@
       },
       "_i18n_passed": {
         "ko": {
-          "headline": "anti-Trump AI\n계정 배후는 극우 상점",
-          "body": "WIRED는 MAGA 조롱 AI 영상 계정 배후로 극우 굿즈 업체를 지목했다.",
-          "mini_headline": "화제의 AI 슬롭 계정, 누가 운영하나",
+          "headline": "상원의원들, 대형 AI\n데이터센터 전력세 발의",
+          "body": "상원의원 워런·블런트 로체스터가 대형 AI 데이터센터 단계별 전력세 법안을 냈다.",
+          "mini_headline": "AI 데이터센터 전력 과세 법안",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "트럼프 지지자를 횡설수설하고 쉽게 속는 촌뜨기로 그린 2018년 밈 ‘MAGAtards’의 AI-generated(AI 생성) 클립이 중간선거 이후 몇 주 동안 퍼졌고, 한 영상은 조회수 530만 회를 넘었다."
+                "x": "민주당 엘리자베스 워런(Elizabeth Warren)·리사 블런트 로체스터(Lisa Blunt Rochester) 의원이 브래드 슈나이더(Brad Schneider) 의원과 함께 화요일, 대형 AI 데이터센터가 소비하는 전력에 킬로와트시(kilowatt-hour)당 $0.10 또는 $0.20를 부과하는 법안을 발의했다. 민주당은 다음 달 의회 주도권을 넘겨받을 준비를 하고 있다."
               },
               {
                 "t": "p",
-                "x": "WIRED에 따르면 이 클립들은 주로 Forbidden HQ(@WearForbidden)에서 나왔다. 브랜드이자 밈 페이지인 Forbidden Clothes가 운영하는 X 계정으로, X·Facebook·TikTok을 합친 팔로어가 315,000명이 넘는다."
+                "x": "$0.10의 소비세는 최대 전력 사용 시 20메가와트 이상에 이르는 데이터센터에, $0.20의 부과금은 500메가와트에 이르는 시설에 적용된다. 기준에 못 미치는 곳은 과세 대상이 아니다. Yale Budget Lab은 이 법안이 10년간 $440 billion 이상을 거둘 것으로 추산했다."
               },
               {
                 "t": "p",
-                "x": "WIRED는 Forbidden Clothes가 단순한 anti-MAGA(반MAGA) 계정이 아니라 반유대주의·인종차별·동성애 혐오·트랜스젠더 혐오 상품을 파는 의류 브랜드이며, X에 올리는 AI 생성 영상에서도 반유대주의 클리셰를 퍼뜨린다고 보도했다. 브랜드 웹사이트는 스스로 정치색이 없다고 밝히고 있다."
-              },
-              {
-                "t": "p",
-                "x": "이 영상들은 정치 성향을 가리지 않고 공유됐다. 영상 하나를 공유한 활동가 숀 킹(Shaun King)은 WIRED에 X에서는 게시물이 눈길을 끌 수 있지만 “그 사람이 누구인지, 무엇을 지지하는지 전혀 모를 수도 있다”고 말했다."
-              },
-              {
-                "t": "p",
-                "x": "조지워싱턴대의 극단주의 연구자 존 루이스(Jon Lewis)는 이런 계정들이 ‘slop AI’ 유머로 반유대주의를 정상화한다고 말했다."
+                "x": "워런은 X에 \"이제 AI 기업이 공정한 몫을 내게 할 때\"라고 쓰며, 가계가 더 높은 공공요금과 일자리 혼란을 떠안고 있다고 주장했다. 도널드 트럼프(Donald Trump) 대통령은 거부권을 쥐고 있다."
               }
             ]
           }
         },
         "ja": {
-          "headline": "anti-Trump AI\n動画の黒幕は極右グッズ店",
-          "body": "WIREDはMAGA支持者を嘲るAI動画アカウントの運営元を極右グッズ業者と特定した。",
-          "mini_headline": "話題のAIスロップアカウントの正体",
+          "headline": "大型AIデータセンターに\n電力税、上院議員が提案",
+          "body": "ウォーレン上院議員らが大型AIデータセンターに段階的な電力税を課す法案を提出した。",
+          "mini_headline": "AIデータセンターの電力に課税する法案",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "トランプ支持者を支離滅裂でだまされやすい田舎者として描く2018年のミーム「MAGAtards」のAI-generated(AI生成)クリップが、中間選挙後の数週間で拡散し、ある動画は再生回数530万回を超えた。"
+                "x": "民主党のエリザベス・ウォーレン(Elizabeth Warren)、リサ・ブラントロチェスター(Lisa Blunt Rochester)両議員はブラッド・シュナイダー(Brad Schneider)議員とともに火曜日、大型AIデータセンターが消費する電力にキロワット時(kilowatt-hour)あたり$0.10または$0.20を課す法案を提出した。民主党は来月、議会の主導権を握る準備を進めている。"
               },
               {
                 "t": "p",
-                "x": "WIREDによると、クリップの多くはForbidden HQ(@WearForbidden)から出ている。ブランド兼ミームページのForbidden Clothesが運営するXアカウントで、X、Facebook、TikTokを合わせたフォロワーは315,000人を超える。"
+                "x": "$0.10の物品税はピーク時の電力使用量が20メガワット以上に達するデータセンターに、$0.20の課徴金は500メガワットに達する施設に適用され、基準を下回る施設は課税対象外となる。Yale Budget Labは、この法案で10年間に $440 billion 超の税収が見込めると推計している。"
               },
               {
                 "t": "p",
-                "x": "WIREDは、Forbidden Clothesが単純なanti-MAGA(反MAGA)アカウントではなく、反ユダヤ主義・人種差別・同性愛嫌悪・トランスジェンダー嫌悪の商品を売る衣料ブランドであり、X上のAI生成動画でも反ユダヤ主義的なステレオタイプを広めていると報じた。同ブランドのウェブサイトは、自らを政治色がないとしている。"
-              },
-              {
-                "t": "p",
-                "x": "動画は政治的立場を問わず再共有されている。動画の一つを共有した活動家のショーン・キング氏はWIREDに対し、Xでは投稿が人を引きつけることはあっても「その人が誰で、何を支持しているのか、まったくわからないかもしれない」と語った。"
-              },
-              {
-                "t": "p",
-                "x": "ジョージ・ワシントン大学の過激主義研究者ジョン・ルイス氏は、こうしたアカウントが「slop AI」的なユーモアを使って反ユダヤ主義を当たり前のものにしていると指摘した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "anti-Trump AI\n账号背后是极右周边店",
-          "body": "WIRED查明，嘲讽MAGA支持者的爆红AI视频账号背后是极右周边品牌。",
-          "mini_headline": "爆红AI垃圾内容账号由谁运营",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
-              },
-              {
-                "t": "p",
-                "x": "AI-generated(AI生成)的“MAGAtards”短视频在中期选举后的几周内迅速走红，其中有段视频播放量超过530万次。“MAGAtards”是2018年出现的网络迷因，把特朗普选民描绘成语无伦次、容易受骗的乡巴佬。"
-              },
-              {
-                "t": "p",
-                "x": "据WIRED报道，这些片段大多出自Forbidden HQ(@WearForbidden)。这是品牌兼迷因页面Forbidden Clothes运营的X账号，其在X、Facebook和TikTok上的粉丝合计超过315,000人。"
-              },
-              {
-                "t": "p",
-                "x": "WIRED报道称，Forbidden Clothes并非单纯的anti-MAGA(反MAGA)账号，而是销售反犹、种族主义、恐同和恐跨商品的服装品牌，其在X上发布的AI生成视频也在宣扬反犹刻板印象。该品牌网站则称自己不涉政治。"
-              },
-              {
-                "t": "p",
-                "x": "这些视频在不同政治立场的人群中被转发。曾转发过其中某条视频的活动人士肖恩·金(Shaun King)对WIRED说，在X上，帖子可能很吸引人，“但你可能完全不知道那个人是谁、立场是什么”。"
-              },
-              {
-                "t": "p",
-                "x": "乔治·华盛顿大学极端主义研究员乔恩·刘易斯(Jon Lewis)表示，这类账号利用“slop AI”式幽默，让反犹主义常态化。"
+                "x": "ウォーレン氏はXに「AI企業に応分の負担をさせる時だ」と投稿し、家計が光熱費の上昇と雇用の混乱を背負っていると訴えた。ドナルド・トランプ(Donald Trump)大統領は拒否権を持つ。"
               }
             ]
           }
         },
         "es": {
-          "headline": "Cuenta viral anti-Trump con AI\nes de una tienda de ultraderecha",
-          "body": "WIRED vinculó una cuenta de videos de AI que se burla de seguidores MAGA con Forbidden Clothes, marca de ultraderecha.",
-          "mini_headline": "Quién está detrás de una cuenta viral de AI slop",
+          "headline": "Senadores proponen un impuesto\na la energía de centros de IA",
+          "body": "Los senadores Warren y Blunt Rochester proponen gravar por tramos la electricidad de grandes centros de datos de IA.",
+          "mini_headline": "Un proyecto grava la energía de centros de datos de IA",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/w_1600,c_limit/111226-magatard-forbidden-studios-memes.jpg"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "Los clips generados con AI (AI-generated) de los “MAGAtards”, un meme de 2018 que retrata a los votantes de Trump como paletos incoherentes y fáciles de engañar, se han viralizado en las semanas posteriores a las elecciones de mitad de mandato, y uno de los videos superó los 5.3 millones de visualizaciones."
+                "x": "Los legisladores demócratas Elizabeth Warren y Lisa Blunt Rochester, junto con Brad Schneider, presentaron el martes un proyecto de ley que cobraría $0.10 o $0.20 por kilovatio-hora (kilowatt-hour) de electricidad consumida por los grandes centros de datos de IA, mientras el partido se prepara para tomar el control del Congreso el próximo mes."
               },
               {
                 "t": "p",
-                "x": "Según WIRED, los clips provienen en su mayoría de Forbidden HQ (@WearForbidden), una cuenta de X gestionada por la marca y página de memes Forbidden Clothes, que suma más de 315,000 seguidores entre X, Facebook y TikTok."
+                "x": "El impuesto especial de $0.10 se aplicaría a los centros de datos que alcancen al menos 20 megavatios en su pico de consumo energético, y el gravamen de $0.20 a las instalaciones que lleguen a 500 megavatios; las que queden por debajo de esos umbrales no pagarían el impuesto. El Yale Budget Lab calcula que el proyecto recaudaría más de 440 mil millones de dólares ($440 billion) en 10 años."
               },
               {
                 "t": "p",
-                "x": "WIRED informa que Forbidden Clothes no es simplemente una cuenta anti-MAGA, sino una marca de ropa que vende artículos antisemitas, racistas, homófobos y tránsfobos, y que sus videos generados con AI en X también difunden tópicos antisemitas. El sitio web de la marca afirma que es apolítica."
-              },
-              {
-                "t": "p",
-                "x": "Los videos se han compartido en todo el espectro político. El activista Shaun King, que compartió uno, dijo a WIRED que en X una publicación puede resultar atractiva “pero puede que no tengas ni idea de quién es esa persona ni de lo que defiende”."
-              },
-              {
-                "t": "p",
-                "x": "Jon Lewis, investigador del extremismo de la Universidad George Washington, afirmó que estas cuentas usan el humor de la “slop AI” para normalizar el antisemitismo."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "id": "politics-ai-agent-privacy-sandbox-bill",
-      "source_lang": "ko",
-      "eyebrow": "AI NEWS",
-      "headline": "AI 에이전트 시범운영\n특례 담은 개정안 발의",
-      "body": "김재섭 의원이 AI 에이전트 시범운영 특례를 담은 개인정보 보호법 개정안을 냈다.",
-      "mini_headline": "AI 에이전트 특례 법안",
-      "tool": "Politics",
-      "source": "베이비뉴스",
-      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158251",
-      "accent": "#0070f3",
-      "motif": "cube",
-      "full": {
-        "mode": "summary",
-        "blocks": [
-          {
-            "t": "img",
-            "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-            "cap": "김재섭의원 사진. ⓒ국민의 힘"
-          },
-          {
-            "t": "p",
-            "x": "AI 에이전트의 업무 수행 과정에서 발생하는 개인정보 처리의 법적 기준을 정비하고, 안전장치를 갖춘 사업자에게는 한시적으로 시범운영 특례를 적용하는 법안이 발의됐다. 김재섭 국민의힘(서울 도봉구갑) 의원은 이러한 내용의 「개인정보 보호법 일부개정법률안」을 대표발의했다고 14일 밝혔다."
-          },
-          {
-            "t": "p",
-            "x": "현행 개인정보 보호체계는 이용자가 직접 개인정보 제공에 동의하고 사업자가 정해진 목적에 따라 정보를 수집하는 방식을 전제로 하고 있어 AI 에이전트의 특성을 충분히 반영하지 못한다는 지적이 제기돼 왔다. AI 에이전트가 열람한 정보를 개인정보 수집으로 볼 수 있는지, 이용자를 대신한 제공·동의에 법적 효력이 있는지 등 관련 규정이 불명확한 상황이다."
-          },
-          {
-            "t": "p",
-            "x": "개정안에 따르면 사업자는 별도의 허가나 승인 없이 서비스를 제공할 수 있으며, 서비스 개시 후 30일 이내에 서비스 개요와 안전장치 이행계획을 개인정보보호위원회에 통지하도록 했다. AI 에이전트가 업무 수행에 필요한 최소한의 개인정보에만 접근하도록 하고, 결제나 개인정보 제공 전에는 이용자의 확인을 거치도록 했다."
-          },
-          {
-            "t": "p",
-            "x": "시범운영 기간에는 안전장치를 갖춘 사업자에게 과징금이나 과태료를 부과하기에 앞서 개선권고 또는 시정조치 기회를 우선 제공하도록 했다. 다만 고의나 중대한 과실에 따른 법 위반과 개인정보 유출 등은 특례 적용 대상에서 제외했다."
-          },
-          {
-            "t": "p",
-            "x": "김재섭 의원은 \"규제를 무조건 풀자는 것이 아니라 이용자 보호를 위한 안전장치를 전제로 새로운 서비스를 충분히 시험하고 제도를 정비하자는 것\"이라고 강조했다."
-          }
-        ]
-      },
-      "text": {
-        "ko": {
-          "headline": "AI 에이전트 시범운영\n특례 담은 개정안 발의",
-          "body": "김재섭 의원이 AI 에이전트 시범운영 특례를 담은 개인정보 보호법 개정안을 냈다.",
-          "mini_headline": "AI 에이전트 특례 법안",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "김재섭의원 사진. ⓒ국민의 힘"
-              },
-              {
-                "t": "p",
-                "x": "AI 에이전트의 업무 수행 과정에서 발생하는 개인정보 처리의 법적 기준을 정비하고, 안전장치를 갖춘 사업자에게는 한시적으로 시범운영 특례를 적용하는 법안이 발의됐다. 김재섭 국민의힘(서울 도봉구갑) 의원은 이러한 내용의 「개인정보 보호법 일부개정법률안」을 대표발의했다고 14일 밝혔다."
-              },
-              {
-                "t": "p",
-                "x": "현행 개인정보 보호체계는 이용자가 직접 개인정보 제공에 동의하고 사업자가 정해진 목적에 따라 정보를 수집하는 방식을 전제로 하고 있어 AI 에이전트의 특성을 충분히 반영하지 못한다는 지적이 제기돼 왔다. AI 에이전트가 열람한 정보를 개인정보 수집으로 볼 수 있는지, 이용자를 대신한 제공·동의에 법적 효력이 있는지 등 관련 규정이 불명확한 상황이다."
-              },
-              {
-                "t": "p",
-                "x": "개정안에 따르면 사업자는 별도의 허가나 승인 없이 서비스를 제공할 수 있으며, 서비스 개시 후 30일 이내에 서비스 개요와 안전장치 이행계획을 개인정보보호위원회에 통지하도록 했다. AI 에이전트가 업무 수행에 필요한 최소한의 개인정보에만 접근하도록 하고, 결제나 개인정보 제공 전에는 이용자의 확인을 거치도록 했다."
-              },
-              {
-                "t": "p",
-                "x": "시범운영 기간에는 안전장치를 갖춘 사업자에게 과징금이나 과태료를 부과하기에 앞서 개선권고 또는 시정조치 기회를 우선 제공하도록 했다. 다만 고의나 중대한 과실에 따른 법 위반과 개인정보 유출 등은 특례 적용 대상에서 제외했다."
-              },
-              {
-                "t": "p",
-                "x": "김재섭 의원은 \"규제를 무조건 풀자는 것이 아니라 이용자 보호를 위한 안전장치를 전제로 새로운 서비스를 충분히 시험하고 제도를 정비하자는 것\"이라고 강조했다."
-              }
-            ]
-          }
-        },
-        "en": {
-          "headline": "Bill proposes pilot exemptions\nfor AI agents under privacy law",
-          "body": "Rep. Kim Jae-seop introduced a Personal Information Protection Act amendment with a pilot exemption for AI agents.",
-          "mini_headline": "AI agent exemption bill",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "Rep. Kim Jae-seop. ⓒPeople Power Party"
-              },
-              {
-                "t": "p",
-                "x": "A bill has been introduced to set legal standards for processing personal information during the work of AI agents and to temporarily apply pilot-operation exemptions to operators with safeguards in place. Rep. Kim Jae-seop of the People Power Party (Dobong-gu A, Seoul) said on the 14th that he had sponsored a partial amendment to the Personal Information Protection Act to this effect."
-              },
-              {
-                "t": "p",
-                "x": "Critics have pointed out that the current privacy framework assumes users consent directly to providing personal information and businesses collect it for set purposes, so it does not fully reflect how AI agents work. Rules remain unclear on whether information viewed by an AI agent counts as collecting personal information, and whether provision or consent on a user's behalf has legal effect."
-              },
-              {
-                "t": "p",
-                "x": "Under the amendment, operators could offer services without separate permits or approval, and would have to notify the Personal Information Protection Commission of a service overview and a safeguard implementation plan within 30 days of launch. AI agents would access only the minimum personal information needed for their tasks, and users would have to confirm before any payment or provision of personal information."
-              },
-              {
-                "t": "p",
-                "x": "During the pilot period, operators with safeguards would first be given a chance to follow improvement recommendations or take corrective action before any fines or administrative penalties are imposed. Violations caused by intent or gross negligence, as well as personal data leaks, are excluded from the exemption."
-              },
-              {
-                "t": "p",
-                "x": "Kim stressed, “This is not about lifting regulations unconditionally, but about fully testing new services and improving the system on the premise of safeguards to protect users.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIエージェントの試験運用\n特例を盛り込む改正案",
-          "body": "キム・ジェソプ議員がAIエージェントの試験運用特例を盛り込む個人情報保護法改正案を出した。",
-          "mini_headline": "AIエージェント特例法案",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "キム・ジェソプ議員。ⓒ国民の力"
-              },
-              {
-                "t": "p",
-                "x": "AIエージェントが業務を行う過程で生じる個人情報処理の法的基準を整え、安全装置を備えた事業者には期間限定で試験運用の特例を適用する法案が発議された。国民の力のキム・ジェソプ議員(ソウル道峰区甲)は14日、こうした内容の「個人情報保護法一部改正法律案」を代表発議したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "現行の個人情報保護体系は、利用者が自ら個人情報の提供に同意し、事業者が定められた目的に沿って情報を収集する方式を前提としており、AIエージェントの特性を十分に反映できていないとの指摘が出ていた。AIエージェントが閲覧した情報を個人情報の収集とみなせるのか、利用者に代わる提供・同意に法的効力があるのかなど、関連規定は不明確なままだ。"
-              },
-              {
-                "t": "p",
-                "x": "改正案によれば、事業者は別途の許可や承認なしにサービスを提供でき、サービス開始後30日以内にサービス概要と安全装置の履行計画を個人情報保護委員会に通知する。AIエージェントは業務遂行に必要な最小限の個人情報にのみアクセスし、決済や個人情報の提供の前には利用者の確認を経るようにした。"
-              },
-              {
-                "t": "p",
-                "x": "試験運用期間中は、安全装置を備えた事業者に課徴金や過料を科す前に、改善勧告または是正措置の機会をまず与える。ただし、故意や重大な過失による法違反や個人情報の流出などは特例の対象から除外した。"
-              },
-              {
-                "t": "p",
-                "x": "キム議員は「規制を無条件に緩めようというのではなく、利用者保護のための安全装置を前提に、新しいサービスを十分に試し、制度を整えようというものだ」と強調した。"
+                "x": "«Es hora de que las empresas de IA (AI) paguen lo que les corresponde», escribió Warren en X, argumentando que los hogares absorben mayores costos de servicios públicos y la disrupción laboral. El presidente Donald Trump conserva el poder de veto."
               }
             ]
           }
         },
         "zh": {
-          "headline": "AI智能体试运行特例\n写入个人信息法修正案",
-          "body": "Kim Jae-seop议员提出个人信息保护法修正案，为AI智能体设立试运行特例。",
-          "mini_headline": "AI智能体特例法案",
+          "headline": "参议员提议对大型\nAI数据中心征电力税",
+          "body": "参议员Warren与Blunt Rochester提案对大型AI数据中心分级征电力税。",
+          "mini_headline": "法案拟对AI数据中心用电征税",
           "full": {
             "mode": "summary",
             "blocks": [
               {
                 "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "Kim Jae-seop议员照片。ⓒ国民力量党"
+                "src": "https://s.yimg.com/lo/mysterio/api/30f21fb392339eeeb95c1bb1198193aec201724b7b34387543a198408fcd49b0/lightyear_networkapi/resizefit_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58"
               },
               {
                 "t": "p",
-                "x": "一项法案已获提出，旨在完善AI智能体执行任务过程中个人信息处理的法律标准，并对具备安全保障措施的经营者限时适用试运行特例。国民力量党议员Kim Jae-seop(首尔道峰区甲)14日表示，他已领衔提出包含上述内容的《个人信息保护法部分修正法律案》。"
+                "x": "民主党议员Elizabeth Warren、Lisa Blunt Rochester与Brad Schneider周二提出立法，拟对大型AI数据中心每消耗一千瓦时电力收取$0.10或$0.20，而民主党正准备于下个月接掌Congress。"
               },
               {
                 "t": "p",
-                "x": "有人指出，现行个人信息保护体系以用户直接同意提供个人信息、经营者按既定目的收集信息为前提，未能充分反映AI智能体的特性。AI智能体浏览的信息能否视为收集个人信息、代替用户作出的提供和同意是否具有法律效力等，相关规定仍不明确。"
+                "x": "$0.10的消费税将适用于峰值用电至少达到20 megawatts的数据中心，$0.20的税额则适用于达到500 megawatts的设施；低于门槛者不必缴税。Yale Budget Lab估计，该法案在10年内可筹集逾4400亿美元。"
               },
               {
                 "t": "p",
-                "x": "根据修正案，经营者无需另行许可或批准即可提供服务，但须在服务启动后30天内向个人信息保护委员会通报服务概要和安全保障措施履行计划。AI智能体只能访问执行任务所需的最少个人信息，付款或提供个人信息前须经用户确认。"
-              },
-              {
-                "t": "p",
-                "x": "试运行期间，对具备安全保障措施的经营者，在处以罚款或过怠金之前，优先给予改进建议或纠正措施的机会。但因故意或重大过失造成的违法行为以及个人信息泄露等，不适用特例。"
-              },
-              {
-                "t": "p",
-                "x": "Kim Jae-seop强调：“这并不是要无条件放松监管，而是以保护用户的安全保障措施为前提，充分测试新服务并完善制度。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Proponen exenciones piloto\npara agentes de AI",
-          "body": "El diputado Kim Jae-seop presentó una reforma de la ley de datos personales con exención piloto para agentes de AI.",
-          "mini_headline": "Ley de exención para agentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "El diputado Kim Jae-seop. ⓒPartido del Poder Popular"
-              },
-              {
-                "t": "p",
-                "x": "Se ha presentado un proyecto de ley que fija criterios legales para el tratamiento de datos personales que se produce cuando los agentes de AI realizan tareas, y que aplica de forma temporal una exención de operación piloto a las empresas que cuenten con salvaguardas. El diputado Kim Jae-seop, del Partido del Poder Popular (Dobong-gu A, Seúl), informó el día 14 que presentó como proponente principal la «reforma parcial de la Ley de Protección de Información Personal» con este contenido."
-              },
-              {
-                "t": "p",
-                "x": "Se ha señalado que el marco actual de protección de datos personales parte de que el usuario consiente directamente en facilitar sus datos y de que la empresa los recopila para fines definidos, por lo que no refleja bien las características de los agentes de AI. Sigue sin estar claro si la información que consulta un agente de AI puede considerarse recopilación de datos personales o si la entrega y el consentimiento en nombre del usuario tienen efecto legal."
-              },
-              {
-                "t": "p",
-                "x": "Según la reforma, las empresas podrán ofrecer servicios sin permiso ni aprobación previos, y deberán notificar a la Comisión de Protección de Información Personal un resumen del servicio y su plan de aplicación de salvaguardas en un plazo de 30 días desde el lanzamiento. Los agentes de AI solo podrán acceder a los datos personales mínimos necesarios para su tarea, y el usuario deberá confirmar antes de cualquier pago o cesión de datos personales."
-              },
-              {
-                "t": "p",
-                "x": "Durante el periodo piloto, antes de imponer multas o sanciones administrativas a las empresas con salvaguardas, se les dará primero la oportunidad de seguir recomendaciones de mejora o adoptar medidas correctivas. No obstante, las infracciones por dolo o negligencia grave y las filtraciones de datos personales quedan excluidas de la exención."
-              },
-              {
-                "t": "p",
-                "x": "Kim subrayó: «No se trata de levantar la regulación sin condiciones, sino de probar a fondo los nuevos servicios y ajustar el sistema sobre la base de salvaguardas que protejan a los usuarios»."
-              }
-            ]
-          }
-        }
-      },
-      "_i18n_passed": {
-        "en": {
-          "headline": "Bill proposes pilot exemptions\nfor AI agents under privacy law",
-          "body": "Rep. Kim Jae-seop introduced a Personal Information Protection Act amendment with a pilot exemption for AI agents.",
-          "mini_headline": "AI agent exemption bill",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "Rep. Kim Jae-seop. ⓒPeople Power Party"
-              },
-              {
-                "t": "p",
-                "x": "A bill has been introduced to set legal standards for processing personal information during the work of AI agents and to temporarily apply pilot-operation exemptions to operators with safeguards in place. Rep. Kim Jae-seop of the People Power Party (Dobong-gu A, Seoul) said on the 14th that he had sponsored a partial amendment to the Personal Information Protection Act to this effect."
-              },
-              {
-                "t": "p",
-                "x": "Critics have pointed out that the current privacy framework assumes users consent directly to providing personal information and businesses collect it for set purposes, so it does not fully reflect how AI agents work. Rules remain unclear on whether information viewed by an AI agent counts as collecting personal information, and whether provision or consent on a user's behalf has legal effect."
-              },
-              {
-                "t": "p",
-                "x": "Under the amendment, operators could offer services without separate permits or approval, and would have to notify the Personal Information Protection Commission of a service overview and a safeguard implementation plan within 30 days of launch. AI agents would access only the minimum personal information needed for their tasks, and users would have to confirm before any payment or provision of personal information."
-              },
-              {
-                "t": "p",
-                "x": "During the pilot period, operators with safeguards would first be given a chance to follow improvement recommendations or take corrective action before any fines or administrative penalties are imposed. Violations caused by intent or gross negligence, as well as personal data leaks, are excluded from the exemption."
-              },
-              {
-                "t": "p",
-                "x": "Kim stressed, “This is not about lifting regulations unconditionally, but about fully testing new services and improving the system on the premise of safeguards to protect users.”"
-              }
-            ]
-          }
-        },
-        "ja": {
-          "headline": "AIエージェントの試験運用\n特例を盛り込む改正案",
-          "body": "キム・ジェソプ議員がAIエージェントの試験運用特例を盛り込む個人情報保護法改正案を出した。",
-          "mini_headline": "AIエージェント特例法案",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "キム・ジェソプ議員。ⓒ国民の力"
-              },
-              {
-                "t": "p",
-                "x": "AIエージェントが業務を行う過程で生じる個人情報処理の法的基準を整え、安全装置を備えた事業者には期間限定で試験運用の特例を適用する法案が発議された。国民の力のキム・ジェソプ議員(ソウル道峰区甲)は14日、こうした内容の「個人情報保護法一部改正法律案」を代表発議したと明らかにした。"
-              },
-              {
-                "t": "p",
-                "x": "現行の個人情報保護体系は、利用者が自ら個人情報の提供に同意し、事業者が定められた目的に沿って情報を収集する方式を前提としており、AIエージェントの特性を十分に反映できていないとの指摘が出ていた。AIエージェントが閲覧した情報を個人情報の収集とみなせるのか、利用者に代わる提供・同意に法的効力があるのかなど、関連規定は不明確なままだ。"
-              },
-              {
-                "t": "p",
-                "x": "改正案によれば、事業者は別途の許可や承認なしにサービスを提供でき、サービス開始後30日以内にサービス概要と安全装置の履行計画を個人情報保護委員会に通知する。AIエージェントは業務遂行に必要な最小限の個人情報にのみアクセスし、決済や個人情報の提供の前には利用者の確認を経るようにした。"
-              },
-              {
-                "t": "p",
-                "x": "試験運用期間中は、安全装置を備えた事業者に課徴金や過料を科す前に、改善勧告または是正措置の機会をまず与える。ただし、故意や重大な過失による法違反や個人情報の流出などは特例の対象から除外した。"
-              },
-              {
-                "t": "p",
-                "x": "キム議員は「規制を無条件に緩めようというのではなく、利用者保護のための安全装置を前提に、新しいサービスを十分に試し、制度を整えようというものだ」と強調した。"
-              }
-            ]
-          }
-        },
-        "zh": {
-          "headline": "AI智能体试运行特例\n写入个人信息法修正案",
-          "body": "Kim Jae-seop议员提出个人信息保护法修正案，为AI智能体设立试运行特例。",
-          "mini_headline": "AI智能体特例法案",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "Kim Jae-seop议员照片。ⓒ国民力量党"
-              },
-              {
-                "t": "p",
-                "x": "一项法案已获提出，旨在完善AI智能体执行任务过程中个人信息处理的法律标准，并对具备安全保障措施的经营者限时适用试运行特例。国民力量党议员Kim Jae-seop(首尔道峰区甲)14日表示，他已领衔提出包含上述内容的《个人信息保护法部分修正法律案》。"
-              },
-              {
-                "t": "p",
-                "x": "有人指出，现行个人信息保护体系以用户直接同意提供个人信息、经营者按既定目的收集信息为前提，未能充分反映AI智能体的特性。AI智能体浏览的信息能否视为收集个人信息、代替用户作出的提供和同意是否具有法律效力等，相关规定仍不明确。"
-              },
-              {
-                "t": "p",
-                "x": "根据修正案，经营者无需另行许可或批准即可提供服务，但须在服务启动后30天内向个人信息保护委员会通报服务概要和安全保障措施履行计划。AI智能体只能访问执行任务所需的最少个人信息，付款或提供个人信息前须经用户确认。"
-              },
-              {
-                "t": "p",
-                "x": "试运行期间，对具备安全保障措施的经营者，在处以罚款或过怠金之前，优先给予改进建议或纠正措施的机会。但因故意或重大过失造成的违法行为以及个人信息泄露等，不适用特例。"
-              },
-              {
-                "t": "p",
-                "x": "Kim Jae-seop强调：“这并不是要无条件放松监管，而是以保护用户的安全保障措施为前提，充分测试新服务并完善制度。”"
-              }
-            ]
-          }
-        },
-        "es": {
-          "headline": "Proponen exenciones piloto\npara agentes de AI",
-          "body": "El diputado Kim Jae-seop presentó una reforma de la ley de datos personales con exención piloto para agentes de AI.",
-          "mini_headline": "Ley de exención para agentes de AI",
-          "full": {
-            "mode": "summary",
-            "blocks": [
-              {
-                "t": "img",
-                "src": "https://www.ibabynews.com/img/1200/news/photo/202612/w132720_95c4847c_jpg.webp?c=5",
-                "cap": "El diputado Kim Jae-seop. ⓒPartido del Poder Popular"
-              },
-              {
-                "t": "p",
-                "x": "Se ha presentado un proyecto de ley que fija criterios legales para el tratamiento de datos personales que se produce cuando los agentes de AI realizan tareas, y que aplica de forma temporal una exención de operación piloto a las empresas que cuenten con salvaguardas. El diputado Kim Jae-seop, del Partido del Poder Popular (Dobong-gu A, Seúl), informó el día 14 que presentó como proponente principal la «reforma parcial de la Ley de Protección de Información Personal» con este contenido."
-              },
-              {
-                "t": "p",
-                "x": "Se ha señalado que el marco actual de protección de datos personales parte de que el usuario consiente directamente en facilitar sus datos y de que la empresa los recopila para fines definidos, por lo que no refleja bien las características de los agentes de AI. Sigue sin estar claro si la información que consulta un agente de AI puede considerarse recopilación de datos personales o si la entrega y el consentimiento en nombre del usuario tienen efecto legal."
-              },
-              {
-                "t": "p",
-                "x": "Según la reforma, las empresas podrán ofrecer servicios sin permiso ni aprobación previos, y deberán notificar a la Comisión de Protección de Información Personal un resumen del servicio y su plan de aplicación de salvaguardas en un plazo de 30 días desde el lanzamiento. Los agentes de AI solo podrán acceder a los datos personales mínimos necesarios para su tarea, y el usuario deberá confirmar antes de cualquier pago o cesión de datos personales."
-              },
-              {
-                "t": "p",
-                "x": "Durante el periodo piloto, antes de imponer multas o sanciones administrativas a las empresas con salvaguardas, se les dará primero la oportunidad de seguir recomendaciones de mejora o adoptar medidas correctivas. No obstante, las infracciones por dolo o negligencia grave y las filtraciones de datos personales quedan excluidas de la exención."
-              },
-              {
-                "t": "p",
-                "x": "Kim subrayó: «No se trata de levantar la regulación sin condiciones, sino de probar a fondo los nuevos servicios y ajustar el sistema sobre la base de salvaguardas que protejan a los usuarios»."
+                "x": "Warren在X上写道：“是时候让AI公司缴纳其应付的份额了。”她认为家庭承担了更高的公用事业费用和就业冲击。总统Donald Trump仍握有否决权。"
               }
             ]
           }

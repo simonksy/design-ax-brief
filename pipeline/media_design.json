@@ -1,33 +1,7 @@
-{
-  "date": "2026-12-15",
-  "section": "design",
-  "media": [
-    {
-      "id": "figma-mcp-code-roundtrip",
-      "type": "image",
-      "src": "pipeline/media/figma-mcp-code-roundtrip.jpg"
-    },
-    {
-      "id": "figma-community-connectors",
-      "type": "image",
-      "src": "pipeline/media/figma-community-connectors.jpg"
-    },
-    {
-      "id": "seed3d-3-bytedance",
-      "type": "video",
-      "src": "pipeline/media/seed3d-3-bytedance.mp4",
-      "poster": "pipeline/media/seed3d-3-bytedance.jpg"
-    },
-    {
-      "id": "claude-phone-widgets",
-      "type": "video",
-      "src": "pipeline/media/claude-phone-widgets.mp4",
-      "poster": "pipeline/media/claude-phone-widgets.jpg"
-    },
-    {
-      "id": "supernova-figma-to-code-audit",
-      "type": "image",
-      "src": "pipeline/media/supernova-figma-to-code-audit.png"
-    }
-  ]
-}
+{"date":"2026-12-16","section":"design","media":[
+ {"id":"figma-agent-nine-updates","type":"video","src":"pipeline/media/figma-agent-nine-updates.mp4","poster":"pipeline/media/figma-agent-nine-updates.jpg"},
+ {"id":"quiverai-arrow25-gateway","type":"image","src":"pipeline/media/quiverai-arrow25-gateway.png"},
+ {"id":"hitl-approve-button-ux","type":"image","src":"pipeline/media/hitl-approve-button-ux.png"},
+ {"id":"encube-bezier-ai","type":"image","src":"pipeline/media/encube-bezier-ai.jpg"},
+ {"id":"eleken-ai-ready-tokens","type":"video","src":"pipeline/media/eleken-ai-ready-tokens.mp4","poster":"pipeline/media/eleken-ai-ready-tokens.jpg"}
+]}

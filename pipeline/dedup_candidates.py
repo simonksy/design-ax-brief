@@ -38,7 +38,22 @@ def norm_url(u: str) -> str:
             return f"youtube.com/watch?v={vid}"
     if host == "youtu.be" and path.lstrip("/"):
         return f"youtube.com/watch?v={path.lstrip('/')}"
+    # Many Korean CMSes (articleView.html?idxno=, ?no=, ?news=, ?gid=) carry the
+    # article id only in the query. Dropping it collapsed every article on such a
+    # host into one key and silently discarded fresh candidates as "already
+    # published". Keep id-like params (sorted) so distinct articles stay distinct.
+    if s.query:
+        q = parse_qs(s.query)
+        keep = sorted((k, v[0]) for k, v in q.items()
+                      if k.lower() in _ID_PARAMS and v and v[0])
+        if keep:
+            return f"{host}{path}?" + "&".join(f"{k}={v}" for k, v in keep)
     return f"{host}{path}"
+
+
+_ID_PARAMS = {"idxno", "idx", "no", "id", "news", "gid", "aid", "seq", "num",
+              "newsid", "news_id", "articleid", "article_id", "nnewsnumb",
+              "artid", "art_id", "sn", "bno", "uid", "p"}
 
 
 def published_urls(news: dict, days: int):
